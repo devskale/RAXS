@@ -1,0 +1,33 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+.local
+ofs.config.json
+
+# Python / uv
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# Data, indexes & local outputs (never commit raw/private documents)
+*.sqlite
+*.sqlite3
+*.db
+data/
+logs/
+libs/
+temppulls/
+.dir
+
+# OS / IDE / agent scratch
+.DS_Store
+.vscode/
+.pi/
+*.code-workspace

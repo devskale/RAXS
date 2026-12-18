@@ -1,0 +1,37 @@
+{
+  "description": "Sample benchmark for public Austrian procurement law (BVergG 2018). Synthetic/public legal questions only — no real bidder data.",
+  "project": "bvergg_2018",
+  "scope": "projekt",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Was regelt das Bundesvergabegesetz 2018 (BVergG 2018) gemäß § 1?",
+      "expected": "Verfahren zur Beschaffung von Leistungen im öffentlichen Bereich (Vergabe von Bau-, Liefer- und Dienstleistungsaufträgen sowie Wettbewerbe durch öffentliche Auftraggeber und Sektorenauftraggeber).",
+      "category": "geltungsbereich"
+    },
+    {
+      "id": 2,
+      "question": "Welche Verfahrensarten stehen öffentlichen Auftraggebern im BVergG 2018 grundsätzlich zur Verfügung?",
+      "expected": "Offenes Verfahren, nicht offenes Verfahren (mit/ohne vorherige Bekanntmachung), Verhandlungsverfahren (mit/ohne vorherige Bekanntmachung), Direktvergabe, Direktvergabe mit vorheriger Bekanntmachung, wettbewerblicher Dialog, Innovationspartnerschaft, Rahmenvereinbarung, dynamisches Beschaffungssystem.",
+      "category": "verfahrensarten"
+    },
+    {
+      "id": 3,
+      "question": "Wodurch unterscheidet sich das Bestbieterprinzip vom Billigstbieterprinzip im BVergG 2018?",
+      "expected": "Beim Bestbieterprinzip erfolgt der Zuschlag an das technisch und wirtschaftlich günstigste Angebot (Qualität + Preis), beim Billigstbieterprinzip allein nach dem niedrigsten Preis.",
+      "category": "zuschlag"
+    },
+    {
+      "id": 4,
+      "question": "Wie lange beträgt die Stillhaltefrist bei elektronischer Übermittlung der Zuschlagsentscheidung im Oberschwellenbereich?",
+      "expected": "10 Tage ab Absendung der Mitteilung der Zuschlagsentscheidung auf elektronischem Weg.",
+      "category": "fristen"
+    },
+    {
+      "id": 5,
+      "question": "Enthält das BVergG 2018 Regelungen zur Höhe der Einkommensteuer für Privatpersonen?",
+      "expected": "Nein / nicht enthalten / keine Information (Einkommensteuer ist nicht Gegenstand des BVergG 2018).",
+      "category": "negativ"
+    }
+  ]
+}

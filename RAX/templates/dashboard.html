@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAX Workflow Dashboard</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; margin: 0; padding: 20px; background: #f5f5f5; }
+        .container { max-width: 1000px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        h1 { margin-top: 0; color: #333; }
+        .controls { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; font-size: 0.9em; }
+        input, select { width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box; }
+        .checkbox-group { display: flex; align-items: center; gap: 8px; }
+        .checkbox-group input { width: auto; }
+        button { padding: 10px 20px; background: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 1em; }
+        button:hover { background: #0056b3; }
+        button:disabled { background: #ccc; cursor: not-allowed; }
+        button.stop { background: #dc3545; }
+        button.stop:hover { background: #c82333; }
+        #logs { background: #1e1e1e; color: #d4d4d4; padding: 15px; border-radius: 4px; height: 500px; overflow-y: auto; font-family: monospace; white-space: pre-wrap; font-size: 0.9em; }
+        .status-bar { margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; }
+        .status { font-weight: bold; }
+        .status.running { color: #007bff; }
+        .status.stopped { color: #666; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>RAX Workflow Dashboard</h1>
+        
+        <div class="controls">
+            <div>
+                <div class="form-group">
+                    <label>Project</label>
+                    <select id="projectSelect">
+                        <option value="">Loading...</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Bidder (Optional)</label>
+                    <input type="text" id="bidderInput" placeholder="e.g. Bidder A (anonymized)">
+                </div>
+                <div class="form-group">
+                    <label>Document (Optional)</label>
+                    <input type="text" id="documentInput" placeholder="e.g. Versicherung.pdf">
+                </div>
+            </div>
+            <div>
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="includeBidders">
+                    <label for="includeBidders">Include Bidders (Process all bidder docs)</label>
+                </div>
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="resetDb">
+                    <label for="resetDb" style="color: #d63384;">Reset Project (Clear DB first)</label>
+                </div>
+                <div style="margin-top: 20px;">
+                    <button id="runBtn" onclick="runJob()">Start Processing</button>
+                    <button id="stopBtn" class="stop" onclick="stopJob()" disabled>Stop</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="status-bar">
+            <span>Console Output</span>
+            <span id="status" class="status stopped">Ready</span>
+        </div>
+        <div id="logs"></div>
+    </div>
+
+    <script>
+        const logsDiv = document.getElementById('logs');
+        const runBtn = document.getElementById('runBtn');
+        const stopBtn = document.getElementById('stopBtn');
+        const statusSpan = document.getElementById('status');
+        let ws = null;
+
+        // Load projects
+        fetch('/api/projects')
+            .then(res => res.json())
+            .then(data => {
+                const select = document.getElementById('projectSelect');
+                select.innerHTML = '';
+                if (data.projects && data.projects.length > 0) {
+                    data.projects.forEach(p => {
+                        const opt = document.createElement('option');
+                        opt.value = p;
+                        opt.textContent = p;
+                        select.appendChild(opt);
+                    });
+                } else {
+                    const opt = document.createElement('option');
+                    opt.textContent = "No projects found";
+                    select.appendChild(opt);
+                }
+                
+                if (data.warning) {
+                    logsDiv.textContent += `[WARNING] ${data.warning}\n`;
+                }
+            })
+            .catch(err => {
+                 logsDiv.textContent += `[ERROR] Failed to load projects: ${err}\n`;
+            });
+
+        function connectWs() {
+            if (ws) return;
+            const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
+            ws = new WebSocket(`${protocol}//${window.location.host}/ws/logs`);
+            
+            ws.onmessage = (event) => {
+                logsDiv.textContent += event.data;
+                logsDiv.scrollTop = logsDiv.scrollHeight;
+                
+                if (event.data.includes("Process finished")) {
+                    setRunning(false);
+                }
+            };
+            
+            ws.onclose = () => {
+                ws = null;
+                setTimeout(connectWs, 1000); // Reconnect
+            };
+        }
+        
+        connectWs();
+
+        function setRunning(running) {
+            runBtn.disabled = running;
+            stopBtn.disabled = !running;
+            statusSpan.textContent = running ? "Running..." : "Ready";
+            statusSpan.className = "status " + (running ? "running" : "stopped");
+        }
+
+        async function runJob() {
+            const project = document.getElementById('projectSelect').value;
+            if (!project || project === "No projects found") return alert("Please select a valid project");
+
+            logsDiv.textContent = ""; // Clear logs
+            setRunning(true);
+
+            try {
+                const res = await fetch('/api/run', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({
+                        project: project,
+                        bidder: document.getElementById('bidderInput').value,
+                        document: document.getElementById('documentInput').value,
+                        include_bidders: document.getElementById('includeBidders').checked,
+                        reset: document.getElementById('resetDb').checked
+                    })
+                });
+                
+                const data = await res.json();
+                if (data.error) {
+                    alert(data.error);
+                    setRunning(false);
+                }
+            } catch (e) {
+                alert("Error: " + e);
+                setRunning(false);
+            }
+        }
+
+        async function stopJob() {
+            if (!confirm("Are you sure you want to stop the process?")) return;
+            await fetch('/api/stop', { method: 'POST' });
+        }
+    </script>
+</body>
+</html>
