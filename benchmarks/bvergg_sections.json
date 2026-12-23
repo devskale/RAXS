@@ -1,0 +1,3796 @@
+{
+ "description": "Eine Frage je Paragraf/Anlage, vom LLM aus dem Gesetzestext formuliert und gegengeprüft",
+ "generator": "nvidia/Qwen4-35B-A3B-NVFP4",
+ "questions": [
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 2"
+   ],
+   "question": "Was genau unterscheidet ein Angebot mit kleinen technischen Änderungen von einem völlig alternativen Leistungsvorschlag?",
+   "id": 1
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 3"
+   ],
+   "question": "Wir wollen Aufträge und Dienstleistungen in einem Vergabeverfahren kombinieren – wann ist das möglich?",
+   "id": 2
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 4"
+   ],
+   "question": "Muss eine Vergabe auch dann nach den Vergaberegeln abgewickelt werden, wenn die Aufträge an eine nicht öffentliche Stelle gehen?",
+   "id": 3
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 5"
+   ],
+   "question": "Wann gilt ein Bauvertrag im Vergabebereich als Bauauftrag?",
+   "id": 4
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 6"
+   ],
+   "question": "Was genau gehört alles zu einem Lieferauftrag, etwa bei Miete oder Leasing von Sachen?",
+   "id": 5
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 8"
+   ],
+   "question": "Ein Auftragincludes Material und Beratungsleistungen – wann zählt er als Lieferauftrag und wann als Dienstleistungsauftrag?",
+   "id": 6
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 9"
+   ],
+   "question": "Muss eine Behörde für die Anmietung eines Amtsgebäudes ein Vergabeverfahren durchführen?",
+   "id": 7
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 10"
+   ],
+   "question": "Muss ich die Gründe für eine Vergabeausnahme zwischen öffentlich-rechtlichen Einrichtungen immer dokumentieren?",
+   "id": 8
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 11"
+   ],
+   "question": "Welche Punkte müssen bei einer gemeinsamen Ausschreibung mit einer Behörde aus dem EU-Ausland zwingend festgelegt werden?",
+   "id": 9
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 12"
+   ],
+   "question": "Ab welchem Auftragswert gilt eine Vergabe einer Bauleistung als EU-weit auszuschreiben?",
+   "id": 10
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 13"
+   ],
+   "question": "Müssen Prämien oder Zahlungen an Bieter in die Kalkulation des Auftragswerts einbezogen werden?",
+   "id": 11
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 14"
+   ],
+   "question": "Wir vergeben ein Bauprojekt in mehreren Einzellosem – wann müssen alle Lose nach den EU-Regeln vergeben werden?",
+   "id": 12
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 15"
+   ],
+   "question": "Wir kaufen Büromaterial in mehreren Losen ein – wie ermitteln wir den Auftragswert für die Gesamtvergabe?",
+   "id": 13
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 16"
+   ],
+   "question": "Wie berechne ich den Auftragswert bei einem unbefristeten Dienstleistungsvertrag ohne Gesamtpreisangabe?",
+   "id": 14
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 17"
+   ],
+   "question": "Wie wird der Wert einer Rahmenvereinbarung über ihre gesamte Laufzeit berechnet?",
+   "id": 15
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 18"
+   ],
+   "question": "Wie wird der Auftragswert bei einer Innovationspartnerschaft berechnet?",
+   "id": 16
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 19"
+   ],
+   "question": "Wer darf die Grenzwerte für Vergaben per Verordnung anpassen und unter welchen Bedingungen?",
+   "id": 17
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 20"
+   ],
+   "question": "Dürfen wir bei einer Ausschreibung Umwelt- oder Nachhaltigkeitsaspekte als Bewertungskriterien festlegen?",
+   "id": 18
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 21"
+   ],
+   "question": "Muss eine Bietergemeinschaft zwingend eine bestimmte Rechtsform annehmen, um überhaupt offered einreichen zu dürfen?",
+   "id": 19
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 22"
+   ],
+   "question": "Müssen wir in einer Ausschreibung angeben, welche Behörden an einer gemeinsamen Vergabe beteiligt sind?",
+   "id": 20
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 23"
+   ],
+   "question": "Darf man bei einer Ausschreibung nur Betrieben erlauben, die Menschen mit Behinderung beschäftigen, teilzunehmen?",
+   "id": 21
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 24"
+   ],
+   "question": "Darf man vor einem Ausschreibungstermin mit potenziellen Anbietern sprechen, um sich über den Markt zu informieren?",
+   "id": 22
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 25"
+   ],
+   "question": "Dürfen Firmen, die beim Entwurf eines Ausschreibungsprojekts mitgewirkt haben, trotzdem daran teilnehmen?",
+   "id": 23
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 26"
+   ],
+   "question": "Was passiert, wenn eine Mitarbeiterin im Vergabeverfahren ein persönliches Interesse an einem bestimmten Anbieter hat?",
+   "id": 24
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 27"
+   ],
+   "question": "Darf eine Behörde Pläne oder Entwürfe eines Bieters ohne dessen Erlaubnis weitergeben oder selbst nutzen?",
+   "id": 25
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 28"
+   ],
+   "question": "Darf man bei einer großen Ausschreibung nur einzelne Teile vergeben und den Rest später dazubuchen?",
+   "id": 26
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 29"
+   ],
+   "question": "Wie lange darf ein Festpreis in einem Vergabevertrag maximal gelten?",
+   "id": 27
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 30"
+   ],
+   "question": "Muss man bei einer Ausschreibung bestimmte Nummernsysteme für die Beschreibung der Leistung verwenden?",
+   "id": 28
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 31"
+   ],
+   "question": "Was ist der Unterschied zwischen einem Verhandlungsverfahren und einem wettbewerblichen Dialog?",
+   "id": 29
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 32"
+   ],
+   "question": "Was ist der Unterschied zwischen einem Ideen- und einem Realisierungswettbewerb?",
+   "id": 30
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 33"
+   ],
+   "question": "Kann man bei einer Ausschreibung einfach entscheiden, ob offen oder verdeckt vergeben wird?",
+   "id": 31
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 34"
+   ],
+   "question": "Wann darf man ein Verhandlungsverfahren mit Bekanntmachung statt eines offenen Verfahrens wählen?",
+   "id": 32
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 35"
+   ],
+   "question": "Wann dürfen wir bei einem Bauauftrag ohne öffentliche Ausschreibung direkt mit einer Firma verhandeln?",
+   "id": 33
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 36"
+   ],
+   "question": "Wir wollen Waren ohne Ausschreibung direkt an einen Anbieter vergeben – unter welchen Umständen ist das erlaubt?",
+   "id": 34
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 37"
+   ],
+   "question": "Wann dürfen wir bei einer Dienstleistung ohne öffentliche Ausschreibung direkt mit einem Anbieter verhandeln?",
+   "id": 35
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 38"
+   ],
+   "question": "Wann darf eine Behörde eine elektronische Auktion bei einer Vergabe einsetzen?",
+   "id": 36
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 39"
+   ],
+   "question": "Nach welchen Vergabeverfahren darf eine Rahmenvereinbarung abgeschlossen werden, um daraus Aufträge zu vergeben?",
+   "id": 37
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 40"
+   ],
+   "question": "Kann man Aufträge über ein dynamisches Beschaffungssystem vergeben, und was ist dafür nötig?",
+   "id": 38
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 41"
+   ],
+   "question": "Wann darf man eine Innovationspartnerschaft statt einer normalen Beschaffung vergeben?",
+   "id": 39
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 42"
+   ],
+   "question": "Darf eine Gemeinde bei einer Ausschreibung selbst entscheiden, ob sie offen oder nicht offen vergibt?",
+   "id": 40
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 43"
+   ],
+   "question": "Wir wollen einen Bauauftrag unter zwei Millionen Euro ohne öffentliche Ausschreibung vergeben – wie viele Anbieter brauchen wir dafür?",
+   "id": 41
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 44"
+   ],
+   "question": "Wann dürfen wir im Unterschwellenbereich ein Verhandlungsverfahren ohne öffentliche Ausschreibung durchführen?",
+   "id": 42
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 45"
+   ],
+   "question": "Darf man auch bei kleinen Aufträgen nur ein paar Unternehmen zur Angebotsabgabe einladen?",
+   "id": 43
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 46"
+   ],
+   "question": "Ab welchem Auftragswert müssen wir bei einer Direktvergabe mindestens drei Angebote einholen?",
+   "id": 44
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 47"
+   ],
+   "question": "Darf eine Gemeinde einen Auftrag im Unterschwellenbereich ohne Ausschreibung vergeben, wenn er über zwei Millionen Euro liegt?",
+   "id": 45
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 48"
+   ],
+   "question": "Muss ich mein Angebot in einem Vergabeverfahren immer digital einreichen, oder darf ich auch auf Papier schicken?",
+   "id": 46
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 49"
+   ],
+   "question": "Wie lange müssen Unterlagen aus einem Vergabeverfahren aufbewahrt werden und was ist dabei zu beachten?",
+   "id": 47
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 50"
+   ],
+   "question": "Welche Angaben müssen wir bei der Ausschreibung eines dynamischen Beschaffungssystems zwingend veröffentlichen?",
+   "id": 48
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 51"
+   ],
+   "question": "Können wir auch freiwillig eine Ausschreibung in Brüssel veröffentlichen, obwohl wir dazu gar nicht verpflichtet sind?",
+   "id": 49
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 52"
+   ],
+   "question": "Wie muss ich vorgehen, wenn ich einen Fehler in einer veröffentlichten Ausschreibung korrigieren möchte?",
+   "id": 50
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 53"
+   ],
+   "question": "Was darf eine Behörde in einem Online-Profil über ihre Vergabeverfahren veröffentlichen?",
+   "id": 51
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 54"
+   ],
+   "question": "Wie oft werden Vergabeformulare auf dem österreichischen Unternehmensserviceportal aktualisiert und ist der Zugang kostenlos?",
+   "id": 52
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 55"
+   ],
+   "question": "Wie muss eine Ausschreibung über der EU-Schwelle im Inland veröffentlicht werden?",
+   "id": 53
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 56"
+   ],
+   "question": "Wie muss eine Behörde eine Ausschreibung im EU-Bereich einreichen und wie weist sie den Versandtag nach?",
+   "id": 54
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 57"
+   ],
+   "question": "Wie lange darf eine Vorinformation als Ankündigung einer Vergabe maximal gültig sein?",
+   "id": 55
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 59"
+   ],
+   "question": "Wie lange muss eine Ausschreibung im Internet abrufbar bleiben, damit Bieter sie einsehen können?",
+   "id": 56
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 60"
+   ],
+   "question": "Wann darf eine Vorinformation gleichzeitig als Bekanntmachung der beabsichtigten Vergabe dienen?",
+   "id": 57
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 61"
+   ],
+   "question": "Binnen wie vielen Tagen muss eine Behörde einen erteilten Auftrag nach der Vergabe an die EU vermelden?",
+   "id": 58
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 62"
+   ],
+   "question": "Wie lange muss eine österreichische Behörde Informationen über erteilte Aufträge öffentlich zugänglich halten?",
+   "id": 59
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 63"
+   ],
+   "question": "Wie muss eine Ausschreibung in Österreich veröffentlicht werden, wenn der Wert unter den Schwellenwerten liegt?",
+   "id": 60
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 64"
+   ],
+   "question": "Wie lange muss eine Vergabeinformation im Unterschwellenbereich mindestens online verfügbar bleiben?",
+   "id": 61
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 65"
+   ],
+   "question": "Wie lange darf eine Vorinformation für eine beabsichtigte Vergabe im Unterschwellenbereich maximal gültig sein?",
+   "id": 62
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 66"
+   ],
+   "question": "Innerhalb welcher Frist muss eine Bundesbehörde nach erteiltem Zuschlag die Vergabe bekannt geben?",
+   "id": 63
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 67"
+   ],
+   "question": "Wie werden Fristen bei Ausschreibungen in Österreich berechnet, welche Regeln gelten dabei?",
+   "id": 64
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 69"
+   ],
+   "question": "Wie schnell muss eine Vergabebehörde auf Anfragen zu einer Ausschreibung antworten, damit alle Bieter die Info bekommen?",
+   "id": 65
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 70"
+   ],
+   "question": "Wie viele Tage müssen Bieter im wettbewerblichen Dialog Zeit haben, um sich zu bewerben?",
+   "id": 66
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 71"
+   ],
+   "question": "Wie viele Tage Zeit müssen Bieter bei einem Verhandlungsverfahren mit Bekanntmachung mindestens einreichen können?",
+   "id": 67
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 72"
+   ],
+   "question": "Muss die Frist zur Angebotsabgabe verlängert werden, wenn der Auftraggeber wichtige Änderungen an der Ausschreibung macht?",
+   "id": 68
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 73"
+   ],
+   "question": "Wie kurz darf die Frist für Angebote sein, wenn wir vorab eine Information veröffentlicht haben?",
+   "id": 69
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 74"
+   ],
+   "question": "Wie kurz darf im beschleunigten Vergabeverfahren die Angebotsfrist bei einem offenen Verfahren sein?",
+   "id": 70
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 76"
+   ],
+   "question": "Wie viele Tage müssen Bieter bei einem offenen Vergabeverfahren mindestens Zeit bekommen, um ihr Angebot vorzubereiten?",
+   "id": 71
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 77"
+   ],
+   "question": "Darf man die Frist für Angebote bei einem schnelllebigen Beschaffungsvorgang abkürzen?",
+   "id": 72
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 78"
+   ],
+   "question": "Ein Bieter hat offene Steuerschulden, hat aber eine Zahlungsvereinbarung getroffen. Darf er trotzdem am Vergabeverfahren teilnehmen?",
+   "id": 73
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 79"
+   ],
+   "question": "Bis wann muss bei einem offenen Vergabeverfahren die fachliche Eignung eines Bieters nachgewiesen sein?",
+   "id": 74
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 80"
+   ],
+   "question": "Muss ich bei einer Ausschreibung unter dem Schwellenwert überhaupt Unterlagen vorlegen oder reicht eine Selbstauskunft?",
+   "id": 75
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 81"
+   ],
+   "question": "Wie alt darf ein Auszug aus der Sozialdumping-Datenbank bei einem Vergabeverfahren höchstens sein?",
+   "id": 76
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 82"
+   ],
+   "question": "Welche Dokumente muss ein ausländischer Anbieter bei einer Ausschreibung in Österreich vorlegen?",
+   "id": 77
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 83"
+   ],
+   "question": "Welche Maßnahmen muss ein Bieter nachweisen, damit er trotz Vorbestrafung als zuverlässig gilt?",
+   "id": 78
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 84"
+   ],
+   "question": "Was kann ein Bieter machen, wenn er die verlangten Unterlagen zu seiner Bonität nicht liefern kann?",
+   "id": 79
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 85"
+   ],
+   "question": "Welche Angaben müssen Referenzen enthalten, die ein Bieter für ein Vergabeverfahren vorlegt?",
+   "id": 80
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 86"
+   ],
+   "question": "Darf ein Bieter für eine Ausschreibung die Qualifikationen von Unterauftraggebern mit einbringen?",
+   "id": 81
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 87"
+   ],
+   "question": "Muss ein Bieter, der eine Umweltzertifizierung aus nicht ownem Verschulden nicht rechtzeitig erhalten konnte, trotzdem abgelehnt werden?",
+   "id": 82
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 88"
+   ],
+   "question": "Welche Angaben muss eine Ausschreibung enthalten, damit Bieter wissen, wie sie ihr Angebot einreichen?",
+   "id": 83
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 89"
+   ],
+   "question": "Muss eine Behörde Ausschreibungsunterlagen immer online kostenlos bereitstellen, oder gibt es Ausnahmen?",
+   "id": 84
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 90"
+   ],
+   "question": "Muss ein Bieter bei einer Ausschreibung ohne öffentliche Ankündigung die Unterlagen gratis bekommen?",
+   "id": 85
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 91"
+   ],
+   "question": "Muss in einer Ausschreibung immer angegeben werden, ob der Zuschlag nach günstigstem Preis oder Preis-Leistungs-Verhältnis erfolgt?",
+   "id": 86
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 92"
+   ],
+   "question": "Welche Bedingungen müssen Modelle zur Berechnung von Umweltkosten in einer Ausschreibung erfüllen?",
+   "id": 87
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 93"
+   ],
+   "question": "Welche Unterlagen müssen wir bei einer Ausschreibung für Bieter bei der Arbeitgeberkammer einsehbar bereitstellen?",
+   "id": 88
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 95"
+   ],
+   "question": "Muss man bei großen Lieferaufträgen bestimmte Energievorschriften für die Waren einhalten?",
+   "id": 89
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 96"
+   ],
+   "question": "Dürfen wir in einer Ausschreibung auch alternative Angebote verlangen oder nur erlauben?",
+   "id": 90
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 97"
+   ],
+   "question": "Dürfen wir bei einer Ausschreibung auch ein verändertes Angebot abgeben, auch ohne Hauptangebot?",
+   "id": 91
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 98"
+   ],
+   "question": "Muss ich im Angebot alle Subunternehmer nennen, die ich für einen größeren Auftrag einsetzen möchte?",
+   "id": 92
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 99"
+   ],
+   "question": "Welche Formen kann eine Sicherheit bei einer Ausschreibung in Österreich annehmen?",
+   "id": 93
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 100"
+   ],
+   "question": "Wie lange darf eine Behörde in einer Ausschreibung maximal die Zahlungsfrist festlegen?",
+   "id": 94
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 101"
+   ],
+   "question": "Wir müssen etwas an unseren Vergabeunterlagen kurz vor Fristende korrigieren – was müssen wir dann tun?",
+   "id": 95
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 102"
+   ],
+   "question": "Muss man in einer Ausschreibung die Formatvorgaben für einen elektronischen Katalog immer mitteilen?",
+   "id": 96
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 103"
+   ],
+   "question": "Kann man bei einer Ausschreibung die gewünschte Leistung auch über Funktionsanforderungen beschreiben statt über konkrete Details?",
+   "id": 97
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 104"
+   ],
+   "question": "Muss eine Ausschreibung so formuliert sein, dass Angebote aller Firmen vergleichbar bleiben?",
+   "id": 98
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 105"
+   ],
+   "question": "Wie muss ein Leistungsverzeichnis bei umfangreichen Leistungen strukturiert sein und was ist vorher zu beschreiben?",
+   "id": 99
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 106"
+   ],
+   "question": "Darf eine Behörde bei einer Ausschreibung ein bestimmtes Fabrikat verlangen, oder muss sie immer auch Alternativen zulassen?",
+   "id": 100
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 107"
+   ],
+   "question": "Wann darf ein Bieter bei einer Ausschreibung auf Barrierefreiheit für Menschen mit Behinderung verzichten?",
+   "id": 101
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 108"
+   ],
+   "question": "Ein Bieter kann ein gefordertes Qualitätssiegel aus eigenen Gründen nicht rechtzeitig erhalten – muss trotzdem ein Ersatz akzeptiert werden?",
+   "id": 102
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 109"
+   ],
+   "question": "Muss eine Behörde auch Zertifikate akzeptieren, die nicht von der in der Ausschreibung genannten Stelle ausgestellt wurden?",
+   "id": 103
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 110"
+   ],
+   "question": "Welche Punkte müssen bei einer öffentlichen Ausschreibung zwingend im Leistungsvertrag festgehalten werden?",
+   "id": 104
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 111"
+   ],
+   "question": "Wie lange darf eine Behörde einem Lieferanten maximal Zeit geben, um eine Rechnung zu bezahlen?",
+   "id": 105
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 112"
+   ],
+   "question": "Darf ich bei einem Vergabeverfahren mit anderen Bewerbern über Änderungen meiner Angebote verhandeln?",
+   "id": 106
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 113"
+   ],
+   "question": "Dürfen wir bei einem nicht offenen Verfahren mit Bietern über Änderungen ihrer Angebote sprechen?",
+   "id": 107
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 114"
+   ],
+   "question": "Darf eine Behörde im Verhandlungsverfahren die festgelegten Zuschlagskriterien und Mindestanforderungen noch ändern?",
+   "id": 108
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 115"
+   ],
+   "question": "Welche Informationen müssen in einer Ausschreibung für einen wettbewerblichen Dialog zwingend enthalten sein?",
+   "id": 109
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 116"
+   ],
+   "question": "Darf ein Teilnehmer im wettbewerblichen Dialog verlangen, dass er über den Fortschritt informiert wird?",
+   "id": 110
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 117"
+   ],
+   "question": "Darf ein Bieter nach der Aufforderung sein Angebot nachbessern, ohne den Wettbewerb zu verfälschen?",
+   "id": 111
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 118"
+   ],
+   "question": "Was genau soll bei einer Innovationspartnerschaft entwickelt und anschließend gekauft werden?",
+   "id": 112
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 119"
+   ],
+   "question": "Muss ich bei einer Ausschreibung für eine Innovationspartnerschaft die Rechte am geistigen Eigentum vorab regeln?",
+   "id": 113
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 120"
+   ],
+   "question": "Kann bei einer Innovationspartnerschaft der Vertrag direkt auf Basis der ersten Einreichung ohne Verhandlungen vergeben werden?",
+   "id": 114
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 121"
+   ],
+   "question": "Kann eine Behörde bei einer Innovationspartnerschaft nach jeder Phase abbrechen oder einzelne Beteiligte ausschließen?",
+   "id": 115
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 122"
+   ],
+   "question": "Wie viele Anbieter müssen bei einer Ausschreibung ohne öffentliche Ausschreibung grundsätzlich eingeladen werden?",
+   "id": 116
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 123"
+   ],
+   "question": "Wie viele Bewerber muss ein Auftraggeber in einem nicht offenen Verfahren mindestens auswählen?",
+   "id": 117
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 124"
+   ],
+   "question": "Muss man bei einer Vorinformation die Unterlagen zum Angebot gleich mitbekommen oder nur einen Link dazu?",
+   "id": 118
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 125"
+   ],
+   "question": "Kann ich mein Angebot vor Ablauf der Einreichfrist noch einmal ändern oder zurückziehen?",
+   "id": 119
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 126"
+   ],
+   "question": "Muss ich bei einer Ausschreibung immer nur entweder auf Papier oder elektronisch anbieten, oder geht beides?",
+   "id": 120
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 127"
+   ],
+   "question": "Welche Angaben muss ein Angebot bei einer Ausschreibung unbedingt enthalten?",
+   "id": 121
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 128"
+   ],
+   "question": "Was muss ein Bieter in sein Angebot schreiben, wenn die Mengen noch nicht genau feststehen?",
+   "id": 122
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 130"
+   ],
+   "question": "Wird eine Ausschreibung vor Fristende abgeblasen, wer bekommt dann Entschädigung für den Aufwand?",
+   "id": 123
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 131"
+   ],
+   "question": "Wie lange darf ein Bieter bei einer Ausschreibung maximal an seinem Preisangebot gebunden bleiben?",
+   "id": 124
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 132"
+   ],
+   "question": "Dürfen wir anderen Firmen sagen, wie viele Angebote bisher bei uns eingetroffen sind?",
+   "id": 125
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 133"
+   ],
+   "question": "Muss die Behörde bei einer Ausschreibung den Bietern die Möglichkeit geben, bei der Angebotseröffnung dabei zu sein?",
+   "id": 126
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 134"
+   ],
+   "question": "Wer darf bei uns Angebote prüfen und bewerten, wenn er nicht enough Fachwissen mitbringt?",
+   "id": 127
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 135"
+   ],
+   "question": "Welche Punkte müssen bei der Bewertung von Angeboten im Vergabeverfahren überprüft werden?",
+   "id": 128
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 136"
+   ],
+   "question": "Wenn mein Preisangebot eine Aufschlüsselung enthält, die nicht mit dem Gesamtpreis übereinstimmt, welcher Wert gilt dann?",
+   "id": 129
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 137"
+   ],
+   "question": "Wann muss ein Bieter sein Angebot mit Preisaufschlüsselung genauer erklären dürfen?",
+   "id": 130
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 138"
+   ],
+   "question": "Ein Angebot hat Rechenfehler – ab welcher Höhe von Korrekturen darf es nicht mehr berücksichtigt werden?",
+   "id": 131
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 139"
+   ],
+   "question": "Dürfen wir mit einem Anbieter im Vergabeverfahren Gespräche über sein Angebot führen?",
+   "id": 132
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 140"
+   ],
+   "question": "Darf ich als Anbieter Teile der Prüfungsunterlagen einsehen, die mein Angebot betreffen?",
+   "id": 133
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 141"
+   ],
+   "question": "Was passiert, wenn ein Bieter auf Nachfragen zur Angebotskalkulation nicht rechtzeitig antwortet?",
+   "id": 134
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 142"
+   ],
+   "question": "Woran muss ich mich halten, wenn ich entscheiden muss, welches Angebot bei einer Ausschreibung den Zuschlag bekommt?",
+   "id": 135
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 143"
+   ],
+   "question": "Muss man als Bieter informationen bekommen, warum man bei einer Ausschreibung keinen Zuschlag erhalten hat?",
+   "id": 136
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 144"
+   ],
+   "question": "Wie lange muss ein Bieter warten, bevor dem Gewinner einer Ausschreibung offiziell der Zuschlag erteilt werden darf?",
+   "id": 137
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 145"
+   ],
+   "question": "Wann gilt ein Zuschlag im Vergabeverfahren als verbindlich zustande gekommen?",
+   "id": 138
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 147"
+   ],
+   "question": "Muss bei einer Vergabe unterhalb des Schwellenwerts immer ein schriftlicher Vergabevermerk erstellt werden?",
+   "id": 139
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 148"
+   ],
+   "question": "Unter welchen Bedingungen darf eine Ausschreibung vor Fristende abgebrochen werden?",
+   "id": 140
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 149"
+   ],
+   "question": "Unter welchen Bedingungen darf eine Vergabe nach Ablauf der Einreichfrist abgebrochen werden?",
+   "id": 141
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 151"
+   ],
+   "question": "Wie lange muss ich nach einer Zuschlagsmitteilung per E-Mail warten, bevor der Vertrag abgeschlossen werden darf?",
+   "id": 142
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 152"
+   ],
+   "question": "Wie lange darf ein Auftrag an eine partizipatorische Organisation maximal laufen?",
+   "id": 143
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 153"
+   ],
+   "question": "Unter welchen Voraussetzungen kann ein Auftrag auf Basis einer Rahmenvereinbarung vergeben werden?",
+   "id": 144
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 154"
+   ],
+   "question": "Wie lange darf eine Rahmenvereinbarung bei uns maximal laufen?",
+   "id": 145
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 155"
+   ],
+   "question": "Dürfen wir bei einer Rahmenvereinbarung die Konditionen später noch ändern?",
+   "id": 146
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 156"
+   ],
+   "question": "Was muss in einer Auktionsordnung für eine elektronische Versteigerung alles enthalten sein?",
+   "id": 147
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 157"
+   ],
+   "question": "Wie viele Arbeitstage müssen zwischen der Einladung und dem Start einer elektronischen Preisversteigerung mindestens vergehen?",
+   "id": 148
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 158"
+   ],
+   "question": "Was muss während einer elektronischen Auktion jedem Teilnehmer sofort online angezeigt werden?",
+   "id": 149
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 159"
+   ],
+   "question": "Muss der Auftraggeber während einer elektronischen Auktion jedem Teilnehmer laufend seinen aktuellen Rang bekannt geben?",
+   "id": 150
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 160"
+   ],
+   "question": "Muss ein dynamisches Beschaffungssystem zwingend online eingerichtet und betrieben werden?",
+   "id": 151
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 161"
+   ],
+   "question": "Wie lange hat ein öffentlicher Auftraggeber Zeit, um einen Teilnahmeantrag für ein solches System zu prüfen?",
+   "id": 152
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 162"
+   ],
+   "question": "Muss man bei einem dynamischen Beschaffungssystem alle zugelassenen Anbieter gleichzeitig zur Angebotsabgabe einladen?",
+   "id": 153
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 163"
+   ],
+   "question": "Welche Vergaberegeln gelten bei der Durchführung eines Wettbewerbs?",
+   "id": 154
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 164"
+   ],
+   "question": "Wie viele Unternehmen müssen bei einem Wettbewerb mindestens eingeladen werden?",
+   "id": 155
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 165"
+   ],
+   "question": "Muss die Behörde mir auf Anfrage mitteilen, welche Regeln bei einem Wettbewerb gelten?",
+   "id": 156
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 166"
+   ],
+   "question": "Gelten für Sektorenauftraggeber dieselben Vergaberegeln wie im restlichen Vergaberecht, oder gibt es Ausnahmen?",
+   "id": 157
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 167"
+   ],
+   "question": "Wann gilt ein öffentlicher Auftraggeber als Sektorenauftraggeber?",
+   "id": 158
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 168"
+   ],
+   "question": "Wann gilt ein Unternehmen, das eine Sektorentätigkeit betreibt, als Sektorenauftraggeber?",
+   "id": 159
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 169"
+   ],
+   "question": "Wann gilt ein privates Unternehmen als Sektorenauftraggeber, auch wenn es keine Behörde ist?",
+   "id": 160
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 170"
+   ],
+   "question": "Ab welchem Umsatzanteil gilt die Einspeisung von Gas oder Wärme bei einem Sektorenauftraggeber nicht mehr als Sektorentätigkeit?",
+   "id": 161
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 171"
+   ],
+   "question": "Wann gilt ein Sektorenauftraggeber, der Wasser einspeist, nicht als im Wasserbereich tätig?",
+   "id": 162
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 173"
+   ],
+   "question": "Welche zusätzlichen Leistungen fallen bei einem Sektorenauftraggeber neben klassischen Postsendungen noch unter Postdienstleistungen?",
+   "id": 163
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 174"
+   ],
+   "question": "Was zählt als Tätigkeit eines Sektorenaufgebers im Bereich Erdöl, Gas oder Kohleförderung?",
+   "id": 164
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 175"
+   ],
+   "question": "Was genau gilt als Häfen- und Flughafentätigkeit für Sektorenauftraggeber?",
+   "id": 165
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 176"
+   ],
+   "question": "Wenn ein Sektorenauftraggeber mehrere Tätigkeiten gleichzeitig ausschreibt, muss er getrennte Verfahren starten oder kann alles zusammen abwickeln?",
+   "id": 166
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 177"
+   ],
+   "question": "Gelten für Sektorenauftraggeber die Regelungen zu verschiedenen Auftragsarten auch?",
+   "id": 167
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 178"
+   ],
+   "question": "Ein Sektorenauftraggeber vergibt Aufträge zur Weiterveräußerung an Dritte – unter welchen Voraussetzungen ist davon eine Ausschreibung befreit?",
+   "id": 168
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 179"
+   ],
+   "question": "Wann darf ein Sektorenauftraggeber eine Vergabe ohne Ausschreibung an eine nahe stehende Gesellschaft vergeben?",
+   "id": 169
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 180"
+   ],
+   "question": "Welche Punkte müssen Sektorenauftraggeber bei einer gemeinsamen grenzüberschreitenden Ausschreibung zwingend festhalten?",
+   "id": 170
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 181"
+   ],
+   "question": "Wann darf ein Sektorenauftraggeber ein Auftragsverfahren ohne Ausschreibung an ein verbundenes Unternehmen vergeben?",
+   "id": 171
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 183"
+   ],
+   "question": "Welche Pflichten haben Sektorenauftraggeber bei der Förderung von Erdöl oder Gas im Bereich Auftragsvergabe und Veröffentlichung?",
+   "id": 172
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 184"
+   ],
+   "question": "Wie kann ein Sektorenauftraggeber beantragen, dass seine Tätigkeit von den Vergaberegeln ausgenommen wird?",
+   "id": 173
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 185"
+   ],
+   "question": "Ab welchem Auftragswert gilt eine Vergabe eines Sektorenauftraggebers als Oberschwellenvergabe?",
+   "id": 174
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 186"
+   ],
+   "question": "Muss ein Sektorenauftraggeber bei der Wertschätzung auch Prämien für Bewerber einbeziehen?",
+   "id": 175
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 187"
+   ],
+   "question": "Wie berechnet ein Sektorenauftraggeber bei einem Bauvorhaben mit mehreren Losen den geschätzten Auftragswert?",
+   "id": 176
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 188"
+   ],
+   "question": "Wie berechnet ein Sektorenauftraggeber bei einem Mietvertrag mit unklarer Laufzeit den geschätzten Auftragswert?",
+   "id": 177
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 189"
+   ],
+   "question": "Wie berechnet ein Sektorenauftraggeber den geschätzten Auftragswert bei einem unbefristeten Dienstleistungsauftrag ohne Gesamtpreisangabe?",
+   "id": 178
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 190"
+   ],
+   "question": "Wie berechnet ein Sektorenauftraggeber den geschätzten Wert bei einer Rahmenvereinbarung oder einem dynamischen System?",
+   "id": 179
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 191"
+   ],
+   "question": "Wie wird der Auftragswert bei einer Innovationspartnerschaft von einem Sektorenauftraggeber berechnet?",
+   "id": 180
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 192"
+   ],
+   "question": "Wer kann bei Sektorenauftraggebern abweichende Schwellenwerte festlegen und unter welchen Bedingungen?",
+   "id": 181
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 193"
+   ],
+   "question": "Darf ein Sektorenauftraggeber ein Vergabeverfahren starten, auch wenn er den Auftrag am Ende nicht vergeben möchte?",
+   "id": 182
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 194"
+   ],
+   "question": "Kann ein Sektorenauftraggeber von einer Bietergemeinschaft verlangen, dass sie eine bestimmte Rechtsform annimmt?",
+   "id": 183
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 195"
+   ],
+   "question": "Müssen Sektorenauftraggeber in einer gemeinsamen Ausschreibung angeben, wer für welchen Teil zuständig ist?",
+   "id": 184
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 196"
+   ],
+   "question": "Darf ein Sektorenauftraggeber eine Ausschreibung auf Werkstätten für Menschen mit Behinderung beschränken?",
+   "id": 185
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 197"
+   ],
+   "question": "Darf ein Sektorenauftraggeber vor einem Vergabeverfahren Markterkundungen abhalten und sich dabei von Dritten beraten lassen?",
+   "id": 186
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 198"
+   ],
+   "question": "Darf ein Sektorenauftraggeber einen Bieter ausschließen, der bei der Ausarbeitung der Ausschreibung mitgeholfen hat?",
+   "id": 187
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 199"
+   ],
+   "question": "Welche Pflichten hat ein Sektorenauftraggeber, um Interessenkonflikte bei Ausschreibungen zu vermeiden?",
+   "id": 188
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 200"
+   ],
+   "question": "Darf ein Sektorenauftraggeber als Bieter heimlich Pläne oder Entwürfe eines Konkurrenten für sein eigenes Projekt nutzen?",
+   "id": 189
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 201"
+   ],
+   "question": "Was muss ein Sektorenauftraggeber in der Ausschreibung bei einer Losvergabe bezüglich Höchstzahl an Bieter festlegen?",
+   "id": 190
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 202"
+   ],
+   "question": "Muss ein Sektorenauftraggeber bei seinen Ausschreibungen und Statistiken immer die neuesten CPV-Bezeichnungen und -Codes verwenden?",
+   "id": 191
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 203"
+   ],
+   "question": "Welche Vergabeverfahren stehen Sektorenauftraggebern bei der Beschaffung von Leistungen grundsätzlich offen?",
+   "id": 192
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 204"
+   ],
+   "question": "Welche Formen kann ein Wettbewerb eines Sektorenaufgebers annehmen?",
+   "id": 193
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 205"
+   ],
+   "question": "Darf ein Sektorenauftraggeber beim Vergabeverfahren im Oberschwellenbereich frei unter diesen vier Verfahrensmethoden auswählen?",
+   "id": 194
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 206"
+   ],
+   "question": "Wann darf ein Sektorenauftraggeber ohne öffentliche Ausschreibung direkt mit einer Firma verhandeln?",
+   "id": 195
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 207"
+   ],
+   "question": "Wann darf ein Sektorenauftraggeber eine elektronische Auktion durchführen und welche Aufträge sind davon ausgeschlossen?",
+   "id": 196
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 208"
+   ],
+   "question": "Nach welchen Vergabeverfahren muss ein Sektorenauftraggeber eine Rahmenvereinbarung abschließen, um Aufträge vergeben zu können?",
+   "id": 197
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 209"
+   ],
+   "question": "Darf ein Sektorenauftraggeber Aufträge über ein dynamisches Beschaffungssystem vergeben?",
+   "id": 198
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 210"
+   ],
+   "question": "Wann darf ein Sektorenauftraggeber eine Innovationspartnerschaft statt normaler Beschaffung vergeben?",
+   "id": 199
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 211"
+   ],
+   "question": "Darf ein Sektorenauftraggeber bei einem Wettbewerb frei entscheiden, ob offen oder nicht offen?",
+   "id": 200
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 212"
+   ],
+   "question": "Wann darf ein Sektorenauftraggeber unter der EU-Schwelle ohne öffentliche Ausschreibung vergeben?",
+   "id": 201
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 213"
+   ],
+   "question": "Ab welchem Auftragswert muss ein Sektorenauftraggeber bei einer Direktvergabe mindestens drei Angebote einholen?",
+   "id": 202
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 214"
+   ],
+   "question": "Ab welchem Auftragswert darf ein Sektorenauftraggeber keine Direktvergabe mit vorheriger Bekanntmachung mehr nutzen?",
+   "id": 203
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 215"
+   ],
+   "question": "Welche Verfahren kann ein Sektorenauftraggeber wählen, wenn er eine Rahmenvereinbarung abschließen will?",
+   "id": 204
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 216"
+   ],
+   "question": "Darf ein Sektorenauftraggeber bei Unterschwellenvergaben einfach so einen geladenen Wettbewerb durchführen?",
+   "id": 205
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 217"
+   ],
+   "question": "Muss ein Sektorenauftraggeber im Oberschwellenbereich die Kommunikation mit Bietern immer online abwickeln?",
+   "id": 206
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 218"
+   ],
+   "question": "Wie lange muss ein Sektorenauftraggeber die Unterlagen zu einem Vergabeverfahren aufbewahren?",
+   "id": 207
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 219"
+   ],
+   "question": "Welche Informationen muss ein Sektorenauftraggeber bei der Einrichtung eines dynamischen Beschaffungssystems veröffentlichen?",
+   "id": 208
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 220"
+   ],
+   "question": "Kann ein Sektorenauftraggeber auch freiwillig seine Bekanntmachungen auf EU-Ebene veröffentlichen lassen?",
+   "id": 209
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 222"
+   ],
+   "question": "Darf ein Sektorenauftraggeber online ein Profil veröffentlichen und welche Infos können dort stehen?",
+   "id": 210
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 223"
+   ],
+   "question": "Wie oft muss das Unternehmensserviceportal die Standardformulare für Sektorenauftraggeber aktualisieren und kostenlos bereitstellen?",
+   "id": 211
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 224"
+   ],
+   "question": "Welche Formen von Bekanntmachungen müssen Sektorenauftraggeber bei Ausschreibungen über dem Schwellenwert verwenden?",
+   "id": 212
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 225"
+   ],
+   "question": "Wie muss ein Sektorenauftraggeber eine Bekanntmachung auf EU-Ebene einreichen und was gilt als Absendung?",
+   "id": 213
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 226"
+   ],
+   "question": "Wann darf ein Sektorenauftraggeber eine regelmäßige nichtverbindliche Bekanntmachung im Beschafferprofil veröffentlichen?",
+   "id": 214
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 227"
+   ],
+   "question": "Darf ein Sektorenauftraggeber freiwillig bekannt machen und dabei schon den künftigen Zuschlagsempfänger nennen?",
+   "id": 215
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 228"
+   ],
+   "question": "Darf ein Sektorenauftraggeber die Bekanntmachung über ein Prüfsystem gleichzeitig als Vergabebekanntmachung nutzen?",
+   "id": 216
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 230"
+   ],
+   "question": "Wann darf ein Sektorenauftraggeber eine regelmäßige nichtverbindliche Bekanntmachung in Österreich bekanntmachen?",
+   "id": 217
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 231"
+   ],
+   "question": "Innerhalb welcher Frist muss ein Sektorenauftraggeber erteilte Aufträge beim Amt für Veröffentlichungen melden?",
+   "id": 218
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 232"
+   ],
+   "question": "Innerhalb welcher Frist muss ein Sektorenauftraggeber nach einem Vergabeverfahren die Auftragsvergabe veröffentlichen?",
+   "id": 219
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 233"
+   ],
+   "question": "Auf welchen Wegen können Sektorenauftraggeber ihre Aufträge in Österreich bekannt machen?",
+   "id": 220
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 234"
+   ],
+   "question": "Wie lange muss ein Sektorenauftraggeber die Informationen zu einer Vergabe im Beschafferprofil online halten?",
+   "id": 221
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 235"
+   ],
+   "question": "Wie lange darf eine nichtverbindliche Vorabinformation eines Sektorenauftraggebers vor der Aufforderung abgesendet werden?",
+   "id": 222
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 236"
+   ],
+   "question": "Darf ein Sektorenauftraggeber eine Bekanntmachung über ein Prüfsystem gleichzeitig als Ankündigung einer geplanten Vergabe nutzen?",
+   "id": 223
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 237"
+   ],
+   "question": "Wie lange muss ein Sektorenauftraggeber die Daten zu vergebenen Aufträgen online bereithalten?",
+   "id": 224
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 238"
+   ],
+   "question": "Nach welchen Regeln werden Fristen für Sektorenauftraggeber berechnet?",
+   "id": 225
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 240"
+   ],
+   "question": "Wie muss ein Sektorenauftraggeber vorgehen, wenn ein Anbieter unvollständige Papiere einreicht?",
+   "id": 226
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 241"
+   ],
+   "question": "Bis wann muss ein Sektorenauftraggeber zusätzliche Auskünfte zur Ausschreibung an alle Bieter weiterleiten?",
+   "id": 227
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 242"
+   ],
+   "question": "Wie viele Tage muss ein Sektorenauftraggeber bei einem dynamischen Beschaffungssystem für die Teilnahmeanträge einräumen?",
+   "id": 228
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 243"
+   ],
+   "question": "Wie lange muss ein Sektorenauftraggeber im offenen Verfahren mindestens Frist für Angebote einräumen?",
+   "id": 229
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 244"
+   ],
+   "question": "Muss ein Sektorenauftraggeber die Angebotsfrist verlängern, wenn er wesentliche Änderungen an der Ausschreibung vornimmt?",
+   "id": 230
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 245"
+   ],
+   "question": "Wann darf ein Sektorenauftraggeber im beschleunigten offenen Verfahren die Frist für Angebote auf 15 Tage verkürzen?",
+   "id": 231
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 246"
+   ],
+   "question": "Unter welchen Voraussetzungen darf ein Sektorenauftraggeber die Angebotsfrist im offenen Verfahren auf 15 Tage verkürzen?",
+   "id": 232
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 247"
+   ],
+   "question": "Welche Fristenregeln gelten, wenn ein Sektorenauftraggeber im Unterschwellenbereich vergibt?",
+   "id": 233
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 248"
+   ],
+   "question": "Muss ein Sektorenauftraggeber bei einem Vergabeverfahren vorher festlegen, welche Eignungskriterien gelten?",
+   "id": 234
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 249"
+   ],
+   "question": "Wann muss ein Sektorenauftraggeber einen Bieter zwingend ausschließen und wann darf er das?",
+   "id": 235
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 250"
+   ],
+   "question": "Wann muss ein Sektorenauftraggeber prüfen, ob ein Bieter im offenen Verfahren geeignet ist?",
+   "id": 236
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 251"
+   ],
+   "question": "Muss ein Bieter bei einem Sektorenauftraggeber Nachweise vorlegen, die dort schon aus einem früheren Verfahren vorliegen?",
+   "id": 237
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 252"
+   ],
+   "question": "Wie kann ein Sektorenauftraggeber die gewerbliche Berechtigung eines Bewerbers nachweisen lassen?",
+   "id": 238
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 253"
+   ],
+   "question": "Welche Unterlagen muss ein Sektorenauftraggeber von Bietern verlangen, um berufliche Zuverlässigkeit zu prüfen?",
+   "id": 239
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 254"
+   ],
+   "question": "Welche Maßnahmen muss ein Bieter nachweisen, damit ein Sektorenauftraggeber ihn trotz früherer Verfehlungen nicht ausschließt?",
+   "id": 240
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 255"
+   ],
+   "question": "Welche Unterlagen kann ein Sektorenauftraggeber verlangen, wenn er die technische Leistungsfähigkeit eines Bieters prüfen möchte?",
+   "id": 241
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 256"
+   ],
+   "question": "Wie lange darf ein Sektorenauftraggeber Zeit brauchen, um über einen Prüfungsantrag zu entscheiden?",
+   "id": 242
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 257"
+   ],
+   "question": "Darf sich ein Sektorenauftraggeber bei einem Bieter auf die Qualifikationen anderer Firmen beziehen?",
+   "id": 243
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 258"
+   ],
+   "question": "Ein Sektorenauftraggeber verlangt Umweltzertifikate – muss er auch ausländische gleichwertige Nachweise akzeptieren?",
+   "id": 244
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 259"
+   ],
+   "question": "Was muss ein Sektorenauftraggeber in der AusschreibungRegarding die Einreichung von Angeboten angeben?",
+   "id": 245
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 260"
+   ],
+   "question": "Muss ein Sektorenauftraggeber die Vergabeunterlagen online kostenlos bereitstellen, und bis wann müssen sie abrufbar bleiben?",
+   "id": 246
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 261"
+   ],
+   "question": "Muss ein Sektorenauftraggeber die Vergabeunterlagen bei einer direkten Ausschreibung ohne öffentliche Bekanntmachung kostenlos zur Verfügung stellen?",
+   "id": 247
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 262"
+   ],
+   "question": "Welche Kriterien muss ein Sektorenauftraggeber bei der Vergabe von Gebäudereinigung im Ausschreibungstext berücksichtigen?",
+   "id": 248
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 263"
+   ],
+   "question": "Muss ein Sektorenauftraggeber bei einer Lebenszykluskostenrechnung das zugrundeliegende Kostenmodell in der Ausschreibung angeben?",
+   "id": 249
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 264"
+   ],
+   "question": "Welche arbeits- und sozialrechtlichen Auflagen muss ein Sektorenauftraggeber in der Ausschreibung vorsehen?",
+   "id": 250
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 265"
+   ],
+   "question": "Muss ein Sektorenauftraggeber bei großen Lieferungen und Dienstleistungen auf energieeffiziente Produkte achten?",
+   "id": 251
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 266"
+   ],
+   "question": "Darf ein Sektorenauftraggeber ein Alternativangebot nur deshalb ablehnen, weil es zu einem anderen Auftragstyp führen würde?",
+   "id": 252
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 267"
+   ],
+   "question": "Dürfen Sektorenauftraggeber Angebote erlauben, die von der ausgeschriebenen Leistung abweichen?",
+   "id": 253
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 268"
+   ],
+   "question": "Darf ein Sektorenauftraggeber verlangen, dass der Bieter alle Subunternehmer im Angebot bekannt gibt?",
+   "id": 254
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 269"
+   ],
+   "question": "Wie lange darf ein Sektorenauftraggeber in einer Ausschreibung höchstens die Zahlungsfrist festlegen?",
+   "id": 255
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 270"
+   ],
+   "question": "Muss ein Sektorenauftraggeber die Angebotsfrist verlängern, wenn er Unterlagen nachträglich ändert?",
+   "id": 256
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 271"
+   ],
+   "question": "Muss ein Sektorenauftraggeber in der Ausschreibung angeben, ob elektronische Kataloge verwendet werden dürfen?",
+   "id": 257
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 272"
+   ],
+   "question": "Auf welche zwei Weisen darf ein Sektorenauftraggeber die gewünschte Leistung in einer Ausschreibung beschreiben?",
+   "id": 258
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 273"
+   ],
+   "question": "Welche Angaben muss ein Sektorenauftraggeber in einer funktionalen Leistungsbeschreibung unbedingt aufnehmen?",
+   "id": 259
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 274"
+   ],
+   "question": "Darf ein Sektorenauftraggeber in einer Ausschreibung auf eine bestimmte Marke verweisen, wenn er \"oder gleichwertig\" dazu schreibt?",
+   "id": 260
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 275"
+   ],
+   "question": "Darf ein Sektorenauftraggeber auf barrierefreie Anforderungen bei einer Ausschreibung verzichten?",
+   "id": 261
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 276"
+   ],
+   "question": "Ein Sektorenauftraggeber verlangt ein bestimmtes Gütezeichen – muss er auch gleichwertige Nachweise anderer Anbieter anerkennen?",
+   "id": 262
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 277"
+   ],
+   "question": "Darf ein Sektorenauftraggeber auch Zertifikate anderer Stellen akzeptieren, wenn der Bieter keinen Zugang zu einem Testbericht hat?",
+   "id": 263
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 278"
+   ],
+   "question": "Wie viele Tage darf ein Sektorenauftraggeber im Leistungsvertrag maximal für die Zahlung einräumen?",
+   "id": 264
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 279"
+   ],
+   "question": "Dürfen wir als Sektorenauftraggeber bei einem offenen Verfahren mit Bietern über Änderungen ihrer Angebote verhandeln?",
+   "id": 265
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 280"
+   ],
+   "question": "Dürfen wir als Sektorenauftraggeber mit Bietern über Änderungen ihrer Angebote verhandeln?",
+   "id": 266
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 281"
+   ],
+   "question": "Darf ein Sektorenauftraggeber im Verhandlungsverfahren die Zuschlagskriterien nachträglich noch ändern?",
+   "id": 267
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 282"
+   ],
+   "question": "Welche Angaben muss ein Sektorenauftraggeber in der Bekanntmachung zum wettbewerblichen Dialog unbedingt aufnehmen?",
+   "id": 268
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 283"
+   ],
+   "question": "Wie schnell muss ein Sektorenauftraggeber bei einem wettbewerblichen Dialog auf Anfrage eines Teilnehmers über den Fortschritt antworten?",
+   "id": 269
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 284"
+   ],
+   "question": "Darf ein Sektorenauftraggeber vom Bieter verlangen, sein Angebot nach der Auswahl noch einmal zu verbessern?",
+   "id": 270
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 285"
+   ],
+   "question": "Was genau soll erreicht werden, wenn ein Sektorenauftraggeber eine Innovationspartnerschaft vergibt?",
+   "id": 271
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 286"
+   ],
+   "question": "Was muss ein Sektorenauftraggeber bei einer Innovationspartnerschaft in der Ausschreibung zum geistigen Eigentum festlegen?",
+   "id": 272
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 287"
+   ],
+   "question": "Darf ein Sektorenauftraggeber bei einer Innovationspartnerschaft sofort einen Vertrag schließen, ohne vorher zu verhandeln?",
+   "id": 273
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 288"
+   ],
+   "question": "Kann ein Sektorenauftraggeber bei einer Innovationspartnerschaft mit mehreren Partnern die Vertraulichkeit der Ergebnisse brechen?",
+   "id": 274
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 289"
+   ],
+   "question": "Wie viele Anbieter muss ein Sektorenauftraggeber bei einem Verhandlungsverfahren ohne öffentliche Ausschreibung mindestens einladen?",
+   "id": 275
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 290"
+   ],
+   "question": "Wie viele Teilnehmer darf ein Sektorenauftraggeber in einem Vergabeverfahren auswählen lassen?",
+   "id": 276
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 291"
+   ],
+   "question": "Was muss ein Sektorenauftraggeber bei einer nichtverbindlichen Vorabinformation alles in der Aufforderung zur Interessensbestätigung anführen?",
+   "id": 277
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 292"
+   ],
+   "question": "Darf ein Sektorenauftraggeber sein Angebot vor Ablauf der Angebotsfrist noch ändern oder zurückziehen?",
+   "id": 278
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 293"
+   ],
+   "question": "Muss ein Sektorenauftraggeber zwingend die elektronische Einreichung verlangen oder darf man auch auf Papier anbieten?",
+   "id": 279
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 294"
+   ],
+   "question": "Welche Angaben muss ein Bieter in seinem Angebot zwingend aufführen, damit es bei einem Sektorenauftraggeber gültig ist?",
+   "id": 280
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 295"
+   ],
+   "question": "Ein Sektorenauftraggeber schreibt mit funktionaler Leistungsbeschreibung aus – was muss unser Angebot enthalten?",
+   "id": 281
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 296"
+   ],
+   "question": "Wie muss ein Sektorenauftraggeber sein Angebot einreichen, damit es rechtzeitig und korrekt ankommt?",
+   "id": 282
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 297"
+   ],
+   "question": "Wie lange darf ein Sektorenauftraggeber maximal warten, bis er den Zuschlag in einem Vergabeverfahren erteilt?",
+   "id": 283
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 298"
+   ],
+   "question": "Muss ein Sektorenauftraggeber bei Vergabeverfahren die Angebote formell eröffnen oder reicht es ohne solche Veranstaltung aus?",
+   "id": 284
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 299"
+   ],
+   "question": "Wie muss ein Sektorenauftraggeber die Bewertung von Angeboten dokumentieren, damit sie nachvollziehbar bleibt?",
+   "id": 285
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 300"
+   ],
+   "question": "Wann muss ein Sektorenauftraggeber vom Bieter Aufklärung zu einzelnen Preispositionen im Angebot verlangen?",
+   "id": 286
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 301"
+   ],
+   "question": "Ein Sektorenauftraggeber findet Mängel bei einem Subunternehmer – muss er den ablehnen und darf der Bieter einen anderen nachliefern?",
+   "id": 287
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 302"
+   ],
+   "question": "Ein Sektorenauftraggeber will ein Angebot nicht berücksichtigen – muss er den Bieter darüber informieren?",
+   "id": 288
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 303"
+   ],
+   "question": "Wann darf ein Sektorenauftraggeber ein Angebot mit Waren aus Drittländern ausscheiden, und muss er den Bieter informieren?",
+   "id": 289
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 304"
+   ],
+   "question": "Wann darf ein Sektorenauftraggeber einem Bieter den Zuschlag erteilen?",
+   "id": 290
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 305"
+   ],
+   "question": "Ein Sektorenauftraggeber will Bietern den Zuschlag mitteilen – muss er das immer tun oder gibt es Ausnahmen?",
+   "id": 291
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 306"
+   ],
+   "question": "Wie lange muss ein Sektorenauftraggeber warten, bevor er den Zuschlag erteilen darf?",
+   "id": 292
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 307"
+   ],
+   "question": "Ab wann gilt der Zuschlag als erteilt, wenn ein Sektorenauftraggeber die Frist für die Angebotsbindung überschritten hat?",
+   "id": 293
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 308"
+   ],
+   "question": "Wann genau gilt das Vergabeverfahren eines Sektorenauftraggebers als beendet und wann muss man Unterlagen zurückerhalten?",
+   "id": 294
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 309"
+   ],
+   "question": "Welche Unterlagen muss ein Sektorenauftraggeber nach einem Vergabeverfahren über dem Schwellenwert aufbewahren?",
+   "id": 295
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 310"
+   ],
+   "question": "Unter welchen Voraussetzungen darf ein Sektorenauftraggeber ein laufendes Vergabeverfahren abbrechen?",
+   "id": 296
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 311"
+   ],
+   "question": "Wie lange muss ein Sektorenauftraggeber warten, bevor er ein Vergabeverfahren offiziell stornieren darf?",
+   "id": 297
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 312"
+   ],
+   "question": "Wie lange muss ein Sektorenauftraggeber im Vergabeverfahren warten, bevor er den Zuschlag erteilen darf?",
+   "id": 298
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 313"
+   ],
+   "question": "Wie lange darf ein Auftrag an eine partizipatorische Organisation durch einen Sektorenauftraggeber maximal laufen?",
+   "id": 299
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 314"
+   ],
+   "question": "Darf ein Sektorenauftraggeber eine Rahmenvereinbarung abschließen, um den Wettbewerb zu behindern?",
+   "id": 300
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 315"
+   ],
+   "question": "Wie lange darf ein Sektorenauftraggeber eine Rahmenvereinbarung maximal abschließen?",
+   "id": 301
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 316"
+   ],
+   "question": "Wie vergibt ein Sektorenauftraggeber Aufträge, die auf einer bestehenden Rahmenvereinbarung beruhen?",
+   "id": 302
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 317"
+   ],
+   "question": "Darf ein Sektorenauftraggeber bei einer Rahmenvereinbarung eine elektronische Auktion durchführen lassen?",
+   "id": 303
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 318"
+   ],
+   "question": "Wie lange müssen wir als Sektorenauftraggeber mindestens warten, bevor eine Online-Auktion starten darf?",
+   "id": 304
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 319"
+   ],
+   "question": "Welche Informationen muss ein Sektorenauftraggeber während einer einfachen elektronischen Auktion den Bietern sofort mitteilen?",
+   "id": 305
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 320"
+   ],
+   "question": "Muss ein Sektorenauftraggeber bei einer elektronischen Auktion eine mathematische Formel für die Neureihung angeben?",
+   "id": 306
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 321"
+   ],
+   "question": "Muss ein Sektorenauftraggeber ein dynamisches Beschaffungssystem zwingend elektronisch einrichten und betreiben?",
+   "id": 307
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 322"
+   ],
+   "question": "Darf ein Sektorenauftraggeber die Teilnehmeranzahl in einem dynamischen Beschaffungssystem begrenzen?",
+   "id": 308
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 323"
+   ],
+   "question": "Muss ein Sektorenauftraggeber bei einem dynamischen Beschaffungssystem alle zugelassenen Teilnehmer gleichzeitig zur Angebotsabgabe auffordern?",
+   "id": 309
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 324"
+   ],
+   "question": "Welche Vergabevorschriften sind für Sektorenauftraggeber bei Wettbewerben anwendbar?",
+   "id": 310
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 325"
+   ],
+   "question": "Wie viele Teilnehmer muss ein Sektorenauftraggeber bei einem nicht offenen Verfahren mindestens einladen?",
+   "id": 311
+  },
+  {
+   "category": "sektoren",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 326"
+   ],
+   "question": "Muss ein Sektorenauftraggeber nach einem Wettbewerb allen Teilnehmern binnen acht Tagen die Preisgeldentscheidung und die Preisrichtenzusammensetzung mitteilen?",
+   "id": 312
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 327"
+   ],
+   "question": "Welches Gericht entscheidet über Beschwerden über einen bundeseigenen Auftraggeber im Vergabeverfahren?",
+   "id": 313
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 328"
+   ],
+   "question": "Wie viele Personen sitzen in einem Senat bei Vergabebeschwerden und aus welchen Bereichen kommen die Beisitzer?",
+   "id": 314
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 329"
+   ],
+   "question": "Welche Erfahrung oder Qualifikation müssen Laienrichter in Vergabefragen mitbringen?",
+   "id": 315
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 330"
+   ],
+   "question": "Muss der Vorsitzende den fachkundigen Laienrichtern alle relevanten Unterlagen sofort zusenden?",
+   "id": 316
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 331"
+   ],
+   "question": "Darf ein Bürgermeister als fachkundiger Laienrichter beim Verwaltungsgericht mitwirken?",
+   "id": 317
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 332"
+   ],
+   "question": "Wer entscheidet, wenn ich einen Richter im Vergabeverfahren ablehnen möchte und alle Vorgesetzten betroffen sind?",
+   "id": 318
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 333"
+   ],
+   "question": "Welche Regeln gelten für das Verfahren vor dem Bundesverwaltungsgericht in Vergabeangelegenheiten?",
+   "id": 319
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 335"
+   ],
+   "question": "Wo muss ich den Antrag auf Verfahrenshilfe einbringen und welche Unterlagen muss ich beilegen?",
+   "id": 320
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 336"
+   ],
+   "question": "Was passiert, wenn ein Bieter Unterlagen verweigert und das Gericht dann nach den Angaben des anderen Beters entscheidet?",
+   "id": 321
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 337"
+   ],
+   "question": "Kann ich beim Gericht verlangen, dass vertrauliche Geschäftsgeheimnisse für andere nicht einsehbar bleiben?",
+   "id": 322
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 338"
+   ],
+   "question": "Wie muss das Vergabegericht eine Entscheidung zustellen, wenn eine Partei eine E-Mail-Adresse angegeben hat?",
+   "id": 323
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 339"
+   ],
+   "question": "Kann vor dem Verwaltungsgericht auch ohne mündliche Verhandlung über einen Nachprüfungsantrag entschieden werden?",
+   "id": 324
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 340"
+   ],
+   "question": "Wie viel kostet eine Beschwerde beim Bundesverwaltungsgericht bei einem Vergabeverfahren über 20 Millionen Euro?",
+   "id": 325
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 342"
+   ],
+   "question": "Kann ein Nachprüfungsantrag beim Bundesverwaltungsgericht den laufenden Vergabevorgang aufhalten?",
+   "id": 326
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 343"
+   ],
+   "question": "Wie viele Tage habe ich Zeit, um gegen eine Vergabeentscheidung Beschwerde beim Verwaltungsgericht einzubringen?",
+   "id": 327
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 344"
+   ],
+   "question": "Welche Angaben muss ein Antrag bei der Vergabekontrollbehörde zwingend enthalten?",
+   "id": 328
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 345"
+   ],
+   "question": "Muss ein Bieter, der eigentlich gewinnen sollte, benachrichtigt werden, wenn jemand ein Nachprüfungsverfahren einleitet?",
+   "id": 329
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 346"
+   ],
+   "question": "Wer verliert im Vergabekontrollverfahren seine Parteistellung, wenn er nicht rechtzeitig Einspruch erhebt?",
+   "id": 330
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 347"
+   ],
+   "question": "Was passiert mit einem Ausschreibungsverfahren, wenn das Gericht eine fehlerhafte Entscheidung des Auftraggebers aufhebt?",
+   "id": 331
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 348"
+   ],
+   "question": "Wie schnell muss das Bundesverwaltungsgericht über einen Antrag auf Nichtigerklärung einer Vergabeentscheidung entscheiden?",
+   "id": 332
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 349"
+   ],
+   "question": "Wie hoch ist die maximale Strafe, wenn jemand im Nachprüfungsverfahren mutwillig klagt?",
+   "id": 333
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 350"
+   ],
+   "question": "Was passiert, wenn ich beim Gericht einen Eilantrag stelle, aber danach keinen Hauptantrag einbringe?",
+   "id": 334
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 351"
+   ],
+   "question": "Was passiert, wenn ein Zuschlag trotz Gerichtsauftrag erteilt wird?",
+   "id": 335
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 352"
+   ],
+   "question": "Wie schnell muss das Gericht bei einem Antrag auf einstweilige Verfügung im Vergabebereich entscheiden?",
+   "id": 336
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 353"
+   ],
+   "question": "Wird während eines laufenden Nachprüfungsverfahrens der Zuschlag erteilt, wie lange habe ich Zeit, das Verfahren weiterzuführen zu beantragen?",
+   "id": 337
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 354"
+   ],
+   "question": "Wie viel Zeit habe ich, um einen Feststellungsantrag nach Kenntnis des Zuschlags einzubringen?",
+   "id": 338
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 355"
+   ],
+   "question": "Wie schnell muss das Bundesverwaltungsgericht über einen Antrag auf Feststellung entscheiden?",
+   "id": 339
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 356"
+   ],
+   "question": "Kann ein Vertrag trotz Rechtsbruch aufrechterhalten bleiben, und welche Strafe droht dann der Behörde?",
+   "id": 340
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 357"
+   ],
+   "question": "Wann kann das Vergabegericht den Widerruf einer Ausschreibung für nichtig erklären?",
+   "id": 341
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 358"
+   ],
+   "question": "Innerhalb welcher Frist muss ein Auftraggeber Unterlagen zur EU-Kommission weiterleiten, wenn diese etwas moniert?",
+   "id": 342
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 359"
+   ],
+   "question": "Welche Stelle ist in Österreich zuständig, wenn wir bei der Zusammenarbeit mit ausländischen Vergabestellen auf Probleme stoßen?",
+   "id": 343
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 360"
+   ],
+   "question": "Bis wann muss eine Gemeinde ihre Jahresstatistik über vergebenen Aufträge an die Landesregierung melden?",
+   "id": 344
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 362"
+   ],
+   "question": "Wer muss bei Vergabeverfahren Unterlagen an die Justizministerin weitergeben, wenn wir im Land Vorarlberg sind?",
+   "id": 345
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 363"
+   ],
+   "question": "Wie schnell muss der Auftraggeber einen neuen Nachunternehmer genehmigen, wenn nichts dagegen einzuwenden ist?",
+   "id": 346
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 364"
+   ],
+   "question": "Wie lange muss ein Vertrag mit einem Lieferanten bei uns im Haus bleiben?",
+   "id": 347
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 365"
+   ],
+   "question": "Darf man einen laufenden Bauvertrag ohne neue Ausschreibung um 20 Prozent erhöhen?",
+   "id": 348
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 366"
+   ],
+   "question": "Wann muss eine Vergabe sofort aufgehoben werden, obwohl der Vertrag schon unterschrieben ist?",
+   "id": 349
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 367"
+   ],
+   "question": "Wann und welche Angaben müssen nach einem größeren Bauauftrag in die Baustellendatenbank eingetragen werden?",
+   "id": 350
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 368"
+   ],
+   "question": "Welches Format müssen elektronische Rechnungen in großen Vergabeverfahren der öffentlichen Hand haben?",
+   "id": 351
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 369"
+   ],
+   "question": "Welche Kosten kann ein übergangener Bieter nach einer falschen Auftragsvergabe vom Auftraggeber zurückverlangen?",
+   "id": 352
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 370"
+   ],
+   "question": "Wann darf eine Behörde nach Auftragsvergabe Geld von einem Bieter zurückfordern, der unrechtmäßig gewonnen hat?",
+   "id": 353
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 371"
+   ],
+   "question": "Darf eine Behörde einen Vertrag vorzeitig auflösen, wenn er ohne Ausschreibung wesentlich verändert wurde?",
+   "id": 354
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 372"
+   ],
+   "question": "Kann mir jemand aus dem Vergaberecht auch nach Auftragserteilung noch Schadenersatz oder Unterlassung verlangen?",
+   "id": 355
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 373"
+   ],
+   "question": "Muss ich vor einer Klage auf Schadenersatz nach einer Vergabe zuerst eine Feststellung der Vergabekontrollbehörde einholen?",
+   "id": 356
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 374"
+   ],
+   "question": "Dürfen wir in einer Ausschreibung eigene Regeln für ein Schiedsverfahren festlegen, das vom Gesetz abweicht?",
+   "id": 357
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 375"
+   ],
+   "question": "Wie hoch ist die Strafe, wenn eine Behörde ihre Mitteilungs- oder Auskunftspflichten im Vergabeverfahren verletzt?",
+   "id": 358
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 376"
+   ],
+   "question": "Wenn ein Vergabeverfahren vor einer Regeländerung gestartet wurde, nach welchem Recht wird es weitergeführt?",
+   "id": 359
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 377"
+   ],
+   "question": "Ab wann darf die Behörde Verordnungen zum Vergaberecht bereits erlassen und wann dürfen sie in Kraft treten?",
+   "id": 360
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 378"
+   ],
+   "question": "Wenn eine andere Vorschrift auf das alte Vergaberecht verweist, gilt jetzt was?",
+   "id": 361
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 379"
+   ],
+   "question": "Gilt das GPA-Übereinkommen in der Fassung des Änderungsprotokolls von 2014 weiterhin?",
+   "id": 362
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 381"
+   ],
+   "question": "Gelten geschlechtsspezifische Bezeichnungen in Ausschreibungsunterlagen immer auch für alle Geschlechter?",
+   "id": 363
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 382"
+   ],
+   "question": "Welche EU-Vorschriften sind in die österreichische Vergabeordnung aufgenommen worden?",
+   "id": 364
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "Anl. 1"
+   ],
+   "question": "Gilt der Bau von Sportplätzen und Stadien ohne Gebäude als Hochbau oder als Straßenbau?",
+   "id": 365
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "Anl. 3"
+   ],
+   "question": "Ist die Bundesbeschaffung GmbH ein zentraler öffentlicher Auftraggeber in Österreich?",
+   "id": 366
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "Anl. 5"
+   ],
+   "question": "Welche Sicherheitsanforderungen müssen an ein Online-System für die Einreichung von Vergabeunterlagen erfüllt sein?",
+   "id": 367
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "Anl. 6"
+   ],
+   "question": "Welche Angaben müssen in einer Vorinformation über eine geplante Vergabe im Beschafferprofil enthalten sein?",
+   "id": 368
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "Anl. 7"
+   ],
+   "question": "Muss ich bei einer zurückgezogenen Nachprüfung auch Vereinbarungen mit dem Auftraggeber veröffentlichen, auch wenn wir eine Vertraulichkeitsvereinbarung haben?",
+   "id": 369
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "Anl. 8"
+   ],
+   "question": "Wo kann ich als Bieter laufende Ausschreibungen und vergebene Aufträge einer Behörde einsehen?",
+   "id": 370
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "Anl. 9"
+   ],
+   "question": "Welche Register oder Nachweise kann eine österreichische Firma bei einer Ausschreibung in Deutschland vorlegen?",
+   "id": 371
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "Anl. 10"
+   ],
+   "question": "Wie hoch darf der geforderte Mindestjahresumsatz bei einer Ausschreibung maximal sein?",
+   "id": 372
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "Anl. 11"
+   ],
+   "question": "Wie viele Jahre müssen Referenzen über erbrachte Bauleistungen bei einer Ausschreibung mindestens umfassen?",
+   "id": 373
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "Anl. 14"
+   ],
+   "question": "Wir wollen Reifen ausschreiben – müssen wir immer die beste Energieeffizienzklasse verlangen oder gibt es Ausnahmen?",
+   "id": 374
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "Anl. 15"
+   ],
+   "question": "Welche Angaben muss eine Einladung zur Abgabe von Angeboten in einem Verhandlungsverfahren mindestens enthalten?",
+   "id": 375
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "Anl. 16"
+   ],
+   "question": "Welche Dienstleistungen im Gesundheits- und Sozialbereich gelten als besondere Aufträge und sind nicht regulär auszuschreiben?",
+   "id": 376
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "Anl. 18"
+   ],
+   "question": "In welchen Fällen darf einem Unternehmen kein exklusives Recht bei Energie- oder Postgenehmigungen eingeräumt werden?",
+   "id": 377
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "Anl. 19"
+   ],
+   "question": "Welche EU-Richtlinien gelten für Vergaben im Bereich der Postdienste in Österreich?",
+   "id": 378
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "Anl. 20"
+   ],
+   "question": "Welche Angaben müssen in einer regelmäßigen Vorabinformation zu einem Beschaffungsprofil unbedingt enthalten sein?",
+   "id": 379
+  }
+ ]
+}

@@ -45,7 +45,9 @@ def search(question: str, collections: list[str], mode: str = "search", n: int =
     if mode == "keywords":
         return keyword_search(question, collections, n, full)
     if mode == "vec":  # embeddings only: skips QMD's local expansion and rerank models
-        mode, question, extra = "query", "vec: " + " ".join(question.split()), ["--no-rerank"]
+        # QMD reads " -word" as negation and rejects it ("Bau- oder -dienstleistungen")
+        question = re.sub(r"(^|\s)-+(?=\S)", r"\1", " ".join(question.split()))
+        mode, question, extra = "query", "vec: " + question, ["--no-rerank"]
     else:
         extra = []
     cmd = [QMD_BIN, mode, question, *extra, "--format", "json", "-n", str(n)]

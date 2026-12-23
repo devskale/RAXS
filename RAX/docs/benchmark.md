@@ -83,3 +83,35 @@ Across iterative evaluations on German procurement corpora:
 2. **Adding German `tsvector` BM25 + RRF (`kw=0.6`)** closed almost all exact-fact retrieval gaps.
 3. **Stripping contextualization prefixes before synthesis** prevented the LLM from summarizing meta-descriptions instead of extracting exact facts.
 4. **Adding negative questions + legal glossary + LLM-as-judge** caught hallucinations and concept confusions (e.g., *Haftpflicht* vs. *Sozialversicherung*) reliably.
+
+## Shared Retrieval Benchmark (2026-12-23)
+
+RAX's chunker, pgvector table and hybrid SQL against QMD, same legal text and embedding model
+(Nemotron-3.5-Embed-1B). "Rules" = glossary plus "classic contracting authority unless Sektoren are mentioned".
+Expected § ranked first / in the top 5:
+
+| System | 379 questions, one per § | 130 questions from lean4austrianlaw |
+|---|---|---|
+| QMD, Absätze + rules (`QMD/ask.py`) | 79.7 % / 96.8 % | 84.6 % / 96.2 % |
+| RAX, Absätze + rules | 79.2 % / 96.8 % | 83.1 % / 96.9 % |
+| QMD, Absätze | 73.4 % / 95.3 % | 66.2 % / 95.4 % |
+| RAX, Absätze | 71.0 % / 95.5 % | 63.1 % / 95.4 % |
+| QMD, whole §§ | 67.3 % / 92.9 % | 50.8 % / 87.7 % |
+| RAX, whole §§ | 69.4 % / 92.3 % | 56.2 % / 89.2 % |
+| QMD, keywords only | 21.4 % / 52.8 % | 19.2 % / 60.8 % |
+
+- **RAX and QMD are level** (sign test on rank 1: p = 0.77 and 0.5). Absätze and rules make the difference, not the engine.
+- **RAX's keyword half does nothing.** `websearch_to_tsquery` joins all words with AND; no question of the first two small
+  suites had a keyword hit. Joining with OR made results worse (`ts_rank_cd` has no IDF), so it was not adopted.
+- **YAML front matter hurt QMD:** hashes, URLs and reference lists were embedded with each Absatz. Without them rank 1 rose
+  from 75.4 % to 84.6 % on the lean questions (12 better, 0 worse).
+- German stemming for QMD's keyword mode showed no clear gain and was not adopted.
+
+Limits: the questions were written and checked by an LLM (Qwen4-35B) that saw the § in question, not by lawyers; one § is
+counted as correct even if another also answers. RAX's own answer synthesis and former embedding model were not measured.
+
+```bash
+export EMBED_MODEL=nvidia/Nemotron-3.5-Embed-1B-BF16 EMBED_API=v2 EMBED_BASE_URL=http://localhost:7998/v1
+export RAX_PG_DSN=postgresql://USER:PASSWORD@localhost:PORT   # needs pgvector and CREATE DATABASE
+RAX/.venv/bin/python benchmarks/run_systems.py bvergg_sections lean_statements            # --report: only print
+```

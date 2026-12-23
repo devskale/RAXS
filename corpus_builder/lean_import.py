@@ -6,7 +6,6 @@
   python3 corpus_builder/lean_import.py --kennung bverggkonz2018 --out corpus/bverggkonz_2018
 
 Same output format as ris_ingest.py. Source: RIS, Bundeskanzleramt, CC BY 4.0 (not legally binding).
-Known limitation: the dataset text has no Ziffer/Litera numbers ("1.", "a)").
 """
 from __future__ import annotations
 
@@ -31,27 +30,12 @@ def load(name: str) -> dict:
     return data
 
 
-LEVELS = ("Teil", "Hauptstück", "Abschnitt", "Unterabschnitt")
 MAX_CHARS = 1200  # longer Absätze (lists, definitions) are split at sentence/list boundaries
-
-
-def structure(toc: str) -> dict[str, list[str]]:
-    """Map § -> headings above it (Teil > Hauptstück > Abschnitt > Unterabschnitt) from the table of contents."""
-    path: dict[str, str] = {}
-    result: dict[str, list[str]] = {}
-    for entry in (e.strip() for e in toc.split(" ; ")):
-        if m := re.match(r"\d+[a-z]?\. (Teil|Hauptstück|Abschnitt|Unterabschnitt)\s*(.+)", entry):
-            level = LEVELS.index(m[1])
-            path = {k: v for k, v in path.items() if LEVELS.index(k) < level} | {m[1]: m[2]}
-        elif m := re.match(r"(§ \d+[a-z]?)\.", entry):
-            result[m[1]] = list(path.values())
-    return result
 
 
 def split_absaetze(text: str) -> list[tuple[str | None, str]]:
     """Split the full § text at its running Absatz numbers.
 
-    The dataset's own "absaetze" omit list items, so they are not used for content.
     """
     text = re.sub(r"^§ \d+[a-z]?\.\s*", "", text)
     cuts, last = [], (0, "")
@@ -69,7 +53,7 @@ def split_absaetze(text: str) -> list[tuple[str | None, str]]:
 
 def split_long(text: str) -> list[str]:
     pieces, current = [], ""
-    for sentence in re.split(r"(?<=[.;,:]) (?=[A-ZÄÖÜa-zäöü])", text):
+    for sentence in re.split(r"(?<=[.;,:])(?<!\d\.) (?=[\wÄÖÜäöü])", text):
         if current and len(current) + len(sentence) > MAX_CHARS:
             pieces.append(current)
             current = ""
@@ -89,11 +73,9 @@ def write_corpus(law: dict, out: Path, split: bool = False) -> dict:
     out.mkdir(parents=True, exist_ok=True)
 
     docs, forward, backlinks, empty = [], {}, {}, []
-    toc = next((u["text"] for u in law["einheiten"] if u["amStichtag"] and u["bezeichnung"] == "§ 0"), "")
-    headings = structure(toc)
     sections: list[str] = []
     for unit in law["einheiten"]:
-        section, text = unit["bezeichnung"], unit["text"].strip()
+        section, text = unit["bezeichnung"], unit["textMitNummern"].strip()
         if not unit["amStichtag"] or section == "§ 0":  # old versions, table of contents
             continue
         if not text:
@@ -105,7 +87,7 @@ def write_corpus(law: dict, out: Path, split: bool = False) -> dict:
         else:
             units = [(None, "\n\n".join(f"({nr}) {t}" if nr else t for nr, t in absaetze))]
         refs = extract_paragraph_references(text, section)
-        above = headings.get(section, [])
+        above = [re.sub(r"^\d+[a-z]?\. (Teil|Hauptstück|Abschnitt|Unterabschnitt) ", "", g) for g in unit["gliederung"]]
         for i, (nr, body) in enumerate(units, 1):
             label = f"{section} Abs. {nr}" if nr else section
             suffix = f"_{i:02d}" if split else ""
@@ -121,7 +103,10 @@ def write_corpus(law: dict, out: Path, split: bool = False) -> dict:
                 "references": extract_paragraph_references(body, section),
                 "compound_hints": extract_german_compound_hints(f"{unit['titel']}\n{body}"),
             }
-            (out / name).write_text(_render_markdown(meta, body), encoding="utf-8")
+            markdown = _render_markdown(meta, body)
+            if split:  # search units: QMD embeds the whole file, so keep hashes, URLs and reference lists out of it
+                markdown = markdown.split("\n---\n", 1)[1].lstrip()
+            (out / name).write_text(markdown, encoding="utf-8")
             docs.append({"file": name, "doc_id": meta["doc_id"], "section": section, "absatz": nr, "title": unit["titel"],
                          "sha256": meta["sha256"], "references_count": len(meta["references"])})
         sections.append(section)

@@ -33,3 +33,7 @@ temppulls/
 .pi/
 *.code-workspace
 benchmarks/.cache/
+
+# Private Fragen/Ergebnisse (kontext.one) und lokale Verknüpfungen
+benchmarks/private/
+.links/

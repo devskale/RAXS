@@ -10,6 +10,7 @@ Erzeugt aus der offiziellen österreichischen **RIS OGD API v2.6** (`data.bka.gv
 python3 corpus_builder/lean_import.py          # BVergG 2018 -> corpus/bvergg_2018
 python3 corpus_builder/lean_import.py --split --out corpus/bvergg_2018_abs   # ein Dokument je Absatz, für die Suche
 python3 corpus_builder/lean_import.py --list   # weitere Gesetze
+python3 corpus_builder/check_current.py       # Korpus gegen die heute geltende RIS-Fassung prüfen
 ```
 
 Quelle: Rechtsinformationssystem des Bundes (RIS), Bundeskanzleramt, CC BY 4.0; rechtlich nicht verbindlich.

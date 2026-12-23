@@ -23,10 +23,10 @@ CORPORA = {"bvergg_2018": ROOT / "corpus" / os.environ.get("BVERGG_CORPUS", "bve
 
 def qmd_engine(question: str, collections: list[str], mode: str) -> list[str]:
     sys.path.insert(0, str(ROOT / "QMD"))
-    if mode == "ask":  # exactly what QMD/ask.py uses: Absätze -> §§, default scope
+    if mode in ("ask", "ask-keywords"):  # exactly what QMD/ask.py uses: Absätze -> §§, default scope
         from ask import retrieve
         return [d["file"].split(" ")[0] + " " + d["file"].split(" ")[1] if d["file"].startswith(("§", "Anl"))
-                else d["file"] for d in retrieve(question, "vec", 10)[0]]
+                else d["file"] for d in retrieve(question, "keywords" if mode == "ask-keywords" else "vec", 10)[0]]
     from qmd_client import search
     names = [CORPORA[c].name for c in collections]
     return [h["file"].rsplit("/", 1)[-1] for h in search(question, names, mode, n=40)]
@@ -53,7 +53,12 @@ def dense_engine(question: str, collections: list[str], mode: str) -> list[str]:
     return sorted(scores, key=scores.get, reverse=True)[:10]
 
 
-ENGINES = {"qmd": qmd_engine, "dense": dense_engine}
+def rax_engine(question: str, collections: list[str], mode: str) -> list[str]:
+    from rax_engine import search
+    return search(question, collections, mode)
+
+
+ENGINES = {"qmd": qmd_engine, "dense": dense_engine, "rax": rax_engine}
 
 
 def load_labels() -> dict[str, str]:
@@ -80,6 +85,8 @@ def main() -> int:
         if args.mode not in ("dense", "hybrid"):
             ap.error("--engine dense needs --mode dense or hybrid")
         dense_engine("Aufwärmen", list(CORPORA), "dense")
+    if args.engine == "rax":
+        rax_engine("Aufwärmen", list(CORPORA), args.mode)
     rows, latencies, not_scored = [], [], []
     for q in questions:
         expected = set(q["expected_sections"])
@@ -116,7 +123,7 @@ def main() -> int:
     summary = {
         "suite": args.suite, "glossary": os.environ.get("SEARCH_GLOSSARY") != "off",
         "corpus": CORPORA["bvergg_2018"].name, "engine": args.engine, "mode": args.mode, "rerank": args.rerank,
-        **({"model": os.environ["EMBED_MODEL"]} if args.engine == "dense" else {}), "corpus_documents": len(labels),
+        **({"model": os.environ["EMBED_MODEL"]} if args.engine in ("dense", "rax") else {}), "corpus_documents": len(labels),
         "scored": len(scored), "not_scored_missing_docs": not_scored,
         **{m: round(statistics.mean(r[m] for r in scored), 3) if scored else None for m in ("recall@5", "mrr@5", "ndcg@10")},
         "answerable_without_any_hit": sum(not r["ranked"] for r in scored),
@@ -124,6 +131,9 @@ def main() -> int:
         "latency_ms_p50": round(statistics.median(lat)) if lat else None,
         "latency_ms_p95": round(lat[math.ceil(0.95 * len(lat)) - 1]) if lat else None,
     }
+    if args.engine == "rax":
+        from rax_engine import stats
+        summary["questions_with_keyword_hits"] = f"{stats['with_keyword_hits']}/{stats['questions']}"
     print(json.dumps(summary, indent=2, ensure_ascii=False))
     out = ROOT / "benchmarks/results" / f"{args.engine}_{args.mode}{'_rerank' if args.rerank else ''}_{time.strftime('%Y%m%d_%H%M%S')}.json"
     out.parent.mkdir(exist_ok=True)

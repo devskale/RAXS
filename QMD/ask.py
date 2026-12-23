@@ -68,7 +68,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("question")
     ap.add_argument("-c", "--collection", action="append")
-    ap.add_argument("--mode", default="keywords", choices=["vec", "keywords", "search", "vsearch", "query"])
+    ap.add_argument("--mode", default="vec", choices=["vec", "keywords", "search", "vsearch", "query"])
     args = ap.parse_args()
 
     if args.collection:

@@ -1,7 +1,11 @@
 {
   "name": "raxs-qmd-track",
   "private": true,
-  "description": "Pinned upstream tobi/qmd (no fork)",
-  "scripts": { "qmd": "qmd" },
-  "dependencies": { "@tobilu/qmd": "2.9.0" }
+  "description": "Pinned upstream tobi/qmd (no fork): unreleased commit with the write-lock fix #1144, back to npm with the next release",
+  "scripts": {
+    "qmd": "qmd"
+  },
+  "dependencies": {
+    "@tobilu/qmd": "github:tobi/qmd#efce8a2f0e4a4e0a7de00757e1dd4c786691d779"
+  }
 }

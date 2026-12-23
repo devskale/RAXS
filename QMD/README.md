@@ -1,6 +1,7 @@
 # QMD-Track
 
-Upstream [`tobi/qmd`](https://github.com/tobi/qmd), gepinnt auf v2.9.0 in `package.json`. **Kein Fork.**
+Upstream [`tobi/qmd`](https://github.com/tobi/qmd), gepinnt in `package.json` auf Commit `efce8a2` (v2.9.0 plus
+unveröffentlichte Fixes: Suchen hängen nicht mehr, während der Index geschrieben wird). **Kein Fork.** Mit dem nächsten Release zurück auf npm.
 Eigene Logik liegt davor (`corpus_builder/`) oder dahinter (dieser Ordner).
 
 ```bash
@@ -29,7 +30,7 @@ Messen: `python3 benchmarks/eval_retrieval.py --engine qmd --mode ask`
 - `CHUNKING.md`, `COMPARISON.md`, `OPTIONS.md`: historische Analysen zu einem gepatchten QMD v2.5.2
 
 `search` (BM25) läuft ohne Modelle, verlangt aber jedes Wort der Anfrage und findet bei ganzen Fragen meist nichts.
-`keywords` (Standard in `ask.py`) sucht deshalb jedes Schlüsselwort einzeln und führt die Treffer zusammen. `vsearch` und `query` laden zusätzlich
+`keywords` sucht deshalb jedes Schlüsselwort einzeln und führt die Treffer zusammen. `vsearch` und `query` laden zusätzlich
 lokale GGUF-Modelle für die Query-Expansion.
 
 ## Suchglossar
@@ -42,7 +43,7 @@ Neue Begriffe einfach dort eintragen, ohne §-Nummern. Vergleich ohne Glossar: `
 python3 benchmarks/eval_retrieval.py --suite glossary_questions --mode vec
 ```
 
-## Embeddings (Modus `vec`, empfohlen)
+## Embeddings (Modus `vec`, Standard in `ask.py`)
 
 Modell: `nvidia/Nemotron-3.5-Embed-1B-BF16` (OpenMDW 1.1) auf einem GPU-Server mit vLLM.
 

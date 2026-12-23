@@ -1,0 +1,1306 @@
+{
+ "description": "Eine Frage je im lean4austrianlaw-Manifest gebundener Aussage, vom LLM formuliert und gegengeprüft",
+ "generator": "nvidia/Qwen4-35B-A3B-NVFP4",
+ "questions": [
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 12"
+   ],
+   "question": "Ab welchem Auftragswert gilt eine Vergabe einer österreichischen Behörde als Oberschwellenvergabe?",
+   "id": 1
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 12"
+   ],
+   "question": "Ab welchem Auftragswert greift bei Liefer- und Dienstleistungsaufträgen bestimmter öffentlicher Auftraggeber der Oberschwellenbereich?",
+   "id": 2
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 12"
+   ],
+   "question": "Gilt beim Verteidigungsministerium der erhöhte Schwellenwert für Lieferaufträge auch bei nicht militärischer Ausrüstung?",
+   "id": 3
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 12"
+   ],
+   "question": "Ab welchem Auftragswert gilt ein Dienstleistungsauftrag im特殊en Bereich als Oberschwellenvergabe?",
+   "id": 4
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 12"
+   ],
+   "question": "Ab welcher Auftragssumme muss eine mittlere Behörde bei gewöhnlichen Liefer- oder Dienstleistungsaufträgen ein EU-vergaberechtliches Verfahren durchführen?",
+   "id": 5
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 12"
+   ],
+   "question": "Ab welchem Auftragswert gilt ein Bauauftrag einer österreichischen Behörde als EU-weit auszuschreiben?",
+   "id": 6
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 12"
+   ],
+   "question": "Ab welchem Betrag fällt ein Realisierungswettbewerb eines Auftraggebers aus Anhang III in den Oberschwellenbereich?",
+   "id": 7
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 12"
+   ],
+   "question": "Ab welchem Betrag muss eine Behörde außerhalb der EU-Sonderliste einen Ideenwettbewerb im Oberschwellenbereich durchführen?",
+   "id": 8
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 12"
+   ],
+   "question": "Wann gilt eine Vergabe einer österreichischen Behörde als Unterschwellenvergabe?",
+   "id": 9
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 12"
+   ],
+   "question": "Wann gilt ein Wettbewerb für eine Behörde als Unterschwellenvergabe, wenn Preisgelder an Teilnehmer gezahlt werden?",
+   "id": 10
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 12"
+   ],
+   "question": "Ab wann gilt für Liefer- und Dienstleistungsaufträge in Anhang III der Schwellenwert von 139.000 Euro?",
+   "id": 11
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 12"
+   ],
+   "question": "Ab wann gilt für Liefer- und Dienstleistungsaufträge der in Anhang III genannten Auftraggeber ein Schwellenwert von 140 000 Euro?",
+   "id": 12
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 12"
+   ],
+   "question": "Ab wann gilt für Liefer- und Dienstleistungsaufträge in Anhang III der Schwellenwert 143 000 Euro?",
+   "id": 13
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 12"
+   ],
+   "question": "Ab 2026, ab wann muss eine Behörde aus Anhang III bei Liefer- und Dienstleistungsaufträgen ein EU-vergaberechtliches Verfahren einleiten?",
+   "id": 14
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 12"
+   ],
+   "question": "Ab wann gilt bei gewöhnlichen Liefer- und Dienstleistungsaufträgen außerhalb des Verteidigungsbereichs ein Schwellenwert von 214.000 Euro?",
+   "id": 15
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 12"
+   ],
+   "question": "Ab wann gilt für gewöhnliche Liefer- und Dienstleistungsaufträge außerhalb des Verteidigungsbereichs die EU-Schwelle von 215.000 Euro?",
+   "id": 16
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 12"
+   ],
+   "question": "Ab heuer, 2024, ab welcher Auftragssumme gilt eine gewöhnliche Vergabe einer Behörde als EU-weit zu ausschreiben?",
+   "id": 17
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 12"
+   ],
+   "question": "Ab wann gilt für die Vergabe von Liefer- und Dienstleistungsaufträgen außerhalb des Verteidigungsbereichs ein Schwellenwert von 216 000 Euro?",
+   "id": 18
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 12"
+   ],
+   "question": "Ab wann gilt für Bauaufträge der Schwellenwert von 5 350 000 Euro im Vergaberecht?",
+   "id": 19
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 12"
+   ],
+   "question": "Ab wann gilt für Bauaufträge die Schwelle von rund 5,38 Millionen Euro im europäischen Vergabeverfahren?",
+   "id": 20
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 12"
+   ],
+   "question": "Ab heuer, 2024, wie hoch ist der Schwellenwert für Bauaufträge im Oberschwellenbereich?",
+   "id": 21
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 12"
+   ],
+   "question": "Ab wann gilt für Bauaufträge der Schwellenwert von 5 404 000 Euro im EU-weiten Vergabeverfahren?",
+   "id": 22
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 13"
+   ],
+   "question": "Worauf bezieht sich die Wertangabe, die für die Berechnung des Auftragswerts ohne Umsatzsteuer zugrunde gelegt wird?",
+   "id": 23
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 13"
+   ],
+   "question": "Muss ich bei der Kalkulation des Auftragswerts auch Option und mögliche Verlängerungen mitdenken, wenn sie im Vergabedokument geplant sind?",
+   "id": 24
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 13"
+   ],
+   "question": "Müssen Prämien oder Zahlungen an Bieter in die Kalkulation des Auftragswerts einbezogen werden?",
+   "id": 25
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 13"
+   ],
+   "question": "Wann und auf welche Weise muss eine österreichische Behörde den vorsteuerabzugsfreien Wert einer Ausschreibung berechnen?",
+   "id": 26
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 13"
+   ],
+   "question": "Ab welchem Zeitpunkt muss der geschätzte Auftragswert für eine Ausschreibung berechnet werden?",
+   "id": 27
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 13"
+   ],
+   "question": "Ab wann gilt ein Vergabeverfahren als eingeleitet, wenn eine Bekanntmachung vorab veröffentlicht wird?",
+   "id": 28
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 13"
+   ],
+   "question": "Wann gilt bei einer Vergabe ohne öffentliche Ausschreibung der maßgebliche Zeitpunkt für die Wertberechnung?",
+   "id": 29
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 13"
+   ],
+   "question": "Muss eine Behörde mit mehreren selbstständigen Abteilungen beim Vergabewert alle Abteilungen zusammenrechnen oder darf jede einzeln schätzen?",
+   "id": 30
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 13"
+   ],
+   "question": "Wir haben mehrere Teilbereiche, die各自 Vergaben selbstständig abwickeln – dürfen wir den Auftragswert nur für diesen einen Teilbereich berechnen?",
+   "id": 31
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 13"
+   ],
+   "question": "Darf eine Behörde eine Rechenmethode beim Auftragswert bewusst so wählen, um Vergabevorschriften zu umgehen?",
+   "id": 32
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 13"
+   ],
+   "question": "Darf eine Behörde eine große Ausschreibung in mehrere kleine Lose aufteilen, damit sie nicht europaweit ausgeschrieben werden muss?",
+   "id": 33
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 14"
+   ],
+   "question": "Wenn ein Bauprojekt in mehrere Lose aufgeteilt wird, wird dann für die Schwellenwertprüfung der Wert jedes einzelnen Loses herangezogen oder alle zusammen?",
+   "id": 34
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 14"
+   ],
+   "question": "Wenn ein Bauvorhaben aus mehreren Einzellose besteht und die Summe aller Lose den Grenzwert überschreitet, welche Vergaberegeln gelten dann für jedes einzelne Los?",
+   "id": 35
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 14"
+   ],
+   "question": "Wann bleibt ein einzelnes Los unter einer Million Euro von den Oberschwellenregeln bei Bauaufträgen ausgenommen?",
+   "id": 36
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 14"
+   ],
+   "question": "Ein Los bleibt unter einer Million Euro – nach welchem Wert wird bei diesem Los das Vergabeverfahren gewählt?",
+   "id": 37
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 14"
+   ],
+   "question": "Wenn ein Bauauftrag in mehrere Lose aufgeteilt wird, welcher Wert zählt für die Entscheidung über das Vergabeverfahren?",
+   "id": 38
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 14"
+   ],
+   "question": "Welche Regeln gelten für die Vergabe, wenn ein Bauvorhaben aus mehreren Lose besteht und deren Gesamtwert unter dem Schwellenwert liegt?",
+   "id": 39
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 15"
+   ],
+   "question": "Wie berechnet sich der Auftragswert bei einem Leasingvertrag, der auf genau ein Jahr befristet ist?",
+   "id": 40
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 15"
+   ],
+   "question": "Wie berechnet sich der Auftragswert bei einem Leasingvertrag, der länger als ein Jahr läuft?",
+   "id": 41
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 15"
+   ],
+   "question": "Wie hoch ist der geschätzte Auftragswert bei einem Mietvertrag ohne feste Laufzeit oder unklarer Vertragsdauer?",
+   "id": 42
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 15"
+   ],
+   "question": "Wie wird bei wiederkehrenden Lieferungen der Auftragswert berechnet, wenn Verträge regelmäßig verlängert werden?",
+   "id": 43
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 15"
+   ],
+   "question": "Wenn eine Beschaffung in mehrere Lose aufgeteilt wird und die Summe aller Lose den Grenzwert überschreitet, welche Regeln dann gelten?",
+   "id": 44
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 15"
+   ],
+   "question": "Wann darf man bei einem kleinen Los trotzdem die einfacheren Unterschwellenregeln anwenden, auch wenn die Gesamtsumme aller Lose hoch ist?",
+   "id": 45
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 15"
+   ],
+   "question": "Ein Los unter 80.000 Euro wird bei einer Gesamtausschreibung ausgenommen – nach welchen Regeln wird dann vergeben?",
+   "id": 46
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 15"
+   ],
+   "question": "Welche Regeln gelten bei mehreren Losen, wenn die Summe aller Auftragswerte unter den Schwellenwerten bleibt?",
+   "id": 47
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 16"
+   ],
+   "question": "Wie wird bei Versicherungs- oder Finanzdienstleistungen der Wert für die Schwellenberechnung ermittelt?",
+   "id": 48
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 16"
+   ],
+   "question": "Wie wird der Auftragswert berechnet, wenn ein Dienstleistungsvertrag zeitlich begrenzt ist und nicht länger als vier Jahre läuft?",
+   "id": 49
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 16"
+   ],
+   "question": "Wie wird der Auftragswert berechnet, wenn ein Dienstleistungsvertrag unbefristet läuft oder länger als vier Jahre gilt?",
+   "id": 50
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 16"
+   ],
+   "question": "Wie berechne ich den Auftragswert, wenn ich regelmäßig wiederkehrende Dienstleistungen ausschreibe oder bestehende Verträge verlängern möchte?",
+   "id": 51
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 16"
+   ],
+   "question": "Welche Vergaberegeln gelten, wenn eine Dienstleistung in mehrere Lose aufgeteilt wird und deren Gesamtwert den Schwellenwert übersteigt?",
+   "id": 52
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 16"
+   ],
+   "question": "Welche Vergaberegeln gelten, wenn die Summe mehrerer Lose einen Schwellenwert nicht erreicht?",
+   "id": 53
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 106"
+   ],
+   "question": "Wo muss der Auftraggeber festhalten, wonach er die Vergleichbarkeit alternativer Produkte bei einer Ausschreibung prüft?",
+   "id": 54
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 106"
+   ],
+   "question": "Welche Informationen muss ein Bieter im Leistungsverzeichnis eintragen, wenn er ein gleichwertiges Produkt anbietet?",
+   "id": 55
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 125"
+   ],
+   "question": "In welcher Sprache und Währung muss ich mein Angebot samt Beilagen abfassen, wenn die Ausschreibung dazu nichts vorgibt?",
+   "id": 56
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 125"
+   ],
+   "question": "Gilt ein in der Ausschreibung beispielhaft genanntes Produkt automatisch als angeboten, wenn ich keine eigenen Produkte eintrage?",
+   "id": 57
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 125"
+   ],
+   "question": "Wer muss bei einem Alternativangebot die gleiche Qualität wie gefordert belegen?",
+   "id": 58
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 125"
+   ],
+   "question": "Wann muss ein Bieter bei einem Alternativprodukt eine gesonderte Erklärung abgeben, damit das ausgeschriebene Produkt als angeboten gilt?",
+   "id": 59
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 135"
+   ],
+   "question": "Nach welchen Maßgaben werden eingereichte Angebote bei einer öffentlichen Ausschreibung bewertet?",
+   "id": 60
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 20"
+   ],
+   "question": "Welche Grundregeln müssen bei der Durchführung einer öffentlichen Ausschreibung auf europäischer Ebene beachtet werden?",
+   "id": 61
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 78"
+   ],
+   "question": "Was passiert bei einer Ausschreibung, wenn ein Anbieter offene Steuern oder Sozialversicherungsbeiträge in Österreich schuldet?",
+   "id": 62
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 78"
+   ],
+   "question": "Wann muss eine Firma von einer Ausschreibung ausgeschlossen werden, wenn ein Geschäftsführer straffällig geworden ist?",
+   "id": 63
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 78"
+   ],
+   "question": "Wann darf eine Behörde einen Bieter nicht wegen offener Steuern oder Sozialversicherungsbeiträge von einer Ausschreibung ausschließen?",
+   "id": 64
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 78"
+   ],
+   "question": "Ein Bieter hat offene Steuerschulden, zahlt aber gerade oder hat eine Zahlungsvereinbarung getroffen – muss er trotzdem ausgeschlossen werden?",
+   "id": 65
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 78"
+   ],
+   "question": "Ein Bieter hat nur kleine Beträge an Sozialversicherung oder Steuern offen – muss er trotzdem von der Ausschreibung ausgeschlossen werden?",
+   "id": 66
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 78"
+   ],
+   "question": "Unter welchem Umstand muss von einem Ausschluss wegen offener Steuer- oder Sozialversicherungsrückstände abgesehen werden?",
+   "id": 67
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 87"
+   ],
+   "question": "Welche Anforderungen muss ein Qualitätssicherungssystem erfüllen, wenn im Ausschreibungstext zertifizierte Bescheinigungen gefordert werden?",
+   "id": 68
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 109"
+   ],
+   "question": "Kann ein Bieter bei einer Ausschreibung einen Testbericht oder ein Zertifikat einer Prüfstelle als Nachweis vorlegen müssen?",
+   "id": 69
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 46"
+   ],
+   "question": "Welche Vergabevorschriften sind bei einer Direktvergabe unterhalb der Schwelle überhaupt anzuwenden?",
+   "id": 70
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 46"
+   ],
+   "question": "Bis wann muss ein Anbieter bei einer Direktvergabe geeignet sein, damit der Auftrag vergeben werden darf?",
+   "id": 71
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 47"
+   ],
+   "question": "Welche Vergaberegeln gelten bei einer Direktvergabe mit vorheriger Ausschreibung im Unterschwellenbereich?",
+   "id": 72
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 67"
+   ],
+   "question": "Welche EU-Verordnung regelt die Berechnungsregeln für Fristen in Vergabeverfahren?",
+   "id": 73
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 79"
+   ],
+   "question": "Wann muss bei einem offenen Vergabeverfahren die Eignung eines Bieters spätestens vorliegen?",
+   "id": 74
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 79"
+   ],
+   "question": "Wann muss die Eignung bei einem vergaberechtlichen Verfahren mit Vorabinstitut und eingeschränkter Teilnehmerzahl vorliegen?",
+   "id": 75
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 79"
+   ],
+   "question": "Wann muss bei einem nicht offenen Vergabeverfahren ohne öffentliche Ausschreibung die fachliche und persönliche Eignung eines Bieters nachgewiesen sein?",
+   "id": 76
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 79"
+   ],
+   "question": "Wann muss bei einem Verhandlungsverfahren mit Veröffentlichung oder beim wettbewerblichen Dialog die Eignung eines Bieters vorliegen?",
+   "id": 77
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 79"
+   ],
+   "question": "Wann muss bei einem Verhandlungsverfahren ohne öffentliche Ausschreibung die Eignung grundsätzlich gegeben sein?",
+   "id": 78
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 79"
+   ],
+   "question": "Wann muss bei einem offenen Wettbewerb die Eignung eines Bieters nachgewiesen sein?",
+   "id": 79
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 79"
+   ],
+   "question": "Wann muss bei einem nicht offenen Wettbewerb die Eignung eines Bieters spätestens nachgewiesen sein?",
+   "id": 80
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 79"
+   ],
+   "question": "Wann muss bei einem geladenen Wettbewerb die fachliche Eignung der Anbieter grundsätzlich gegeben sein?",
+   "id": 81
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 79"
+   ],
+   "question": "Wann muss bei einer Rahmenvereinbarung die Eignung der Unternehmer jeweils nachgewiesen werden?",
+   "id": 82
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 79"
+   ],
+   "question": "Wann muss ein Lieferant in einem dynamischen Beschaffungssystem geeignet sein?",
+   "id": 83
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 79"
+   ],
+   "question": "Bis wann muss die Zuverlässigkeit und Leistungsfähigkeit eines Bieters nachgewiesen sein, wenn er noch Nachweise ergänzen kann?",
+   "id": 84
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 79"
+   ],
+   "question": "Bis wann muss die Eignung hinsichtlich Zuverlässigkeit und Leistungsfähigkeit bei fehlenden Unterlagen vorliegen?",
+   "id": 85
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 79"
+   ],
+   "question": "Bis wann muss die Leistungsfähigkeit eines Bieters nachgewiesen sein, wenn die Behörde auf eine zentrale Nachweisdatenbank zugreift?",
+   "id": 86
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 79"
+   ],
+   "question": "Bis wann muss ein Bieter seine Zuverlässigkeit und Leistungsfähigkeit nachweisen, wenn er fehlende Unterlagen nachreichen soll?",
+   "id": 87
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 80"
+   ],
+   "question": "Was muss eine Vergabebehörde festlegen, mit denen Bieter ihre Eignung in einem Ausschreibungsverfahren nachweisen können?",
+   "id": 88
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 80"
+   ],
+   "question": "Dürfen bei einer Ausschreibung beliebig viele Unterlagen verlangt werden, oder muss das in Relation zum Vergabenstand stehen?",
+   "id": 89
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 80"
+   ],
+   "question": "Muss eine österreichische Vergabestelle vor Vergabe eines Auftrags immer die Eignungsbelege vom Gewinner einfordern?",
+   "id": 90
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 80"
+   ],
+   "question": "Darf die Vergabebehörde von einem Bieter verlangen, dass er fehlende Unterlagen innerhalb einer bestimmten Frist nachliefert?",
+   "id": 91
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 80"
+   ],
+   "question": "Muss ich als Anbieter Unterlagen einreichen, die die Behörde kostenlos in einer öffentlichen Datenbank selbst abrufen kann?",
+   "id": 92
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 80"
+   ],
+   "question": "Darf die Behörde Nachweise aus einer öffentlichen Datenbank abrufen, auch wenn darin persönliche Informationen des Bieters stehen?",
+   "id": 93
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 80"
+   ],
+   "question": "Kann man in einem Vergabeverfahren die eigene Eignung auch mit dem EU-Standardformular statt mit einzelnen Dokumenten nachweisen?",
+   "id": 94
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 80"
+   ],
+   "question": "Darf ich bei einer Vergabe unterhalb der EU-Schwellenwerte meine Eignung einfach mit einer eigenen schriftlichen Bestätigung nachweisen?",
+   "id": 95
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 80"
+   ],
+   "question": "Muss bei größeren Aufträgen der Vergabesteller ausdrücklich vorschreiben, dass Bieter eine Eigenerklärung vorlegen dürfen?",
+   "id": 96
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 80"
+   ],
+   "question": "Was muss ich in eine Eigenerklärung Regarding Befähigung nach dem Vergaberecht hineinschreiben?",
+   "id": 97
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 80"
+   ],
+   "question": "Muss ich bei einer großen Ausschreibung Dokumente erneut einreichen, die ich schon in einem ähnlichen Verfahren abgegeben habe?",
+   "id": 98
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 81"
+   ],
+   "question": "Welchen Nachweis muss ein Bieter vorlegen, um seine Eintragung in einem Register des Sitzlandes zu belegen?",
+   "id": 99
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 81"
+   ],
+   "question": "Wie lange darf ein Auszug aus der Verwaltungsstrafevidenz des Kompetenzzentrums Lohn- und Sozialdumping maximal zurückliegen?",
+   "id": 100
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 82"
+   ],
+   "question": "Welches Dokument muss ein Bieter vorlegen, um zu belegen, dass keine offenen Sozialversicherungsbeiträge bestehen?",
+   "id": 101
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 82"
+   ],
+   "question": "Welches Dokument muss ein Bieter vorlegen, um zu belegen, dass keine offenen Abgabenschulden gegenüber der Finanzverwaltung bestehen?",
+   "id": 102
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 82"
+   ],
+   "question": "Wie lange darf eine Auskunft aus der Verwaltungsstrafevidenz über einen Bieter maximal alt sein?",
+   "id": 103
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 82"
+   ],
+   "question": "Welche Erklärung muss ein ausländischer Bieter abgeben, wenn die nötigen Nachweise aus seinem Herkunftsland nicht verfügbar sind?",
+   "id": 104
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 376"
+   ],
+   "question": "Wenn ein Ausschreibungsverfahren schon läuft und neue Vergaberegeln in Kraft treten, nach welchen Regeln wird es weitergeführt?",
+   "id": 105
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 48"
+   ],
+   "question": "Welche Regeln gelten, wenn die Kommunikation in einem Vergabeverfahren per Computer oder Internet abgewickelt wird?",
+   "id": 106
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 48"
+   ],
+   "question": "Welche Sicherheitsanforderungen gelten, wenn ich online ein Angebot oder eine Bewerbung für eine öffentlichen Auftrag einreiche?",
+   "id": 107
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 48"
+   ],
+   "question": "Welche Art von Signatur muss verwendet werden, wenn man ein Angebot oder eine Bewerbung elektronisch einreicht?",
+   "id": 108
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 48"
+   ],
+   "question": "Wie muss die elektronische Übermittlung von Unterlagen im Vergabeverfahren abgesichert sein, damit Daten nicht verändert werden können?",
+   "id": 109
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 126"
+   ],
+   "question": "Muss man bei einem Auftragswert über den EU-Schwellenwerten sein Angebot immer digital einreichen?",
+   "id": 110
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 126"
+   ],
+   "question": "Wenn ich bei einem Angebot auf Papier eine Korrektur mache, was muss ich da zusätzlich anmerken?",
+   "id": 111
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 127"
+   ],
+   "question": "Was muss bei einem schriftlich eingereichten Angebot zwingend angegeben und vom Bieter geleistet werden?",
+   "id": 112
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 138"
+   ],
+   "question": "Was müssen wir tun, wenn bei der Angebotsprüfung Unklarheiten auftreten, die für die Bewertung wichtig sind?",
+   "id": 113
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 141"
+   ],
+   "question": "Wann muss ein Angebot bei einer Vergabe ausgeschlossen werden, wenn es Fehler oder fehlende Angaben enthält?",
+   "id": 114
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 141"
+   ],
+   "question": "Wenn mein Angebot bei einer Ausschreibung nicht mehr berücksichtigt wird, muss ich erfahren, warum das passiert?",
+   "id": 115
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 165"
+   ],
+   "question": "Muss ein schriftlich erstelltes Ranking des Preisgerichts bei einem Wettbewerb von den Jurymitgliedern unterschrieben werden?",
+   "id": 116
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 165"
+   ],
+   "question": "Gelten bei Wettbewerben unterhalb der EU-Schwellenwerte dieselben Regeln wie bei größeren Vergaben?",
+   "id": 117
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 85"
+   ],
+   "question": "Welche Informationen muss ein Referenznachweis über bereits erbrachte Leistungen immer enthalten?",
+   "id": 118
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 85"
+   ],
+   "question": "Wenn ein Bieter Referenzen aus einer Arbeitsgemeinschaft einbringt, was muss er zusätzlich zu den üblichen Angaben besonders kenntlich machen?",
+   "id": 119
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 86"
+   ],
+   "question": "Darf ein Bieter bei einer Ausschreibung die Fähigkeiten und Ressourcen von anderen Firmen für seinen Antrag mitbenutzen?",
+   "id": 120
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 86"
+   ],
+   "question": "Wenn ein Bieter Referenzen anderer Firmen vorlegt, darf er sich bei der Berufserfahrung auf jeden Partner beziehen?",
+   "id": 121
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "§ 86"
+   ],
+   "question": "Wie kann ein Bieter belegen, dass ihm die Kapazitäten anderer Unternehmen für die Auftragsausführung tatsächlich zur Verfügung stehen?",
+   "id": 122
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "Anl. 10"
+   ],
+   "question": "Welche Unterlagen kann ein Auftraggeber verlangen, um die wirtschaftliche Leistungsfähigkeit eines Bieters zu prüfen?",
+   "id": 123
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "Anl. 10"
+   ],
+   "question": "Wie hoch darf ein geforderter Jahresumsatz eines Bieters im Vergleich zum Auftragswert höchstens sein?",
+   "id": 124
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "Anl. 10"
+   ],
+   "question": "Wo muss der Auftraggeber die Gründe dokumentieren, wenn er einen höheren Mindestumsatz als üblich verlangt?",
+   "id": 125
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "Anl. 10"
+   ],
+   "question": "Wie berechnet man bei einer Rahmenvereinbarung den höchstzulässigen Gesamtjahresumsatz für Bieter?",
+   "id": 126
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "Anl. 10"
+   ],
+   "question": "Wann muss man bei einer Rahmenvereinbarung den geschätzten Gesamtwert der Rahmenvereinbarung als Berechnungsgrundlage nehmen?",
+   "id": 127
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "Anl. 11"
+   ],
+   "question": "Wie viele Jahre zurückreichende Nachweise über bereits getätigte Warenlieferungen kann der Auftraggeber von Bietern verlangen?",
+   "id": 128
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "Anl. 11"
+   ],
+   "question": "Wie viele Jahre zurückliegende Baureferenzen muss ein Bieter bei einer Ausschreibung für Bauleistungen vorweisen können?",
+   "id": 129
+  },
+  {
+   "category": "allgemein",
+   "corpus": "bvergg_2018",
+   "answerable": true,
+   "expected_sections": [
+    "Anl. 11"
+   ],
+   "question": "Wie viele Jahre zurück liegende Nachweise muss ein Anbieter für seine wichtigsten bisherigen Aufträge vorlegen können?",
+   "id": 130
+  }
+ ]
+}

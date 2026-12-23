@@ -1,6 +1,6 @@
 import unittest
 
-from lean_import import split_absaetze, split_long, structure
+from lean_import import split_absaetze, split_long
 
 
 class SplitTest(unittest.TestCase):
@@ -19,10 +19,10 @@ class SplitTest(unittest.TestCase):
         self.assertGreater(len(pieces), 1)
         self.assertEqual(" ".join(pieces), text)
 
-    def test_structure_resets_lower_levels(self):
-        toc = ("Inhaltsverzeichnis ; 2. TeilÖffentliche Auftraggeber ; 1. HauptstückGrundsätze ; § 4. | A ; "
-               "3. TeilSektorenauftraggeber ; § 166. | B")
-        self.assertEqual(structure(toc), {"§ 4": ["Öffentliche Auftraggeber", "Grundsätze"], "§ 166": ["Sektorenauftraggeber"]})
+    def test_list_numbers_stay_with_their_item(self):
+        text = "; ".join(f"{i}. Punkt mit etwas Text" for i in range(1, 120)) + "."
+        for piece in split_long(text):
+            self.assertRegex(piece, r"^\d+\. Punkt")
 
 
 if __name__ == "__main__":
