@@ -191,7 +191,7 @@ def period_name(first: datetime.date, last: datetime.date | None) -> str:
 
 
 def limits_text(question: str, sectors: bool | None = None) -> str:
-    """Direct award limits of every wording the question can mean, "" if it is only about today."""
+    """Thresholds and direct award limits of every wording the question can mean, "" if it is only about today."""
     first, last = period(question) or (None, None)
     if not first or first == last == datetime.date.today():
         return ""
@@ -199,7 +199,9 @@ def limits_text(question: str, sectors: bool | None = None) -> str:
     lines = []
     for start, end, limit in in_period(first, last, sectors):
         source = sources(sectors, start)
-        parts = [f"{name}: " + ", ".join(f"{LABELS[g]} {'bis' if g == 'annex16' else 'unter'} {euro(v)} ({source[k][g]})" for g, v in limit[k].items())
+        names = LABELS | {"central": "Liefer- oder Dienstleistungsauftrag der in Anhang III genannten Auftraggeber, etwa der Bundesministerien"}
+        parts = ["Schwellenwerte (Oberschwellenbereich ab): " + ", ".join(f"{names[g]} {euro(v)} ({source['threshold'][g]})" for g, v in limit["threshold"].items())]
+        parts += [f"{name}: " + ", ".join(f"{LABELS[g]} {'bis' if g == 'annex16' else 'unter'} {euro(v)} ({source[k][g]})" for g, v in limit[k].items())
                  for k, name in (("direct", "Direktvergabe"), ("announced", "Direktvergabe mit vorheriger Bekanntmachung"))]
         if "closed" in limit:
             parts.append("Nicht offenes Verfahren ohne vorherige Bekanntmachung (§ 43): " + ", ".join(f"{LABELS[g]} unter {euro(v)}" for g, v in limit["closed"].items()))
@@ -334,6 +336,12 @@ def deadline_check(question: str, hits: list[dict]) -> dict | None:
     late, days = passed > max(allowed), " oder ".join(str(d) for d in sorted(allowed))
     return {"late": late, "text": f"Seit der Kenntnis sind {passed} Tage vergangen. Die Frist für einen Nachprüfungsantrag beträgt je nach Fall {days} Tage und ist damit "
             f"{'abgelaufen' if late else 'noch offen'}, sofern sie mit der Kenntnis begonnen hat. (Nicht gemeint ist der Feststellungsantrag nach dem Zuschlag.)"}
+
+
+def one_kind(decided: list[dict]) -> str | None:
+    """The kind of contract if the question leaves no doubt about it."""
+    kinds = {r["contract"] for r in decided}
+    return kinds.pop() if len(kinds) == 1 else None
 
 
 def contradiction(text: str, decided: list[dict], deadline: dict | None) -> str | None:

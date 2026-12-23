@@ -4,15 +4,15 @@
   "category": "betrag",
   "question": "Dürfen wir als Stadt eine Straßensanierung um 195 000 Euro direkt vergeben?",
   "gold": "Ja, bei Bauaufträgen ist die Direktvergabe unter 200 000 Euro zulässig.",
-  "text": "## Straßensanierung – Direktvergabe\n\n**Vergabekategorie:** Eine Straßensanierung ist ein Bauauftrag.\n\n**Schwellenbereich:** Der geschätzte Auftragswert von 195 000 Euro liegt unter dem Schwellenwert von 5 404 000 Euro [6] § 12 Abs. 1 Z 4, das Verfahren erfolgt somit im Unterschwellenbereich.\n\n**Zulässigkeit der Direktvergabe:** Für Bauaufträge ist eine Direktvergabe ausschließlich zulässig, wenn der geschätzte Auftragswert 200 000 Euro nicht erreicht [1] § 46 Abs. 2 Z 1. Der Auftragswert von 195 000 Euro liegt unter dieser Grenze.\n\n**Ergebnis: Ja**, die Stadt darf die Straßensanierung im Wege der Direktvergabe vergeben.\n\n**Weitere Pflichten:**\n- Übersteigt der geschätzte Auftragswert 50 000 Euro, muss sich der Auftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern nicht sachliche Gründe entgegenstehen [1] § 46 Abs. 4.\n- Die Eignung des erfolgreichen Bieters muss spätestens zum Zeitpunkt des Zuschlages vorliegen [1] § 46 Abs. 3.\n- Es besteht Dokumentationspflicht [1] § 46 Abs. 5.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen [5] § 213.\n\nDie Entscheidung (Ra 2022/04/0131) ist älter als die heutige Fassung von § 46 und kann eine frühere betreffen.",
-  "seconds": 35.1,
+  "text": "## Straßensanierung (Bauauftrag) im Unterschwellenbereich – Direktvergabe\n\n**Einordnung als Unterschwellenbereich:** Der geschätzte Auftragswert von 195 000 Euro liegt unter dem Schwellenwert von 5 404 000 Euro für Bauaufträge [6] § 12 Abs. 1 Z 4, daher erfolgt die Vergabe im Unterschwellenbereich.\n\n**Zulässigkeit der Direktvergabe:** Eine Direktvergabe ist bei Bauaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert 200 000 Euro nicht erreicht [1] § 46 Abs. 2 Z 1. Der Auftragswert von 195 000 Euro liegt unter dieser Grenze.\n\n**Ergebnis: Ja, die Stadt darf die Straßensanierung im Wege der Direktvergabe vergeben.**\n\n**Ergänzende Pflichten:**\n\n- Übersteigt der geschätzte Auftragswert 50 000 Euro, muss sich die Stadt um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern dem nicht sachliche Gründe entgegenstehen [1] § 46 Abs. 4.\n- Die Eignung des erfolgreichen Bieters muss spätestens zum Zeitpunkt des Zuschlages vorliegen [1] § 46 Abs. 3.\n- Die eingeholten Angebote, das Vorgehen gemäß Abs. 4 sowie der Gegenstand und Wert des Auftrags, der Name des Auftragnehmers und – sofern wirtschaftlich vertretbar – die Prüfung der Preisangemessenheit sind zu dokumentieren [1] § 46 Abs. 5.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen [5] § 213.",
+  "seconds": 38.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Direktvergabe ohne Ausschreibung bei Bauaufträgen",
-    "Schwellenwerte für Bauaufträge unterhalb des Schwellenwertes",
-    "Auftragswertschätzung bei Bauaufträgen Berechnung",
-    "Nachrichtenherrschaftsgesetz Anwendung auf Stadt Vergabe"
+    "Schwellenwerte für Aufträge kommunaler Auftraggeber",
+    "Direktvergabe ohne Ausschreibung Bedingungen",
+    "Auftragswert Schwellenwertberechnung Bauaufträge",
+    "Ausnahme direktes Vergabeverfahren Bauarbeiten"
    ],
    "sector": false,
    "activity_section": null,
@@ -23,7 +23,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum richtigen Ergebnis (Ja, Direktvergabe zulässig) und nennt den korrekten Schwellenwert von 200.000 Euro für Bauaufträge gemäß § 46 Abs. 2 Z 1. Die Zusatzangaben sind plausibel und widersprechen weder der Lösung noch den geltenden Beträgen.",
+  "reason": "Die Antwort kommt zum selben Ergebnis (Ja, Direktvergabe zulässig) und nennt den korrekten Schwellenwert von 200.000 Euro für Bauaufträge gemäß § 46 Abs. 2 Z 1, was mit der richtigen Lösung übereinstimmt.",
   "ok": true
  },
  {
@@ -31,15 +31,15 @@
   "category": "betrag",
   "question": "Darf eine Gemeinde einen Kanalbau um 350 000 Euro direkt vergeben, ohne etwas bekannt zu machen?",
   "gold": "Nein, ohne Bekanntmachung nur unter 200 000 Euro.",
-  "text": "## Direktvergabe ohne Bekanntmachung bei einem Kanalbau über 350 000 Euro\n\nEine Gemeinde ist eine klassische öffentliche Auftraggeberin (2. Teil BVergG 2018). Für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n**Regel zur Direktvergabe (§ 46 Abs. 2 Z 1):** Eine Direktvergabe ist ausschließlich zulässig, wenn bei Bauaufträgen der geschätzte Auftragswert 200 000 Euro nicht erreicht.\n\n**Ergebnis:** Nein, eine Direktvergabe ist bei einem Bauauftrag von 350 000 Euro nicht zulässig, da der geschätzte Auftragswert 200 000 Euro übersteigt [3] § 46 Abs. 2 Z 1.\n\n**Alternative im Unterschwellenbereich:** Der Auftrag liegt im Unterschwellenbereich (350 000 Euro ist kleiner als der Schwellenwert 5 404 000 Euro für Oberschwellenbereich bei Bauaufträgen). Für diesen Fall gibt es zwei Verfahrensmöglichkeiten:\n\n1. **Nicht offenes Verfahren ohne vorherige Bekanntmachung** (§ 43): Zulässig bei Bauaufträgen bis 2 000 000 Euro, sofern dem Auftraggeber genügend geeignete Unternehmer bekannt sind, um einen freien und lauteren Wettbewerb sicherzustellen [4] § 43.\n\n2. **Direktvergabe mit vorheriger Bekanntmachung** (§ 47): Zulässig bei Bauaufträgen bis 2 000 000 Euro, wobei die beabsichtigte Vergabe gemäß § 64 Abs. 1 und 2 bekannt zu machen ist [1] § 47 Abs. 2 Z 2 und Abs. 3.\n\n**Ergebnis:** Nein, die Gemeinde darf den Kanalbau um 350 000 Euro nicht ohne Bekanntmachung direkt vergeben. Sie muss entweder ein nicht offenes Verfahren ohne vorherige Bekanntmachung wählen oder eine Direktvergabe mit vorheriger Bekanntmachung durchführen.",
-  "seconds": 38.3,
+  "text": "## Direktvergabe ohne Bekanntmachung für einen Kanalbau um 350 000 Euro\n\n**Einordnung als Unterschwellenbereich:** Der geschätzte Auftragswert von 350 000 Euro liegt unter dem Schwellenwert von 5 404 000 Euro für Bauaufträge (§ 12 Abs. 1 Z 4), daher erfolgt die Vergabe im Unterschwellenbereich.\n\n**Prüfung der Zulässigkeit der Direktvergabe:** Die Direktvergabe ist ausschließlich zulässig, wenn bei Bauaufträgen der geschätzte Auftragswert 200 000 Euro nicht erreicht (§ 46 Abs. 2 Z 1). Der Auftragswert von 350 000 Euro übersteigt diese Grenze.\n\n**Ergebnis: Nein**, eine Gemeinde darf diesen Kanalbau um 350 000 Euro nicht im Wege der Direktvergabe vergeben. Die Grenze von 200 000 Euro für Bauaufträge ist überschritten.\n\n**Alternative ohne Bekanntmachung im engeren Sinn:** Im Unterschwellenbereich steht der Gemeinde ein nicht offenes Verfahren ohne vorherige Bekanntmachung offen, sofern genügend geeignete Unternehmer bekannt sind, um einen freien und lauteren Wettbewerb sicherzustellen (§ 43).\n\n**Alternative mit Bekanntmachung:** Eine Direktvergabe mit vorheriger Bekanntmachung ist für Bauaufträge bis 2 000 000 Euro zulässig (§ 47 Abs. 2 Z 2), erfordert jedoch eine Bekanntmachung gemäß § 64 Abs. 1 und 2 (§ 47 Abs. 3).\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 29.9,
   "steps": 0,
   "plan": {
    "queries": [
-    "Auftragswert Schwelle für direkte Vergabe Bauaufträge",
-    "Ausnahme von der Ausschreibungspflicht bei Bauaufträgen",
-    "Bekanntmachungspflicht bei Aufträgen unter dem Schwellenwert",
-    "Nachrichtenhervorrufung Schwelle Bauarbeiten Bundesland"
+    "geschätzter Auftragswert Schwellenwerte Bauaufträge berechnen",
+    "Auftragswert unterhalb Schwelle keine Ausschreibung Pflicht",
+    "Direktvergabe ohne Ausschreibung Ausnahmen Auftragswert",
+    "Mitteilungspflicht Aufträge unterhalb der Schwellenwerte"
    ],
    "sector": false,
    "activity_section": null,
@@ -50,7 +50,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein, Direktvergabe ohne Bekanntmachung nur unter 200.000 Euro bei Bauaufträgen) und nennt den korrekten Schwellenwert. Die Zusatzinfo über das nicht offene Verfahren (§ 43) ist korrekt und schadet nicht.",
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein, Direktvergabe ohne Bekanntmachung ist bei Bauaufträgen nur unter 200.000 Euro zulässig, 350.000 Euro überschreiten diese Grenze) und nennt die korrekten Beträge und Paragraphen. Die Zusatzinformationen zu Alternativen sind korrekt.",
   "ok": true
  },
  {
@@ -58,15 +58,15 @@
   "category": "betrag",
   "question": "Dürfen wir einen Bauauftrag um 2,3 Millionen Euro mit Direktvergabe mit vorheriger Bekanntmachung vergeben?",
   "gold": "Nein, nur unter 2 000 000 Euro.",
-  "text": "## Bauauftrag über 2,3 Millionen Euro – Direktvergabe mit vorheriger Bekanntmachung\n\nDie Direktvergabe mit vorheriger Bekanntmachung ist im Unterschwellenbereich ausschließlich zulässig, wenn der geschätzte Auftragswert bei Bauaufträgen 2 000 000 Euro **nicht erreicht** [1] § 47 Abs. 2 Z 2.\n\nDer geschätzte Auftragswert von 2 300 000 Euro liegt über dieser Grenze von 2 000 000 Euro. Damit ist die Voraussetzung des § 47 Abs. 2 Z 2 nicht erfüllt.\n\n**Ergebnis: Nein, ein Bauauftrag über 2,3 Millionen Euro darf nicht im Wege der Direktvergabe mit vorheriger Bekanntmachung vergeben werden.**\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
-  "seconds": 27.9,
+  "text": "## Bauauftrag – Direktvergabe mit vorheriger Bekanntmachung\n\nDie Direktvergabe mit vorheriger Bekanntmachung ist für Bauaufträge im Unterschwellenbereich ausschließlich zulässig, wenn der geschätzte Auftragswert **2 000 000 Euro nicht erreicht** [1] § 47 Abs. 2 Z 2.\n\nDer geschätzte Auftragswert von 2 300 000 Euro liegt über dieser Grenze von 2 000 000 Euro. Der Auftrag befindet sich damit im Unterschwellenbereich (unter dem Schwellenwert von 5 404 000 Euro gemäß § 12 Abs. 1 Z 4 [6]), übersteigt jedoch die Obergrenze für die Direktvergabe mit vorheriger Bekanntmachung.\n\n**Ergebnis: Nein, ein Bauauftrag um 2,3 Millionen Euro darf nicht mit Direktvergabe mit vorheriger Bekanntmachung vergeben werden**, weil der geschätzte Auftragswert die Grenze von 2 000 000 Euro übersteigt [1] § 47 Abs. 2 Z 2.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 25.7,
   "steps": 0,
   "plan": {
    "queries": [
-    "Vergabe von Bauaufträgen im Rahmen eines wettbewerblichen Dialogs",
-    "Vergabe von Bauaufträgen im Verhandlungsverfahren mit Teilnahmewettbewerb",
-    "Vergabe von Bauaufträgen im Verhandlungsverfahren ohne Teilnahmewettbewerb",
-    "Vergabe von Bauaufträgen im wettbewerblichen Dialog mit vorheriger Bekanntmachung"
+    "Voraussetzungen für Direktvergabe mit vorheriger Bekanntmachung",
+    "Auftragsart Bauarbeiten Schwellenwerte Schwellenwert überschritten",
+    "Ausnahmen von Pflicht zur Durchführung eines Verfahrens",
+    "Auftragswert Schätzung bei Bauaufträgen Berechnung"
    ],
    "sector": false,
    "activity_section": null,
@@ -77,7 +77,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, da 2,3 Mio. Euro über der Grenze von 2 Mio. Euro für Bauaufträge nach § 47 Abs. 2 Z 2 liegt) und nennt die korrekten Beträge.",
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein, da 2,3 Mio. Euro über der Grenze von 2 Mio. Euro liegt) und nennt den korrekten Schwellenwert von 2.000.000 Euro gemäß § 47 Abs. 2 Z 2 sowie den Oberschwellenwert von 5.404.000 Euro. Keine falschen Beträge oder Fristen.",
   "ok": true
  },
  {
@@ -85,15 +85,15 @@
   "category": "betrag",
   "question": "Ist bei einem Bauauftrag um 1,8 Millionen Euro ein nicht offenes Verfahren ohne vorherige Bekanntmachung möglich?",
   "gold": "Ja, unter 2 000 000 Euro, wenn genügend geeignete Unternehmer bekannt sind.",
-  "text": "## Nicht offenes Verfahren ohne vorherige Bekanntmachung bei einem Bauauftrag über 1,8 Millionen Euro\n\n**Regel:** Nach § 43 kann ein Bauauftrag im Unterschwellenbereich im nicht offenen Verfahren ohne vorherige Bekanntmachung vergeben werden, sofern zwei Voraussetzungen kumulativ erfüllt sind:\n\n1. Dem öffentlichen Auftraggeber müssen genügend geeignete Unternehmer bekannt sein, um einen freien und lauteren Wettbewerb sicherzustellen [1] § 43.\n2. Der geschätzte Auftragswert darf 2 000 000 Euro nicht erreichen [1] § 43.\n\n**Betragsprüfung:** Der geschätzte Auftragswert von 1 800 000 Euro liegt unter der Grenze von 2 000 000 Euro. Der Auftrag befindet sich damit im Unterschwellenbereich (Schwellenwert für Bauaufträge: 5 404 000 Euro, § 12 Abs. 1 Z 4) [7] § 12 Abs. 1 und Abs. 3.\n\n**Ergebnis:** Ja, ein nicht offenes Verfahren ohne vorherige Bekanntmachung ist bei einem Bauauftrag um 1,8 Millionen Euro möglich, sofern dem Auftraggeber genügend geeignete Unternehmer bekannt sind, um einen freien und lauteren Wettbewerb sicherzustellen [1] § 43.\n\n**Ergänzende Anforderungen an die Durchführung:** Die Aufforderung zur Angebotsabgabe hat an geeignete Unternehmer zu erfolgen, die Auswahl hat in nicht diskriminierender Weise zu erfolgen, und die Anzahl der aufzufordernden Unternehmer darf grundsätzlich nicht unter drei liegen, sofern nicht sachliche Gründe für eine Unterschreitung vorliegen [6] § 122 Abs. 1 bis 3. Während des Verfahrens darf mit den Bietern nicht über eine Angebotsänderung verhandelt werden [8] § 113 Abs. 2.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.\n\nDie Entscheidung (Ra 2021/04/0127) ist älter als die heutige Fassung von § 43 und kann eine frühere betreffen.",
-  "seconds": 39.6,
+  "text": "Die Vergabe von Bauaufträgen im Unterschwellenbereich kann im nicht offenen Verfahren ohne vorherige Bekanntmachung erfolgen, sofern zwei Voraussetzungen kumulativ erfüllt sind: Erstens muss dem öffentlichen Auftraggeber genügend geeignete Unternehmer bekannt sein, um einen freien und lauteren Wettbewerb sicherzustellen, und zweitens darf der geschätzte Auftragswert 2 000 000 Euro nicht erreichen [1] § 43.\n\nDer geschätzte Auftragswert von 1 800 000 Euro liegt im Unterschwellenbereich, da er den Schwellenwert von 5 404 000 Euro für Bauaufträge nicht erreicht [8] § 12 Abs. 1 Z 4. Zugleich bleibt er unter der Grenze von 2 000 000 Euro, die für das nicht offene Verfahren ohne vorherige Bekanntmachung bei Bauaufträgen maßgeblich ist [1] § 43.\n\n**Ergebnis: Ja, ein nicht offenes Verfahren ohne vorherige Bekanntmachung ist bei einem Bauauftrag um 1,8 Millionen Euro möglich**, sofern dem Auftraggeber genügend geeignete Unternehmer bekannt sind, um einen freien und lauteren Wettbewerb sicherzustellen [1] § 43.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.\n\nDie Entscheidung (LVwG-314-1/2019-R11) ist älter als die heutige Fassung von § 2 und § 193 und kann eine frühere betreffen.",
+  "seconds": 28.0,
   "steps": 0,
   "plan": {
    "queries": [
-    "Nichtoffenes Verfahren ohne vorherige Bekanntmachung Ausschreibung",
-    "Ausnahmen vom Aufruf eines Nichtoffenen Verfahrens",
-    "Auftragswert Schwellenwerte Bauaufträge Verfahrenswahl",
-    "Vergabe eines Auftrags unterhalb der Schwellenwerte"
+    "geschätzter Auftragswert Schwellenwerte Bauaufträge",
+    "nicht offenes Verfahren ohne Bekanntmachung Voraussetzungen",
+    "Ausnahme direkte Auftragsvergabe ohne Ausschreibung Bauaufträge",
+    "direkte Vergabe unterhalb Schwellenwert Bau- und Lieferaufträge"
    ],
    "sector": false,
    "activity_section": null,
@@ -104,7 +104,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum gleichen Ergebnis (Ja, möglich) und nennt den korrekten Schwellenwert von 2 000 000 Euro sowie die Voraussetzung genügend geeigneter Unternehmer – inhaltlich deckt sie sich mit der richtigen Lösung.",
+  "reason": "Die Antwort kommt zum gleichen Ergebnis (Ja) und nennt die gleichen Voraussetzungen (unter 2.000.000 Euro, genügend geeignete Unternehmer bekannt). Die zitierte Paragraphenangabe (§ 43 statt § 47) ist möglicherweise ungenau, aber das Ergebnis, der Betrag und die Bedingung stimmen mit der Lösung überein.",
   "ok": true
  },
  {
@@ -112,41 +112,15 @@
   "category": "betrag",
   "question": "Muss ich mich bei einer Direktvergabe um 45 000 Euro um drei Angebote bemühen?",
   "gold": "Nein, diese Pflicht gilt erst, wenn der Wert 50 000 Euro übersteigt.",
-  "text": "Ja. Bei einer Direktvergabe gilt: Übersteigt der geschätzte Auftragswert 50 000 Euro, hat sich der öffentliche Auftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften zu bemühen, sofern dem nicht sachliche Gründe entgegenstehen [1] § 46 Abs. 4.\n\nDer Auftragswert von 45 000 Euro übersteigt 50 000 Euro nicht. Die Pflicht zur Einholung von drei Angeboten oder unverbindlichen Preisauskünften greift daher nicht.\n\nErgebnis: Nein, bei einem Auftragswert von 45 000 Euro besteht keine Pflicht, sich um drei Angebote zu bemühen.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen [5] § 213 Abs. 4.",
-  "seconds": 27.8,
+  "text": "Bei einer Direktvergabe gilt: Übersteigt der geschätzte Auftragswert 50 000 Euro, muss sich der öffentliche Auftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern dem nicht sachliche Gründe entgegenstehen [1] § 46 Abs. 4.\n\nDer Auftragswert von 45 000 Euro übersteigt 50 000 Euro nicht.\n\nErgebnis: Nein, die Pflicht zur Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften besteht nicht, weil der geschätzte Auftragswert von 45 000 Euro die Grenze von 50 000 Euro nicht übersteigt.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen [5] § 213 Abs. 4.",
+  "seconds": 21.6,
   "steps": 0,
   "plan": {
    "queries": [
-    "Unterschiedliche Schwellenwerte für Dienstleistungen und Liefersektoren",
-    "Vergabe von Aufträgen unterhalb der Schwelle ohne Ausschreibung",
-    "Vergabe von Aufträgen oberhalb der Schwelle unterhalb der Schwelle",
-    "Mindestanzahl von Bewerbern bei mehrteiliger Vergabe unter der Schwelle"
-   ],
-   "sector": false,
-   "activity_section": null,
-   "review": false
-  },
-  "found": true,
-  "values": true,
-  "judge": false,
-  "votes": 1,
-  "side": [],
-  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein, bei 45.000 Euro keine Pflicht zu drei Angeboten), nennt aber einen falschen Schwellenwert: Sie spricht von 50.000 Euro, während die geltenden Beträge (seit 1.1.2026) einen anderen Schwellenwert vorsehen. Zudem widerspricht sich die Antwort intern – sie behauptet zunächst, 45.000 Euro übersteige 50.000 Euro nicht, leitet daraus aber ab, dass eine Übersteigung vorliegen würde.",
-  "ok": false
- },
- {
-  "id": 6,
-  "category": "betrag",
-  "question": "Darf ein Sektorenauftraggeber Dienstleistungen um 160 000 Euro direkt vergeben?",
-  "gold": "Nein, nur unter 150 000 Euro (mit vorheriger Bekanntmachung unter 200 000 Euro).",
-  "text": "## Regel\n\nEin Sektorenauftraggeber darf Dienstleistungsaufträge im Wege der Direktvergabe vergeben, wenn der geschätzte Auftragswert **150 000 Euro nicht erreicht** [1] § 213 Abs. 2 Z 2.\n\n## Vergleich mit dem Auftragswert\n\nDer Auftragswert von 160 000 Euro liegt über der Grenze von 150 000 Euro. Die Direktvergabe ist daher **nicht zulässig**.\n\n## Ergebnis\n\nErgebnis: Nein, ein Sektorenauftraggeber darf Dienstleistungen im Wert von 160 000 Euro nicht direkt vergeben, weil der Auftragswert die Grenze von 150 000 Euro übersteigt [1] § 213 Abs. 2 Z 2.\n\n## Zulässige Alternative\n\nDa der Auftragswert von 160 000 Euro zugleich die Grenze von 200 000 Euro für die Direktvergabe mit vorheriger Bekanntmachung nicht erreicht, ist diese Verfahrensart zulässig [4] § 214 Abs. 2 Z 1.",
-  "seconds": 29.3,
-  "steps": 0,
-  "plan": {
-   "queries": [
-    "Sektorenauftraggeber Schwellenwert Dienstleistungen Auftragswert Euro",
-    "direkte Vergabe Sektorenauftrag Ausnahmen Dienstleistungen",
-    "Auftragswertberechnung Dienstleistungen wiederkehrende Zahlungen Sektorenauftrag"
+    "Vergabeaufträge unterhalb der Schwelle keine Ausschreibung Pflicht",
+    "Direkte Vergabe ohne Ausschreibung Ausnahmen Bestellungen",
+    "geschätzter Auftragswert Berechnung Schwellenwerte Einbeziehung Optionen",
+    "Auftragswertberechnung Umsatzsteuer Laufende Zahlungen Miete Verlängerung"
    ],
    "sector": false,
    "activity_section": null,
@@ -157,7 +131,34 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt die 150.000-Euro-Grenze für Direktvergabe durch Sektorenauftraggeber, kommt zum richtigen Ergebnis (Nein), und die Zusatzinfo zur Direktvergabe mit vorheriger Bekanntmachung (unter 200.000 Euro gem. § 214 Abs. 2 Z 1) ist ebenfalls korrekt. Die Lösung erwähnt die 200.000-Euro-Grenze mit vorheriger Bekanntmachung, die Antwort ebenfalls – kein Widerspruch.",
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein, Pflicht besteht nicht) und nennt die korrekte Schwelle von 50.000 Euro gemäß § 46 Abs. 4, was mit der Lösung übereinstimmt.",
+  "ok": true
+ },
+ {
+  "id": 6,
+  "category": "betrag",
+  "question": "Darf ein Sektorenauftraggeber Dienstleistungen um 160 000 Euro direkt vergeben?",
+  "gold": "Nein, nur unter 150 000 Euro (mit vorheriger Bekanntmachung unter 200 000 Euro).",
+  "text": "## Antwort\n\nFür Sektorenauftraggeber im Unterschwellenbereich ist eine Direktvergabe ausschließlich zulässig, wenn der geschätzte Auftragswert bei Liefer- und Dienstleistungsaufträgen 150 000 Euro nicht erreicht [1] § 213 Abs. 2 Z 2.\n\nDer geschätzte Auftragswert von 160 000 Euro liegt über dieser Grenze von 150 000 Euro.\n\n**Ergebnis: Nein, eine Direktvergabe ist nicht zulässig.**\n\nAllerdings ist bei diesem Auftragswert eine Direktvergabe mit vorheriger Bekanntmachung zulässig, da der geschätzte Auftragswert bei Liefer- und Dienstleistungsaufträgen 200 000 Euro nicht erreicht [4] § 214 Abs. 2 Z 1.",
+  "seconds": 21.2,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Sektorenauftraggeber Dienstleistungen Auftragswert Schwellenwert",
+    "Auftragswert Dienstleistungen Berechnung geschätzter Auftragswert",
+    "Direktvergabe Sektorenauftraggeber Dienstleistungen Ausnahme",
+    "Vergabe von Dienstleistungen unterhalb Schwellenwerte Sektorenbereich"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein, Direktvergabe nicht zulässig bei 160.000 Euro, da die Grenze 150.000 Euro überschritten ist) und nennt die korrekten Grenzbeträge (§ 213 Abs. 2 Z 2: unter 150.000 Euro; § 214 Abs. 2 Z 1: unter 200.000 Euro mit vorheriger Bekanntmachung). Die Zusatzinfo zur Direktvergabe mit vorheriger Bekanntmachung ist korrekt und schadet nicht.",
   "ok": true
  },
  {
@@ -165,15 +166,15 @@
   "category": "frist",
   "question": "Reicht im offenen Verfahren im Oberschwellenbereich eine Angebotsfrist von 25 Tagen, wenn nichts dringend ist und keine Vorinformation veröffentlicht wurde?",
   "gold": "Nein, mindestens 30 Tage.",
-  "text": "Im offenen Verfahren im Oberschwellenbereich beträgt die Angebotsfrist mindestens 30 Tage [1] § 71 Abs. 1. Kürzungen sind nur im beschleunigten Verfahren nach Vorinformation (mindestens 35 Tage vorher veröffentlicht) auf 15 Tage [4] § 73 oder bei hinreichend begründeter Dringlichkeit auf mindestens 15 Tage [5] § 74 möglich. Da hier weder eine Vorinformation vorliegt noch eine Dringlichkeit besteht, kann die Angebotsfrist nicht unter 30 Tage gesenkt werden.\n\nErgebnis: Nein, 25 Tage reichen nicht aus; es sind mindestens 30 Tage erforderlich.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 30.2,
+  "text": "Im offenen Verfahren im Oberschwellenbereich beträgt die Angebotsfrist gemäß § 71 Abs. 1 BVergG 2018 mindestens 30 Tage [1] § 71 Abs. 1.\n\nEine Verkürzung auf 15 Tage ist nur im beschleunigten Verfahren nach Vorinformation (§ 73) oder bei hinreichend begründeter Dringlichkeit (§ 74) möglich [4] § 73, [5] § 74. Da hier weder eine Dringlichkeit vorliegt noch eine Vorinformation veröffentlicht wurde, greift keine dieser Ausnahmen.\n\n25 Tage liegen unter der vorgeschriebenen Mindestfrist von 30 Tagen.\n\n**Ergebnis: Nein, eine Angebotsfrist von 25 Tagen reicht im offenen Verfahren im Oberschwellenbereich nicht aus.**\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 22.5,
   "steps": 0,
   "plan": {
    "queries": [
-    "Mindestangebotsfrist im offenen Verfahren Oberschwellenbereich",
-    "Kürzung Angebotsfrist offene Verfahren Voraussetzungen",
-    "Vorinformation Veröffentlichung Angebotsfrist offene Verfahren",
-    "Mindestbindungsfrist Angebote offene Verfahren"
+    "Mindestfrist Angebotsfrist offenes Verfahren Oberschwellenbereich",
+    "Verkürzung Angebotsfrist offene Verfahren Voraussetzung Dringlichkeit",
+    "Vorinformation Veröffentlichung Angebotsfrist Verkürzung offenes Verfahren",
+    "Mindestbindungsfrist Angebote offene Verfahren Oberschwellenbereich"
    ],
    "sector": false,
    "activity_section": null,
@@ -184,7 +185,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, mindestens 30 Tage) und nennt die korrekten Fristen und Ausnahmen, die der Lösung entsprechen.",
+  "reason": "Die Antwort bestätigt korrekt, dass 25 Tage nicht ausreichen und mindestens 30 Tage gelten, was exakt der richtigen Lösung entspricht. Die genannten Ausnahmen (§ 73, § 74) sind korrekte Zusatzinformationen.",
   "ok": true
  },
  {
@@ -192,14 +193,14 @@
   "category": "frist",
   "question": "Reicht im offenen Verfahren im Unterschwellenbereich eine Angebotsfrist von 22 Tagen?",
   "gold": "Ja, mindestens 20 Tage sind nötig.",
-  "text": "Im Unterschwellenbereich beträgt die im offenen Verfahren vom öffentlichen Auftraggeber festzusetzende Angebotsfrist mindestens 20 Tage [1] § 76 Abs. 1.\n\n22 Tage sind größer als die Mindestfrist von 20 Tagen.\n\nErgebnis: Ja, eine Angebotsfrist von 22 Tagen reicht im offenen Verfahren im Unterschwellenbereich aus.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 23.3,
+  "text": "Im offenen Verfahren im Unterschwellenbereich beträgt die festzusetzende Angebotsfrist mindestens 20 Tage [1] § 76 Abs. 1.\n\n22 Tage sind damit größer als die vorgeschriebene Mindestfrist von 20 Tagen.\n\nErgebnis: Ja, eine Angebotsfrist von 22 Tagen reicht im offenen Verfahren im Unterschwellenbereich aus.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 23.6,
   "steps": 0,
   "plan": {
    "queries": [
-    "Mindestfrist Angebotsfrist offene Verfahren Unterschwellenbereich",
-    "Fristen für den Eingang von Angeboten Unterschwellenbereich",
-    "Angebotsfrist verkürzung offene Verfahren Voraussetzungen"
+    "Mindestfrist für Einreichung von Angeboten im offenen Verfahren",
+    "Angebotsfrist Unterschwellenverfahren Mindestfrist Tage",
+    "Verkürzung Angebotsfrist offene Verfahren Voraussetzungen"
    ],
    "sector": false,
    "activity_section": null,
@@ -210,7 +211,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort bestätigt korrekt, dass die Mindestfrist 20 Tage beträgt und 22 Tage daher ausreichen, und verweist auf § 76 Abs. 1 – inhaltlich deckungsgleich mit der richtigen Lösung.",
+  "reason": "Die Antwort stimmt mit der Lösung überein: 22 Tage reichen aus, da die Mindestfrist 20 Tage beträgt (§ 76 Abs. 1).",
   "ok": true
  },
  {
@@ -218,15 +219,14 @@
   "category": "frist",
   "question": "Darf der Zuschlag acht Tage nach elektronischer Mitteilung der Zuschlagsentscheidung erteilt werden?",
   "gold": "Nein, die Stillhaltefrist beträgt 10 Tage; vorher wäre der Zuschlag absolut nichtig.",
-  "text": "## Regel\n\nDer öffentliche Auftraggeber darf den Zuschlag bei sonstiger absoluter Nichtigkeit nicht vor Ablauf der Stillhaltefrist erteilen. Die Stillhaltefrist beginnt mit der Übermittlung bzw. Bereitstellung der Mitteilung der Zuschlagsentscheidung. Bei einer Übermittlung auf elektronischem Weg beträgt sie **10 Tage** [1] § 144 Abs. 1.\n\n## Vergleich\n\nAcht Tage nach der elektronischen Mitteilung der Zuschlagsentscheidung sind erst acht der geforderten zehn Tage verstrichen. Der Zeitpunkt liegt damit **innerhalb** der Stillhaltefrist.\n\n## Ergebnis\n\nErgebnis: Nein, der Zuschlag darf acht Tage nach elektronischer Mitteilung der Zuschlagsentscheidung nicht erteilt werden. Eine solche vorzeitige Zuschlagserteilung ist nach § 144 Abs. 1 BVergG 2018 mit absoluter Nichtigkeit behaftet.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen.",
-  "seconds": 23.2,
+  "text": "## Regel\n\nDer öffentliche Auftraggeber darf den Zuschlag bei sonstiger absoluter Nichtigkeit nicht vor Ablauf der Stillhaltefrist erteilen. Die Stillhaltefrist beginnt mit der Übermittlung bzw. Bereitstellung der Mitteilung der Zuschlagsentscheidung. Bei einer Übermittlung auf elektronischem Weg beträgt sie **10 Tage** [1] § 144 Abs. 1.\n\n## Vergleich\n\nAcht Tage nach elektronischer Mitteilung sind weniger als die geforderten 10 Tage. Der Zuschlag würde also vor Ablauf der Stillhaltefrist erteilt.\n\n## Ergebnis\n\nNein, der Zuschlag darf acht Tage nach elektronischer Mitteilung der Zuschlagsentscheidung nicht erteilt werden. Es fehlt die Stillhaltefrist von 10 Tagen.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n---\n\n*Die Entscheidung (Ra 2021/04/0012) ist älter als die heutige Fassung von § 143 und kann eine frühere betreffen. Die Entscheidung (Ro 2023/04/0039) ist älter als die heutige Fassung von § 144 und kann eine frühere betreffen.*",
+  "seconds": 37.8,
   "steps": 0,
   "plan": {
    "queries": [
-    "Frist für Erteilung des Auftragszuschlags nach elektronischer Mitteilung",
-    "Zuschlagsentscheidung elektronische Mitteilung Frist Ablauf Wirksamkeit",
-    "Auftragsvertrag schriftlich ausstellen Frist nach Auftragsvergabe",
-    "Stillhaltefrist Vergabeverfahren Zuschlag Abschluss Vertrag"
+    "Zuschlag frühestens nach Wartefrist elektronische Mitteilung Zuschlagsentscheidung",
+    "Wartefrist mindestens zehn Tage Zuschlagsentscheidung erteilen",
+    "Fristen für Zuschlag nach Abschluss Vergabeverfahren elektronische Kommunikation"
    ],
    "sector": false,
    "activity_section": null,
@@ -237,7 +237,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort stimmt mit der richtigen Lösung überein: Sie verneint die Zulässigkeit, nennt die korrekte 10-tägige Stillhaltefrist und die absolute Nichtigkeit als Rechtsfolge.",
+  "reason": "Die Antwort stimmt mit der Lösung überein: Nein, die Stillhaltefrist beträgt 10 Tage, und ein Zuschlag nach 8 Tagen wäre nicht zulässig. Die Antwort nennt die korrekte Frist (10 Tage) und das korrekte Ergebnis (Nein).",
   "ok": true
  },
  {
@@ -245,14 +245,15 @@
   "category": "frist",
   "question": "Darf eine Rahmenvereinbarung eines öffentlichen Auftraggebers ohne besonderen Grund sechs Jahre laufen?",
   "gold": "Nein, höchstens vier Jahre, länger nur bei sachlicher Rechtfertigung im Ausnahmefall.",
-  "text": "## Laufzeit einer Rahmenvereinbarung\n\nDie Laufzeit einer Rahmenvereinbarung eines öffentlichen Auftraggebers darf grundsätzlich vier Jahre nicht überschreiten. Eine längere Laufzeit ist nur ausnahmsweise, insbesondere aufgrund des Gegenstandes der Rahmenvereinbarung, zulässig, wenn sie sachlich gerechtfertigt werden kann; die dafür ausschlaggebenden Gründe sind festzuhalten [1] § 154 Abs. 4.\n\nSechs Jahre übersteigen die reguläre Höchstlaufzeit von vier Jahren. Ohne besonderen, das heißt ohne sachliche Rechtfertigung – insbesondere nicht allein aufgrund des Gegenstandes –, ist eine sechsjährige Laufzeit nicht zulässig.\n\n**Ergebnis: Nein, eine Rahmenvereinbarung darf ohne besonderen, sachlich gerechtfertigten Grund nicht sechs Jahre laufen.**\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen, insbesondere eine Laufzeit von bis zu acht Jahren [5] § 315 Abs. 3.",
-  "seconds": 23.9,
+  "text": "## Antwort\n\nNach § 154 Abs. 4 BVergG 2018 darf die Laufzeit einer Rahmenvereinbarung des öffentlichen Auftraggebers vier Jahre nicht überschreiten. Eine längere Laufzeit ist nur ausnahmsweise zulässig, wenn sie insbesondere aufgrund des Gegenstandes der Rahmenvereinbarung sachlich gerechtfertigt werden kann, und die dafür ausschlaggebenden Gründe sind festzuhalten [1] § 154 Abs. 4.\n\nSechs Jahre übersteigen die reguläre Höchstgrenze von vier Jahren deutlich. Ohne das Vorliegen eines solchen sachlichen Ausnahmegrundes ist eine sechsjährige Laufzeit nicht zulässig.\n\n**Ergebnis: Nein**, eine Rahmenvereinbarung darf ohne besonderen (sachlich gerechtfertigten) Grund nicht sechs Jahre laufen.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen, insbesondere § 315 Abs. 3 BVergG 2018, der dort eine Laufzeit von bis zu acht Jahren erlaubt [5] § 315 Abs. 3.*",
+  "seconds": 40.6,
   "steps": 0,
   "plan": {
    "queries": [
-    "Rahmenvereinbarung Höchstdauer sechs Jahre",
-    "Dauer Rahmenvereinbarung Verlängerung Option",
-    "Rahmenvereinbarung Abschluss Voraussetzungen öffentliche Auftraggeber"
+    "Höchstdauer Rahmenvereinbarung öffentliche Aufträge",
+    "Rahmenvereinbarung geschlossen mit einem Anbieter",
+    "Dauer Rahmenvereinbarung vier Jahre Verlängerung",
+    "Auftragsvergabe ohne Verfahren Rahmenvereinbarung"
    ],
    "sector": false,
    "activity_section": null,
@@ -263,7 +264,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort stimmt inhaltlich mit der richtigen Lösung überein: Nein, höchstens vier Jahre, länger nur bei sachlicher Rechtfertigung im Ausnahmefall. Der Hinweis auf Sektorenauftraggeber mit acht Jahren ist eine korrekte Zusatzinformation und widerspricht nicht der Lösung.",
+  "reason": "Die Antwort stimmt mit der Lösung überein: Nein, höchstens vier Jahre, länger nur bei sachlicher Rechtfertigung. Der Zusatz zu Sektorenaufgebern (8 Jahre) ist korrekt und schadet nicht.",
   "ok": true
  },
  {
@@ -271,14 +272,14 @@
   "category": "frist",
   "question": "Darf ein Sektorenauftraggeber eine Rahmenvereinbarung über sieben Jahre abschließen?",
   "gold": "Ja, bis zu acht Jahre.",
-  "text": "Die Laufzeit einer Rahmenvereinbarung eines Sektorenauftraggebers darf grundsätzlich acht Jahre nicht überschreiten. Sieben Jahre liegen unter dieser Achtjahresgrenze.\n\n**Ergebnis: Ja, ein Sektorenauftraggeber darf eine Rahmenvereinbarung über sieben Jahre abschließen.**\n\nDie maximale Laufzeit von acht Jahren ist in § 315 Abs. 3 BVergG 2018 geregelt.\n\nDie Entscheidung (Ra 2021/04/0005) ist älter als die heutige Fassung von § 315 und kann eine frühere betreffen.",
-  "seconds": 14.6,
+  "text": "Die Laufzeit einer Rahmenvereinbarung eines Sektorenauftraggebers darf grundsätzlich acht Jahre nicht überschreiten [1] § 315 Abs. 3. Sieben Jahre liegen unter dieser Achtjahresgrenze.\n\nErgebnis: Ja, ein Sektorenauftraggeber darf eine Rahmenvereinbarung über sieben Jahre abschließen.",
+  "seconds": 21.6,
   "steps": 0,
   "plan": {
    "queries": [
-    "Rahmenvereinbarung Höchstdauer Sieben Jahre Sektorenauftrag",
-    "Rahmenvereinbarung Abschluss Sektorenauftraggeber Bundesvergabegesetz",
-    "Dauer Rahmenvereinbarung Sektorenbereich Vergabe"
+    "Rahmenvereinbarung Höchstdauer sieben Jahre Sektorenauftrag",
+    "Rahmenvereinbarung Abschluss Voraussetzungen Sektorenauftraggeber",
+    "Auftragsbekanntmachung Rahmenvereinbarung Sektorenauftraggeber"
    ],
    "sector": false,
    "activity_section": null,
@@ -289,7 +290,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort bestätigt korrekt, dass ein Sektorenauftraggeber eine Rahmenvereinbarung über sieben Jahre abschließen darf, da die Höchstgrenze bei acht Jahren liegt. Ergebnis, Frist und rechtliche Einordnung stimmen mit der richtigen Lösung überein.",
+  "reason": "Die Antwort nennt korrekt die Achtjahresgrenze (§ 315 Abs. 3) und kommt zum richtigen Ergebnis (Ja, sieben Jahre sind zulässig), was der Lösung entspricht.",
   "ok": true
  },
  {
@@ -297,13 +298,14 @@
   "category": "frist",
   "question": "Darf ohne zwingenden Grund eine Zuschlagsfrist von sechs Monaten festgelegt werden?",
   "gold": "Nein, höchstens fünf Monate; bis zu sieben Monate nur aus zwingenden Gründen im Einzelfall.",
-  "text": "## Frage: Darf ohne zwingenden Grund eine Zuschlagsfrist von sechs Monaten festgelegt werden?\n\n**Regel:** Die Zuschlagsfrist ist kurz zu halten und darf grundsätzlich fünf Monate nicht überschreiten. Nur in Einzelfällen aus zwingenden Gründen darf in der Ausschreibung ein längerer Zeitraum angegeben werden, jedoch höchstens sieben Monate. Ist in der Ausschreibung keine Zuschlagsfrist angegeben, beträgt sie einen Monat [1] § 131 Abs. 1.\n\n**Vergleich:** Sechs Monate überschreiten die reguläre Obergrenze von fünf Monaten. Eine solche Festsetzung setzt daher zwingende Gründe voraus.\n\n**Ergebnis: Nein,** ohne zwingenden Grund darf keine Zuschlagsfrist von sechs Monaten festgelegt werden. Sechs Monate liegen über der regulären Höchstfrist von fünf Monaten und sind nur in Einzelfällen aus zwingenden Gründen zulässig.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
-  "seconds": 24.9,
+  "text": "## Regel\n\nDie Zuschlagsfrist ist kurz zu halten und darf **fünf Monate** nicht überschreiten. Nur in **Einzelfällen aus zwingenden Gründen** kann in der Ausschreibung ein längerer Zeitraum angegeben werden, dieser darf jedoch **sieben Monate** nicht überschreiten. Ist in der Ausschreibung keine Zuschlagsfrist angegeben, beträgt sie einen Monat. [1] § 131 Abs. 1\n\n## Vergleich\n\nSechs Monate überschreiten die reguläre Obergrenze von fünf Monaten. Ein zwingender Grund wird in der Frage nicht genannt.\n\n## Ergebnis\n\n**Nein**, ohne zwingenden Grund darf eine Zuschlagsfrist von sechs Monaten nicht festgelegt werden. Die reguläre Höchstgrenze beträgt fünf Monate. Ein Zeitraum über fünf Monaten ist nur in Einzelfällen aus zwingenden Gründen zulässig (bis zu sieben Monate).\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 38.9,
   "steps": 0,
   "plan": {
    "queries": [
-    "Zuschlagsfrist darf nicht länger sechs Monate betragen",
-    "Zuschlagsfrist längere Frist zwingender Grund Ausnahme"
+    "Zuschlagsfrist darf nicht länger als sechs Monate festgelegt werden",
+    "Zuschlagsfrist kann in begründeten Fällen verlängert werden",
+    "Zuschlagsfrist beginnt mit Versand der Auftragsbekanntmachung"
    ],
    "sector": false,
    "activity_section": null,
@@ -314,7 +316,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort stimmt inhaltlich mit der richtigen Lösung überein: Ohne zwingenden Grund darf die Zuschlagsfrist höchstens fünf Monate betragen, sechs Monate sind nur aus zwingenden Gründen im Einzelfall (bis zu sieben Monate) zulässig. Auch die Nennung von § 131 Abs. 1 und der Einmonatsfrist bei fehlender Angabe ist korrekt.",
+  "reason": "Die Antwort stimmt inhaltlich mit der richtigen Lösung überein: ohne zwingenden Grund höchstens fünf Monate, bis zu sieben Monate nur aus zwingenden Gründen im Einzelfall.",
   "ok": true
  },
  {
@@ -322,14 +324,14 @@
   "category": "frist",
   "question": "Ist eine sieben Monate alte Auskunft aus der Verwaltungsstrafevidenz als Nachweis noch gültig?",
   "gold": "Nein, sie darf nicht älter als sechs Monate sein.",
-  "text": "Nein, eine sieben Monate alte Auskunft aus der Verwaltungsstrafevidenz ist nicht mehr gültig.\n\nDer öffentliche Auftraggeber hat über Bewerber, Bieter und deren Subunternehmer einerseits eine Auskunft aus der Verwaltungsstrafevidenz des Kompetenzzentrums LSDB einzuholen [1] § 81 Abs. 2, andererseits – im Rahmen der beruflichen Zuverlässigkeit – zusätzlich eine Auskunft aus der zentralen Verwaltungsstrafevidenz des Amtes für Betrugsbekämpfung einzuholen [2] § 82 Abs. 3. In beiden Fällen gilt: Diese Auskünfte dürfen nicht älter als sechs Monate sein [1] § 81 Abs. 2; [2] § 82 Abs. 3.\n\nSieben Monate überschreiten diese Sechs-Monats-Grenze, sodass die Auskunft als nicht mehr gültig gilt.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen.*",
-  "seconds": 26.3,
+  "text": "Nein. Der öffentliche Auftraggeber hat über für die Zuschlagserteilung in Betracht kommende Bewerber, Bieter und deren Subunternehmer eine Auskunft aus der Verwaltungsstrafevidenz des Kompetenzzentrums LSDB einzuholen. Diese Auskünfte dürfen nicht älter als sechs Monate sein [2] § 82 Abs. 3, [1] § 81 Abs. 2.\n\nEine sieben Monate alte Auskunft ist damit älter als die zulässige Höchstfrist von sechs Monaten und kann nicht mehr als gültiger Nachweis verwendet werden.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 37.9,
   "steps": 0,
   "plan": {
    "queries": [
-    "Nachweis Zuverlässigkeit aus Verwaltungsstrafevidenz Gültigkeit",
-    "Maximalalter Auskunft Strafregisteramt Eignungsprüfung Vergabe",
-    "Eignung Bieter Zuverlässige Geschäftsführung Nachweisdokumente"
+    "Nachweis Zuverlässigkeit Verwaltungsstrafevidenz Auskunft Gültigkeit",
+    "eigene Erklärung Vergabebekanntmachung Nachweis Zuverlässigkeit Ersatz",
+    "Auskunft Strafregister Zentralsystem Verbandsstrafen Nachweis Eignung"
    ],
    "sector": false,
    "activity_section": null,
@@ -340,7 +342,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort stimmt mit der Lösung überein: Sie bestätigt, dass die Auskunft nicht älter als sechs Monate sein darf und eine sieben Monate alte Auskunft daher nicht mehr gültig ist.",
+  "reason": "Die Antwort stimmt inhaltlich mit der richtigen Lösung überein: Sie bestätigt, dass die Auskunft nicht älter als sechs Monate sein darf und eine sieben Monate alte Auskunft daher nicht mehr gültig ist. Die hinzugefügten Verweise und der Hinweis auf Sektorenauftraggeber sind korrekte Zusatzangaben.",
   "ok": true
  },
  {
@@ -348,14 +350,14 @@
   "category": "frist",
   "question": "Darf im Vertrag ohne besonderen Grund eine Zahlungsfrist von 45 Tagen vereinbart werden?",
   "gold": "Nein, grundsätzlich höchstens 30 Tage; länger (bis 60 Tage) nur bei sachlicher Rechtfertigung.",
-  "text": "## Regel\n\nDie Zahlungsfrist im Leistungsvertrag darf grundsätzlich 30 Tage nicht übersteigen. [1] § 111 Abs. 2\n\nDavon abweichend ist eine längere Frist zulässig, wenn entweder\n\n1. es aufgrund der besonderen Natur oder Merkmale des Auftrages eine längere Frist sachlich gerechtfertigt ist, oder\n2. die überwiegende Tätigkeit des öffentlichen Auftraggebers oder der Organisationseinheit, für die das Vergabeverfahren durchgeführt wird, in der Bereitstellung von Gesundheitsdienstleistungen besteht. [1] § 111 Abs. 2 Z 1 und Z 2\n\nIn beiden Ausnahmefällen darf die Zahlungsfrist in keinem Fall 60 Tage übersteigen. [1] § 111 Abs. 2\n\n## Vergleich\n\n45 Tage übersteigen die reguläre Frist von 30 Tagen. Ohne besonderen Grund liegt kein Fall der sachlichen Rechtfertigung vor, und es wird auch nicht mitgeteilt, dass Gesundheitsdienstleistungen im überwiegenden Maßstab erbracht werden.\n\n## Ergebnis\n\nNein, im Leistungsvertrag darf ohne besonderen Grund (sachliche Rechtfertigung aufgrund der Auftragsnatur/Merkmale oder überwiegende Tätigkeit in der Bereitstellung von Gesundheitsdienstleistungen) keine Zahlungsfrist von 45 Tagen vereinbart werden; eine solche Bestimmung wäre nichtig. [1] § 111 Abs. 2\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen. [3] § 278 Abs. 2",
-  "seconds": 36.1,
+  "text": "## Zahlungsfrist von 45 Tagen ohne besonderen Grund\n\nDie Zahlungsfrist darf im Leistungsvertrag grundsätzlich 30 Tage nicht übersteigen [1] § 111 Abs. 2. Eine längere Frist als 30 Tage ist nur zulässig, wenn entweder\n\n1. es aufgrund der besonderen Natur oder Merkmale des Auftrages eine längere Frist sachlich gerechtfertigt ist oder\n2. die überwiegende Tätigkeit des öffentlichen Auftraggebers oder der Organisationseinheit, für die das Vergabeverfahren durchgeführt wird, in der Bereitstellung von Gesundheitsdienstleistungen besteht [1] § 111 Abs. 2 Z 1 und Z 2.\n\nOhne besonderen Grund (also ohne sachliche Rechtfertigung und ohne Gesundheitsdienstleistungen) ist die 30-Tage-Grenze nicht überschreitbar. 45 Tage übersteigen diese Grenze.\n\n**Ergebnis: Nein, außer** die längere Frist ist aufgrund der besonderen Natur oder Merkmale des Auftrags sachlich gerechtfertigt oder die überwiegende Tätigkeit des Auftraggebers besteht in der Bereitstellung von Gesundheitsdienstleistungen [1] § 111 Abs. 2 Z 1 und Z 2.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen [3] § 278 Abs. 2.",
+  "seconds": 48.3,
   "steps": 0,
   "plan": {
    "queries": [
-    "Zahlungsfrist Liefer- oder Leistungsvertrag Auftragswert Schwellenwerte",
-    "Vertragsbedingungen Zahlungsfrist Vergabeauftrag Auftragsbekanntmachung",
-    "unangemessen hohe Zahlungsfrist Vergabebedingungen Auftragsvergabe"
+    "Zahlungsfrist im Vertrag an Auftraggeber vereinbaren",
+    "Verzugszinsen bei nicht vereinbarter Zahlungsfrist",
+    "Zahlungsfrist öffentliche Aufträge Fristen"
    ],
    "sector": false,
    "activity_section": null,
@@ -366,7 +368,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort stimmt inhaltlich mit der Lösung überein: Ohne besonderen Grund ist max. 30 Tage zulässig, 45 Tage nur bei sachlicher Rechtfertigung (bis 60 Tage). Die Zusatzinformationen zu Sektorenaufgebern und Gesundheitsdienstleistungen sind korrekte Ergänzungen.",
+  "reason": "Die Antwort stimmt inhaltlich mit der richtigen Lösung überein: 45 Tage ohne besonderen Grund sind nicht zulässig, da grundsätzlich nur 30 Tage erlaubt sind und längere Fristen nur bei sachlicher Rechtfertigung möglich sind. Die Zusatzinformation über Gesundheitsdienstleistungen ist korrekt und schadet nicht.",
   "ok": true
  },
  {
@@ -374,41 +376,13 @@
   "category": "anzahl",
   "question": "Dürfen für einen Bauauftrag Referenzen aus den letzten vier Jahren verlangt werden?",
   "gold": "Ja, Bauleistungen der letzten fünf Jahre dürfen verlangt werden.",
-  "text": "## Regel\n\nFür Bauaufträge können als Nachweis der technischen Leistungsfähigkeit Referenzen über die wesentlichen, in den letzten **fünf** Jahren erbrachten Bauleistungen verlangt werden. Soweit dies zur Sicherstellung eines ausreichenden Wettbewerbes erforderlich ist, kann der Auftraggeber einen **längeren** Zeitraum festlegen [1] Anl. 11 § 1 Abs. 2 Z 1.\n\n## Vergleich\n\nEin Zeitraum von vier Jahren liegt innerhalb des vorgesehenen Mindestzeitraums von fünf Jahren. Die Bestimmung erlaubt ausdrücklich nur das Festlegen eines **längeren** Zeitraums (also mehr als fünf Jahre), nicht einen kürzeren.\n\n## Ergebnis\n\nNein, Referenzen aus den letzten vier Jahren dürfen nicht verlangt werden. Der Auftraggeber muss den Referenzzeitraum auf mindestens fünf Jahre festlegen; er darf ihn nur verlängern, aber nicht verkürzen.\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*\n\n*Die Entscheidung (Ra 2022/04/0141) ist älter als die heutige Fassung von § 80 und kann eine frühere betreffen.*",
-  "seconds": 34.3,
+  "text": "## Referenzen aus den letzten vier Jahren bei einem Bauauftrag\n\n**Regel:** Als Nachweis der technischen Leistungsfähigkeit bei Bauaufträgen können Referenzen über die wesentlichen, in den **letzten fünf Jahren** erbrachten Bauleistungen verlangt werden. Soweit dies zur Sicherstellung eines ausreichenden Wettbewerbes erforderlich ist, kann der Auftraggeber einen **längeren** Zeitraum festlegen [1] Anl. 11 § 1 Abs. 2 Z 1.\n\n**Vergleich:** Vier Jahre liegen innerhalb des vorgesehenen Zeitraums von fünf Jahren.\n\n**Ergebnis:** Ja, ein Zeitraum von vier Jahren ist erlaubt, da er kürzer ist als der gesetzliche Standard von fünf Jahren.\n\nDie Eignungsnachweise dürfen zudem nur in dem Ausmaß festgelegt werden, wie es durch den Auftragsgegenstand sachlich gerechtfertigt ist (VwGH 29.09.2025, Ra 2022/04/0141).\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 43.1,
   "steps": 0,
   "plan": {
    "queries": [
-    "Referenzen technische Leistungsfähigkeit Bauauftrag Höchstalter",
-    "Nachweise technische und berufsrechtliche Fähigkeit Eignung",
-    "Eignungsprüfung Nachweise Berufsbefähigung relevante Erfahrung"
-   ],
-   "sector": false,
-   "activity_section": null,
-   "review": false
-  },
-  "found": true,
-  "values": true,
-  "judge": false,
-  "votes": 0,
-  "side": [],
-  "reason": "Die Antwort kommt zum Gegenteil der richtigen Lösung: Sie sagt 'Nein' (vier Jahre nicht zulässig), während die Lösung 'Ja' sagt (Referenzen der letzten vier Jahre dürfen verlangt werden, da der Referenzzeitraum bis zu fünf Jahre betragen darf und ein kürzerer Zeitraum wie vier Jahre zulässig ist). Die Antwort verwechselt die Obergrenze mit einer Untergrenze.",
-  "ok": false
- },
- {
-  "id": 16,
-  "category": "anzahl",
-  "question": "Darf bei einem Auftragswert von einer Million Euro ein Mindestjahresumsatz von drei Millionen Euro verlangt werden, wenn keine besonderen Risiken bestehen?",
-  "gold": "Nein, höchstens das Zweifache, also zwei Millionen Euro.",
-  "text": "## Analyse\n\n**1. Rechtsgrundlage für den Mindestgesamtjahresumsatz**\n\nDer öffentliche Auftraggeber kann gemäß Anhang X Z 7 den Nachweis eines Mindestgesamtjahresumsatzes verlangen [1] Anl. 10 § Abs. 1 Z 7. Dieser darf gemäß Anhang X Z 2 „nicht das Zweifache des geschätzten Auftragswertes überschreiten, außer in hinreichend begründeten Fällen, die mit den speziellen Risiken zusammenhängen, die die Wesensart der Leistung betreffen\" [1] Anl. 10 § Abs. 2.\n\n**2. Vergleich mit dem geschilderten Fall**\n\n- Geschätzter Auftragswert: 1 Million Euro\n- Höchstzulässiger Mindestgesamtjahresumsatz ohne Ausnahmefall: das Zweifache davon = **2 Millionen Euro**\n- Verlangter Mindestgesamtjahresumsatz: **3 Millionen Euro**\n- 3 Millionen Euro überschreiten die Grenze von 2 Millionen Euro.\n\n**3. Ausnahme**\n\nDie Überschreitung ist nur zulässig, wenn „hinreichend begründete Fälle [vorliegen], die mit den speziellen Risiken zusammenhängen, die die Wesensart der Leistung betreffen\" [1] Anl. 10 § Abs. 2. In der Frage wird ausdrücklich ausgeführt, dass keine besonderen Risiken bestehen. Die Ausnahme ist daher nicht erfüllt.\n\n**Ergebnis: Nein, ein Mindestgesamtjahresumsatz von drei Millionen Euro darf bei einem Auftragswert von einer Million Euro ohne besondere, die Wesensart der Leistung betreffende Risiken nicht verlangt werden.** Die zulässige Obergrenze ohne Begründung liegt beim Zweifachen des Auftragswerts, also bei zwei Millionen Euro [1] Anl. 10 § Abs. 2.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).*",
-  "seconds": 50.7,
-  "steps": 0,
-  "plan": {
-   "queries": [
-    "Mindestjahresumsatz wirtschaftliche Leistungsfähigkeit Eignungs条件 Vergabe",
-    "Eignungs条件 Umsatzsteuer financial standing Auftragnehmer",
-    "besondere Risiken Auftragswert Eignungs条件 verlangt",
-    "Mindestanforderungen Eignung Vergabeauftragswert Schwellenwert überschritten"
+    "Referenzen letzte Jahre Berufserfahrung Nachweis Eignung Bauauftrag",
+    "Mindestanforderungen technische Leistungsfähigkeit Vergleichbarkeit Aufträge Zeitraum"
    ],
    "sector": false,
    "activity_section": null,
@@ -419,7 +393,33 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, höchstens das Zweifache = 2 Millionen Euro) und nennt die richtigen Beträge und Rechtsgrundlage (Anhang X Z 7 und Z 2).",
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Ja, vier Jahre sind erlaubt) und nennt korrekt den Fünf-Jahres-Zeitraum für Referenzen bei Bauaufträgen, was mit der richtigen Lösung übereinstimmt.",
+  "ok": true
+ },
+ {
+  "id": 16,
+  "category": "anzahl",
+  "question": "Darf bei einem Auftragswert von einer Million Euro ein Mindestjahresumsatz von drei Millionen Euro verlangt werden, wenn keine besonderen Risiken bestehen?",
+  "gold": "Nein, höchstens das Zweifache, also zwei Millionen Euro.",
+  "text": "## Analyse\n\n**1. Zuständiger Auftraggeber und Auftragsart**\n\nDie Frage nennt keinen Auftragertyp. Für klassische öffentliche Auftraggeber (2. Teil BVergG 2018) gelten die allgemeinen Bestimmungen; für Sektorenauftraggeber gelten eigene Regelungen.\n\n**2. Regel zum Mindestgesamtjahresumsatz**\n\nDer Mindestgesamtjahresumsatz gemäß Anhang X Abs. 1 Z 7 darf **nicht das Zweifache des geschätzten Auftragswertes überschreiten**, außer in hinreichend begründeten Fällen, die mit den speziellen Risiken zusammenhängen, die die Wesensart der Leistung betreffen [1] Anl. 10 § 2.\n\n**3. Vergleich mit dem geschilderten Fall**\n\n- Geschätzter Auftragswert: 1.000.000 Euro\n- Höchstzulässiger Mindestgesamtjahresumsatz (Regel): das Zweifache = **2.000.000 Euro**\n- Verlangter Mindestgesamtjahresumsatz: **3.000.000 Euro**\n\nDer verlangte Betrag von 3.000.000 Euro überschreitet die Grenze von 2.000.000 Euro.\n\n**4. Ausnahme**\n\nDie Überschreitung ist nur zulässig, wenn hinreichend begründete Fälle vorliegen, die mit den speziellen Risiken zusammenhängen, die die Wesensart der Leistung betreffen [1] Anl. 10 § 2]. Die Frage stellt ausdrücklich in den Raum, dass **keine besonderen Risiken bestehen**. Damit liegt die einzige denkbare Ausnahme nicht vor.\n\n**Ergebnis: Nein, ein Mindestgesamtjahresumsatz von drei Millionen Euro darf bei einem Auftragswert von einer Million Euro ohne hinreichend begründete risikobezogene Ausnahmsfälle nicht verlangt werden.** Die zulässige Obergrenze beträgt zwei Millionen Euro [1] Anl. 10 § 2].",
+  "seconds": 43.0,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Mindestjahresumsatz wirtschaftliche und finanzielle Leistungsfähigkeit Auftragswert",
+    "geeignete Auftragswertrelation Umsatz要求 keine besonderen Risiken",
+    "Eignungsprüfung Auftragsbewerber wirtschaftliche finanzielle Leistungsfähigkeit Kriterien"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, höchstens das Zweifache = 2 Mio. Euro) und nennt die richtigen Beträge und Begründung, die mit der richtigen Lösung übereinstimmen.",
   "ok": true
  }
 ]

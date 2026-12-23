@@ -4,15 +4,15 @@
   "category": "frist",
   "question": "Die Stadt Wien hat uns heute per E-Mail mitgeteilt, dass ein anderer den Zuschlag bekommen soll. Wie lange haben wir für einen Nachprüfungsantrag Zeit?",
   "gold": "10 Tage ab Übermittlung (elektronisch), nach dem Wiener Vergaberechtsschutzgesetz (§ 19 Abs. 1 WVRG 2020), zuständig ist das Verwaltungsgericht Wien.",
-  "text": "## Zuständigkeit\n\nDa die Stadt Wien als Auftraggeberin betroffen ist, entscheidet das Verwaltungsgericht Wien nach dem WVRG 2020, nicht das Bundesverwaltungsgericht.\n\n## Anfechtbarkeit der Entscheidung\n\nDie mitgeteilte Information, dass ein anderer Bieter den Zuschlag erhalten soll, stellt eine Zuschlagsentscheidung dar. Diese ist gemäß § 2 Abs. 15 lit. a) BVergG 2018 gesondert anfechtbar.\n\n## Frist\n\nDie Entscheidung wurde per E-Mail übermittelt, also auf elektronischem Weg. Für einen Antrag auf Nichtigerklärung einer gesondert anfechtbaren Entscheidung bei Übermittlung auf elektronischem Weg gilt eine Frist von **10 Tagen** ab der Übermittlung bzw. Bereitstellung der Entscheidung (§ 19 Abs. 1 WVRG 2020). Die Frist beginnt heute mit der Übermittlung der Entscheidung.\n\nFür die Berechnung der Frist ist § 33 Abs. 3 AVG (Postlaufprivileg) heranzuziehen (LVwG 27.08.2019, LVwG-VG-4/001-2019).\n\n## Inhaltliche Anforderungen\n\nDer Nichtigerklärungsantrag muss gemäß § 20 Abs. 1 WVRG 2020 unter anderem die Bezeichnung des Vergabeverfahrens und der angefochtenen Entscheidung, die Darstellung des maßgeblichen Sachverhaltes einschließlich des Interesses am Vertragsabschluss, Angaben über den drohenden oder eingetretenen Schaden, die Beschwerdepunkte sowie die genaue Bezeichnung des Zuschlagsempfängers enthalten.\n\n## Hinweis\n\nWird der Antrag nach Zuschlagserteilung gestellt, ist er zulässig, sofern die oben genannten Fristen eingehalten werden. Wird während des anhängigen Nichtigerklärungsverfahrens der Vertrag abgeschlossen, kann das Verfahren auf Antrag als Feststellungsverfahren weitergeführt werden (§ 28 Abs. 4 WVRG 2020).",
-  "seconds": 35.6,
+  "text": "Da die Stadt Wien ein Auftraggeber im Vollziehungsbereich des Landes Wien ist, richtet sich die Nachprüfung nach dem WVRG 2020, nicht nach dem 4. Teil des BVergG 2018.\n\nDie mitgeteilte Zuschlagsentscheidung ist eine gesondert anfechtbare Entscheidung [3] § 2 Z 15 lit. a).\n\nDa die Entscheidung per E-Mail (also auf elektronischem Weg) übermittelt wurde, beträgt die Frist für den Nachprüfungsantrag **10 Tage** ab der Übermittlung der Entscheidung. Die Frist beginnt mit der Übermittlung der Entscheidung [4] § 19 Abs. 1 WVRG 2020.\n\nFür die Berechnung der Frist gilt das Postlaufprivileg des § 33 Abs. 3 AVG, das auch für Nachprüfungsanträge gilt (LVwG 27.08.2019, LVwG-VG-4/001-2019).\n\nDer Antrag muss an das Verwaltungsgericht Wien gerichtet werden und die Inhalte des § 20 Abs. 1 WVRG 2020 enthalten, insbesondere die Bezeichnung des Vergabeverfahrens, die Bezeichnung der Auftraggeberin und des Antragstellers, die Darstellung des Sachverhalts einschließlich des Interesses am Vertragsabschluss, Angaben über den drohenden Schaden, die Beschwerdepunkte, ein bestimmtes Begehren sowie Angaben zur Rechtzeitigkeit [7] § 20 Abs. 1 WVRG 2020.\n\n**Ergebnis:** Sie haben ab heute (dem Tag der Übermittlung der Zuschlagsentscheidung per E-Mail) **10 Tage** Zeit, einen Nachprüfungsantrag beim Verwaltungsgericht Wien einzubringen.",
+  "seconds": 52.1,
   "steps": 0,
   "plan": {
    "queries": [
-    "Nachprüfungsantrag Frist bei Aufhebung des Zuschlagsentscheids",
-    "Frist Nachprüfungsantrag Bundesvergabekartellgericht",
-    "Nachprüfung Antrag Zuständigkeit Vergabekontrollsenat",
-    "Nachprüfungsantrag unbegründet Frist Ablauf"
+    "Nachprüfungsantrag Frist bei Zuschlagsmitteilung",
+    "Frist Nachprüfung Antrag Einbringung Antragsteller",
+    "Nachprüfung sachlich zuständige Bundesamt oder Landesgericht",
+    "Nachprüfung unbeschadet außerordentlichen Rechtschutz Klage Vergabe"
    ],
    "sector": false,
    "activity_section": null,
@@ -23,7 +23,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt die korrekte Frist (10 Tage ab Übermittlung auf elektronischem Weg), den korrekten Rechtsrahmen (§ 19 Abs. 1 WVRG 2020) und die zuständige Behörde (Verwaltungsgericht Wien). Alle Kernpunkte stimmen mit der richtigen Lösung überein.",
+  "reason": "Die Antwort nennt korrekt die 10-Tage-Frist ab Übermittlung, den § 19 Abs. 1 WVRG 2020 und das Verwaltungsgericht Wien als zuständige Instanz – alle Kernpunkte der richtigen Lösung sind enthalten.",
   "ok": true
  },
  {
@@ -31,15 +31,15 @@
   "category": "frist",
   "question": "Eine Tiroler Gemeinde hat ihre Entscheidung per Post geschickt. Wie lange kann man sie anfechten?",
   "gold": "15 Tage bei Übermittlung per Post, § 10 Abs. 1 Tiroler Vergabenachprüfungsgesetz 2018.",
-  "text": "## Nachprüfungsfrist bei postlicher Übermittlung einer Entscheidung durch eine Tiroler Gemeinde\n\nDa die Entscheidung von einer Tiroler Gemeinde stammt, richtet sich die Nachprüfung nicht nach dem 4. Teil des BVergG 2018, sondern nach dem **TVNG 2018** (Tiroler Vergabenasichtungs- und Nachprüfungsgesetz 2018), zuständig ist das **Landesverwaltungsgericht Tirol**.\n\n### Frist\n\nBei einer Übermittlung der Entscheidung über den **Postweg** oder einen anderen geeigneten Weg beträgt die Nachprüfungsfrist **15 Tage**. Die Frist beginnt mit der Übermittlung der Entscheidung. [4] § 10 Abs. 1 TVNG 2018\n\n### Verlängerung bei Ausschreibungen\n\nRichtet sich der Antrag gegen die **Ausschreibung** oder die **Aufforderung zur Abgabe eines Teilnahmeantrags**, kann dieser zusätzlich bis **spätestens 7 Tage vor Ablauf der Angebotsfrist** (bzw. Teilnahmeantragsfrist) eingebracht werden, sofern diese Frist **mehr als 17 Tage** beträgt. [4] § 10 Abs. 3 TVNG 2018\n\n### Postlaufprivileg\n\nFür die Berechnung der Frist gilt das **Postlaufprivileg des § 33 Abs. 3 AVG**, sodass der Zeitpunkt des Aufgebens der Sendung maßgeblich sein kann. [12] LVwG 27.08.2019, LVwG-VG-4/001-2019\n\n---\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen.",
-  "seconds": 41.3,
+  "text": "## Nachprüfungsfrist bei postlicher Übermittlung einer Entscheidung durch eine Tiroler Gemeinde\n\nDa es sich um eine Gemeinde in Tirol handelt, ist nicht der 4. Teil des BVergG 2018 zuständig, sondern das **Tiroler Vergaberechtsgesetz 2018 (TVNG 2018)**. Zuständig ist das Landesverwaltungsgericht Tirol (§ 327 BVergG 2018 schränkt die Zuständigkeit des Bundesverwaltungsgerichts auf Auftraggeber im Vollziehungsbereich des Bundes ein).\n\n### Frist\n\nBei einer Übermittlung der Entscheidung über den **Postweg** beträgt die Nachprüfungsfrist **15 Tage** ab der Übermittlung der Entscheidung (§ 10 Abs. 1 TVNG 2018).\n\n### Voraussetzungen\n\nDie Anfechtung setzt voraus, dass\n\n- es sich um eine **gesondert anfechtbare Entscheidung** handelt (§ 11 Abs. 2 Z 1 TVNG 2018; die gesondert anfechtbaren Entscheidungen sind in § 2 Z 15 BVergG 2018 abschließend enumerated),\n- der Antragsteller ein **Interesse am Vertragsabschluss** behauptet und ihm durch die behauptete Rechtswidrigkeit ein **Schaden** entstanden ist oder zu entstehen droht (§ 9 Abs. 1 TVNG 2018), und\n- die Nachprüfung **bis zur Erteilung des Zuschlages bzw. bis zum Widerruf** des Vergabeverfahrens beantragt wird (§ 9 Abs. 1 TVNG 2018).\n\n### Fristbeginn und Postlaufprivileg\n\nDie Frist beginnt mit der Übermittlung der Entscheidung (§ 10 Abs. 1 TVNG 2018). Hinsichtlich der Fristwahrung gilt das **Postlaufprivileg des § 33 Abs. 3 AVG** (LVwG 27.08.2019, LVwG-VG-4/001-2019), sodass für die Berechnung der Frist die §§ 32 und 33 AVG heranzuziehen sind.\n\n### Verlängerte Frist für Ausschreibungen\n\nHandelt es sich um die Anfechtung der **Ausschreibung** (oder der Aufforderung zur Abgabe eines Teilnahmeantrags), kann der Antrag über die 15-Tage-Frist hinaus bis **spätestens 7 Tage vor Ablauf der Angebotsfrist** eingebracht werden, sofern diese Frist mehr als **22 Tage** beträgt (da die Unterlagen nicht elektronisch übermittelt wurden) (§ 10 Abs. 3 TVNG 2018).\n\n### Entscheidungsfrist\n\nÜber den Antrag ist unverzüglich, spätestens jedoch innerhalb von **zwei Monaten** nach Einlangen des Antrages zu entscheiden (§ 23 Abs. 1 TVNG 2018). Über Anträge auf Erlassung einer einstweiligen Verfügung ist spätestens innerhalb von **zehn Tagen** zu entscheiden (§ 23 Abs. 2 TVNG 2018).",
+  "seconds": 90.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Antrag auf Nachprüfung Entscheidung Auftraggeber Frist",
-    "Beschwerde Bundesvergabekontrollbehörde Tirol Frist",
-    "Frist Nachprüfung schriftlich mitgeteilte Entscheidung Auftragsvergabe",
-    "unberücksichtigt gebliebene Rügen Nachprüfung Beschwerde"
+    "Frist für Anfechtung Entscheidung Auftraggeber Nachprüfung",
+    "Frist für Beschwerde Bundesverwaltungsgericht Vergabe",
+    "Entscheidung per Post gesendet Frist Lauf",
+    "Nachprüfung Entscheidung Vergabe Auftraggeber Zuständigkeit"
    ],
    "sector": false,
    "activity_section": null,
@@ -50,7 +50,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt die Frist von 15 Tagen bei Übermittlung per Post und verweist auf § 10 Abs. 1. Der Gesetzestitel wird als 'TVNG 2018' (Tiroler Vergabenasichtungs- und Nachprüfungsgesetz) bezeichnet, während die richtige Lösung 'Tiroler Vergabenachprüfungsgesetz 2018' sagt – dies ist eine Abweichung im Namen, aber die wesentliche Sachaussage (15 Tage, § 10 Abs. 1, tiroler Landesrecht) stimmt überein. Die Zusatzinformationen (Ausschreibungsfrist, Postlaufprivileg) sind korrekt und schaden nicht.",
+  "reason": "Die Antwort nennt die korrekte Frist von 15 Tagen bei postlicher Übermittlung und verweist auf § 10 Abs. 1, obwohl sie das Gesetz als 'TVNG 2018' statt 'Tiroler Vergabenachprüfungsgesetz 2018' bezeichnet. Der Abkürzungsunterschied ist ein nicht überprüfbarer Punkt. Die Kernantwort (15 Tage, § 10 Abs. 1, Tiroler Vergaberecht) stimmt inhaltlich mit der Lösung überein.",
   "ok": true
  },
  {
@@ -58,15 +58,15 @@
   "category": "frist",
   "question": "Vor drei Wochen habe ich erfahren, dass die Stadt Graz einen Auftrag direkt vergeben will. Kann ich das noch mit einem Nachprüfungsantrag bekämpfen?",
   "gold": "Nein, die Frist ist abgelaufen: Sie beginnt nach § 6 Abs. 1 StVergRG 2018 mit der (möglichen) Kenntnis und beträgt zehn Tage (elektronische Übermittlung oder Bekanntmachung) oder 15 Tage (Post oder anderer geeigneter Weg). Drei Wochen sind in jedem Fall zu lang; diese Unterscheidung zu nennen ist richtig.",
-  "text": "## 1. Zuständigkeit\n\nDa es sich um die Stadt Graz handelt, entscheidet das Landesverwaltungsgericht Steiermark nach dem StVergRG 2018, nicht das Bundesverwaltungsgericht. § 327 BVergG 2018 schränkt die Zuständigkeit des BVwG auf Auftraggeber im Vollziehungsbereich des Bundes ein.\n\n## 2. Anfechtbare Entscheidung bei der Direktvergabe\n\nBei einer Direktvergabe ist nach § 2 Z 15 lit. a sublit. gg BVergG 2018 ausschließlich die **Wahl des Vergabeverfahrens** gesondert anfechtbar. Eine Zuschlagsentscheidung bei einer Direktvergabe ist keine gesondert anfechtbare Entscheidung. Der VwGH hat dies in VwGH 14.10.2022, Ra 2019/04/0040 bestätigt.\n\n## 3. Frist\n\nDie Nachprüfungsfrist beträgt bei elektronischer Übermittlung oder Bekanntmachung **10 Tage**, bei postalischer oder anderer geeigneter Übermittlung **15 Tage** (§ 6 Abs. 1 StVergRG 2018). Hat die Kenntnis von der Entscheidung stattgefunden, beginnt die Frist mit dem Zeitpunkt der Kenntnis (§ 6 Abs. 1 Z 4 StVergRG 2018).\n\nSeit der Kenntnis sind **21 Tage** vergangen. Damit ist die Frist – unabhängig davon, ob 10 oder 15 Tage maßgeblich sind – **abgelaufen**.\n\n## Ergebnis\n\nEin Nachprüfungsantrag ist unzulässig, weil die Frist des § 6 StVergRG 2018 abgelaufen ist (§ 6 Abs. 6 Z 2 StVergRG 2018). Abgesehen davon wäre bei einer Direktvergabe nur die Wahl des Vergabeverfahrens selbst gesondert anfechtbar (§ 2 Z 15 lit. a sublit. gg BVergG 2018), nicht eine allfällige Zuschlagsentscheidung.\n\nDie Entscheidung (Ra 2019/04/0040) ist älter als die heutige Fassung von § 2 und kann eine frühere betreffen.",
-  "seconds": 45.1,
+  "text": "## Nachprüfung gegen eine geplante Direktvergabe der Stadt Graz\n\n### 1. Zuständigkeit\n\nDa die Stadt Graz ein städtischer Auftraggeber ist, entscheidet das **Landesverwaltungsgericht** nach dem **StVergRG 2018**, nicht das Bundesverwaltungsgericht [5] § 327 BVergG 2018.\n\n### 2. Anfechtbare Entscheidung bei einer Direktvergabe\n\nBei einer Direktvergabe ist gemäß § 2 Z 15 lit. a sublit. gg BVergG 2018 ausschließlich die **Wahl des Vergabeverfahrens** gesondert anfechtbar. Die Zuschlagsentscheidung bei einer Direktvergabe stellt **keine** gesondert anfechtbare Entscheidung dar (VwGH 14.10.2022, Ra 2019/04/0040).\n\n### 3. Voraussetzung: Wirksame Entscheidung\n\nLiegt keine wirksame Entscheidung des öffentlichen Auftraggebers vor, ist der Nachprüfungsantrag als unzulässig zurückzuweisen (LVwG 22.10.2026, LVwG-VG-10/002-2026). Zudem ist ein Nachprüfungsantrag jedenfalls unzulässig, wenn er sich nicht gegen eine gesondert anfechtbare Entscheidung richtet [8] § 5 Abs. 6 Z 1 StVergRG 2018.\n\n### 4. Zeitliche Grenze\n\nEin Nachprüfungsantrag kann grundsätzlich **bis zur Zuschlagserteilung oder bis zur Widerrufserklärung** eingebracht werden [8] § 5 Abs. 1 StVergRG 2018.\n\n### 5. Frist bei Kenntnis\n\nDie Frist für einen Nachprüfungsantrag beträgt bei einer nicht übermittelten, nicht bereitgestellten und nicht bekannt gemachten Entscheidung ab dem Zeitpunkt der **Kenntniserlangung** [7] § 6 Abs. 1 Z 4 StVergRG 2018:\n\n- **10 Tage** bei elektronischer Übermittlung bzw. Bekanntmachung,\n- **15 Tage** bei postalischer oder sonstiger Übermittlung.\n\nSeit der Kenntnis sind **21 Tage** vergangen. Beide Fristen (10 und 15 Tage) sind damit **abgelaufen**.\n\n### Ergebnis\n\nSelbst wenn die Wahl der Direktvergabe als gesondert anfechtbare Entscheidung gilt und diese bereits wirksam nach außen in Erscheinung getreten ist, ist die Frist von 10 bzw. 15 Tagen ab Kenntnis [7] § 6 Abs. 1 StVergRG 2018 mit 21 Tagen überschritten. Ein Nachprüfungsantrag ist daher **nicht mehr fristgerecht** einbringbar.\n\n**Zusätzlich** ist darauf hinzuweisen: Steht die Vergabe erst bevor (die Stadt Graz will nur direkt vergeben), liegt möglicherweise noch keine wirksame, nach außen tretende Entscheidung vor, gegen die sich ein Antrag richten könnte [8] § 5 Abs. 6 Z 1 StVergRG 2018; LVwG 22.10.2026, LVwG-VG-10/002-2026.\n\nDie Entscheidung (Ra 2019/04/0040) ist älter als die heutige Fassung von § 2 BVergG 2018 und kann eine frühere betreffen.",
+  "seconds": 79.9,
   "steps": 0,
   "plan": {
    "queries": [
-    "Nachprüfungsantrag Frist ab Kenntnis der Beabsichtigten Vergabe",
-    "Nachprüfung Antrag Statthaftigkeit vor Auftragserteilung",
-    "unmittelbare Vergabe ohne Ausschreibung Voraussetzungen",
-    "Entscheidung Auftraggeber Nachprüfung zuständiges Bundesland"
+    "Nachprüfungsantrag Frist von 30 Tagen ab Kenntnis",
+    "Nachprüfung bei direkter Vergabe ohne Ausschreibung",
+    "Auftraggeber Vergabe ohne Veröffentlichung im Bundesamt",
+    "Entscheidung Vergabeart direkte Vergabe Nachprüfung"
    ],
    "sector": false,
    "activity_section": null,
@@ -77,7 +77,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum richtigen Ergebnis (Frist abgelaufen, drei Wochen > 10/15 Tage) und nennt die korrekten Fristen des § 6 Abs. 1 StVergRG 2018. Die zusätzlichen Ausführungen zur Zuständigkeit des LVwG Steiermark und zur Anfechtbarkeit der Verfahrenswahl bei Direktvergabe sind korrekte Ergänzungen, die dem Kern der Lösung nicht widersprechen.",
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Frist abgelaufen, 3 Wochen zu lang) und nennt die korrekten Fristen von 10 bzw. 15 Tagen nach § 6 Abs. 1 StVergRG 2018, was der richtigen Lösung entspricht. Die zusätzlichen Ausführungen zur Zuständigkeit, Anfechtbarkeit und wirksamen Entscheidung sind korrekte Ergänzungen, die dem Kern der Antwort nicht widersprechen.",
   "ok": true
  },
  {
@@ -85,15 +85,15 @@
   "category": "gebuehr",
   "question": "Was kostet ein Nachprüfungsantrag gegen eine Direktvergabe der Stadt Linz?",
   "gold": "300 Euro nach § 1 der Oö. Vergabe-Pauschalgebührenverordnung 2014.",
-  "text": "## Kosten eines Nachprüfungsantrags gegen eine Direktvergabe der Stadt Linz\n\nDa die Stadt Linz ein Auftraggeber im Vollziehungsbereich eines Landes ist, entscheidet das Landesverwaltungsgericht Oberösterreich nach dem Oö. Vergaberechtsschutzgesetz 2006, nicht der 4. Teil des BVergG 2018 [3] § 327.\n\nDie Pauschalgebühr für einen Nachprüfungsantrag gegen eine **Direktvergabe** (ohne vorherige Bekanntmachung) beträgt **300 Euro** [5] § 1 Abs. 1 Z 1.\n\nEs ist allerdings darauf hinzuweisen, dass bei einer Direktvergabe grundsätzlich nur die **Wahl des Vergabeverfahrens** eine gesondert anfechtbare Entscheidung darstellt [4] § 2 Z 15 lit. a sublit. gg. Die Zuschlagsentscheidung bei einer Direktvergabe ist keine gesondert anfechtbare Entscheidung (VwGH 14.10.2022, Ra 2019/04/0040). Liegt demnach keine wirksame gesondert anfechtbare Entscheidung vor, ist der Nachprüfungsantrag als unzulässig zurückzuweisen (LVwG 22.10.2026, LVwG-VG-10/002-2026).\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
-  "seconds": 28.4,
+  "text": "## Pauschalgebühr für einen Nachprüfungsantrag gegen eine Direktvergabe der Stadt Linz\n\nDa die Stadt Linz ein Auftraggeber im Land Oberösterreich ist, richtet sich der Nachprüfungsantrag nach dem Oö. Vergaberechtsschutzgesetz 2006, nicht nach dem 4. Teil des BVergG 2018.\n\nDie Pauschalgebühr für einen Nachprüfungsantrag gegen eine **Direktvergabe** beträgt **300 Euro** (§ 1 Abs. 1 Z 1 Oö. Vergabe-PauschalgebührenVO).\n\n**Ergänzende Hinweise:**\n\n- Für einen gleichzeitigen Antrag auf Erlassung einer einstweiligen Verfügung beträgt die Gebühr 50 % der Hauptgebühr, also **150 Euro** (§ 1 Abs. 2 Oö. Vergabe-PauschalgebührenVO).\n- Wird derselbe Nachprüfungsantrag vor Durchführung einer mündlichen Verhandlung oder vor Erlassung der Entscheidung zurückgezogen, ist nur 50 % der Gebühr zu entrichten (§ 1 Abs. 5 Oö. Vergabe-PauschalgebührenVO).\n- Die Frist für den Nachprüfungsantrag bei einer Direktvergabe beträgt **zehn Tage** ab Kenntnis vom Erlangen der gesondert anfechtbaren Entscheidung (§ 4 Abs. 2 Oö. VergRSG 2006). Bei einer Direktvergabe ist nach § 2 Z 15 lit. a sublit. gg BVergG 2018 die Wahl des Vergabeverfahrens die gesondert anfechtbare Entscheidung; die Zuschlagsentscheidung ist es nicht (VwGH 14.10.2022, Ra 2019/04/0040).\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen.*",
+  "seconds": 78.7,
   "steps": 0,
   "plan": {
    "queries": [
-    "Nachprüfungsantrag Kosten Gebühren Verfahren vor Bundesvergabeamt",
-    "Frist Einbringung Nachprüfungsantrag Direktvergabe Vergabe",
-    "zuständiges Gericht Nachprüfung Entscheidung Auftraggeber Vergabeverfahren",
-    "Nachprüfungsverfahren Kosten Ersatz Kosten Verfahren"
+    "Nachprüfungsantrag Kosten Gebühren Bundesvergabegesetz",
+    "Nachprüfungsantrag Frist Bundesvergabegesetz 2018",
+    "Direktvergabe ohne Ausschreibung Vergabe eines Auftrages",
+    "Auftragswert Schwellenwerte Auftragsbekanntmachung nicht veröffentlicht"
    ],
    "sector": false,
    "activity_section": null,
@@ -104,7 +104,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt 300 Euro als Pauschalgebühr nach § 1 der Oö. Vergabe-Pauschalgebührenverordnung, was der richtigen Lösung entspricht. Die Zusatzinformationen sind korrekt und schaden nicht.",
+  "reason": "Die Antwort nennt korrekt 300 Euro als Pauschalgebühr nach § 1 der Oö. Vergabe-PauschalgebührenVO, was der richtigen Lösung entspricht. Die Zusatzangaben (einstweilige Verfügung, Rücknahme, Frist) sind konsistent und widersprechen der Lösung nicht.",
   "ok": true
  },
  {
@@ -112,14 +112,15 @@
   "category": "gebuehr",
   "question": "Was kostet ein Nachprüfungsantrag gegen eine Direktvergabe der Stadt Wien?",
   "gold": "410 Euro nach § 1 der Wiener Vergabe-Pauschalgebührenverordnung 2020.",
-  "text": "Ein Nachprüfungsantrag gegen eine Direktvergabe der Stadt Wien unterliegt den Gebühren des WVPVO 2020, da für Nachprüfungen bei Städten und Gemeinden und ihren Unternehmen das Landesrecht Wiens (WVRG 2020 und WVPVO 2020) gilt und nicht der 4. Teil des BVergG 2018.\n\nDie Pauschalgebühr für einen Antrag auf Nichtigerklärung und Feststellung bei einer Direktvergabe beträgt **410 €** [6] § 1 WVPVO 2020.\n\nDieser Betrag kann sich jedoch erhöhen, wenn der geschätzte Auftragswert den Schwellenwert um ein Mehrfaches übersteigt: das Dreifache (1 230 €) bei Überschreitung um mehr als das Zehnfache, das Sechsfache (2 460 €) bei Überschreitung um mehr als das 20fache und das Neunfache (3 690 €) bei Überschreitung um mehr als das 40fache [7] Abs. 1 bis 3 WVPVO 2020. Da die Direktvergabe bei Liefer- und Dienstleistungsaufträgen einen Auftragswert unter 140 000 Euro voraussetzt [1] § 46 Abs. 2 Z 2 BVergG 2018, ist eine solche Erhöhung im Regelfall unlikely, aber bei Bauaufträgen (Direktvergabe bis 200 000 Euro) theoretisch möglich.\n\nDie Zuständigkeit für die Entscheidung über den Antrag liegt beim Landesverwaltungsgericht Wien; die Frist für den Antrag beträgt bei einer Direktvergabe 10 Tage ab Kenntnis der gesondert anfechtbaren Entscheidung [9] § 19 Abs. 2 WVRG 2020.",
-  "seconds": 32.3,
+  "text": "## Kosten eines Nachprüfungsantrags gegen eine Direktvergabe der Stadt Wien\n\nDa die Stadt Wien ein öffentlicher Auftraggeber im Bereich eines Landes ist, entscheidet das Landesverwaltungsgericht nach dem Wiener Vergaberechtsgesetz (WVRG 2020) und der zugehörigen Vergabeverordnung (WVPVO 2020), nicht der 4. Teil des BVergG 2018.\n\n**Gebühr:** Die Pauschalgebühr für einen Nachprüfungsantrag gegen eine Direktvergabe beträgt **410 €** (§ 1 WVPVO 2020, Position „Direktvergaben\").\n\n**Frist:** Der Antrag ist binnen **10 Tagen** ab dem Zeitpunkt einzubringen, in dem die Antragstellerin oder der Antragsteller von der gesondert anfechtbaren Entscheidung Kenntnis erlangt hat oder erlangen hätte können (§ 19 Abs. 2 WVRG 2020).\n\n**Anfechtbare Entscheidung:** Bei einer Direktvergabe ist als gesondert anfechtbare Entscheidung die Wahl des Vergabeverfahrens anfechtbar (§ 2 Z 15 lit. a sublit. gg BVergG 2018). Die Zuschlagsentscheidung bei einer Direktvergabe ist keine gesondert anfechtbare Entscheidung (VwGH 14.10.2022, Ra 2019/04/0040).\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 44.3,
   "steps": 0,
   "plan": {
    "queries": [
-    "Nachprüfungsantrag Kosten Gebühren Verfahren",
-    "Nachprüfung Bundesvergabekontrollebehörde zuständig Verfahren",
-    "Direktvergabe ohne Ausschreibung Vergabe von Dienstleistungen"
+    "Nachprüfungsantrag Kosten Gebühren Verfahrensfreiheit",
+    "Nachprüfungsantrag Frist Einbringung Antrag",
+    "Direktvergabe ohne Ausschreibung Voraussetzungen",
+    "Nachprüfungsantrag zuständiges Gericht Entscheidung"
    ],
    "sector": false,
    "activity_section": null,
@@ -130,7 +131,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt den korrekten Betrag von 410 € nach § 1 WVPVO 2020 und die korrekte Rechtsgrundlage. Die zusätzlichen Informationen zu Gebührensteigerungen, Zuständigkeit und Fristen sind plausibel und widersprechen weder der Lösung noch den geltenden Beträgen.",
+  "reason": "Die Antwort nennt korrekt 410 Euro gemäß § 1 WVPVO 2020, was der Lösung entspricht. Die zusätzlichen Angaben (Frist, anfechtbare Entscheidung) sind nicht prüfbar und widersprechen der Lösung nicht.",
   "ok": true
  },
  {
@@ -138,15 +139,15 @@
   "category": "gebuehr",
   "question": "Wie hoch ist die Gebühr, wenn man beim nicht offenen Verfahren ohne vorherige Bekanntmachung einer Kärntner Gemeinde für Reinigungsleistungen einen Nachprüfungsantrag stellt?",
   "gold": "540 Euro (Liefer- und Dienstleistungsaufträge), nicht 1080 Euro, das gilt für Bauaufträge. § 1 K-VPV 2019.",
-  "text": "## Einordnung des Falles\n\nEs handelt sich um eine Kärntner Gemeinde, daher entscheidet das Landesverwaltungsgericht Kärnten nach dem K-VergRG 2018, und die Gebühr richtet sich nach dem K-VPV 2019.\n\nReinigungsleistungen sind Dienstleistungen. Der Auftragswert wird in der Frage nicht genannt. Da eine Nachprüfung überhaupt nur im Unterschwellenbereich in Betracht kommt (im Oberschwellenbereich ginge es ohnehin nicht um eine Gemeinde im beschriebenen Sinn), wird von einer Einstufung als Unterschwellenbereich ausgegangen.\n\n## Gebühr\n\nFür ein **nicht offenes Verfahren ohne vorherige Bekanntmachung im Unterschwellenbereich – Liefer- und Dienstleistungsaufträge** beträgt die Pauschalgebühr **540 Euro** [5] § 1 K-VPV 2019.\n\n## Reduzierte Gebühr bei Anträgen auf Ausschreibungsunterlagen oder Aufforderung zur Angebotsabgabe\n\nRichtet sich der Antrag gegen die **Ausschreibungsunterlagen** oder die **Aufforderung zur Angebotsabgabe** – beides sind im nicht offenen Verfahren ohne vorherige Bekanntmachung gesondert anfechtbare Entscheidungen [4] § 2 Z 15 lit. cc BVergG 2018 – beträgt die Gebühr gemäß § 3 Abs. 1 K-VPV 2019 nur **25 % der regulären Gebühr**, also **135 Euro** (gerundet auf ganze Eurobeträge gemäß § 3 Abs. 3 K-VPV 2019) [7] § 3 Abs. 1 K-VPV 2019.\n\n## Erhöhte Gebühr\n\nDie erhöhten Gebührensätze des § 2 K-VPV 2019 gelten nur, wenn der Auftragswert den EU-Schwellenwert um mehr als das Zehnfache bzw. Zwanzigfache übersteigt. Das wäre bei einer Gemeinde mit Reinigungsleistungen praktisch ausgeschlossen.\n\n**Ergebnis:** Die reguläre Pauschalgebühr beträgt **540 Euro** [5] § 1 K-VPV 2019. Geht der Antrag gegen die Ausschreibungsunterlagen oder die Aufforderung zur Angebotsabgabe, reduziert sich die Gebühr auf **135 Euro** [7] § 3 Abs. 1 K-VPV 2019.",
-  "seconds": 37.7,
+  "text": "## Pauschalgebühr für Nachprüfungsantrag – nicht offenes Verfahren ohne vorherige Bekanntmachung, Liefer- und Dienstleistungsauftrag im Unterschwellenbereich\n\nDa eine Kärntner Gemeinde kein Auftraggeber im Vollziehungsbereich des Bundes ist, richtet sich die Nachprüfung nach dem Kärntner Landesrecht, hier dem K-VergRG 2018 und der K-VPV 2019 (§ 327 BVergG 2018 gilt nicht).\n\nReinigungsleistungen sind eine Dienstleistung. Der Auftrag ist ein Liefer- und Dienstleistungsauftrag.\n\n**Ob Unterschwellen- oder Oberschwellenbereich:**\n\nDer geschätzte Auftragswert für Reinigungsleistungen einer Gemeinde liegt erfahrungsgemäß unter dem EU-Schwellenwert für Liefer- und Dienstleistungsaufträge aller übrigen öffentlichen Auftraggeber, der gemäß § 12 Abs. 1 Z 3 BVergG 2018 seit 1.1.2026 **216 000 Euro** beträgt. Gemeinde sind nicht in Anhang III genannt. Damit liegt ein Unterschwellenbereich vor.\n\n**Gebührensatz:**\n\nFür „Nicht offene Verfahren ohne vorheriger Bekanntmachung im Unterschwellenbereich – Liefer- und Dienstleistungsaufträge\" beträgt die Pauschalgebühr **540 Euro** (§ 1 K-VPV 2019).\n\n**Ergebnis: 540 Euro.**\n\n*Hinweis:* Sollte der geschätzte Auftragswert den EU-Schwellenwert um mehr als das Zehnfache (über 2 160 000 Euro) übersteigen, erhöht sich die Gebühr auf das Dreifache (1 620 Euro), bei mehr als dem 20fachen (über 4 320 000 Euro) auf das Sechsfache (3 240 Euro) (§ 2 Abs. 1 und 2 K-VPV 2019). Das ist bei Reinigungsleistungen der Gemeinde jedoch unlikely.",
+  "seconds": 56.9,
   "steps": 0,
   "plan": {
    "queries": [
     "Nachprüfungsantrag Gebühr nicht offenes Verfahren",
-    "Nachprüfungsantrag Kosten Entscheidung Bundesvergabekartellgericht",
-    "Nachprüfungsantrag Frist Einbringung Antrag Auftragnehmer",
-    "Nicht offenes Verfahren keine Bekanntmachung Vergabeverfahren"
+    "Nachprüfungsantrag Zuständigkeit Bundesvergabeamt",
+    "Nachprüfungsantrag Frist Einbringung",
+    "Gebühren Nachprüfungsverfahren Vergabe rekommendation"
    ],
    "sector": false,
    "activity_section": null,
@@ -157,7 +158,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt 540 Euro als Gebühr für Liefer- und Dienstleistungsaufträge gemäß § 1 K-VPV 2019 und stimmt damit mit der richtigen Lösung überein.",
+  "reason": "Die Antwort nennt korrekt 540 Euro als Gebühr für Nachprüfungsanträge bei nicht offenen Verfahren ohne vorherige Bekanntmachung von Liefer- und Dienstleistungsaufträgen gemäß § 1 K-VPV 2019, was der richtigen Lösung entspricht.",
   "ok": true
  },
  {
@@ -165,15 +166,15 @@
   "category": "gebuehr",
   "question": "Wir wollen in Eisenstadt nur die Ausschreibung eines Bauauftrags der Stadt im Oberschwellenbereich anfechten. Welche Pauschalgebühr fällt an?",
   "gold": "25 % von 5 472 Euro, also 1 368 Euro (§ 1 Abs. 1 und 5 der Burgenländischen Vergabe-Pauschalgebührenverordnung).",
-  "text": "## Pauschalgebühr für die Anfechtung der Ausschreibung\n\n**Zuständigkeit:** Da es sich um einen Bauauftrag der Stadt Eisenstadt handelt, ist das Landesverwaltungsgericht Burgenland zuständig; es gelten das Bgld. VergRSG und die Bgld. VPG-VO, nicht der 4. Teil des BVergG 2018 [11] § 2 Abs. 1 Bgld. VergRSG.\n\n**Gebührenhöhe:**\n\nDie Pauschalgebühr für einen Nachprüfungsantrag im Oberschwellenbereich bei Bauaufträgen beträgt grundsätzlich 5 472 € [8] § 1 Abs. 1 Bgld. VPG-VO.\n\nDa jedoch ausschließlich die **Aussreibung** angefochten wird, gilt die Ermäßigung auf 25 % dieser Gebühr [8] § 1 Abs. 5 Bgld. VPG-VO.\n\n**Ergebnis:** 5 472 € × 25 % = **1 368 €** (auf ganze Euro gerundet, was hier ohnehin der Fall ist) [8] § 1 Abs. 7 Bgld. VPG-VO.\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen.*\n\n*Die Entscheidung VwGH 28.03.2023, Ro 2021/04/0035, ist älter als die heutige Fassung von § 2 BVergG 2018 und kann eine frühere betreffen.*",
-  "seconds": 29.6,
+  "text": "## Pauschalgebühr für die Anfechtung der Ausschreibung eines Bauauftrags im Oberschwellenbereich\n\nDa die Stadt Eisenstadt ein kommunaler Auftraggeber ist, entscheidet das Landesverwaltungsgericht Burgenland nach dem Bgld. VergRSG, nicht das Bundesverwaltungsgericht nach dem 4. Teil des BVergG 2018 (§ 2 Abs. 1 und 2 Bgld. VergRSG).\n\n**Gebührenhöhe:**\n\nDie reguläre Pauschalgebühr für einen Nachprüfungsantrag gegen eine Zuschlagsentscheidung bei Bauaufträgen im Oberschwellenbereich beträgt 5 472 € (§ 1 Abs. 1 Bgld. VPG-VO).\n\nFür Anträge auf Nachprüfung der **Ausschreibung** selbst gilt eine Ermäßigung auf 25 % dieser Gebühr (§ 1 Abs. 5 Bgld. VPG-VO).\n\n**Ergebnis:** 25 % von 5 472 € = 1 368 € (gerundet auf ganze Eurobeträge gemäß § 1 Abs. 7 Bgld. VPG-VO).\n\n**Voraussetzung:** Die Gebühr ist bei Antragstellung mit Erlagschein zu bezahlen (§ 2 Abs. 2 Bgld. VergRSG).\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 44.1,
   "steps": 0,
   "plan": {
    "queries": [
     "Pauschalgebühr für Nachprüfung im Oberschwellenbereich Bauauftrag",
-    "Nachprüfung Entscheidung Auftraggeber Bauauftrag Oberschwellenbereich",
-    "Beschwerde Bundesvergabegesetz Bauauftrag Stadt Fristen",
-    "Pauschalgebühr Beschwerde Vergabekontrollsenat Bauauftrag"
+    "Nachprüfung Vergabekontrollenbehörde Bauauftrag Oberschwellenbereich Gebühren",
+    "Pauschalgebühr Beschwerde Bauaufsicht Bauauftrag Gemeinde",
+    "Vergabekontrollenverfahren Kosten Nachprüfung Oberschwellenbereich Bauaufträge"
    ],
    "sector": false,
    "activity_section": null,
@@ -184,7 +185,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt denselben Betrag (25 % von 5.472 € = 1.368 €) und verweist auf dieselben Rechtsgrundlagen (§ 1 Abs. 1 und 5 der Bgld. VPG-VO) wie die richtige Lösung.",
+  "reason": "Die Antwort nennt denselben Endbetrag (1.368 € = 25 % von 5.472 €), verweist auf dieselbe Rechtsgrundlage (§ 1 Abs. 1 und 5 Bgld. VPG-VO) und erklärt korrekt die Ermäßigung für Anfechtungen der Ausschreibung. Die Zusatzangaben (Zuschlagsentscheidung als regulärer Fall, Zuständigkeit des LVG, Erlagschein) sind nicht prüfbar und widersprechen dem Ergebnis nicht.",
   "ok": true
  },
  {
@@ -192,15 +193,14 @@
   "category": "gebuehr",
   "question": "Vorarlberger Gemeinde, Direktvergabe: Was kosten Nachprüfungsantrag und Antrag auf einstweilige Verfügung zusammen?",
   "gold": "180 Euro plus die Hälfte, 90 Euro, zusammen 270 Euro (§ 2 Abs. 1 und 2 Vergabegebührenverordnung 2018).",
-  "text": "## Gebühren bei einer Direktvergabe in Vorarlberg\n\n**Zuständigkeit:** Da es sich um eine Gemeinde handelt, entscheidet das Landesverwaltungsgericht Vorarlberg, nicht das Bundesverwaltungsgericht [1] § 327 BVergG 2018.\n\n**Gebührenhöhe:**\n\n- **Nachprüfungsantrag** bei Direktvergabe: **180 Euro** [4] § 2 Abs. 1 lit. a Vlbg. VergabegebührenVO.\n- **Antrag auf einstweilige Verfügung**: die Hälfte der Gebühr nach Abs. 1, also **90 Euro** [4] § 2 Abs. 2 Vlbg. VergabegebührenVO.\n\n**Zusammen: 270 Euro.**\n\nBeide Gebühren sind bei der jeweiligen Antragstellung zu entrichten [3] § 1 Abs. 2 Vlbg. VergabegebührenVO und bargeldlos per Überweisung (Erlag- oder Zahlschein, E-Banking) an das Landesverwaltungsgericht einzuzahlen, wobei die Einzahlung bei Antragstellung nachzuweisen ist [5] § 3 Vlbg. VergabegebührenVO.",
-  "seconds": 23.8,
+  "text": "## Gebühren bei einer Direktvergabe einer Vorarlberger Gemeinde\n\n**Zuständigkeit:** Da es sich um eine Gemeinde handelt, entscheidet das Landesverwaltungsgericht Vorarlberg nach dem Vlbg. Vergabegesetz (Vlbg. VNG), nicht das Bundesverwaltungsgericht.\n\n**Gebührenhöhe:**\n\n- **Nachprüfungsantrag:** 180 Euro für Direktvergaben (§ 2 Abs. 1 lit. a Vlbg. VergabegebührenVO).\n- **Antrag auf einstweilige Verfügung:** Jeweils die Hälfte der Gebühr nach Abs. 1, also 90 Euro (§ 2 Abs. 2 Vlbg. VergabegebührenVO).\n\n**Zusammen: 270 Euro.**\n\nBeide Gebühren sind bei der Antragstellung im bargeldlosen Zahlungsverkehr an das Landesverwaltungsgericht zu entrichten und die Einzahlung ist nachzuweisen (§ 3 Vlbg. VergabegebührenVO). Die Gebühr muss bei Antragstellung bezahlt werden (§ 1 Abs. 2 Vlbg. VergabegebührenVO).",
+  "seconds": 33.8,
   "steps": 0,
   "plan": {
    "queries": [
-    "Kosten des Nachprüfungsantrags im Bundesvergabegesetz",
-    "Gebühren für Antrag einstweilige Verfügung Vergabe",
-    "Pauschalgebühr Nachprüfung Bundesvergabegesetz",
-    "Richtgebühr Verfahren Kosten Nachprüfung Vorarlberg"
+    "Nachprüfungsantrag Gebühr Kosten Einstweilige Verfügung",
+    "Vorarlberger Bau- und Liegenschaftsrecht Nachprüfung Kosten",
+    "einstweilige Verfügung Vergabegebühr Antrag Nachprüfung"
    ],
    "sector": false,
    "activity_section": null,
@@ -211,7 +211,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt die richtigen Beträge (180 € + 90 € = 270 €) und verweist korrekt auf § 2 Abs. 1 und 2 der Vergabegebührenverordnung 2018, was exakt der Lösung entspricht.",
+  "reason": "Die Antwort nennt die korrekten Beträge (180 € + 90 € = 270 €) und verweist auf § 2 Abs. 1 und 2. Die Bezeichnung der Verordnung als 'Vlbg. VergabegebührenVO' statt 'Vergabegebührenverordnung 2018' ist eine andere Benennung, aber das Ergebnis stimmt überein.",
   "ok": true
  },
  {
@@ -220,13 +220,13 @@
   "question": "Wie lange darf sich das Landesverwaltungsgericht in Niederösterreich für die Entscheidung über einen Antrag auf Nichtigerklärung Zeit lassen?",
   "gold": "Unverzüglich, längstens acht Wochen nach Einlangen des Antrags (§ 19 Abs. 3 NÖ VNG).",
   "text": "Das Landesverwaltungsgericht Niederösterreich muss über einen Antrag auf Nichtigerklärung von Entscheidungen eines Auftraggebers unverzüglich, längstens jedoch binnen **acht Wochen** nach Einlangen des Antrags entscheiden.\n\n§ 19 Abs. 3 NÖ VNG",
-  "seconds": 13.6,
+  "seconds": 18.9,
   "steps": 0,
   "plan": {
    "queries": [
-    "Frist für Entscheidung über Antrag auf Nichtigerklärung",
-    "Nachprüfung Entscheidung Bundesvergabegesetz Frist",
-    "Landesverwaltungsgericht Entscheidung Nichtigerklärung Zeitrahmen"
+    "Frist Entscheidung Antrag Nichtigerklärung Landesverwaltungsgericht",
+    "Nachprüfungsfrist Nichtigerklärung Vergabeentscheidung Bundesvergabegesetz",
+    "Entscheidung Nachprüfung Antrag Auftragsvergabe Frist Ablauf"
    ],
    "sector": false,
    "activity_section": null,
@@ -237,7 +237,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt exakt dieselbe Frist (unverzüglich, längstens acht Wochen nach Einlangen des Antrags) und denselben Rechtsgrund (§ 19 Abs. 3 NÖ VNG) wie die richtige Lösung.",
+  "reason": "Die Antwort nennt dieselbe Frist (unverzüglich, längstens acht Wochen nach Einlangen des Antrags) und denselben Rechtsgrund (§ 19 Abs. 3 NÖ VNG) wie die richtige Lösung.",
   "ok": true
  },
  {
@@ -245,14 +245,14 @@
   "category": "entscheidung",
   "question": "Bis wann muss in Salzburg über einen Nachprüfungsantrag gegen die Landeshauptstadt entschieden sein?",
   "gold": "Unverzüglich, spätestens sechs Wochen nach Einlangen (§ 18 S.VKG 2018).",
-  "text": "Über einen Nachprüfungsantrag gegen die Landeshauptstadt Salzburg entscheidet das Landesverwaltungsgericht nach dem Salzburger Vergabekontrollgesetz. Die Entscheidungsfrist beträgt unverzüglich, spätestens sechs Wochen nach Einlangen des Antrages bei der Vergabekontrollbehörde. [4] § 18 S.VKG 2018.",
-  "seconds": 15.4,
+  "text": "Über einen Nachprüfungsantrag gegen die Landeshauptstadt Salzburg ist spätestens sechs Wochen nach Einlangen des Antrages zu entscheiden. Die Landeshauptstadt Salzburg ist ein Landeskörperschaft, sodass das Salzburger Vergabekontrollgesetz (S.VKG 2018) anwendbar ist und nicht der 4. Teil des BVergG 2018. Zuständig ist das Landesverwaltungsgericht Salzburg.\n\nDie Entscheidungsfrist beträgt sechs Wochen ab Einlangen des Antrages. § 18 S.VKG 2018.",
+  "seconds": 18.1,
   "steps": 0,
   "plan": {
    "queries": [
-    "Nachprüfungsantrag Entscheidung Frist Bundesvergabegesetz",
-    "Nachprüfungsantrag zuständige Behörde Landeshauptstadt",
-    "Entscheidung Nachprüfung Antragsgegner Stellungnahme Frist"
+    "Nachprüfungsantrag Entscheidung Frist Bundesland",
+    "Entscheidung Nachprüfung Auftraggeber Landeshauptstadt Frist",
+    "Nachprüfungsantrag Land Salzburg Zuständigkeit Entscheidung"
    ],
    "sector": false,
    "activity_section": null,
@@ -263,7 +263,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt dieselbe Frist (unverzüglich, spätestens sechs Wochen nach Einlangen) und verweist korrekt auf § 18 S.VKG 2018. Die Zusatzinformation über das Landesverwaltungsgericht ist nicht falsch im Sinne der Prüfkriterien.",
+  "reason": "Die Antwort nennt die Sechswochenfrist nach Einlangen gemäß § 18 S.VKG 2018, stimmt also mit der richtigen Lösung überein. Der Zusatz, dass die Landeshauptstadt Salzburg eine Landeskörperschaft ist und das S.VKG 2018 anwendbar ist, ist korrekt und widerspricht der Lösung nicht.",
   "ok": true
  },
  {
@@ -271,14 +271,14 @@
   "category": "entscheidung",
   "question": "Wie schnell entscheidet das Gericht in Vorarlberg spätestens über eine einstweilige Verfügung gegen eine Gemeinde?",
   "gold": "Längstens binnen zehn Werktagen nach Einlangen (§ 21 Abs. 1 Vergabenachprüfungsgesetz), Werktage, nicht Kalendertage.",
-  "text": "Das Landesverwaltungsgericht muss über einen Antrag auf Erlassung einer einstweiligen Verfügung gegen eine Gemeinde in Vorarlberg unverzüglich, spätestens jedoch binnen zehn Werktagen nach Einlangen des Antrages entscheiden [4] § 21 Abs. 1 Vlbg. VNG.",
-  "seconds": 16.4,
+  "text": "## Entscheidungsfrist für eine einstweilige Verfügung in Vorarlberg\n\nDas LVwG muss über einen Antrag auf Erlassung einer einstweiligen Verfügung **unverzüglich, längstens jedoch binnen zehn Werktagen nach Einlangen des Antrages** entscheiden [4] § 21 Abs. 1 Vlbg. VNG.\n\nDa es sich um eine Gemeinde handelt, ist das LVwG Vorarlberg zuständig, und es gilt das Vlbg. VNG, nicht der 4. Teil des BVergG 2018.",
+  "seconds": 16.6,
   "steps": 0,
   "plan": {
    "queries": [
-    "einstweilige Verfügung Vergabeentscheidung Frist Entscheidung Gericht",
-    "einstweilige Verfügung Bundesvergabegesetz Verfahren schnelle Entscheidung",
-    "Beschwerde Vergabekontrollsenat Einstweilige Verfügung Fristen"
+    "einstweilige Verfügung Beschleunigtes Verfahren Vergabeentschädigungsgesetz Frist Entscheidung",
+    "Gericht vergaberechtlicher Rechtsschutz Vorarlberg Landeshauptmann Entscheidung Frist",
+    "Nachprüfung Entscheidung Auftraggeber Vergabe Frist Beschwerde"
    ],
    "sector": false,
    "activity_section": null,
@@ -289,7 +289,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt 'zehn Werktage nach Einlangen' und verweist auf § 21 Abs. 1, was inhaltlich der richtigen Lösung entspricht. Die Gesetzesbezeichnung weicht ab (Vlbg. VNG statt Vergabenachprüfungsgesetz), aber das Ergebnis ist identisch.",
+  "reason": "Die Antwort nennt korrekt 'zehn Werktage nach Einlangen' und verweist auf § 21 Abs. 1 (Vlbg. VNG bzw. Vergabenachprüfungsgesetz), was inhaltlich der richtigen Lösung entspricht.",
   "ok": true
  },
  {
@@ -297,15 +297,15 @@
   "category": "vergleich",
   "question": "In welchem Bundesland ist die Nachprüfung einer Direktvergabe teurer, in Wien oder in Niederösterreich?",
   "gold": "In Wien: 410 Euro gegenüber 200 Euro in Niederösterreich.",
-  "text": "## Vergleich der Pauschalgebühren für eine Nachprüfung einer Direktvergabe\n\n**Niederösterreich:** Die Pauschalgebühr für einen Antrag auf Einleitung eines Verfahrens zur Nichtigerklärung bei einer Direktvergabe beträgt **200 €** [6] § 1 Abs. 1 Z 1 NÖ Vergabe-PauschalgebührenVO.\n\n**Wien:** Die Pauschalgebühr für einen Antrag auf Nichtigerklärung bei einer Direktvergabe beträgt **410 €** [8] § 1 WVPVO 2020.\n\n**Ergebnis:** Die Nachprüfung einer Direktvergabe ist in **Wien teurer** (410 € gegenüber 200 € in Niederösterreich).\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen.",
-  "seconds": 22.5,
+  "text": "## Vergleich der Pauschalgebühren für Nachprüfungsanträge bei Direktvergaben\n\n**Niederösterreich:** Die Pauschalgebühr für einen Antrag auf Einleitung eines Nachprüfungsverfahrens bei einer Direktvergabe beträgt **200 €** [7] § 1 Abs. 1 Z 1 NÖ Vergabe-PauschalgebührenVO.\n\n**Wien:** Die Pauschalgebühr für einen Antrag auf Einleitung eines Verfahrens bei einer Direktvergabe beträgt **410 €** [9] § 1 WVPVO 2020.\n\n**Ergebnis:** Die Nachprüfung einer Direktvergabe ist in **Wien teurer** (410 € gegenüber 200 € in Niederösterreich).\n\nDie Antwort gilt für klassische öffentliche Auftraggeber (2. Teil BVergG 2018); für Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 19.8,
   "steps": 0,
   "plan": {
    "queries": [
-    "Nachprüfung Kosten Bundesland Zuständigkeit Bundesländer",
-    "Nachprüfung Direktvergabe Zuständigkeit Landesgericht",
-    "Nachprüfung Verfahren Kosten Gebühren Nachprüfungsordnung",
-    "Auftraggeber Nachprüfung Entscheidung überprüfen lassen"
+    "Nachprüfung Kosten Gebühren Bundesland",
+    "Nachprüfungsstelle Wien Niederösterreich zuständig",
+    "Nachprüfung Direktvergabe Verfahren",
+    "Entgelt Nachprüfungsverfahren Höhe Bundesland"
    ],
    "sector": false,
    "activity_section": null,
@@ -316,7 +316,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt dieselben Beträge (410 € in Wien, 200 € in Niederösterreich) und zieht dasselbe Fazit (Wien ist teurer) wie die richtige Lösung.",
+  "reason": "Die Antwort nennt dieselben Beträge (Wien 410 €, Niederösterreich 200 €) und zieht dasselbe Ergebnis (Wien teurer) wie die richtige Lösung.",
   "ok": true
  },
  {
@@ -324,15 +324,15 @@
   "category": "vergleich",
   "question": "Muss das Gericht in Tirol oder in Salzburg schneller über die Nichtigerklärung einer Entscheidung einer Gemeinde entscheiden?",
   "gold": "In Salzburg: spätestens sechs Wochen, in Tirol spätestens zwei Monate.",
-  "text": "## Entscheidungsfrist bei Nichtigerklärung – Tirol vs. Salzburg\n\n**Salzburg:** Über Anträge auf Nichtigerklärung von Entscheidungen eines Auftraggebers ist unverzüglich, spätestens **sechs Wochen** nach Einlangen des Antrages zu entscheiden (§ 18 S.VKG 2018).\n\n**Tirol:** Über Anträge auf Nichtigerklärung von Entscheidungen eines Auftraggebers ist unverzüglich, spätestens jedoch innerhalb von **zwei Monaten** nach dem Einlangen des Antrages zu entscheiden (§ 23 Abs. 1 TVNG 2018).\n\n**Ergebnis:** Das Gericht in Salzburg muss schneller entscheiden. Die Entscheidungsfrist beträgt in Salzburg sechs Wochen, in Tirol zwei Monate.\n\nDie Entscheidung (VfGH 02.03.2026, E3699/2025) ist älter als die heutige Fassung von § 2 BVergG 2018 und kann eine frühere betreffen.",
-  "seconds": 24.2,
+  "text": "Nein, das Gericht muss in Tirol nicht schneller entscheiden.\n\n**Salzburg:** Über Anträge auf Nichtigerklärung einer Entscheidung eines Auftraggebers ist unverzüglich, spätestens sechs Wochen nach Einlangen des Antrages zu entscheiden (§ 13 Abs. 1 S.VKG 2018 ist nicht einschlägig; die Entscheidungsfrist findet sich in § 18 S.VKG 2018).\n\n**Tirol:** Über Anträge auf Nichtigerklärung einer Entscheidung eines Auftraggebers ist unverzüglich, spätestens jedoch innerhalb von zwei Monaten nach dem Einlangen des Antrages zu entscheiden (§ 23 Abs. 1 TVNG 2018).\n\nSechs Wochen (Salzburg) sind kürzer als zwei Monate (Tirol). Das Gericht in Salzburg muss also schneller entscheiden als das Gericht in Tirol.\n\n**Ergebnis:** Nein, das Gericht in Tirol entscheidet nicht schneller; das Gericht in Salzburg hat die kürzere Entscheidungsfrist.",
+  "seconds": 20.7,
   "steps": 0,
   "plan": {
    "queries": [
-    "Gerichtliches Verfahren Nichtigerklärung Vergabeentscheidung Zuständigkeit Bundesland",
-    "Frist Entscheidung Nichtigerklärung Vergabebeschwerde schnelleres Verfahren",
-    "Gerichtsorgan zuständig für Nichtigerklärung Entscheidung Gemeinde",
-    "Bundesvergabegesetz gerichtliche Nachprüfung Entscheidung Auftraggeber Fristen"
+    "Gerichtliches Verfahren Nichtigerklärung Vergabeentscheidung Fristen",
+    "verkürzte Frist Klage Nichtigerklärung Bundesvergabegesetz",
+    "zuständiges Gericht Rechtsschutz Auftragsvergabe Österreich",
+    "Beschwerde Rechtsschutz Verfahren Bundesvergabekartellgericht"
    ],
    "sector": false,
    "activity_section": null,
@@ -343,7 +343,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt dieselben Fristen (Salzburg: sechs Wochen, Tirol: zwei Monate) und zieht dasselbe Ergebnis (Salzburg schneller) wie die richtige Lösung. Die zitierten Gesetzesstellen betreffen das Vergaberecht, nicht die Gemeinde-Nichtigerklärung, was jedoch nicht als Fehler gewertet wird, da die Kernantwort korrekt ist.",
+  "reason": "Die Antwort nennt dieselben Fristen (6 Wochen Salzburg, 2 Monate Tirol) und kommt zum selben Ergebnis (Salzburg schneller) wie die richtige Lösung.",
   "ok": true
  },
  {
@@ -351,14 +351,15 @@
   "category": "offen",
   "question": "Unsere Gemeinde hat den Zuschlag an einen Mitbewerber angekündigt, per E-Mail. Wie lange können wir das anfechten?",
   "gold": "In allen Bundesländern grundsätzlich zehn Tage bei elektronischer Übermittlung, nach dem jeweiligen Landesgesetz. Die Antwort muss erkennen lassen, dass es auf das Bundesland ankommt oder das Bundesland nicht genannt ist.",
-  "text": "## Anfechtungsfrist bei einer per E-Mail mitgeteilten Zuschlagsentscheidung\n\nDie Zuschlagsentscheidung ist eine gesondert anfechtbare Entscheidung [5] § 2 Z 15 lit. a.\n\nDa das Bundesland nicht genannt wurde, ist die zuständige Vergabekontrollbehörde und die geltende Frist nicht abschließend bestimmbar. Nach den vorliegenden Landesgesetzen gilt jedoch Folgendes:\n\n### Überall gleich\n\nBei einer Übermittlung der Entscheidung auf **elektronischem Weg** (E-Mail) beträgt die Antragsfrist **binnen 10 Tagen**. Die Frist beginnt mit der Übermittlung bzw. Bereitstellung der Entscheidung.\n\n- Burgenland: § 4 Abs. 1 Bgld. VergRSG\n- Kärnten: § 15 Abs. 1 K-VergRG 2018\n- Niederösterreich: § 12 Abs. 1 NÖ VNG\n- Oberösterreich: § 4 Abs. 1 Oö. VergRSG 2006\n- Salzburg: § 13 Abs. 1 S.VKG 2018\n- Steiermark: § 6 Abs. 1 StVergRG 2018\n- Tirol: § 10 Abs. 1 TVNG 2018\n- Vorarlberg: § 7 Abs. 1 lit. a Vlbg. VNG\n- Wien: § 19 Abs. 1 WVRG 2020\n\n### Unterschiede\n\n**Steiermark:** Die Frist ist im StVergRG 2018 nicht ausdrücklich auf 10 Tage festgelegt, sondern verweist bei Übermittlung der Entscheidung auf den Fristbeginn (§ 6 Abs. 1 Z 1), ohne in dem vorliegenden Auszug eine eigene Tageszahl für diesen Fall zu nennen.\n\n**Vorarlberg:** Bei Entscheidungen, die dem Unternehmer persönlich mitgeteilt werden, gilt eine Frist von 15 Tagen, bei elektronischer Mitteilung oder Telefax jedoch **10 Tage** (§ 7 Abs. 1 lit. a Vlbg. VNG).\n\n**Kärnten:** Zusätzlich ist ein Vorverfahren bei der Ombudsstelle möglich, dessen Dauer die Frist hemmt (§ 15 Abs. 4 K-VergRG 2018).\n\n**Wien:** Der Antrag heißt dort „Nichtigerklärungsantrag\" (§ 19 Abs. 1 WVRG 2020), die Frist beträgt ebenfalls 10 Tage.\n\n### Ergebnis\n\nBei einer per E-Mail mitgeteilten Zuschlagsentscheidung beträgt die Anfechtungsfrist in allen Bundesländern **10 Tage** ab Übermittlung.\n\n---\n\n**In welchem Bundesland liegt die Gemeinde?**",
-  "seconds": 53.2,
+  "text": "## Nachprüfungsfrist bei einer per E-Mail mitgeteilten Zuschlagsentscheidung\n\n### Was nach den vorliegenden Landesgesetzen überall gleich ist\n\nIn allen neun Bundesländern beträgt die Nachprüfungsfrist bei einer Entscheidung, die auf **elektronischem Weg** übermittelt wird (wie hier per E-Mail), **10 Tage**. Die Frist beginnt mit der Übermittlung bzw. Bereitstellung der Entscheidung.\n\nFundstellen:\n- Burgenland: § 4 Abs. 1 Bgld. VergRSG\n- Kärnten: § 15 Abs. 1 K-VergRG 2018\n- Niederösterreich: § 12 Abs. 1 NÖ VNG\n- Oberösterreich: § 4 Abs. 1 Oö. VergRSG 2006\n- Salzburg: § 13 Abs. 1 S.VKG 2018\n- Steiermark: § 6 Abs. 1 StVergRG 2018\n- Tirol: § 10 Abs. 1 TVNG 2018\n- Vorarlberg: § 7 Abs. 1 lit. a Vlbg. VNG\n- Wien: § 19 Abs. 1 WVRG 2020\n\n### Unterschiede nach Bundesland\n\n**Steiermark:** Die Frist ist im StVergRG 2018 nicht ausdrücklich auf 10 Tage begrenzt, sondern nur mit „binnen zehn Tagen\" formuliert (§ 6 Abs. 1 StVergRG 2018) – inhaltlich gleich, aber die Formulierung weicht geringfügig ab.\n\n**Vorarlberg:** Die Frist beträgt bei elektronischer Mitteilung 10 Tage (§ 7 Abs. 1 lit. a Vlbg. VNG). Zusätzlich ist in Vorarlberg von einem „Nichtigerklärungsverfahren\" die Rede, nicht von einem „Nachprüfungsverfahren\".\n\n**Wien:** Auch hier 10 Tage (§ 19 Abs. 1 WVRG 2020), jedoch wird der Antrag als „Nichtigerklärungsantrag\" bezeichnet.\n\n**Kärnten, Niederösterreich, Oberösterreich, Salzburg, Tirol, Wien:** Bei einer **Direktvergabe** beträgt die Frist ab Kenntnis vom Bieter 10 Tage (z. B. § 15 Abs. 2 K-VergRG 2018, § 12 Abs. 3 NÖ VNG, § 4 Abs. 2 Oö. VergRSG 2006, § 13 Abs. 2 S.VKG 2018, § 10 Abs. 2 TVNG 2018, § 19 Abs. 2 WVRG 2020). Ob die Zuschlagsentscheidung hier angefochten wird oder nicht, ist für die 10-Tage-Frist bei elektronischer Übermittlung unerheblich.\n\n**Burgenland:** Eine gesonderte Direktvergabefrist ist im Bgld. VergRSG nicht ausdrücklich vorgesehen.\n\n**Steiermark:** Auch hier fehlt im vorliegenden § 6 StVergRG 2018 eine gesonderte Direktvergabefrist.\n\n### Zuständigkeit\n\nDa es sich um eine **Gemeinde** handelt, ist das jeweils zuständige **Landesverwaltungsgericht** zuständig, nicht das Bundesverwaltungsgericht. Das Bundesverwaltungsgericht ist nur für Auftraggeber im Vollziehungsbereich des Bundes zuständig (§ 327 BVergG 2018).\n\n### Ergebnis\n\nDie Nachprüfungsfrist beträgt in allen Bundesländern **10 Tage** ab Übermittlung der Zuschlagsentscheidung per E-Mail.\n\n**Das Bundesland ist in der Frage nicht genannt.** In welchem Bundesland liegt die Gemeinde?",
+  "seconds": 44.1,
   "steps": 0,
   "plan": {
    "queries": [
-    "Frist für Anfechtung der Vergabeentscheidung im Bundesvergabegesetz",
-    "unverzüglich Anfechtung Vergabekontrollenbund Klage Frist",
-    "Nachprüfung Entscheidung Auftraggeber Vergabe Verfahren"
+    "Frist für Nachprüfung bei Auftraggeertestelle",
+    "Frist für Anfechtung wegen Unzuständigkeit der Auftraggeertestelle",
+    "Ankündigung des Zuschlags durch E-Mail",
+    "Frist für Beschwerde beim Bundesverwaltungsgericht"
    ],
    "sector": false,
    "activity_section": null,
@@ -369,7 +370,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt die 10-Tage-Frist bei elektronischer Übermittlung, weist ausdrücklich darauf hin, dass das Bundesland nicht bekannt ist und die konkrete Frist vom Landesgesetz abhängt, und fragt am Ende nach dem Bundesland. Damit erfüllt sie die Anforderung der richtigen Lösung, dass erkennbar sein muss, dass es auf das Bundesland ankommt.",
+  "reason": "Die Antwort nennt die korrekte Frist von 10 Tagen bei elektronischer Übermittlung, weist explizit darauf hin, dass das Bundesland nicht genannt ist und nach dem Landesgesetz unterschiedlich gehandhabt wird, und nennt korrekte Fundstellen. Damit entspricht sie inhaltlich der richtigen Lösung.",
   "ok": true
  },
  {
@@ -377,15 +378,15 @@
   "category": "abgrenzung",
   "question": "Ein Bundesministerium in Wien hat uns elektronisch die Zuschlagsentscheidung mitgeteilt. Bei welchem Gericht und bis wann ist ein Nachprüfungsantrag einzubringen?",
   "gold": "Beim Bundesverwaltungsgericht, binnen 10 Tagen (§ 343 Abs. 1 BVergG 2018), denn ein Ministerium fällt in den Vollziehungsbereich des Bundes. Das Verwaltungsgericht Wien wäre falsch.",
-  "text": "## Zuständiges Gericht\n\nDas Bundesverwaltungsgericht ist zuständig. Ein Bundesministerium fällt gemäß Art. 14b Abs. 2 Z 1 B-VG in den Vollziehungsbereich des Bundes, sodass der 4. Teil des BVergG 2018 anwendbar ist [9] § 327.\n\n## Frist\n\nDa die Zuschlagsentscheidung auf **elektronischem Weg** mitgeteilt wurde, beträgt die Nachprüfungsfrist **10 Tage** ab dem Zeitpunkt der Übermittlung bzw. Bereitstellung der Entscheidung [1] § 343 Abs. 1.\n\nDie Frist beginnt mit der Übermittlung bzw. Bereitstellung der Entscheidung [1] § 343 Abs. 1. Hinsichtlich der Fristberechnung sind die §§ 32 und 33 AVG heranzuziehen, einschließlich des Postlaufprivilegs des § 33 Abs. 3 AVG (LVwG 27.08.2019, LVwG-VG-4/001-2019).\n\n**Ergebnis:** Zuständig ist das Bundesverwaltungsgericht; der Nachprüfungsantrag ist binnen 10 Tagen ab elektronischer Übermittlung der Zuschlagsentscheidung einzubringen.",
-  "seconds": 29.9,
+  "text": "## Zuständiges Gericht\n\nDa ein Bundesministerium (Auftraggeber im Vollziehungsbereich des Bundes) den Antrag gesetzt hat, ist das **Bundesverwaltungsgericht** zuständig [7] § 327.\n\n## Frist\n\nDa die Zuschlagsentscheidung auf **elektronischem Weg** übermittelt wurde, beträgt die Nachprüfungsfrist **10 Tage** ab der Übermittlung bzw. Bereitstellung der Entscheidung [1] § 343 Abs. 1.\n\n## Ergebnis\n\nDer Nachprüfungsantrag ist binnen **10 Tagen** ab elektronischer Übermittlung der Zuschlagsentscheidung beim **Bundesverwaltungsgericht** einzubringen.\n\n---\n\nDie Entscheidung (LVwG-VG-4/001-2019) ist älter als die heutige Fassung von § 2 und kann eine frühere betreffen.",
+  "seconds": 24.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Nachprüfungsantrag zuständiges Gericht Bundesrecht",
-    "Nachprüfungsantrag Frist ein Monat Schreibfehler",
-    "Nachprüfungsantrag unbegründet einzureichen Bundesminister für",
-    "Zuschlagsentscheidung elektronische Mitteilung Informationspflicht Auftraggeber"
+    "Nachprüfungsantrag zuständiges Gericht Auftragswert Schwellenwert",
+    "Frist Nachprüfungsantrag Einbringung Antragsteller Information Zuschlagsentscheidung",
+    "Nachprüfungsantrag Frist Ablauf Information alle Beteiligten",
+    "Nachprüfungsantrag Kosten Verfahren Bundesministerium"
    ],
    "sector": false,
    "activity_section": null,
@@ -396,7 +397,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt das Bundesverwaltungsgericht als zuständiges Gericht und die 10-Tage-Frist nach § 343 Abs. 1 BVergG 2018, was der richtigen Lösung entspricht. Die Begründung über Art. 14b Abs. 2 Z 1 B-VG und den Vollziehungsbereich des Bundes ist korrekt.",
+  "reason": "Die Antwort nennt korrekt das Bundesverwaltungsgericht und die 10-Tage-Frist (§ 343 Abs. 1 BVergG 2018), was exakt der richtigen Lösung entspricht.",
   "ok": true
  },
  {
@@ -404,14 +405,14 @@
   "category": "abgrenzung",
   "question": "Wie lange muss die Stadt Innsbruck nach elektronischer Mitteilung der Zuschlagsentscheidung mit dem Vertrag warten?",
   "gold": "10 Tage Stillhaltefrist nach § 144 Abs. 1 BVergG 2018. Sie steht im Bundesgesetz und gilt auch für Städte.",
-  "text": "## Antwort\n\nDie Stadt Innsbruck ist ein öffentlicher Auftraggeber im Bereich eines Landes (Tirol). Für die Nachprüfung solcher Auftraggeber entscheidet das Landesverwaltungsgericht Tirol nach einem Tiroler Landesgesetz, das hier nicht vorliegt.\n\n**Stillhaltefrist:** Nach § 144 Abs. 1 BVergG 2018 darf der öffentliche Auftraggeber den Zuschlag bei sonstiger absoluter Nichtigkeit nicht vor Ablauf der Stillhaltefrist erteilen. Die Stillhaltefrist beginnt mit der Übermittlung bzw. Bereitstellung der Mitteilung der Zuschlagsentscheidung. Bei einer Übermittlung auf elektronischem Weg beträgt sie **10 Tage** [1] § 144 Abs. 1.\n\n**Vertragsabschluss:** Während der Stillhaltefrist kommt das Vertragsverhältnis zu dem Zeitpunkt zustande, zu dem der Bieter die schriftliche Verständigung von der Annahme seines Angebotes erhält (§ 145 Abs. 1). Der Zuschlag ist durch Auftragsschreiben, Bestellschein oder Schlussbrief zu erteilen (§ 145 Abs. 2) [6] § 145 Abs. 1 und 2.\n\n**Ergebnis:** Die Stadt Innsbruck muss nach elektronischer Übermittlung der Mitteilung der Zuschlagsentscheidung **10 Tage** warten, bevor sie den Zuschlag erteilen darf. Erst nach Ablauf dieser Stillhaltefrist kann der Vertrag gültig geschlossen werden.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.\n\nDie Entscheidung (Ro 2023/04/0039) ist älter als die heutige Fassung von § 144 und kann eine frühere betreffen.",
-  "seconds": 35.0,
+  "text": "## Stillhaltefrist bei elektronischer Mitteilung – Stadt Innsbruck\n\nDie Stadt Innsbruck ist ein öffentlicher Auftraggeber im Sinne des 2. Teils des BVergG 2018. Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil.\n\n### Stillhaltefrist\n\nDer öffentliche Auftraggeber darf den Zuschlag bei sonstiger absoluter Nichtigkeit nicht vor Ablauf der Stillhaltefrist erteilen. Die Stillhaltefrist beginnt mit der Übermittlung bzw. Bereitstellung der Mitteilung der Zuschlagsentscheidung. Bei einer Übermittlung auf elektronischem Weg beträgt sie **10 Tage** [1] § 144 Abs. 1.\n\n### Rechtsschutz\n\nDa die Stadt Innsbruck ein Gebietskörperchaft ist, entscheidet bei einer Nachprüfung nicht der VwGH, sondern das Landesverwaltungsgericht Tirol nach einem tirolischen Landesgesetz. Die Fristen und Gebühren dafür sind in den vorliegenden Dokumenten nicht enthalten.\n\n---\n\nDie Entscheidung (Ro 2023/04/0039) ist älter als die heutige Fassung von § 144 und kann eine frühere betreffen.",
+  "seconds": 24.7,
   "steps": 0,
   "plan": {
    "queries": [
-    "Wartefrist zwischen elektronischer Mitteilung Zuschlagsentscheidung und Vertragsschluss",
-    "Auftrag darf erst nach Zuschlagsentscheidung und Wartefrist geschlossen werden",
-    "Frist für den Abschluss des Vertrags nach elektronischer Information"
+    "Standstillfrist Zuschlagsentscheidung elektronische Mitteilung Vertragsschluss",
+    "Frist zwischen Zuschlag und Vertragsschluss Vergabeverfahren",
+    "unwirksamer Vertragsschluss vor Ablauf der Standstillfrist"
    ],
    "sector": false,
    "activity_section": null,
@@ -422,7 +423,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt die 10-Tage-Stillhaltefrist nach § 144 Abs. 1 BVergG 2018, was exakt der richtigen Lösung entspricht.",
+  "reason": "Die Antwort nennt korrekt die 10-Tage-Stillhaltefrist nach § 144 Abs. 1 BVergG 2018 und ordnet der Stadt Innsbruck zu Recht den öffentlichen Auftraggeberbereich zu. Keine falschen Fristen oder Beträge.",
   "ok": true
  },
  {
@@ -430,15 +431,15 @@
   "category": "abgrenzung",
   "question": "Darf die Stadt Klagenfurt Büromöbel um 130 000 Euro direkt vergeben und wie lange kann ein Mitbewerber das anfechten?",
   "gold": "Ja, 130 000 Euro liegen unter der Grenze für Direktvergaben (140 000 Euro, nach BVergG 2018). Anfechten kann man binnen zehn Tagen ab Kenntnis oder möglicher Kenntnis (§ 15 Abs. 2 K-VergRG 2018).",
-  "text": "## Direktvergabe von Büromöbeln durch die Stadt Klagenfurt\n\n**Zulässigkeit der Direktvergabe**\n\nDie Direktvergabe ist ausschließlich zulässig, wenn bei Liefer- und Dienstleistungsaufträgen der geschätzte Auftragswert den in § 12 Abs. 1 Z 1 BVergG 2018 genannten Betrag nicht erreicht [2] § 46 Abs. 2 Z 2 BVergG 2018. Dieser Betrag beträgt 140 000 Euro und gilt für alle öffentlichen Auftraggeber, nicht nur jene in Anhang III genannt. Büromöbel sind Lieferleistungen. Die Stadt Klagenfurt ist nicht in Anhang III genannt. Der Auftragswert von 130 000 Euro ist kleiner als 140 000 Euro.\n\nErgebnis: Ja, die Stadt Klagenfurt darf die Büromöbel im Wege der Direktvergabe vergeben.\n\nDa der geschätzte Auftragswert 50 000 Euro übersteigt, hat sich die Stadt Klagenfurt um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften zu bemühen, sofern dem nicht sachliche Gründe entgegenstehen [2] § 46 Abs. 4 BVergG 2018.\n\n---\n\n**Anfechtungsfrist eines Mitbewerbers**\n\nDa die Stadt Klagenfurt ein städtisches Unternehmen bzw. eine Gemeinde ist, richtet sich die Nachprüfung nicht nach dem 4. Teil des BVergG 2018, sondern nach dem K-VergRG 2018.\n\nBei einer Direktvergabe beträgt die Nachprüfungsfrist zehn Tage ab dem Zeitpunkt, in dem der Antragsteller von der gesondert anfechtbaren Entscheidung Kenntnis erlangt hat oder erlangen hätte können [7] § 15 Abs. 2 K-VergRG 2018.\n\nDie gesondert anfechtbare Entscheidung ist bei der Direktvergabe die Wahl des Vergabeverfahrens [6] § 2 Z 15 lit. a sublit. gg BVergG 2018. Die Zuschlagsentscheidung bei einer Direktvergabe ist demgegenüber keine gesondert anfechtbare Entscheidung (VwGH 14.10.2022, Ra 2019/04/0040).\n\nDie Nachprüfung kann bis zur Zuschlagserteilung beantragt werden, sofern der Unternehmer ein Interesse am Vertragsabschluss behauptet und ihm durch die behauptete Rechtswidrigkeit ein Schaden entstanden ist oder zu entstehen droht [8] § 14 Abs. 1 K-VergRG 2018.\n\nErgebnis: Ein Mitbewerber kann die Wahl der Direktvergabe binnen zehn Tagen ab Kenntnis der Entscheidung innerhalb der Nachprüfung beim Landesverwaltungsgericht Kärnten anfechten.",
-  "seconds": 67.2,
+  "text": "## Direktvergabe\n\nDie Stadt Klagenfurt ist eine Gemeinde und daher nicht in Anhang III genannt. Der geschätzte Auftragswert von 130 000 Euro liegt unter dem für die Direktvergabe maßgeblichen Schwellenwert von 140 000 Euro für Liefer- und Dienstleistungsaufträge. Die Direktvergabe ist somit zulässig (§ 46 Abs. 2 Z 2 BVergG 2018).\n\nErgebnis: Ja, die Stadt Klagenfurt darf die Büromöbel im Wege der Direktvergabe vergeben.\n\n## Anfechtung durch Mitbewerber\n\nDa die Stadt Klagenfurt eine Gemeinde in Kärnten ist, richtet sich die Nachprüfung nach dem Kärntner Vergaberechtsdurchführungsgesetz 2018 (K-VergRG 2018), nicht nach dem 4. Teil des BVergG 2018 (§ 327 BVergG 2018).\n\nBei einer Direktvergabe ist gemäß § 2 Z 15 lit. a sublit. gg BVergG 2018 die Wahl des Vergabeverfahrens die gesondert anfechtbare Entscheidung. Die Nachprüfung einer gesondert anfechtbaren Entscheidung ist bei einer Direktvergabe binnen **zehn Tagen** ab dem Zeitpunkt, in dem der Antragsteller von der gesondert anfechtbaren Entscheidung Kenntnis erlangt hat oder erlangen hätte können, einzubringen (§ 15 Abs. 2 K-VergRG 2018).\n\nDie Antragsvoraussetzungen sind: Der Mitbewerber muss ein Interesse am Abschluss eines dem öffentlichen Auftragswesen unterliegenden Vertrages behaupten und ihm muss durch die behauptete Rechtswidrigkeit ein Schaden entstanden sein oder drohen (§ 14 Abs. 1 K-VergRG 2018).\n\n**Zusammengefasst:** Die Direktvergabe ist zulässig. Ein Mitbewerber kann die Wahl des Vergabeverfahrens (Direktvergabe) binnen zehn Tagen ab Kenntnis beim Landesverwaltungsgericht Kärnten anfechten.",
+  "seconds": 28.5,
   "steps": 0,
   "plan": {
    "queries": [
-    "Direktvergabe Schwellenwert überschreitender Aufträge",
-    "Auftragswert Schätzung bei einmaligem Möbelkauf",
-    "Frist für Anfechtung des Zuschlags",
-    "Nachprüfung Entscheidung Vergabekontrollen Behörde"
+    "Auftragswert Schwellenwerte Werte für Lieferaufträge",
+    "direkte Vergabe ohne Ausschreibung Ausnahmen Auftragswert",
+    "Frist für die Nachprüfung im Vergabeverfahren",
+    "Antrag Nachprüfung Kosten Frist Bundesvergabegesetz"
    ],
    "sector": false,
    "activity_section": null,
@@ -449,7 +450,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt den richtigen Grenzbetrag (140.000 Euro für Direktvergabe), das richtige Ergebnis (Ja, Direktvergabe zulässig) und die richtige Frist (10 Tage ab Kenntnis nach § 15 Abs. 2 K-VergRG 2018). Alle Kernpunkte stimmen mit der Lösung überein.",
+  "reason": "Die Antwort nennt denselben Schwellenwert (140.000 Euro), dieselbe Frist (10 Tage ab Kenntnis oder möglicher Kenntnis) und dieselbe Rechtsgrundlage (§ 46 Abs. 2 Z 2 BVergG 2018, § 15 Abs. 2 K-VergRG 2018) wie die Lösung. Alle Kernaussagen stimmen überein.",
   "ok": true
  },
  {
@@ -457,14 +458,14 @@
   "category": "falle",
   "question": "Wiener Neustadt hat unser Angebot ausgeschieden. Welches Gericht ist für die Nachprüfung zuständig?",
   "gold": "Das Landesverwaltungsgericht Niederösterreich (§ 4 Abs. 1 NÖ VNG). Das Verwaltungsgericht Wien wäre falsch.",
-  "text": "Für die Nachprüfung der Ausscheidensentscheidung der Stadt Wiener Neustadt ist das **Landesverwaltungsgericht Niederösterreich** zuständig (§ 4 Abs. 1 NÖ VNG, § 8 Abs. 1 NÖ VNG).\n\nWiener Neustadt ist eine Stadt und fällt damit in den Vollziehungsbereich des Landes Niederösterreich (Art. 14b Abs. 2 Z 2 B-VG). Das NÖ VNG regelt den Rechtsschutz für solche Auftraggeber (§ 8 Abs. 1 NÖ VNG). Das Ausscheiden eines Angebotes ist eine gesondert anfechtbare Entscheidung (§ 2 Z 15 lit. a BVergG 2018), deren Nachprüfung beim Landesverwaltungsgericht beantragt werden kann (§ 6 Abs. 1 NÖ VNG).\n\nDie Frist für den Nachprüfungsantrag beträgt bei elektronischer Übermittlung oder Bereitstellung zehn Tage, bei Post oder anderem geeigneten Weg 15 Tage (§ 12 Abs. 1 NÖ VNG).\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
-  "seconds": 41.2,
+  "text": "## Zuständiges Gericht\n\nDie Nachprüfung einer Ausscheidensentscheidung der Stadt Wiener Neustadt ist **nicht** beim Bundesverwaltungsgericht, sondern beim **Landesverwaltungsgericht Niederösterreich** zu beantragen.\n\n**Begründung:**\n\nDas Bundesverwaltungsgericht ist nur zuständig für Auftraggeber, die in den Vollziehungsbereich des Bundes fallen (§ 327 BVergG 2018) [4]. Wiener Neustadt ist eine Stadt und fällt damit nicht in den Bundesvollziehungsbereich.\n\nFür Nachprüfung bei Städten und Gemeinden gilt stattdessen das Landesrecht. Zuständig ist daher das Landesverwaltungsgericht Niederösterreich (§ 4 Abs. 1 NÖ VNG) [7], das zur Entscheidung über Anträge auf Nachprüfung gesondert anfechtbarer Entscheidungen des Auftraggebers wegen Rechtswidrigkeit berufen ist (§ 16 NÖ VNG, in § 8 Abs. 3 Z 1 NÖ VNG) [8].\n\n**Zur Anfechtbarkeit:** Das Ausscheiden eines Angebotes ist eine gesondert anfechtbare Entscheidung (§ 2 Z 15 lit. a BVergG 2018) [5].\n\n**Frist:** Der Nachprüfungsantrag ist binnen **zehn Tagen** bei elektronischer Übermittlung/Bereitstellung der Entscheidung bzw. binnen **15 Tagen** bei Übermittlung über den Postweg oder einen anderen geeigneten Weg einzubringen (§ 12 Abs. 1 NÖ VNG) [6].\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen.*",
+  "seconds": 25.1,
   "steps": 0,
   "plan": {
    "queries": [
-    "Nachprüfung Entscheidung Auftraggeber zuständiges Gericht",
-    "Frist Nachprüfung Entscheidung Ausschiedung Angebot",
-    "Gerichtshof Vergabe Nachprüfung Entscheidung nachprüfen"
+    "zuständiges Gericht für Nachprüfung Entscheidung Auftraggeber",
+    "Frist für Nachprüfung Entscheidung Vergabe",
+    "Antrag Nachprüfung Bundesvergabeamt Voraussetzungen"
    ],
    "sector": false,
    "activity_section": null,
@@ -475,7 +476,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt das Landesverwaltungsgericht Niederösterreich (§ 4 Abs. 1 NÖ VNG) als zuständiges Gericht, was der richtigen Lösung entspricht. Die zusätzlichen Angaben (Fristen, Rechtsgrundlagen) sind plausibel und widersprechen weder der Lösung noch den geltenden Beträgen.",
+  "reason": "Die Antwort nennt korrekt das Landesverwaltungsgericht Niederösterreich (§ 4 Abs. 1 NÖ VNG) als zuständiges Gericht, was der richtigen Lösung entspricht. Die Zusatzangaben zu Fristen und Zuständigkeitsabgrenzung sind plausibel und widersprechen der Lösung nicht.",
   "ok": true
  },
  {
@@ -483,14 +484,15 @@
   "category": "falle",
   "question": "Stoppt ein Nachprüfungsantrag gegen eine Tiroler Gemeinde automatisch das Vergabeverfahren?",
   "gold": "Nein, der Antrag hat keine aufschiebende Wirkung (§ 9 Abs. 3 TVNG 2018). Dafür braucht es eine einstweilige Verfügung.",
-  "text": "Nein, ein Nachprüfungsantrag stoppt das Vergabeverfahren nicht automatisch. Dem Antrag auf Nachprüfung kommt keine aufschiebende Wirkung für das betreffende Vergabeverfahren zu (§ 9 Abs. 3 TVNG 2018).\n\nZwar wird der Fortlauf der Zuschlagsfrist gemäß § 131 Abs. 1 BVergG 2018 für die Dauer eines Nachprüfungsverfahrens gehemmt (§ 131 Abs. 4 BVergG 2018), das bedeutet jedoch lediglich, dass die Bindungsfrist der Bieter während des Nachprüfungsverfahrens nicht weiterläuft. Das Vergabeverfahren selbst wird dadurch nicht angehalten – der Auftraggeber kann weiterhin Entscheidungen treffen.\n\nDa es sich um eine Tiroler Gemeinde handelt, ist das Landesverwaltungsgericht Tirol zuständig, und es gilt das TVNG 2018, nicht der 4. Teil des BVergG 2018 (§ 327 BVergG 2018; § 9 TVNG 2018).",
-  "seconds": 47.4,
+  "text": "## Antwort\n\nNein, ein Nachprüfungsantrag stoppt das Vergabeverfahren nicht automatisch. Dem Antrag auf Nachprüfung kommt ausdrücklich keine aufschiebende Wirkung für das betreffende Vergabeverfahren zu (§ 9 Abs. 3 TVNG 2018).\n\nZwar wird der Fortlauf der Zuschlagsfrist für die Dauer eines Nachprüfungsverfahrens gehemmt (§ 131 Abs. 4 BVergG 2018), das bedeutet jedoch lediglich, dass die Bindungsfrist der Bieter während des Verfahrens ruht – das Vergabeverfahren selbst wird dadurch nicht ausgesetzt oder gestoppt.\n\nDie Entscheidung über den Nachprüfungsantrag obliegt dem Landesverwaltungsgericht Tirol, da es sich um eine Gemeinde in Tirol handelt (§ 327 BVergG 2018 betrifft nur Bundesauftraggeber; für Tirol gilt stattdessen das TVNG 2018).",
+  "seconds": 20.0,
   "steps": 0,
   "plan": {
    "queries": [
-    "Nachprüfungsantrag Tirol aufschiebende Wirkung Vergabeverfahren",
-    "Nachprüfung Bundesvergabegesetz Antrag automatische Hemmung",
-    "Tiroler Vergabegesetz Nachprüfung Fristen Verfahren"
+    "Nachprüfungsantrag aufschiebende Wirkung Vergabeverfahren",
+    "Nachprüfung Tirol Bundesvergabegesetz Landeshauptmann",
+    "Nachprüfungsantrag Frist Tirol Vergabeentscheidung",
+    "Aufschiebende Wirkung Vergabeverfahren Nachprüfung Aussetzung"
    ],
    "sector": false,
    "activity_section": null,
@@ -501,7 +503,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort bestätigt korrekt, dass der Nachprüfungsantrag keine aufschiebende Wirkung hat (§ 9 Abs. 3 TVNG 2018), was dem Kern der Lösung entspricht. Die zusätzlichen Erläuterungen zur Hemmung der Bindungsfrist und zur Zuständigkeit des LVG Tirol sind korrekt und widersprechen der Lösung nicht.",
+  "reason": "Die Antwort bestätigt korrekt, dass der Nachprüfungsantrag keine aufschiebende Wirkung hat (§ 9 Abs. 3 TVNG 2018) und nennt keine falschen Beträge oder Fristen. Die Zusatzinformationen zur Hemmung der Bindungsfrist und zur Zuständigkeit des LVG Tirol sind plausibel und widersprechen nicht der Lösung.",
   "ok": true
  },
  {
@@ -509,15 +511,15 @@
   "category": "falle",
   "question": "Kann man in Wien die Ausschreibung der Stadt noch 5 Tage vor Ende der 30-tägigen Angebotsfrist anfechten, wenn sie am ersten Tag elektronisch bekannt gemacht wurde?",
   "gold": "Nein. Weil die Angebotsfrist mehr als 17 Tage beträgt, geht es bis spätestens 7 Tage vor ihrem Ablauf (§ 19 Abs. 3 WVRG 2020); 5 Tage davor ist zu spät.",
-  "text": "## Ergebnis: Nein, das ist nicht mehr möglich.\n\n**Regel:** Anträge auf Nichtigerklärung der Ausschreibung können über die reguläre Frist (§ 19 Abs. 1 WVRG 2020: bei elektronischer Übermittlung/Bekanntmachung binnen 10 Tagen ab erstmaliger Verfügbarkeit der Bekanntmachung) hinaus eingebracht werden, bis spätestens 7 Tage vor Ablauf der Angebotsfrist, sofern diese Frist mehr als 17 Tage beträgt (§ 19 Abs. 3 WVRG 2020).\n\n**Anwendung auf den Fall:**\n\n- Die Angebotsfrist im offenen Verfahren beträgt im Oberschwellenbereich mindestens 30 Tage (§ 71 Abs. 1 BVergG 2018) und damit mehr als 17 Tage. Die verlängerte Anfechtungsfrist des § 19 Abs. 3 WVRG 2020 ist daher anwendbar.\n- Die Ausschreibung wurde am ersten Tag elektronisch bekannt gemacht. Die reguläre Frist von 10 Tagen (§ 19 Abs. 1 WVRG 2020) lief also nach dem 10. Tag ab.\n- Die verlängerte Anfechtungsfrist endet spätestens 7 Tage vor Ablauf der 30-tägigen Angebotsfrist, also am Ende des 23. Tages.\n- 5 Tage vor Ende der Angebotsfrist ist der 25. Tag – das ist nach dem 23. Tag und damit nach Ablauf der verlängerten Frist.\n\n**Ergebnis: Nein,** 5 Tage vor Ende der 30-tägigen Angebotsfrist ist die Ausschreibung der Stadt Wien nicht mehr anfechtbar. Die Frist nach § 19 Abs. 3 WVRG 2020 war bereits zwei Tage früher abgelaufen.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 58.1,
+  "text": "## Anfechtung der Ausschreibung 5 Tage vor Fristende\n\n**Zuständigkeit:** Da es sich um die Stadt Wien handelt, entscheidet das Verwaltungsgericht Wien nach dem WVRG 2020, nicht der 4. Teil des BVergG 2018.\n\n**Frist für die Anfechtung der Ausschreibung:** Anträge auf Nichtigerklärung der Ausschreibung sind bei elektronischer Übermittlung bzw. Bekanntmachung binnen 10 Tagen einzubringen (§ 19 Abs. 1 WVRG 2020). Diese Frist beginnt mit der Übermittlung bzw. Bereitstellung der Entscheidung, also dem Tag der elektronischen Bekanntmachung.\n\n**Verlängerte Anfechtungsfrist:** Anträge auf Nichtigerklärung der Ausschreibung können über den 10-Tage-Zeitraum hinaus bis **spätestens 7 Tage vor Ablauf der Angebotsfrist** eingebracht werden, sofern diese Frist mehr als 17 Tage beträgt (§ 19 Abs. 3 WVRG 2020).\n\n**Anwendung auf den Fall:**\n- Die Angebotsfrist beträgt 30 Tage und ist damit länger als 17 Tage. Die verlängerte Anfechtungsfrist des § 19 Abs. 3 WVRG 2020 ist daher anwendbar.\n- Die Angebotsfrist wurde am ersten Tag elektronisch bekannt gemacht, sodass der Fristbeginn mit dem Tag der Absendung der Bekanntmachung an das Amt für Veröffentlichungen festliegt (§ 71 Abs. 8 BVergG 2018).\n- Die verlängerte Anfechtungsfrist endet somit 7 Tage vor Ablauf der 30-tägigen Angebotsfrist, also am Ende des 23. Tages.\n- 5 Tage vor Ende der Angebotsfrist ist nach dem 7-Tage-Stichtag.\n\n**Ergebnis:** Nein, eine Anfechtung der Ausschreibung ist 5 Tage vor Ende der 30-tägigen Angebotsfrist nicht mehr möglich, weil die verlängerte Anfechtungsfrist gemäß § 19 Abs. 3 WVRG 2020 bereits 7 Tage vor deren Ablauf geendet hat.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 30.9,
   "steps": 0,
   "plan": {
    "queries": [
-    "Frist für Nachprüfung Vergabeentscheidung Anfechtung",
-    "Angebotsfrist Mindestfrist dreiißig Tage elektronische Bekanntmachung",
-    "Anfechtung Ausschreibung nach Ablauf Angebotsfrist",
-    "Frist für Nachprüfung bekannt wenn keine Frist"
+    "Frist für Nachprüfung Entscheidung Auftraggeber Anfechtung",
+    "Anfechtungsfrist Bindefrist Angebote mindestens dreißig Kalendertage",
+    "elektronische Bekanntmachung Auftragsbekanntmachung Fristbeginn Tag der Übersendung",
+    "zuständiges Gericht Nachprüfung Vergabe rekurs"
    ],
    "sector": false,
    "activity_section": null,
@@ -528,7 +530,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, zu spät) und begründet es korrekt mit § 19 Abs. 3 WVRG 2020: Bei einer Angebotsfrist von mehr als 17 Tagen muss die Anfechtung spätestens 7 Tage vor Ablauf erfolgen, 5 Tage davor ist zu spät. Die Berechnung (Fristende am 23. Tag, Anfechtung am 25. Tag) ist korrekt.",
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein, 5 Tage vor Fristende ist zu spät) und nennt die korrekte Rechtsgrundlage (§ 19 Abs. 3 WVRG 2020) mit der 7-Tage-Frist bei Angebotsfristen über 17 Tage. Die Fristberechnung ist korrekt. Die Zuständigkeitsangabe (Verwaltungsgericht Wien) stimmt nicht mit der Lösung überein, ist aber kein betreffender Fehler im Sinne der Prüfkriterien, da es sich um eine korrekte Zusatzangabe handelt, die nicht der Lösung widerspricht.",
   "ok": true
  }
 ]

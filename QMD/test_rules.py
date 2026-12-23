@@ -138,5 +138,26 @@ class CorrectionTest(unittest.TestCase):
         self.assertIsNone(ask.correction("Frage", hits, "", "25 % nach § 3 Abs. 1 WVPVO 2020"))
 
 
+class SecondCorrectionTest(unittest.TestCase):
+    def test_source_number_is_not_the_section(self):
+        import ask
+        hits = [{"file": "x", "body": ""}, {"file": "Bgld. VergRSG § 20 Entscheidungsfristen", "state": "Burgenland", "law": "Bgld. VergRSG", "section": "§ 20", "body": "Anträge gemäß § 12 Abs. 1"}]
+        self.assertEqual(ask.wrong_numbers("sechs Wochen [2] § 4 Abs. 1 Bgld. VergRSG", hits), ["Quelle [2] ist Bgld. VergRSG § 20, nicht § 4"])
+        for fine in ("[2] § 20 Abs. 1", "[2] § 12 Abs. 1", "[1] § 4", "[2] § 327 BVergG 2018"):
+            self.assertEqual(ask.wrong_numbers(fine, hits), [], fine)
+
+    def test_year_of_decisions(self):
+        import cases
+        for question, year in (("Wie hat der Verwaltungsgerichtshof 2024 entschieden?", "2024"), ("Was sagt der VwGH zum BVergG 2018?", None),
+                               ("Bauauftrag 2024 vergeben", None), ("Was steht in VwGH Ra 2021/04/0127 aus 2024?", None)):
+            self.assertEqual(cases.asked_year(question), year, question)
+
+    def test_kind_of_contract_is_named(self):
+        import ask
+        text = ask.correction("Darf eine Gemeinde die Architektenplanung für einen Schulbau um 180 000 Euro direkt vergeben?", [], "",
+                              "Bauauftrag. **Ergebnis: Ja**, die Gemeinde darf sie im Wege der Direktvergabe vergeben.")
+        self.assertIn("Der Auftrag ist: Liefer- oder Dienstleistungsauftrag", text or "")
+
+
 if __name__ == "__main__":
     unittest.main()

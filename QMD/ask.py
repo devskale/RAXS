@@ -25,7 +25,7 @@ from glossary import matches
 from plan import plan
 from qmd_client import search
 from period import period
-from rules import as_text, contradiction, day_of, deadline_check, decide, limits_text, required_sections
+from rules import as_text, contradiction, day_of, deadline_check, decide, limits_text, one_kind, required_sections
 
 PROMPT = """Beantworte die Frage nur anhand der Dokumente. Nenne die Quelle als [Nummer] mit § und Absatz.
 Die Nummer in eckigen Klammern zählt nur die Dokumente. Den Paragrafen nimm aus der Überschrift des Dokuments.
@@ -41,6 +41,8 @@ oder Gemeinde oder deren Unternehmen, entscheidet das Landesverwaltungsgericht n
 Das BVergG 2018 gilt seit August 2018 und regelt nur, wie Auftraggeber Leistungen einkaufen, nicht den Verkauf eigener Sachen.
 „Nicht erreicht“ heißt: Ein gleich hoher Wert ist schon zu hoch. „Übersteigt“ heißt: Ein gleich hoher Wert zählt noch nicht.
 „Bis spätestens 7 Tage vor Ablauf“ heißt: 8 Tage vorher ist rechtzeitig, 6 Tage vorher ist zu spät.
+Erlaubt das Gesetz etwas bis zu einer Grenze, ist weniger auch erlaubt. Müssen mehrere Voraussetzungen zugleich erfüllt sein, zum Beispiel a) und b), nenne im Ergebnis alle.
+„§§ 5 bis 9“ umfasst auch die §§ 6, 7 und 8.
 Fragt jemand nach einer Frist oder einem Betrag und das Gesetz nennt mehrere, stelle zuerst fest, welcher Fall vorliegt, zum Beispiel Post oder elektronisch,
 und nenne dann nur den Wert für diesen Fall als Ergebnis.
 Lässt sich nicht erkennen, was gemeint ist, zum Beispiel bei einem einzelnen Wort, sage zuerst, dass die Frage zu ungenau ist. Nenne dann höchstens drei
@@ -208,7 +210,7 @@ def build_prompt(question: str, hits: list[dict], assumed: str | bool, *, amount
     elif amounts and asked != (datetime.date.today(),) * 2:
         context += DATED.format(day=f"{day.day}.{day.month}.{day.year}")
         if limits_note := limits_text(question, True if assumed == "sectors" else sectors):
-            context += f"Betragsgrenzen je nach Tag der Einleitung, per Regel aus den Fassungen gelesen und verbindlich:\n{limits_note}"
+            context += f"Beträge je nach Tag der Einleitung, per Regel aus den Fassungen gelesen und verbindlich. Der Schwellenwert und die Grenze der Direktvergabe sind zweierlei:\n{limits_note}"
     if amounts and decided:
         context += ("\n\nErgebnis der Betragsprüfung, per Regel aus dem Gesetz berechnet und verbindlich. Übernimm es, soweit die Frage es "
                     "betrifft, und widersprich ihm nicht. Berechne den Auftragswert nicht selbst anders:\n" + as_text(decided))
@@ -232,9 +234,25 @@ def uses_classic_rules(text: str) -> bool:
     return bool(any(20 <= n <= 165 for n in found) and (denied or not any(176 < n <= 326 for n in found)))
 
 
+def wrong_numbers(text: str, hits: list[dict]) -> list[str]:
+    """"[4] § 4" although source 4 is § 20 of a state law and does not name § 4."""
+    found = []
+    for m in re.finditer(r"\[(\d+)\][,:]?\s*\(?§ (\d+[a-z]?)\b(?! Abs\. \w+(?: Z \w+)? BVergG| BVergG)", text.replace("*", "")):
+        hit = hits[int(m[1]) - 1] if 0 < int(m[1]) <= len(hits) else {}
+        if hit.get("state") and hit["section"] != f"§ {m[2]}" and not re.search(rf"§§? (?:\d+\w?, )*{m[2]}\b", hit["body"]):
+            found.append(f"Quelle [{m[1]}] ist {hit['law']} {hit['section']}, nicht § {m[2]}")
+    return list(dict.fromkeys(found))
+
+
+TRIES = 3  # the first answer and at most two corrections
+
+
 def correction(question: str, hits: list[dict], assumed: str | bool, text: str, sectors: bool | None = None) -> str | None:
     """Follow-up message if a finished answer contradicts a result computed by rule, None if it fits."""
-    ignored = contradiction(text, decide(question, True if assumed == "sectors" else sectors), deadline_check(question, hits))
+    decided = decide(question, True if assumed == "sectors" else sectors)
+    ignored = contradiction(text, decided, deadline_check(question, hits))
+    if ignored and decided and (kind := one_kind(decided)):
+        ignored += f"\nDer Auftrag ist: {kind}. Ordne ihn nicht anders ein und wende keine Grenze für andere Auftragsarten an."
     if not ignored and assumed == "sectors" and uses_classic_rules(text):
         ignored = "Der Auftrag gehört zu einer Sektorentätigkeit. Das Ergebnis richtet sich nach dem 3. Teil (§§ 166 bis 326), nicht nach dem 2. Teil (§§ 4 bis 165)."
     names = [f"{h['law']} {h['section']}" if h.get("state") else None for h in hits]
@@ -243,6 +261,8 @@ def correction(question: str, hits: list[dict], assumed: str | bool, text: str, 
         if invented := sorted({c["section"] for c in cited if c["section"] not in land.sections()}):  # often the source number taken for the section
             ignored = (f"Diese Fundstellen gibt es nicht: {', '.join(invented)}. Vorgelegt wurden: "
                        + ", ".join(f"[{i}] = {n}" for i, n in enumerate(names, 1) if n) + ".")
+    if not ignored and (wrong := wrong_numbers(text, hits)):
+        ignored = "Die Quellennummer ist nicht die Paragrafennummer: " + "; ".join(wrong) + "."
     if not ignored and (unknown := cases.invented(text, hits, question)):
         ignored = f"Diese Geschäftszahlen stehen in keinem vorgelegten Dokument: {', '.join(unknown)}. Nenne nur Entscheidungen, die vorgelegt wurden."
     if not ignored and (dates := cases.wrong_dates(text, hits)):
@@ -265,7 +285,7 @@ def open_chat(messages: list[dict], *, think: bool | None = None, **options):
 
 def answer(question: str, hits: list[dict], assumed: str | bool, *, amounts: bool = True, think: bool | None = None) -> str:
     messages = [{"role": "user", "content": build_prompt(question, hits, assumed, amounts=amounts)}]
-    for _ in range(2):
+    for _ in range(TRIES):
         with open_chat(messages, think=think) as resp:
             text = json.load(resp)["choices"][0]["message"]["content"] or ""
         follow_up = correction(question, hits, assumed, text) if amounts else None

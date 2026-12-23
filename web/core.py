@@ -21,7 +21,7 @@ from amounts import current, resolve_references, thresholds_12  # noqa: E402
 from citations import find_citations, key  # noqa: E402
 from amounts import former, former_text  # noqa: E402
 from rules import as_text, amounts_in, day_of, decide  # noqa: E402
-from ask import CLASSIC, CORPUS, LAW, SECTORS, build_prompt, correction, open_chat, retrieve, retrieve_case  # noqa: E402
+from ask import CLASSIC, CORPUS, LAW, SECTORS, TRIES, build_prompt, correction, open_chat, retrieve, retrieve_case  # noqa: E402
 
 RIS = "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/{0}/{0}.html"
 MAX_STEPS, MAX_DOCS, EXTRA = 5, 12, 4
@@ -328,7 +328,7 @@ def ask_events(question: str, audience: str = "auto", agent: bool = False) -> It
         who = "Sektorenauftraggeber (3. Teil BVergG 2018)" if sectors else "klassische öffentliche Auftraggeber (2. Teil BVergG 2018)"
         prompt = f"Die Frage betrifft {who}.\n{prompt}"
     messages = [{"role": "user", "content": prompt}]
-    for attempt in range(2):
+    for attempt in range(TRIES):
         text, finish = "", None
         with open_chat(messages, think=False, stream=True, max_tokens=3000) as resp:
             for line in resp:
@@ -340,7 +340,7 @@ def ask_events(question: str, audience: str = "auto", agent: bool = False) -> It
                         text += piece
                         yield {"type": "text", "text": piece}
         follow_up = correction(question, hits, assumed, text, sectors)
-        if not follow_up or attempt:
+        if not follow_up or attempt == TRIES - 1:
             break
         yield {"type": "rewrite"}  # the text so far contradicts a result computed by rule
         messages += [{"role": "assistant", "content": text}, {"role": "user", "content": follow_up}]

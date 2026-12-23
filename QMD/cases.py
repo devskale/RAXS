@@ -64,6 +64,13 @@ def changed_since(entry: dict) -> list[str]:
     return [s for s in entry["sections"] if in_force_since().get(s, "") > entry["date"]]
 
 
+def asked_year(question: str) -> str | None:
+    """The year if the question asks for decisions of one year."""
+    years = set(re.findall(r"(?<![/\d.])\b(20[12]\d)\b(?!\s*(?:Euro|EUR|€))", re.sub(r"\b(?:BVerg\w*|\w*gesetz\w*|\w+G)\s*20\d\d", "", question, flags=re.I)))
+    about = re.search(r"VwGH|VfGH|OGH|LVwG|\w*gerichtshof|\burteil|erkenntnis|rechtsprechung|\bentschied|\bentscheidung(?:en)? (?:des|der) \w*gericht", question, re.I)
+    return years.pop() if about and len(years) == 1 and not NUMBER.search(question) else None
+
+
 def documents(question: str, queries: list[str] = (), sections: list[str] = (), n: int = 6) -> list[dict]:
     """Best holdings, in the shape of ask.retrieve plus `case`, `date`, `number`, `ris_url`.
 
@@ -84,9 +91,11 @@ def documents(question: str, queries: list[str] = (), sections: list[str] = (), 
             scores[k] *= 1.5
         if by_file()[k]["court"] != "LVwG":  # the supreme courts have the last word
             scores[k] *= 1.2
-    chosen, per_case = [], {}
+    chosen, per_case, year = [], {}, asked_year(question)
     for k in sorted(scores, key=scores.get, reverse=True):
         entry = by_file()[k]
+        if year and not entry["date"].startswith(year):
+            continue
         if per_case.get(entry["number"], 0) < 3:  # one decision must not take every place
             per_case[entry["number"]] = per_case.get(entry["number"], 0) + 1
             chosen.append(entry)

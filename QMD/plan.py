@@ -25,7 +25,7 @@ Denke an Vorfragen, die der Fall nur andeutet, zum Beispiel:
 
 purpose: Wer braucht die gekaufte Leistung und wofür, in höchstens zehn Wörtern (zum Beispiel "Amt der Gemeinde für Verwaltung").
 activity: Zu welcher Tätigkeit gehört genau dieser Zweck, nicht der Auftraggeber sonst? Erlaubte Werte:
-"strom", "gas", "waerme", "wasser" (Versorgungsnetze), "verkehr" (Bahn, U-Bahn, Straßenbahn, Bus, Seilbahn), "flughafen", "hafen", "post",
+"strom", "gas", "waerme", "wasser" (Versorgungsnetze), "verkehr" (Betrieb von Bahn, U-Bahn, Straßenbahn, Bus oder Seilbahn, nicht Straßen, Wege und Verkehrszeichen), "flughafen", "hafen", "post",
 "brennstoffe" (Förderung von Öl, Gas, Kohle) oder "keine". Dient der Auftrag nicht dieser Tätigkeit, sondern zum Beispiel der allgemeinen
 Verwaltung einer Gemeinde, dann "keine". Ist der Auftraggeber kein solcher Betreiber oder nicht genannt, dann "keine".
 

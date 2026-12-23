@@ -191,3 +191,15 @@ wording of that day, and the three threshold regulations are kept in `config/thr
 
 A year alone can mean several wordings; the answer then gives the result for each. New set `answers_versions`: **12 of 13** at the first try, the one failure has the right verdict but
 a shorter reason than the solution. Only 7 of the 293 older questions name a time and are affected; asked again, all 7 were right (read by hand). The other 286 were not run again.
+
+### After Fixing the Nine Errors (2026-12-23)
+
+Asked three times each, the nine questions were right 18 of 27 times before and 25 of 27 after. They were known while fixing, so the full run counts more:
+**298 of 306**, on the 293 older questions 286 (283 before). Changes: up to two corrections instead of one, naming the kind of contract; a rule for source numbers taken for
+section numbers; only decisions of the year asked for; roads are not a transport activity; three general sentences in the prompt.
+
+The 8 failures: one came from the table of former limits (gold 2: a direct award limit given as threshold), one was the judge knowing only today's thresholds (versions 6).
+Both were fixed after the run: 11 questions naming a time, three times each, 32 of 33 right. The full run was not repeated, questions without a time get the same prompt as before.
+Open: no clear verdict (hard 23, hard2 7), an answer about payment terms instead of a price increase (hard3 6), the Vorarlberg exception (hard4 1), and two decisions that the
+search did not supply (cases 3, cases2 9; the solution of the latter is debatable).
+

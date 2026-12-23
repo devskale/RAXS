@@ -60,6 +60,8 @@ class FormerWordingTest(unittest.TestCase):
         self.assertNotIn("Anm.", section("§ 46", D(2023, 1, 15)))
         self.assertEqual(decide("Gemeinde, Bauauftrag um 90 000 Euro 2024, Direktvergabe?")[0]["direct_source"], "§ 46 Abs. 2 in Verbindung mit der Schwellenwerteverordnung 2023")
         self.assertEqual(limits_text("Wie hoch ist die Grenze der Direktvergabe?"), "")
+        both = limits_text("Welcher Schwellenwert gilt 2026 für Lieferaufträge eines Bundesministeriums?").split("\n")
+        self.assertEqual([("Bundesministerien 140 000 Euro (§ 12 Abs. 1 Z 1)" in line) for line in both], [True, True])
         self.assertEqual(limits_text("Wie hoch war die Grenze der Direktvergabe 2023?").count("eingeleitet"), 2)
 
 
