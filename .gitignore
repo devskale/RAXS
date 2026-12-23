@@ -16,10 +16,11 @@ build/
 .pytest_cache/
 .ruff_cache/
 
-# Data, indexes & local outputs (never commit raw/private documents)
+# Data, indexes & local outputs (never commit raw/private documents or generated RIS dumps)
 *.sqlite
 *.sqlite3
 *.db
+corpus/
 data/
 logs/
 libs/
@@ -31,3 +32,4 @@ temppulls/
 .vscode/
 .pi/
 *.code-workspace
+benchmarks/.cache/

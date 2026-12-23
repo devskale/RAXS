@@ -1,0 +1,37 @@
+# Corpus Builder (Step 0 — Gemeinsame Basis)
+
+Erzeugt aus der offiziellen österreichischen **RIS OGD API v2.6** (`data.bka.gv.at/ris/api/v2.6/Bundesrecht`) ein **Engine-neutrales Markdown-Format** (**1 Datei pro `§`** mit YAML-Frontmatter + deterministischem `references_graph.json`), das sowohl **QMD v2.9+** als auch **RAX** direkt einlesen können.
+
+## Schnellstart (keine externen Python-Dependencies nötig)
+
+**Standard:** fertiger Datensatz aus [lean4austrianlaw](https://devskale.github.io/lean4austrianlaw/reports/gesetze/index.json) (Sekunden statt Minuten):
+
+```bash
+python3 corpus_builder/lean_import.py          # BVergG 2018 -> corpus/bvergg_2018
+python3 corpus_builder/lean_import.py --list   # weitere Gesetze
+```
+
+Quelle: Rechtsinformationssystem des Bundes (RIS), Bundeskanzleramt, CC BY 4.0; rechtlich nicht verbindlich.
+Der Datensatz enthält keine Ziffern-/Litera-Nummern. Wer sie braucht, nutzt den direkten RIS-Abruf:
+
+```bash
+# 1. Kleiner Rauchtest (erste 15 Paragrafen des BVergG 2018)
+python3 corpus_builder/ris_ingest.py --law "BVergG 2018" --out corpus/bvergg_2018 --limit 15
+
+# 2. Komplettes konsolidiertes BVergG 2018 (BKA Fair-Use: 2.1s Pause, am besten abends/Wochenende)
+python3 corpus_builder/ris_ingest.py --law "BVergG 2018" --out corpus/bvergg_2018
+
+# 3. Schwellenwerteverordnung (Stichtag optional)
+python3 corpus_builder/ris_ingest.py --law "Schwellenwerteverordnung" --out corpus/schwellenwerte_vo --as-of 2026-12-18
+```
+
+## Ausgabe pro Gesetz
+
+- `0001_par_1_Regelungsgegenstand.md`, … — 1 sauberes Markdown mit YAML-Frontmatter (`doc_id`, `law`, `section`, `breadcrumb`, `effective_from`, `effective_to`, `ris_url`, `references`, `compound_hints`)
+- `references_graph.json` — deterministischer Vorwärts- und Rückwärts-Querverweis-Graph (`§ → §§` + Backlinks)
+- `manifest.json` — Dateiliste + SHA-256-Fingerprints für inkrementelle Updates
+
+## Verwendung in QMD & RAX
+
+- **QMD v2.9+:** `qmd collection add corpus/bvergg_2018 --name bvergg_2018` + `qmd collection add sample_libraries/abt_einkauf_muster --name abt_einkauf`
+- **RAX:** Direkter Markdown-Ingest aus `corpus/bvergg_2018/` und `sample_libraries/abt_einkauf_muster/` (ohne `ofs`).

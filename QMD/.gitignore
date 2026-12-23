@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+index.sqlite
+results/
+*.egg-info/
+dist/
+index.sqlite
+index.sqlite-shm
+index.sqlite-wal
+.env
+data/
+node_modules/
+.qmd-config/

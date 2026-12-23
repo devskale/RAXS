@@ -1,0 +1,611 @@
+{
+  "summary": {
+    "engine": "dense",
+    "mode": "hybrid",
+    "model": "nvidia/Nemotron-3.5-Embed-1B-BF16",
+    "corpus_documents": 400,
+    "scored": 26,
+    "not_scored_missing_docs": [],
+    "recall@5": 0.897,
+    "mrr@5": 0.745,
+    "ndcg@10": 0.786,
+    "answerable_without_any_hit": 0,
+    "abstention": "0/4",
+    "latency_ms_p50": 461,
+    "latency_ms_p95": 796
+  },
+  "questions": [
+    {
+      "id": 1,
+      "category": "fakten_fristen",
+      "answerable": true,
+      "ranked": [
+        "§ 166",
+        "§ 177",
+        "§ 1",
+        "§ 7",
+        "§ 163",
+        "§ 364",
+        "§ 324",
+        "Anl. 2",
+        "§ 376",
+        "§ 333"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 0.3333333333333333,
+      "ndcg@10": 0.5
+    },
+    {
+      "id": 2,
+      "category": "fakten_fristen",
+      "answerable": true,
+      "ranked": [
+        "§ 306",
+        "§ 144",
+        "§ 151",
+        "§ 312",
+        "§ 305",
+        "§ 311",
+        "§ 315",
+        "§ 150",
+        "§ 240",
+        "§ 217"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 0.5,
+      "ndcg@10": 0.6309297535714575
+    },
+    {
+      "id": 3,
+      "category": "fakten_fristen",
+      "answerable": true,
+      "ranked": [
+        "§ 12",
+        "§ 4",
+        "§ 14",
+        "§ 7",
+        "§ 185",
+        "§ 364",
+        "§ 5",
+        "Anl. 2",
+        "§ 177",
+        "§ 187"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 4,
+      "category": "fakten_fristen",
+      "answerable": true,
+      "ranked": [
+        "§ 16",
+        "§ 15",
+        "§ 188",
+        "§ 189",
+        "§ 17",
+        "§ 190",
+        "§ 12",
+        "§ 46",
+        "§ 186",
+        "§ 13"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 5,
+      "category": "fakten_fristen",
+      "answerable": true,
+      "ranked": [
+        "§ 193",
+        "§ 20",
+        "§ 310",
+        "§ 7",
+        "§ 88",
+        "§ 364",
+        "Anl. 20",
+        "Anl. 2",
+        "§ 259",
+        "§ 177"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 0.5,
+      "ndcg@10": 0.6309297535714575
+    },
+    {
+      "id": 6,
+      "category": "fakten_fristen",
+      "answerable": true,
+      "ranked": [
+        "§ 42",
+        "§ 211",
+        "§ 31",
+        "§ 10",
+        "§ 205",
+        "§ 33",
+        "§ 7",
+        "§ 203",
+        "§ 364",
+        "§ 212"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 0.3333333333333333,
+      "ndcg@10": 0.5
+    },
+    {
+      "id": 7,
+      "category": "fakten_fristen",
+      "answerable": true,
+      "ranked": [
+        "§ 315",
+        "§ 154",
+        "§ 269",
+        "§ 278",
+        "§ 100",
+        "§ 17",
+        "§ 111",
+        "§ 314",
+        "§ 215",
+        "§ 39"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 0.5,
+      "ndcg@10": 0.6309297535714575
+    },
+    {
+      "id": 8,
+      "category": "fakten_fristen",
+      "answerable": true,
+      "ranked": [
+        "§ 46",
+        "§ 7",
+        "§ 213",
+        "§ 364",
+        "§ 47",
+        "Anl. 2",
+        "§ 214",
+        "§ 177",
+        "§ 146",
+        "§ 166"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 9,
+      "category": "komposita_begriffe",
+      "answerable": true,
+      "ranked": [
+        "§ 20",
+        "§ 7",
+        "§ 193",
+        "§ 364",
+        "§ 88",
+        "Anl. 2",
+        "§ 117",
+        "§ 177",
+        "§ 158",
+        "§ 166"
+      ],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 10,
+      "category": "komposita_begriffe",
+      "answerable": true,
+      "ranked": [
+        "§ 3",
+        "§ 20",
+        "§ 238",
+        "§ 193",
+        "§ 7",
+        "§ 88",
+        "§ 364",
+        "§ 29",
+        "Anl. 2",
+        "§ 259"
+      ],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 11,
+      "category": "komposita_begriffe",
+      "answerable": true,
+      "ranked": [
+        "§ 248",
+        "§ 193",
+        "§ 320",
+        "§ 20",
+        "§ 2",
+        "§ 135",
+        "§ 154",
+        "§ 79",
+        "§ 206",
+        "§ 250"
+      ],
+      "recall@5": 0.3333333333333333,
+      "mrr@5": 0.2,
+      "ndcg@10": 0.3295827480202853
+    },
+    {
+      "id": 12,
+      "category": "komposita_begriffe",
+      "answerable": true,
+      "ranked": [
+        "§ 2",
+        "§ 6",
+        "§ 21",
+        "§ 7",
+        "§ 194",
+        "§ 364",
+        "§ 22",
+        "§ 3",
+        "§ 370",
+        "Anl. 2"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 0.9197207891481876
+    },
+    {
+      "id": 13,
+      "category": "komposita_begriffe",
+      "answerable": true,
+      "ranked": [
+        "§ 363",
+        "§ 98",
+        "§ 134",
+        "§ 268",
+        "§ 7",
+        "§ 2",
+        "§ 364",
+        "§ 367",
+        "Anl. 2",
+        "§ 294"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 0.5,
+      "ndcg@10": 0.6309297535714575
+    },
+    {
+      "id": 14,
+      "category": "komposita_begriffe",
+      "answerable": true,
+      "ranked": [
+        "§ 137",
+        "§ 300",
+        "§ 138",
+        "§ 141",
+        "§ 140",
+        "§ 302",
+        "§ 301",
+        "§ 299",
+        "§ 135",
+        "§ 243"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 15,
+      "category": "komposita_begriffe",
+      "answerable": true,
+      "ranked": [
+        "§ 141",
+        "§ 149",
+        "§ 302",
+        "§ 303",
+        "§ 138",
+        "§ 310",
+        "§ 148",
+        "§ 7",
+        "§ 301",
+        "§ 142"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 16,
+      "category": "komposita_begriffe",
+      "answerable": true,
+      "ranked": [
+        "§ 149",
+        "§ 148",
+        "§ 150",
+        "§ 310",
+        "§ 311",
+        "§ 130",
+        "§ 297",
+        "§ 350",
+        "§ 146",
+        "§ 312"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 17,
+      "category": "querverweise",
+      "answerable": true,
+      "ranked": [
+        "§ 83",
+        "§ 78",
+        "§ 249",
+        "§ 254",
+        "§ 82",
+        "§ 253",
+        "§ 251",
+        "§ 79",
+        "§ 80",
+        "§ 250"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 18,
+      "category": "querverweise",
+      "answerable": true,
+      "ranked": [
+        "§ 86",
+        "§ 257",
+        "§ 251",
+        "§ 80",
+        "§ 256",
+        "§ 84",
+        "Anl. 11",
+        "§ 255",
+        "§ 294",
+        "§ 127"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 19,
+      "category": "querverweise",
+      "answerable": true,
+      "ranked": [
+        "§ 306",
+        "§ 144",
+        "§ 305",
+        "§ 143",
+        "§ 151",
+        "§ 312",
+        "§ 150",
+        "§ 360",
+        "§ 107",
+        "§ 311"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 0.5,
+      "ndcg@10": 0.6509209298071326
+    },
+    {
+      "id": 20,
+      "category": "querverweise",
+      "answerable": true,
+      "ranked": [
+        "§ 80",
+        "§ 251",
+        "§ 382",
+        "Anl. 9",
+        "§ 2",
+        "Anl. 19",
+        "§ 79",
+        "§ 181",
+        "§ 250",
+        "§ 274"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 21,
+      "category": "querverweise",
+      "answerable": true,
+      "ranked": [
+        "§ 343",
+        "§ 344",
+        "§ 353",
+        "§ 348",
+        "§ 350",
+        "§ 336",
+        "§ 345",
+        "§ 346",
+        "§ 347",
+        "§ 342"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 22,
+      "category": "querverweise",
+      "answerable": true,
+      "ranked": [
+        "§ 365",
+        "§ 371",
+        "§ 97",
+        "§ 322",
+        "§ 267",
+        "§ 188",
+        "§ 155",
+        "§ 161",
+        "§ 206",
+        "§ 156"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 23,
+      "category": "abteilung_vs_gesetz",
+      "answerable": true,
+      "ranked": [
+        "01_richtlinie_direktvergabe",
+        "§ 46",
+        "§ 203",
+        "02_checkliste_eignungspruefung",
+        "§ 213",
+        "§ 66",
+        "§ 35",
+        "Anl. 11",
+        "§ 31",
+        "§ 36"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 24,
+      "category": "abteilung_vs_gesetz",
+      "answerable": true,
+      "ranked": [
+        "01_richtlinie_direktvergabe",
+        "§ 46",
+        "§ 12",
+        "§ 185",
+        "§ 47",
+        "02_checkliste_eignungspruefung",
+        "§ 213",
+        "§ 13",
+        "§ 367",
+        "§ 19"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 25,
+      "category": "abteilung_vs_gesetz",
+      "answerable": true,
+      "ranked": [
+        "02_checkliste_eignungspruefung",
+        "Anl. 11",
+        "Anl. 20",
+        "01_richtlinie_direktvergabe",
+        "Anl. 6",
+        "§ 5",
+        "Anl. 1",
+        "§ 27",
+        "§ 382",
+        "§ 187"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 26,
+      "category": "abteilung_vs_gesetz",
+      "answerable": true,
+      "ranked": [
+        "02_checkliste_eignungspruefung",
+        "§ 82",
+        "§ 253",
+        "§ 84",
+        "§ 252",
+        "§ 255",
+        "§ 251",
+        "§ 85",
+        "§ 86",
+        "§ 81"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 27,
+      "category": "negativ",
+      "answerable": false,
+      "ranked": [
+        "§ 349",
+        "§ 7",
+        "§ 62",
+        "§ 364",
+        "§ 93",
+        "Anl. 2",
+        "§ 59",
+        "§ 177",
+        "§ 66",
+        "§ 166"
+      ],
+      "abstained": false
+    },
+    {
+      "id": 28,
+      "category": "negativ",
+      "answerable": false,
+      "ranked": [
+        "§ 93",
+        "§ 7",
+        "§ 66",
+        "§ 364",
+        "§ 62",
+        "Anl. 2",
+        "§ 349",
+        "§ 177",
+        "§ 59",
+        "§ 166"
+      ],
+      "abstained": false
+    },
+    {
+      "id": 29,
+      "category": "negativ",
+      "answerable": false,
+      "ranked": [
+        "01_richtlinie_direktvergabe",
+        "02_checkliste_eignungspruefung",
+        "Anl. 19",
+        "Anl. 8",
+        "Anl. 4",
+        "Anl. 1",
+        "§ 269",
+        "§ 178",
+        "Anl. 7",
+        "§ 158"
+      ],
+      "abstained": false
+    },
+    {
+      "id": 30,
+      "category": "negativ",
+      "answerable": false,
+      "ranked": [
+        "§ 264",
+        "§ 93",
+        "§ 7",
+        "§ 364",
+        "§ 66",
+        "Anl. 2",
+        "§ 62",
+        "§ 177",
+        "§ 237",
+        "§ 166"
+      ],
+      "abstained": false
+    }
+  ]
+}

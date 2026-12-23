@@ -1,0 +1,280 @@
+{
+  "summary": {
+    "engine": "qmd",
+    "mode": "search",
+    "corpus_documents": 400,
+    "scored": 26,
+    "not_scored_missing_docs": [],
+    "recall@5": 0.0,
+    "mrr@5": 0.0,
+    "ndcg@10": 0.0,
+    "answerable_without_any_hit": 26,
+    "abstention": "4/4",
+    "latency_ms_p50": 157,
+    "latency_ms_p95": 200
+  },
+  "questions": [
+    {
+      "id": 1,
+      "category": "fakten_fristen",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 2,
+      "category": "fakten_fristen",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 3,
+      "category": "fakten_fristen",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 4,
+      "category": "fakten_fristen",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 5,
+      "category": "fakten_fristen",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 6,
+      "category": "fakten_fristen",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 7,
+      "category": "fakten_fristen",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 8,
+      "category": "fakten_fristen",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 9,
+      "category": "komposita_begriffe",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 10,
+      "category": "komposita_begriffe",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 11,
+      "category": "komposita_begriffe",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 12,
+      "category": "komposita_begriffe",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 13,
+      "category": "komposita_begriffe",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 14,
+      "category": "komposita_begriffe",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 15,
+      "category": "komposita_begriffe",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 16,
+      "category": "komposita_begriffe",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 17,
+      "category": "querverweise",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 18,
+      "category": "querverweise",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 19,
+      "category": "querverweise",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 20,
+      "category": "querverweise",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 21,
+      "category": "querverweise",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 22,
+      "category": "querverweise",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 23,
+      "category": "abteilung_vs_gesetz",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 24,
+      "category": "abteilung_vs_gesetz",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 25,
+      "category": "abteilung_vs_gesetz",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 26,
+      "category": "abteilung_vs_gesetz",
+      "answerable": true,
+      "ranked": [],
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "ndcg@10": 0.0
+    },
+    {
+      "id": 27,
+      "category": "negativ",
+      "answerable": false,
+      "ranked": [],
+      "abstained": true
+    },
+    {
+      "id": 28,
+      "category": "negativ",
+      "answerable": false,
+      "ranked": [],
+      "abstained": true
+    },
+    {
+      "id": 29,
+      "category": "negativ",
+      "answerable": false,
+      "ranked": [],
+      "abstained": true
+    },
+    {
+      "id": 30,
+      "category": "negativ",
+      "answerable": false,
+      "ranked": [],
+      "abstained": true
+    }
+  ]
+}

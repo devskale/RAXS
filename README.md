@@ -1,17 +1,51 @@
 # RAXS
 
-Public workspace for RAG experiments on **Austrian legal texts** (e.g., RIS / BVergG 2018) and **anonymized procurement documents**.
+Public RAG workbench for **fast search across Austrian legal texts** (RIS OGD API v2.6 — e.g., BVergG 2018, SchwellenwerteVO, AVG, Judikatur) combined with **pluggable department libraries** (*Abteilungsbibliotheken* — e.g., anonymized procurement guidelines, checklists, sample AABs).
 
-> **Data Policy:** This repository is strictly public. Only public Austrian legal texts, synthetic examples, and fully anonymized procedure texts belong here — **no real bidder data, no real tender submissions, and no credentials**.
+> **Data Policy:** This repository is strictly public. Only public Austrian legal texts, synthetic examples, and fully anonymized procedure/department texts belong here — **no real bidder data, no real tender submissions, and no credentials**.
 
-## Experiments
+## Repository Layout
 
-| Directory | Description | Status |
-|---|---|---|
-| [`RAX/`](RAX/) | Hybrid RAG pipeline (PostgreSQL `pgvector` + German BM25 + RRF + contextual chunking + query expansion + legal glossary) | Active baseline |
+```
+RAXS/
+├── VISION.md                   # Full architecture vision: Ö-Recht + Abteilungsbibliotheken + QMD/RAX/AustrianLegalLean
+├── corpus_builder/             # Step 0: Engine-neutral RIS OGD v2.6 -> 1 Markdown/§ + §-reference graph
+│   ├── ris_ingest.py           # Zero-dependency Python script (fair-use compliant)
+│   └── README.md
+├── sample_libraries/           # Synthetic/anonymized department libraries for 2-layer testing
+│   └── abt_einkauf_muster/     # Fictional guidelines (Law vs. stricter internal house rules)
+├── benchmarks/                 # Engine-neutral evaluation suites (QMD vs. RAX)
+│   ├── bvergg_30q.json         # 30Q suite: facts, German compounds, cross-refs, dept vs. law, negative
+│   └── eval_retrieval.py       # Recall@5, MRR@5, nDCG@10, latency, abstention
+├── QMD/                        # Pinned upstream QMD (no fork) + thin Python layer
+└── RAX/                        # Python Hybrid RAG baseline + docs/review & SOTA reports
+```
 
-## Principles
+## Step 0 — Build the Shared Corpus (for both QMD and RAX)
 
-- Reproducible RAG experiments (chunking, embeddings, hybrid retrieval, reranking, evaluation)
-- OpenAI-compatible LLM & embedding interfaces (local Ollama, vLLM, or cloud endpoints via `.env.local`)
-- LLM-as-judge benchmarks over public Austrian legal corpora and anonymized sample procedures
+```bash
+# Default: published lean4austrianlaw dataset (RIS, CC BY 4.0), takes seconds
+python3 corpus_builder/lean_import.py
+
+# Alternative: fetch directly from RIS (BKA fair-use: 2.1s/req, ~15 min)
+python3 corpus_builder/ris_ingest.py --law "BVergG 2018" --out corpus/bvergg_2018
+```
+
+This creates `corpus/bvergg_2018/*.md` (1 structured Markdown file with YAML frontmatter per `§`), `references_graph.json`, and `manifest.json` — ready to be indexed identically by **QMD v2.9+** and **RAX**.
+
+## Experiment Tracks
+
+| Track | Engine | Storage | Focus / Role | Status |
+|---|---|---|---|---|
+| **Step 0 (`corpus_builder/` + `benchmarks/`)** | Shared RIS + synthetic dept corpus | Engine-neutral Markdown + JSON | Single source of truth for fair A/B tests | Ready |
+| [`QMD/`](QMD/) *(Step 1)* | Upstream [`tobi/qmd`](https://github.com/tobi/qmd) v2.9+ | SQLite (`FTS5` + `sqlite-vec`) | Zero-infra instant search, Collections, DGX remote embeddings, Cache & MCP | BM25 runs, embeddings open |
+| [`RAX/`](RAX/) | Python Hybrid RAG | Postgres (`pgvector`+`pg_search`) / Qdrant *(TBD)* | German BM25/Sparse, DGX reranker, §-graph, legal glossary, synthesis & ACLs | Baseline + Review done |
+| [`devskale/AustrianLegalLean`](https://github.com/devskale/AustrianLegalLean) *(external)* | Lean 4 formal proofs | Separate repo | Deterministic `verify` layer for thresholds & 4-law cross-references | External integration planned |
+
+## Reports & Docs
+
+- [issues/001_step0_to_step3_benchmark_plan.md](issues/001_step0_to_step3_benchmark_plan.md) — **Active Handoff Plan / Issue:** Step 0 → Step 3 (RIS corpus, DGX inference, QMD vs. RAX benchmark, `AustrianLegalLean` integration)
+- [VISION.md](VISION.md) — Full product & architecture vision (2-layer search, 3 combined worlds, 7 enrichment features, roadmap)
+- [RAX/docs/review_2026-12.md](RAX/docs/review_2026-12.md) — Full code & architecture review of `RAX` (11 bugs + modernization plan)
+- [RAX/docs/sota_comparison_2026.md](RAX/docs/sota_comparison_2026.md) — Head-to-head comparison of `RAX` vs. late-2026 SOTA (embeddings, rerankers, RIS, DGX experiment matrix `E0`–`E3`)
+- [RAX/docs/README.md](RAX/docs/README.md) — `RAX` documentation index

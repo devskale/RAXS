@@ -1,0 +1,7 @@
+{
+  "name": "raxs-qmd-track",
+  "private": true,
+  "description": "Pinned upstream tobi/qmd (no fork)",
+  "scripts": { "qmd": "qmd" },
+  "dependencies": { "@tobilu/qmd": "2.9.0" }
+}

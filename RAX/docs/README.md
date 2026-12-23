@@ -14,3 +14,9 @@ Evaluation methodology: LLM-as-judge vs. keyword matching, question file format,
 
 ### [limitations.md](limitations.md)
 Known issues and engineering lessons: duplicate content, cross-document/multi-hop queries, contextualization cost/benefit, table parsing, negation queries, and judge non-determinism.
+
+### [review_2026-12.md](review_2026-12.md)
+Full code review (11 concrete bugs), architecture audit, and modernization plan.
+
+### [sota_comparison_2026.md](sota_comparison_2026.md)
+Head-to-head comparison of RAX against late-2026 SOTA for Austrian Legal RAG (embeddings, neural rerankers, sparse/BM25, parent-child + §-graph, DGX experiment matrix).

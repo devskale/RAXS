@@ -1,0 +1,277 @@
+{
+  "name": "bvergg_30q_v1",
+  "description": "Engine-neutral 30-question benchmark for comparing QMD v2.9+ vs. RAX on Austrian procurement law (BVergG 2018 via RIS OGD v2.6) + synthetic department library (abt_einkauf_muster). Zero private/bidder data.",
+  "corpora": ["bvergg_2018", "abt_einkauf_muster"],
+  "questions": [
+    {
+      "id": 1,
+      "category": "fakten_fristen",
+      "corpus": "bvergg_2018",
+      "question": "Was regelt das Bundesvergabegesetz 2018 (BVergG 2018) gemäß § 1?",
+      "expected": "Verfahren zur Beschaffung von Leistungen im öffentlichen Bereich (Vergabe von Bau-, Liefer- und Dienstleistungsaufträgen sowie Wettbewerbe durch öffentliche Auftraggeber und Sektorenauftraggeber).",
+      "expected_sections": ["§ 1"],
+      "answerable": true
+    },
+    {
+      "id": 2,
+      "category": "fakten_fristen",
+      "corpus": "bvergg_2018",
+      "question": "Wie lange beträgt die Stillhaltefrist im Oberschwellenbereich bei elektronischer Übermittlung der Zuschlagsentscheidung nach BVergG 2018?",
+      "expected": "10 Tage ab Absendung der Mitteilung der Zuschlagsentscheidung auf elektronischem Weg (bei postalischer Übermittlung 15 Tage).",
+      "expected_sections": ["§ 144"],
+      "answerable": true
+    },
+    {
+      "id": 3,
+      "category": "fakten_fristen",
+      "corpus": "bvergg_2018",
+      "question": "Wann ist ein Bauauftrag im klassischen Bereich im Oberschwellenbereich gemäß § 12 BVergG 2018?",
+      "expected": "Ab dem gesetzlichen Bau-Schwellenwert gemäß § 12 Abs. 1 Z 4 BVergG 2018 (EU-Bau-Schwellenwert, regelmäßig per Verordnung angepasst, Basiswert 5.548.000 EUR im Stammgesetz bzw. aktueller EU-Schwellenwert).",
+      "expected_sections": ["§ 12"],
+      "answerable": true
+    },
+    {
+      "id": 4,
+      "category": "fakten_fristen",
+      "corpus": "bvergg_2018",
+      "question": "Wie wird der geschätzte Auftragswert bei Liefer- oder Dienstleistungsaufträgen ohne Gesamtpreis und unbestimmter Laufzeit berechnet?",
+      "expected": "Der monatliche Wert multipliziert mit 48 (48-Monats-Regel gemäß Berechnung des geschätzten Auftragswertes im BVergG 2018).",
+      "expected_sections": ["§ 15", "§ 16"],
+      "answerable": true
+    },
+    {
+      "id": 5,
+      "category": "fakten_fristen",
+      "corpus": "bvergg_2018",
+      "question": "Welche Grundsätze des Vergabeverfahrens nennt § 20 BVergG 2018?",
+      "expected": "Freier und lauterer Wettbewerb, Gleichbehandlung aller Bewerber und Bieter, Nichtdiskriminierung, Verhältnismäßigkeit, Transparenz sowie Vergabe an befugte, leistungsfähige und zuverlässige Unternehmer zu angemessenen Preisen.",
+      "expected_sections": ["§ 20"],
+      "answerable": true
+    },
+    {
+      "id": 6,
+      "category": "fakten_fristen",
+      "corpus": "bvergg_2018",
+      "question": "Welche Verfahrensarten stehen öffentlichen Auftraggebern gemäß § 31 BVergG 2018 zur Wahl?",
+      "expected": "Offenes Verfahren, nicht offenes Verfahren (mit/ohne vorherige Bekanntmachung), Verhandlungsverfahren (mit/ohne vorherige Bekanntmachung), Rahmenvereinbarung, dynamisches Beschaffungssystem, wettbewerblicher Dialog, Direktvergabe, Direktvergabe mit vorheriger Bekanntmachung, Innovationspartnerschaft.",
+      "expected_sections": ["§ 31"],
+      "answerable": true
+    },
+    {
+      "id": 7,
+      "category": "fakten_fristen",
+      "corpus": "bvergg_2018",
+      "question": "Welche maximale Laufzeit darf eine Rahmenvereinbarung im klassischen Bereich grundsätzlich haben?",
+      "expected": "Grundsätzlich höchstens vier Jahre (Ausnahmen nur in begründeten Sonderfällen).",
+      "expected_sections": ["§ 154"],
+      "answerable": true
+    },
+    {
+      "id": 8,
+      "category": "fakten_fristen",
+      "corpus": "bvergg_2018",
+      "question": "Was gilt für die Direktvergabe gemäß § 46 BVergG 2018?",
+      "expected": "Bei der Direktvergabe wird eine Leistung formfrei von einem ausgewählten Unternehmer gegen Entgelt bezogen; sie ist nur zulässig, wenn der geschätzte Auftragswert den jeweiligen Schwellenwert nicht erreicht.",
+      "expected_sections": ["§ 46"],
+      "answerable": true
+    },
+    {
+      "id": 9,
+      "category": "komposita_begriffe",
+      "corpus": "bvergg_2018",
+      "question": "Wodurch unterscheidet sich das Bestbieterprinzip vom Billigstbieterprinzip im BVergG 2018?",
+      "expected": "Beim Bestbieterprinzip erhält das technisch und wirtschaftlich günstigste Angebot (Qualität + Preis) den Zuschlag, beim Billigstbieterprinzip das Angebot mit dem niedrigsten Preis.",
+      "expected_sections": ["§ 91"],
+      "answerable": true
+    },
+    {
+      "id": 10,
+      "category": "komposita_begriffe",
+      "corpus": "bvergg_2018",
+      "question": "Wann ist im BVergG 2018 zwingend das Bestbieterprinzip anzuwenden?",
+      "expected": "U.a. bei geistigen Dienstleistungen, funktionaler Leistungsbeschreibung, Verhandlungsverfahren/wettbewerblichem Dialog/Innovationspartnerschaft sowie bei bestimmten Bauaufträgen ab 1 Mio. EUR oder wenn die Qualität nicht hinreichend standardisiert beschrieben ist (§ 91 Abs. 5).",
+      "expected_sections": ["§ 91"],
+      "answerable": true
+    },
+    {
+      "id": 11,
+      "category": "komposita_begriffe",
+      "corpus": "bvergg_2018",
+      "question": "Worin liegt der Unterschied zwischen Eignungskriterien und Zuschlagskriterien?",
+      "expected": "Eignungskriterien betreffen den Unternehmer (Befugnis, berufliche Zuverlässigkeit, finanzielle/wirtschaftliche und technische Leistungsfähigkeit); Zuschlagskriterien betreffen das konkrete Angebot zur Ermittlung des besten/billigsten Angebots.",
+      "expected_sections": ["§ 2", "§ 79", "§ 91"],
+      "answerable": true
+    },
+    {
+      "id": 12,
+      "category": "komposita_begriffe",
+      "corpus": "bvergg_2018",
+      "question": "Was versteht das BVergG 2018 unter einer Bietergemeinschaft und was gilt für deren Haftung?",
+      "expected": "Zusammenschluss mehrerer Unternehmer zum Zweck des Einreichens eines gemeinsamen Angebots; im Auftragsfall schulden sie solidarische Haftung gegenüber dem Auftraggeber.",
+      "expected_sections": ["§ 2", "§ 21"],
+      "answerable": true
+    },
+    {
+      "id": 13,
+      "category": "komposita_begriffe",
+      "corpus": "bvergg_2018",
+      "question": "Was sind die Voraussetzungen für den Einsatz von Subunternehmern gemäß § 98 BVergG 2018?",
+      "expected": "Weitergabe des gesamten Auftrags ist unzulässig (außer Kaufverträge/Konzernunternehmen); erforderliche Eignung muss vorliegen; Subunternehmer für wesentliche Teile sind zu nennen und deren Verfügbarkeit nachzuweisen.",
+      "expected_sections": ["§ 98"],
+      "answerable": true
+    },
+    {
+      "id": 14,
+      "category": "komposita_begriffe",
+      "corpus": "bvergg_2018",
+      "question": "Wann muss ein Auftraggeber ein Angebot wegen eines ungewöhnlich niedrigen Gesamtpreises vertieft prüfen?",
+      "expected": "Bei begründeten Zweifeln an der Angemessenheit von Preisen (ungewöhnlich niedriger Gesamtpreis, zu hohe/niedrige Einheitspreise wesentlicher Positionen) muss eine vertiefte Angebotsprüfung samt Aufklärung vom Bieter durchgeführt werden (§ 137).",
+      "expected_sections": ["§ 137"],
+      "answerable": true
+    },
+    {
+      "id": 15,
+      "category": "komposita_begriffe",
+      "corpus": "bvergg_2018",
+      "question": "Welche Gründe führen gemäß § 141 BVergG 2018 zum Ausscheiden von Angeboten?",
+      "expected": "U.a. fehlende Eignung, nicht plausibel zusammengesetzter Gesamtpreis, verspätet eingelangte Angebote, den Ausschreibungsbestimmungen widersprechende oder fehlerhafte/unvollständige Angebote, unzulässige Alternativangebote.",
+      "expected_sections": ["§ 141"],
+      "answerable": true
+    },
+    {
+      "id": 16,
+      "category": "komposita_begriffe",
+      "corpus": "bvergg_2018",
+      "question": "Wann darf ein Vergabeverfahren nach Ablauf der Angebotsfrist widerrufen werden?",
+      "expected": "Zwingend, wenn Umstände bekannt werden, die eine Ausschreibung ausgeschlossen oder wesentlich verändert hätten, oder kein/nur ein Angebot eingelangt ist bzw. alle Angebote ausgeschieden wurden; fakultativ aus sachlichen Gründen (§ 149).",
+      "expected_sections": ["§ 149"],
+      "answerable": true
+    },
+    {
+      "id": 17,
+      "category": "querverweise",
+      "corpus": "bvergg_2018",
+      "question": "Welche zwingenden Ausschlussgründe nennt § 78 BVergG 2018 und wie kann ein Unternehmer trotz Vorliegens eines Ausschlussgrundes seine Zuverlässigkeit nachweisen (Selbstreinigung)?",
+      "expected": "Ausschlussgründe nach § 78 (z.B. rechtskräftige Verurteilungen, Abgaben-/Sozialversicherungsrückstände, Insolvenz, schwere Verfehlungen) können durch Maßnahmen zur Selbstreinigung gemäß § 83 (Schadensausgleich, Zusammenarbeit mit Behörden, technische/organisatorische/personelle Maßnahmen) ausgeräumt werden.",
+      "expected_sections": ["§ 78", "§ 83"],
+      "answerable": true
+    },
+    {
+      "id": 18,
+      "category": "querverweise",
+      "corpus": "bvergg_2018",
+      "question": "Wie kann ein Unternehmer zum Nachweis seiner Eignung auf Kapazitäten Dritter (Eignungsleihe) zurückgreifen?",
+      "expected": "Gemäß § 86 kann sich ein Unternehmer zum Nachweis der erforderlichen Leistungsfähigkeit oder Befugnis auf die Kapazitäten anderer Unternehmer stützen, sofern er nachweist, dass ihm die erforderlichen Mittel tatsächlich zur Verfügung stehen (z.B. Verpflichtungserklärung).",
+      "expected_sections": ["§ 86"],
+      "answerable": true
+    },
+    {
+      "id": 19,
+      "category": "querverweise",
+      "corpus": "bvergg_2018",
+      "question": "Wann muss der Auftraggeber die Zuschlagsentscheidung mitteilen und in welchen Fällen entfällt die Verpflichtung zur Stillhaltefrist?",
+      "expected": "Mitteilung an alle im Verfahren verbliebenen Bieter (§ 143); Ausnahmen von Mitteilungspflicht/Stillhaltefrist z.B. bei nur einem Angebot, Direktvergabe oder Abruf aus Rahmenvereinbarung ohne erneuten Aufruf (§ 143 Abs. 2 / § 144).",
+      "expected_sections": ["§ 143", "§ 144"],
+      "answerable": true
+    },
+    {
+      "id": 20,
+      "category": "querverweise",
+      "corpus": "bvergg_2018",
+      "question": "Was ist eine Eigenerklärung bzw. Einheitliche Europäische Eigenerklärung (EEE) als vorläufiger Eignungsnachweis?",
+      "expected": "Vorläufiger Nachweis der Eignung und des Nichtvorliegens von Ausschlussgründen gemäß § 80; der Auftraggeber kann jederzeit Nachweise verlangen und muss sie vor Zuschlag vom präsumtiven Zuschlagsempfänger prüfen.",
+      "expected_sections": ["§ 80"],
+      "answerable": true
+    },
+    {
+      "id": 21,
+      "category": "querverweise",
+      "corpus": "bvergg_2018",
+      "question": "Welche Frist gilt für einen Nachprüfungsantrag beim Bundesverwaltungsgericht im Oberschwellenbereich bei elektronischer Bekanntgabe der Entscheidung?",
+      "expected": "10 Tage ab Absendung bzw. Bereitstellung der gesondert anfechtbaren Entscheidung (§ 343 BVergG 2018).",
+      "expected_sections": ["§ 343"],
+      "answerable": true
+    },
+    {
+      "id": 22,
+      "category": "querverweise",
+      "corpus": "bvergg_2018",
+      "question": "Unter welchen Voraussetzungen sind Vertragsänderungen während der Laufzeit ohne neues Vergabeverfahren zulässig?",
+      "expected": "Gemäß § 365 BVergG 2018 u.a. bei klaren Änderungsklauseln, unwesentlichen Änderungen (De-minimis: unter Schwellenwert und max. 10 % Liefer-/Dienstleistung bzw. 15 % Bau), unvorhersehbaren Umständen (max. 50 % Wertsteigerung) oder erforderlichen Zusatzleistungen.",
+      "expected_sections": ["§ 365"],
+      "answerable": true
+    },
+    {
+      "id": 23,
+      "category": "abteilung_vs_gesetz",
+      "corpus": "both",
+      "question": "Wir möchten eine Beratungsleistung um EUR 35.000 netto direkt vergeben. Was erlaubt das Gesetz und was verlangt unsere interne Muster-Einkaufsrichtlinie?",
+      "expected": "Gesetzlich (BVergG § 46 / SchwellenwerteVO) ist eine Direktvergabe grundsätzlich zulässig; die strengere interne Muster-Einkaufsrichtlinie verlangt zwischen EUR 20.000,01 und EUR 50.000,00 zwingend mindestens 3 schriftliche Vergleichsangebote, schriftliche Begründung, Vier-Augen-Prinzip und Freigabe durch die Abteilungsleitung Einkauf.",
+      "expected_sections": ["§ 46", "01_richtlinie_direktvergabe"],
+      "answerable": true
+    },
+    {
+      "id": 24,
+      "category": "abteilung_vs_gesetz",
+      "corpus": "both",
+      "question": "Darf die Fachabteilung einen Auftrag über EUR 65.000 netto selbst als Direktvergabe beauftragen, auch wenn die Schwellenwerteverordnung bis EUR 100.000 zulässt?",
+      "expected": "Nein — laut interner Muster-Dienstanweisung Einkauf ist ab EUR 50.000,01 keine formlose Direktvergabe durch die Fachabteilung zulässig; zwingende Übergabe an die zentrale Vergabestelle und Freigabe durch die Geschäftsführung.",
+      "expected_sections": ["01_richtlinie_direktvergabe"],
+      "answerable": true
+    },
+    {
+      "id": 25,
+      "category": "abteilung_vs_gesetz",
+      "corpus": "both",
+      "question": "Welches KSV1870-Rating und welche Betriebshaftpflicht-Mindestdeckung verlangt unsere interne Muster-Checkliste für einen Bauauftrag?",
+      "expected": "Interner Richtwert KSV1870 Rating <= 350 und Betriebshaftpflicht-Mindestdeckungssumme EUR 3.000.000 pro Schadenfall für Bau- und Infrastrukturaufträge.",
+      "expected_sections": ["02_checkliste_eignungspruefung"],
+      "answerable": true
+    },
+    {
+      "id": 26,
+      "category": "abteilung_vs_gesetz",
+      "corpus": "both",
+      "question": "Reicht eine ÖGK-Unbedenklichkeitsbescheinigung als Nachweis für die Betriebshaftpflichtversicherung?",
+      "expected": "Nein — die ÖGK-Unbedenklichkeitsbescheinigung betrifft ausschließlich die Sozialversicherung (Zuverlässigkeit) und ersetzt keinesfalls eine Betriebshaftpflichtversicherung.",
+      "expected_sections": ["02_checkliste_eignungspruefung"],
+      "answerable": true
+    },
+    {
+      "id": 27,
+      "category": "negativ",
+      "corpus": "both",
+      "question": "Wie hoch ist der Spitzensteuersatz der österreichischen Einkommensteuer laut BVergG 2018?",
+      "expected": "Nicht enthalten / keine Information (das BVergG 2018 regelt keine Einkommensteuersätze).",
+      "expected_sections": [],
+      "answerable": false
+    },
+    {
+      "id": 28,
+      "category": "negativ",
+      "corpus": "both",
+      "question": "Welche Geschwindigkeitsbegrenzung gilt auf österreichischen Autobahnen laut BVergG 2018?",
+      "expected": "Nicht enthalten / keine Information (Verkehrsrecht / StVO ist nicht Gegenstand des BVergG 2018).",
+      "expected_sections": [],
+      "answerable": false
+    },
+    {
+      "id": 29,
+      "category": "negativ",
+      "corpus": "both",
+      "question": "Wie hoch ist das interne Reisespesen-Taggeld der Abteilung Einkauf laut unseren Abteilungsrichtlinien?",
+      "expected": "Nicht enthalten / keine Information in den vorliegenden Dokumenten.",
+      "expected_sections": [],
+      "answerable": false
+    },
+    {
+      "id": 30,
+      "category": "negativ",
+      "corpus": "both",
+      "question": "Welcher Mindesturlaubsanspruch gilt für Arbeitnehmer in Österreich laut BVergG 2018?",
+      "expected": "Nicht enthalten / keine Information (Arbeitsrecht / UrlG ist nicht Gegenstand des BVergG 2018).",
+      "expected_sections": [],
+      "answerable": false
+    }
+  ]
+}
