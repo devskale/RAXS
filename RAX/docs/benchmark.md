@@ -145,6 +145,7 @@ What the failures taught:
 - Fee tables of the states are read row by row: a naive conversion had assigned one amount to the wrong procedure.
 
 Limits: solutions and judgement were not reviewed by lawyers, the judge is the answering model, and results fluctuate by one or two questions.
+Eight questions that need a legal opinion are listed in [legal_review.md](../../benchmarks/legal_review.md) (German).
 Full texts of decisions are not covered, only holdings (next section).
 
 ```bash
