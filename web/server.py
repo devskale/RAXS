@@ -84,10 +84,12 @@ def search_law(question: str, audience: Audience = "auto", limit: int = 5) -> di
 
 
 @mcp.tool(annotations=READ_ONLY)
-def get_section(section: str) -> dict:
-    """Read one section or annex, e.g. "§ 144" or "Anhang XVI", for state law with its short name, e.g. "WVRG 2020 § 19", split into Absätze."""
+def get_section(section: str, on: datetime.date | None = None) -> dict:
+    """`on` (YYYY-MM-DD) returns the wording of that day: procedures keep the law of the day they were started.
+
+    Read one section or annex, e.g. "§ 144" or "Anhang XVI", for state law with its short name, e.g. "WVRG 2020 § 19", split into Absätze."""
     try:
-        return core.get_section(section)
+        return core.get_section(section, on)
     except KeyError:
         raise ToolError(f"No such section in the BVergG 2018: {section[:40]}") from None
 
@@ -179,12 +181,12 @@ def api_search(body: SearchRequest) -> dict:
 
 
 @app.get("/api/section/{section}")
-def api_section(section: str) -> dict:
+def api_section(section: str, on: datetime.date | None = None) -> dict:
     try:
-        result = core.get_section(section)
+        result = core.get_section(section, on)
     except KeyError:
         raise HTTPException(404, "Diesen Paragrafen gibt es hier nicht.") from None
-    return {**result, "citations": core.section_citations(result["section"]), "references": core.get_references(section)}
+    return {**result, "citations": core.section_citations(section if section in core.cases.by_id() else result["section"]), "references": core.get_references(section)}
 
 
 @app.get("/api/outline")
@@ -240,7 +242,7 @@ def llms_txt() -> str:
 - MCP (streamable HTTP, read-only): /mcp/ with search_law, get_section, get_references, ask_law
 - OpenAPI: /openapi.json
 - POST /api/search {{"question": "...", "audience": "auto|public|sectors"}}: matching sections with text, date and RIS link
-- GET /api/section/144 or /api/section/Anhang XVI, state law /api/section/WVRG 2020 § 19: one section, split into Absätze, with references
+- GET /api/section/144 or /api/section/Anhang XVI, state law /api/section/WVRG 2020 § 19, a court decision by the `section` of a search result: one section, split into Absätze, with references; `?on=2025-06-30` returns the wording of that day
 - POST /api/ask {{"question": "..."}}: generated answer; `citations[].status` is ok, mentioned, wrong_item, wrong_source or missing; `decision` is computed by rule
 
 Prefer search and section, and cite section, Absatz and ris_url. Generated answers are not legal advice.

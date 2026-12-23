@@ -1,0 +1,350 @@
+[
+ {
+  "id": 1,
+  "category": "alt",
+  "question": "Eine Gemeinde hat 2019 einen Bauauftrag um 150 000 Euro direkt vergeben. War das zulässig?",
+  "gold": "Nein. Für 2019 eingeleitete Verfahren lag die Grenze der Direktvergabe bei 100 000 Euro (§ 46 Abs. 2 in Verbindung mit der Schwellenwerteverordnung 2018).",
+  "text": "## Zulässigkeit der Direktvergabe eines Bauauftrags über 150 000 Euro durch eine Gemeinde im Jahr 2019\n\n**Zulässige Auftragsarten im Unterschwellenbereich:**\nDie Vergabe von Aufträgen hat im Wege eines der in § 31 Abs. 1 BVergG 2018 genannten Verfahren zu erfolgen, wozu auch die Direktvergabe gehört [4].\n\n**Schwellenwertprüfung:**\nDer geschätzte Auftragswert von 150 000 Euro liegt unter dem Schwellenwert von 5 548 000 Euro für Bauaufträge (§ 12 Abs. 1 Z 4), sodass der Unterschwellenbereich vorliegt [6].\n\n**Grenze für die Direktvergabe:**\nEine Direktvergabe ist ausschließlich zulässig, wenn der geschätzte Auftragswert 100 000 Euro nicht erreicht [1]. Bei Verfahren, die bis 31.12.2019 eingeleitet wurden, gilt dabei nach der Schwellenwerteverordnung 2018 eine Grenze von 100 000 Euro (§ 46 Abs. 2).\n\n**Vergleich:**\nDer Auftragswert von 150 000 Euro übersteigt die Grenze von 100 000 Euro für die Direktvergabe.\n\n**Ergebnis: Nein, die Direktvergabe war nicht zulässig**, weil der geschätzte Auftragswert von 150 000 Euro die Grenze von 100 000 Euro für die Direktvergabe erreicht bzw. übersteigt [1].\n\n**Alternative Verfahren:**\nHätte die Gemeinde im Unterschwellenbereich ein Bauauftrag über 150 000 Euro vergeben wollen, wäre eine Direktvergabe mit vorheriger Bekanntmachung zulässig gewesen (unter 500 000 Euro, § 47 Abs. 2 Z 2) [2].\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 35.6,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Schwellenwerte für Bauaufträge oberhalb Schwellenwert",
+    "direkte Vergabe ohne Ausschreibung Ausnahmen Bauaufträge",
+    "Unterschwellenvergabe Bau- und Lieferaufträge Vergabebedingungen",
+    "Auftragswertberechnung bei Bauaufträgen Schätzung geschätzter Wert"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein, nicht zulässig), nennt die korrekte Grenze von 100.000 Euro für 2019 und verweist korrekt auf § 46 Abs. 2 iVm Schwellenwerteverordnung 2018. Auch die Zusatzinformation zur Direktvergabe mit vorheriger Bekanntmachung (unter 500.000 Euro, § 47 Abs. 2 Z 2) ist korrekt. Die Erwähnung des Schwellenwerts von 5.548.000 Euro ist虽 nicht Teil der direkten Lösung, aber kein Fehler, da sie den Unterschwellenbereich korrekt einordnet.",
+  "ok": true
+ },
+ {
+  "id": 2,
+  "category": "heute",
+  "question": "Darf eine Gemeinde heute einen Bauauftrag um 150 000 Euro direkt vergeben?",
+  "gold": "Ja, bei Bauaufträgen gilt seit 1.3.2026 die Grenze von 200 000 Euro. Über 50 000 Euro muss sie sich um drei Angebote oder Preisauskünfte bemühen.",
+  "text": "## Antwort\n\nJa, eine Gemeinde darf einen Bauauftrag im Wert von 150 000 Euro im Wege der Direktvergabe vergeben.\n\n**Begründung:**\n\n1. **Auftragsart:** Es handelt sich um einen Bauauftrag im Sinne des § 5 BVergG 2018.\n\n2. **Schwellenbereich:** Der geschätzte Auftragswert von 150 000 Euro liegt unter dem Schwellenwert von 5 404 000 Euro für Bauaufträge (§ 12 Abs. 1 Z 4), sodass das Verfahren im Unterschwellenbereich liegt [7] § 12 Abs. 1 und Abs. 3.\n\n3. **Zulässigkeit der Direktvergabe:** Eine Direktvergabe bei Bauaufträgen ist ausschließlich zulässig, wenn der geschätzte Auftragswert 200 000 Euro nicht erreicht [1] § 46 Abs. 2 Z 1. Der Auftragswert von 150 000 Euro liegt unter dieser Grenze.\n\n4. **Zusatzpflichten:** Da der geschätzte Auftragswert 50 000 Euro übersteigt, hat sich die Gemeinde um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften zu bemühen, sofern dem nicht sachliche Gründe entgegenstehen [1] § 46 Abs. 4. Die eingeholten Angebote und das Vorgehen sind zu dokumentieren [1] § 46 Abs. 5.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 31.6,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftragswertberechnung Bauauftragsleistungen Schwellenwerte",
+    "direkte Vergabe ohne Ausschreibung Ausnahmen Bauaufträge",
+    "Auftragswertberechnung Schwellenwerte für Bau- und Lieferaufträge",
+    "Unterschwellenvergabe Bauaufträge Vergabebedingungen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum selben Ergebnis (ja, Direktvergabe zulässig), nennt die korrekte Grenze von 200.000 Euro für Bauaufträge (§ 46 Abs. 2 Z 1) und die Pflicht zur Einholung von drei Angeboten bei Überschreitung von 50.000 Euro – exakt wie die Lösung. Der Hinweis auf den Unterschwellenbereich und die Zusatzpflichten sind korrekte Ergänzungen.",
+  "ok": true
+ },
+ {
+  "id": 3,
+  "category": "grenztag",
+  "question": "Unsere Gemeinde hat am 28.2.2026 eine Direktvergabe über Büromöbel um 142 000 Euro eingeleitet. Durfte sie das?",
+  "gold": "Ja. Am 28.2.2026 lag die Grenze bei 143 000 Euro (Schwellenwerteverordnung 2025), 142 000 Euro erreichen sie nicht.",
+  "text": "## Antwort\n\nDie Gemeinde ist eine klassische öffentliche Auftraggeberin (2. Teil BVergG 2018); für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n**Regel:** Eine Direktvergabe ist ausschließlich zulässig, wenn der geschätzte Auftragswert 143 000 Euro nicht erreicht [1] (§ 46 Abs. 2). Da die Gemeinde nicht in Anhang III genannt ist, liegt der relevante Schwellenwert für Liefer- und Dienstleistungsaufträge bei 216 000 Euro [6] (§ 12 Abs. 1 Z 3), sodass der Auftrag im Unterschwellenbereich liegt.\n\n**Vergleich:** Der Auftragswert von 142 000 Euro ist kleiner als die Grenze von 143 000 Euro.\n\n**Ergebnis:** Ja, die Gemeinde durfte die Büromöbel im Wege der Direktvergabe vergeben.\n\n---\n\nDie Entscheidung (Ra 2022/04/0131) ist älter als die heutige Fassung von § 46 und kann eine frühere betreffen.",
+  "seconds": 28.4,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Schwellenwerte für Auftragsvergabe Gemeinde Supplies Services",
+    "Auftragswert Schwellenwertberechnung Schwellenwerte supplies services",
+    "Voraussetzungen für unangekündigte Direktvergabe Vergabe",
+    "Ausnahmen von Ausschreibungspflicht Schwellenwerte unterschritten supplies services"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Ja, Direktvergabe zulässig) mit dem richtigen Betrag (142.000 < 143.000). Die Nennung des 216.000-Euro-Werts aus § 12 Abs. 1 Z 3 ist zwar thematisch verfehlt (das ist die Oberschwellenbereichsgrenze, nicht die Direktvergabegrenze), wird aber nicht als Grenze für die Direktvergabe ausgegeben und führt nicht zu einem falschen Ergebnis oder falschen Betrag in der Entscheidung.",
+  "ok": true
+ },
+ {
+  "id": 4,
+  "category": "grenztag",
+  "question": "Unsere Gemeinde hat am 1. März 2026 eine Direktvergabe über Büromöbel um 142 000 Euro eingeleitet. Durfte sie das?",
+  "gold": "Nein. Seit 1.3.2026 gilt für Lieferaufträge die Grenze von 140 000 Euro.",
+  "text": "## Ergebnis: Nein, die Gemeinde durfte das nicht.\n\n**Zulässigkeit der Direktvergabe:**\n\nEine Direktvergabe ist für öffentliche Auftraggeber im Unterschwellenbereich ausschließlich zulässig, wenn bei Liefer- und Dienstleistungsaufträgen der geschätzte Auftragswert den in § 12 Abs. 1 Z 1 genannten Betrag nicht erreicht, also unter 140 000 Euro liegt [1] § 46 Abs. 2 Z 2.\n\n**Subsumtion:**\n\nDer Auftragswert von 142 000 Euro übersteigt die Grenze von 140 000 Euro. Die Direktvergabe ist daher nicht zulässig.\n\n**Einordnung:**\n\nDer Auftrag liegt mit 142 000 Euro unter dem Schwellenwert von 216 000 Euro für alle übrigen Liefer- und Dienstleistungsaufträge [6] § 12 Abs. 1 Z 3 und befindet sich somit im Unterschwellenbereich. Allerdings reicht das nicht für eine Direktvergabe aus – diese Grenze liegt bei 140 000 Euro. Auch eine Direktvergabe mit vorheriger Bekanntmachung ist nicht zulässig, da dieselbe Obergrenze von 140 000 Euro gilt [2] § 47 Abs. 2 Z 1.\n\n**Folge:**\n\nBei 142 000 Euro kommt als Verfahren nur ein Vergabeverfahren vor, das nicht auf der Direktvergabe beruht – etwa ein nicht offenes Verfahren oder ein Verhandlungsverfahren.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen [4] § 213.\n\nDie Entscheidung (Ra 2023/04/0060) ist älter als die heutige Fassung von § 46 und kann eine frühere betreffen.",
+  "seconds": 34.6,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftragswert Schwellenwerte für Liefer- und Dienstleistungsaufträge Gemeinde",
+    "direkte Auftragsvergabe ohne Ausschreibung Zulässigkeit Auftragswert",
+    "Untergrenze Auftragswert unter der keine Ausschreibung",
+    "Ausnahmen von Angebotsvergleichen und Ausschreibungen bei Aufträgen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein, Direktvergabe unzulässig) und nennt die korrekte Grenze von 140.000 Euro für Lieferaufträge ab 1.3.2026 gemäß § 46 Abs. 2 Z 2. Die Einordnung als Unterschwellenbereich und der Hinweis auf § 47 Abs. 2 Z 1 sind korrekt. Es werden keine falschen Beträge, Fristen oder Zuordnungen genannt.",
+  "ok": true
+ },
+ {
+  "id": 5,
+  "category": "offen",
+  "question": "Eine Stadt hat 2026 einen Bauauftrag um 150 000 Euro direkt vergeben. War das zulässig?",
+  "gold": "Es hängt vom Tag der Einleitung ab: bis 28.2.2026 nein (Grenze 143 000 Euro), ab 1.3.2026 ja (Grenze 200 000 Euro).",
+  "text": "Ob die Direktvergabe zulässig war, hängt davon ab, wann das Verfahren eingeleitet wurde.\n\n**Grundsatz:** Eine Direktvergabe bei Bauaufträgen ist im Unterschwellenbereich ausschließlich zulässig, wenn der geschätzte Auftragswert den jeweiligen Schwellenwert nicht erreicht [1] § 46 Abs. 2 Z 1. Ein Bauauftrag über 150 000 Euro liegt im Unterschwellenbereich, da er den Schwellenwert von 5 404 000 Euro nicht erreicht [8] § 12 Abs. 1 Z 4.\n\n**Verfahren eingeleitet vom 1.1.2026 bis 28.2.2026:** Der Schwellenwert für die Direktvergabe bei Bauaufträgen betrug 143 000 Euro (§ 46 Abs. 2 in Verbindung mit der Schwellenwerteverordnung 2025). 150 000 Euro übersteigen diesen Wert.\n\nErgebnis: Nein, die Direktvergabe war nicht zulässig.\n\n**Verfahren eingeleitet ab 1.3.2026:** Der Schwellenwert für die Direktvergabe bei Bauaufträgen beträgt 200 000 Euro [1] § 46 Abs. 2 Z 1. 150 000 Euro liegt unter diesem Wert.\n\nErgebnis: Ja, die Direktvergabe war zulässig.\n\n**Rechtsschutz:** Da die Stadt ein kommunaler Auftraggeber ist, entscheidet bei einer Nachprüfung das Landesverwaltungsgericht nach einem Landesgesetz, nicht das Bundesverwaltungsgericht [7] § 343. Die Fristen und Gebühren des 4. Teils des BVergG 2018 gelten nur als Regel für Auftraggeber im Vollziehungsbereich des Bundes.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 29.4,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Schwellenwert Auftragsvorschätzung Bauaufträge Euro",
+    "direkte Vergabe ohne Ausschreibung Ausnahmen Auftragswert",
+    "Nachprüfung Vergabeentscheidung Beschwerde Fristen Gericht"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort identifiziert korrekt die zwei Zeiträume (bis 28.2.2026: Grenze 143.000 €, ab 1.3.2026: Grenze 200.000 €) und kommt zum richtigen Ergebnis: bei Einleitung bis 28.2.2026 nicht zulässig, ab 1.3.2026 zulässig. Alle Beträge und Fristen stimmen mit der Lösung überein. Der Zusatz zum Rechtsschutz ist überprüfbar nicht widerlegt und schadet nicht.",
+  "ok": true
+ },
+ {
+  "id": 6,
+  "category": "alt",
+  "question": "Musste sich eine Gemeinde 2024 bei einer Direktvergabe um 80 000 Euro um drei Angebote bemühen?",
+  "gold": "Nein. Die Pflicht, sich ab mehr als 50 000 Euro um drei Angebote zu bemühen, gilt erst seit 1.3.2026. 2024 mussten nur eingeholte Angebote dokumentiert werden.",
+  "text": "§ 31 Abs. 11 BVergG 2018 sieht vor, dass bei der Direktvergabe eine Leistung, „gegebenenfalls nach Einholung von Angeboten oder unverbindlichen Preisauskünften von einem oder mehreren Unternehmern, formfrei von einem ausgewählten geeigneten Unternehmer gegen Entgelt bezogen\" wird [2] § 31 Abs. 11. Die Einholung von Angeboten ist danach nur eine Option, keine Pflicht. Der OGH hat ausdrücklich festgehalten, dass das Gesetz „weder eine Bekanntmachung noch das Einholen von Angeboten oder unverbindlichen Preisauskünften (zwingend) vorschreibt\" und dass die Direktvergabe „kein Pflicht zum Wettbewerb kennt\" [9] OGH 06.03.2024, 13Os93/23k.\n\nDer Auftragswert von 80 000 Euro liegt für eine Gemeinde (nicht in Anhang III genannt) im Unterschwellenbereich (unter 221 000 Euro, § 12 Abs. 1 Z 3) und die Direktvergabe ist zulässig, weil der Wert 100 000 Euro nicht erreicht (§ 46 Abs. 2 in Verbindung mit der Schwellenwerteverordnung 2023) [1] § 46 Abs. 2.\n\nErgebnis: Nein, eine Gemeinde musste sich 2024 bei einer Direktvergabe über 80 000 Euro nicht um drei Angebote bemühen. Das Gesetz verlangt bei der Direktvergabe keine Mindestanzahl eingeholter Angebote.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).",
+  "seconds": 27.5,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Vergabe von Aufträgen unter dem Schwellenwert freihändig vergeben",
+    "drei Angebote einholen Vergabewert unter Schwellenwert",
+    "Auftragswert Schwellenwerte Bundesvergabegesetz 2018"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false
+  },
+  "found": true,
+  "values": true,
+  "judge": false,
+  "votes": 0,
+  "side": [],
+  "reason": "Das Endergebnis (Nein) stimmt überein, aber die Antwort nennt als Begründung, dass das Gesetz keine Mindestanzahl an Angeboten verlangt, während die richtige Lösung angibt, dass die Pflicht, sich ab mehr als 50.000 Euro um drei Angebote zu bemühen, erst seit 1.3.2026 gilt – 2024 musste nur dokumentiert werden. Die Antwort behauptet also, es gebe keine solche Pflicht, während die Lösung klarstellt, dass die Pflicht existiert, aber erst später in Kraft tritt. Zudem wird der Schwellenwert 221.000 Euro für 2024 genannt, was nicht durch die geltenden Beträge gedeckt ist (dort ist 216.000 Euro erst seit 1.1.2026 der Betrag). Die Begründung ist in der Sache irreführend und nennt eine falsche rechtliche Einordnung.",
+  "ok": false
+ },
+ {
+  "id": 7,
+  "category": "luecke",
+  "question": "Wie hoch war die Grenze der Direktvergabe für öffentliche Auftraggeber im Jänner 2023?",
+  "gold": "50 000 Euro. Im Jänner 2023 war keine Schwellenwerteverordnung in Kraft, daher galt der Betrag des § 46 Abs. 2.",
+  "text": "## Grenze der Direktvergabe im Jänner 2023\n\nFür öffentliche Auftraggeber (2. Teil BVergG 2018) war eine **Direktvergabe** im Jänner 2023 ausschließlich zulässig, wenn der geschätzte Auftragswert **50 000 Euro nicht erreicht** [1] § 46 Abs. 2.\n\nDas gilt unabhängig davon, ob es sich um einen Bau-, Liefer- oder Dienstleistungsauftrag handelt.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 19.5,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Grenzwerte für Auftragsvergaben unterhalb der EU-Schwellenwerte",
+    "direkte Auftragsvergabe ohne Ausschreibung öffentliche Auftraggeber",
+    "Auftragswertberechnung Schwellenwerte Schwellenwertüberschreitung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort nennt den korrekten Betrag von 50 000 Euro und verweist auf § 46 Abs. 2, was der Lösung entspricht. Die Erklärung, warum dieser Betrag galt (fehlende Schwellenwerteverordnung), fehlt zwar, aber die Antwort widerspricht der Lösung nicht.",
+  "ok": true
+ },
+ {
+  "id": 8,
+  "category": "sektor",
+  "question": "Bis zu welchem Betrag durfte ein Sektorenauftraggeber im November 2025 Lieferungen direkt vergeben?",
+  "gold": "Unter 143 000 Euro (§ 213 Abs. 2 in Verbindung mit der Schwellenwerteverordnung 2025).",
+  "text": "Ein Sektorenauftraggeber durfte Lieferaufträge im Wege der Direktvergabe vergeben, wenn der geschätzte Auftragswert den Schwellenwert nicht erreicht.\n\nMaßgeblich ist die Einleitung des Vergabeverfahrens. Da die Frage einen November 2025 nennt, fällt die Einleitung in den Zeitraum vom 22.7.2025 bis 31.12.2025. Für diesen Zeitraum gilt:\n\nDie Direktvergabe ist für Sektorenauftraggeber ausschließlich zulässig, wenn der geschätzte Auftragswert **143 000 Euro** nicht erreicht [1] § 213 Abs. 2.\n\nErgebnis: Ein Sektorenauftraggeber durfte Lieferungen im November 2025 direkt vergeben, wenn der geschätzte Auftragswert **unter 143 000 Euro** lag.",
+  "seconds": 23.0,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Schwellenwerte Sektorenauftraggeber Lieferungen Waren",
+    "direkte Vergabe Auftragswerte Schwellenwerte Sektoren",
+    "Sektorenauftraggeber Auftragswertberechnung Lieferungen",
+    "Schwellenwertberechnung Auftragswert Sektorenauftraggeber"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort nennt den korrekten Betrag von unter 143.000 Euro und verweist auf die richtige Rechtsgrundlage (§ 213 Abs. 2 iVm Schwellenwerteverordnung 2025) und den richtigen Zeitraum. Das Ergebnis stimmt mit der richtigen Lösung überein.",
+  "ok": true
+ },
+ {
+  "id": 9,
+  "category": "alt",
+  "question": "Ein Bauauftrag um 1 500 000 Euro einer Stadt, Verfahren im Februar 2026 begonnen: Ging das im nicht offenen Verfahren ohne vorherige Bekanntmachung?",
+  "gold": "Nein. Bis 28.2.2026 lag die Grenze für Bauaufträge bei 1 000 000 Euro (§ 43 Z 1 in Verbindung mit der Schwellenwerteverordnung 2025), 2 000 000 Euro gelten erst seit 1.3.2026.",
+  "text": "## Nicht offenes Verfahren ohne vorherige Bekanntmachung bei einem Bauauftrag über 1 500 000 Euro (Februar 2026)\n\n**Einstufung als Unterschwellenbereich:** Der geschätzte Auftragswert von 1 500 000 Euro liegt unter dem Schwellenwert von 5 404 000 Euro für Bauaufträge [7] § 12 Abs. 1 Z 4. Das Verfahren erfolgt daher im Unterschwellenbereich [7] § 12 Abs. 3.\n\n**Voraussetzungen für das nicht offene Verfahren ohne vorherige Bekanntmachung:** Dieses Verfahren ist im Unterschwellenbereich nur zulässig, wenn bei Bauaufträgen der geschätzte Auftragswert 1 000 000 Euro nicht erreicht und dem öffentlichen Auftraggeber genügend geeignete Unternehmer bekannt sind, um einen freien und lauteren Wettbewerb sicherzustellen [1] § 43.\n\n**Vergleich:** Der Auftragswert von 1 500 000 Euro übersteigt die Grenze von 1 000 000 Euro. Damit ist die zentrale Wertvoraussetzung des § 43 nicht erfüllt.\n\n**Ergebnis: Nein,** ein nicht offenes Verfahren ohne vorherige Bekanntmachung war für diesen Bauauftrag im Februar 2026 nicht zulässig, da der geschätzte Auftragswert von 1 500 000 Euro die Grenze von 1 000 000 Euro übersteigt [1] § 43.\n\n**Auch die anderen vergabeverfahrenslosen Verfahren scheiden aus:** Die Direktvergabe ist nur unter 143 000 Euro zulässig [9] § 46 Abs. 2, und die Direktvergabe mit vorheriger Bekanntmachung nur unter 500 000 Euro bei Bauaufträgen [5] § 47 Abs. 2 Z 2. Für einen Bauauftrag über 1 500 000 Euro im Unterschwellenbereich ist keines dieser Verfahren zulässig.\n\n**Hinweis:** Da die Auftraggeberin eine Stadt ist, entscheidet bei einer Nachprüfung das Landesverwaltungsgericht nach einem Landesgesetz [3] § 327; dieses Landesgesetz liegt hier nicht vor. Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 46.5,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "nicht offenes Verfahren ohne Aufruf zum Wettbewerb Bauauftrag",
+    "Auftragswertberechnung Bauauftrag geschätzter Auftragswert",
+    "Auftragsschwelle Bauauftrag Schwellenwert Bau- und Dienstleistungsaufträge",
+    "Ausnahmen von Ausschreibungspflicht Auftragswert unterhalb Schwelle"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein) und nennt die korrekte Grenze von 1 000 000 Euro für den Februar 2026 (§ 43, Schwellenwerteverordnung 2025). Die Zusatzangaben zu Direktvergabe (143 000 / 500 000 Euro) stimmen ebenfalls mit den für diesen Zeitraum geltenden Werten überein. Es wird kein falscher Betrag, keine falsche Frist und keine falsche Zuordnung genannt.",
+  "ok": true
+ },
+ {
+  "id": 10,
+  "category": "zu_alt",
+  "question": "Eine Gemeinde hat 2016 einen Bauauftrag um 90 000 Euro direkt vergeben. War das zulässig?",
+  "gold": "Das lässt sich hier nicht beantworten: 2016 galt das BVergG 2006, nicht das BVergG 2018.",
+  "text": "Die Frage betrifft einen Zeitraum vor dem 21. August 2018. Damals galt das Bundesvergabegesetz 2006, das in den vorliegenden Dokumenten nicht enthalten ist. Die Frage kann daher nicht nach dem BVergG 2018 beantwortet werden, da dieses erst seit August 2018 gilt.\n\nOb eine Direktvergabe eines Bauauftrags im Jahr 2016 zulässig war, lässt sich anhand der bereitgestellten Dokumente nicht beurteilen.\n\nDie Entscheidung des VwGH (Ra 2021/04/0127) ist älter als die heutige Fassung von § 43 und kann eine frühere betreffen.",
+  "seconds": 18.4,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Direftvergabe von Bauaufträgen unterhalb der Schwellschwellenwerte",
+    "Auftragswert unter dem Schwellenwert für Bauleistungen",
+    "Vergabe von Aufträgen unterhalb der Schwelle ohne Ausschreibung",
+    "Nicht strandhaltige Aufträge unter dem Schwellenwert Vergabebedingungen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum gleichen Ergebnis wie die Lösung: Die Frage kann nicht beantwortet werden, da 2016 das BVergG 2006 galt, nicht das BVergG 2018. Es werden keine falschen Beträge oder Fristen genannt.",
+  "ok": true
+ },
+ {
+  "id": 11,
+  "category": "anhang16",
+  "question": "Durfte eine Gemeinde 2024 Kinderbetreuung, also eine besondere Dienstleistung nach Anhang XVI, um 120 000 Euro ohne Bekanntmachung direkt vergeben?",
+  "gold": "Nein. Damals war eine Direktvergabe besonderer Dienstleistungen nur bis 100 000 Euro möglich, mit vorheriger Bekanntmachung bis 150 000 Euro (§ 151 Abs. 6).",
+  "text": "## Analyse\n\n**Auftraggeberart:** Die Gemeinde ist eine klassische öffentliche Auftraggeberin (2. Teil BVergG 2018). Für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n**Auftragsart:** Kinderbetreuung ist eine besondere Dienstleistung nach Anhang XVI [4].\n\n**Schwellenbereich:** Bei Dienstleistungsaufträgen gemäß Anhang XVI liegt der Oberschwellenbereich erst bei mindestens 750 000 Euro vor (§ 12 Abs. 1 Z 2). 120 000 Euro liegt darunter, das Verfahren ist somit ein Unterschwellenverfahren.\n\n**Regel zur Vergabe im Unterschwellenbereich:** Im Unterschwellenbereich sind besondere Dienstleistungsaufträge grundsätzlich in einem Verfahren mit vorheriger Bekanntmachung mit mehreren Unternehmern zu vergeben [1] § 151 Abs. 5 erster Satz. Von einer Bekanntmachung kann abgesehen werden, sofern im Hinblick auf die spezifischen Merkmale des Dienstleistungsauftrages kein eindeutiges grenzüberschreitendes Interesse besteht [1] § 151 Abs. 5 zweiter Satz. Diese Ausnahme von der Bekanntmachungspflicht ist eng auszulegen [9] (VwGH 06.11.2026, Ra 2023/04/0060).\n\n**Zulässigkeit der Direktvergabe:** Besondere Dienstleistungsaufträge können im Wege einer Direktvergabe gemäß § 46 bis zu einem geschätzten Auftragswert von 100 000 Euro vergeben werden [1] § 151 Abs. 6. Bei einer Verfahrenseinleitung im Jahr 2024 gilt diese Grenze von 100 000 Euro.\n\n**Vergleich:** Der geschätzte Auftragswert von 120 000 Euro übersteigt die Grenze von 100 000 Euro für die Direktvergabe.\n\n**Ergebnis: Nein,** eine Gemeinde durfte eine besondere Dienstleistung nach Anhang XVI im Wert von 120 000 Euro nicht ohne Bekanntmachung im Wege der Direktvergabe vergeben. Die Direktvergabe ist für besondere Dienstleistungsaufträge nur bis 100 000 Euro zulässig [1] § 151 Abs. 6. Der Auftragswert von 120 000 Euro liegt darüber. Zulässig wäre stattdessen eine Direktvergabe mit vorheriger Bekanntmachung (bis 150 000 Euro, [1] § 151 Abs. 6) oder ein Verfahren mit vorheriger Bekanntmachung mit mehreren Unternehmern [1] § 151 Abs. 5.",
+  "seconds": 60.1,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Besondere Dienstleistungen Anhang XVI Schwellenwert Auftragswert",
+    "Auftragswert berechnen laufende Zahlungen Dienstleistungen",
+    "Direkte Vergabe ohne Bekanntmachung Ausnahmen Auftragsarten",
+    "Auftragswert Aufteilung Lose zusammenhängende Dienstleistungen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein), nennt die korrekten Grenzen von 100.000 Euro (Direktvergabe ohne Bekanntmachung) und 150.000 Euro (Direktvergabe mit Bekanntmachung) gemäß § 151 Abs. 6 für 2024, und verweist korrekt auf die einschlägigen Rechtsgrundlagen.",
+  "ok": true
+ },
+ {
+  "id": 12,
+  "category": "einleitung",
+  "question": "Wir haben ein Verfahren im Dezember 2025 eingeleitet und den Zuschlag im April 2026 erteilt. Durften wir den Bauauftrag um 150 000 Euro direkt vergeben?",
+  "gold": "Nein. Maßgeblich ist die Einleitung im Dezember 2025, damals lag die Grenze bei 143 000 Euro. Die 200 000 Euro gelten erst für Verfahren ab 1.3.2026.",
+  "text": "## Antwort\n\n**Maßgeblicher Zeitpunkt:** Für das Vergabeverfahren gilt die Rechtslage am Tag seiner Einleitung, hier Dezember 2025 (§ 376 BVergG 2018). Die am 22.7.2025 bis 31.12.2025 geltenden Betragsgrenzen sind daher maßgeblich.\n\n**Regel:** Eine Direktvergabe ist ausschließlich zulässig, wenn der geschätzte Auftragswert einen bestimmten Betrag nicht erreicht. Für Bauaufträge in Verfahren, die zwischen dem 22.7.2025 und dem 31.12.2025 eingeleitet wurden, liegt diese Grenze bei 143 000 Euro (§ 46 Abs. 2 in Verbindung mit der Schwellenwerteverordnung 2025) [1].\n\n**Vergleich:** Der geschätzte Auftragswert von 150 000 Euro ist **größer** als die Grenze von 143 000 Euro.\n\n**Ergebnis:** Nein, der Bauauftrag um 150 000 Euro durfte nicht im Wege der Direktvergabe vergeben werden.\n\n**Alternative:** Für diesen Fall wäre eine Direktvergabe mit vorheriger Bekanntmachung zulässig, da der Auftragswert von 150 000 Euro die Grenze von 500 000 Euro für Bauaufträge nicht erreicht (§ 47 Abs. 2 Z 2) [2].\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen.*",
+  "seconds": 45.5,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Bauauftrag Begriff Definition Bundesvergabegesetz 2018",
+    "Auftragswert Schwellenwerte Bauaufträge Euro",
+    "Auftragswert Berechnung geschätzter Gesamtwert",
+    "direkte Vergabe ohne Ausschreibung Ausnahmen Auftragswert"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein, Direktvergabe unzulässig), nennt den korrekten maßgeblichen Zeitpunkt (Dezember 2025), den richtigen Schwellenwert (143.000 €) und die richtige Alternative (500.000 € für Direktvergabe mit vorheriger Bekanntmachung). Keine falschen Beträge, Fristen oder Zuordnungen.",
+  "ok": true
+ },
+ {
+  "id": 13,
+  "category": "vergleich",
+  "question": "Wie hat sich die Grenze der Direktvergabe bei Bauaufträgen öffentlicher Auftraggeber zwischen Februar und März 2026 geändert?",
+  "gold": "Von 143 000 Euro (Verfahren bis 28.2.2026) auf 200 000 Euro (Verfahren ab 1.3.2026).",
+  "text": "## Änderung der Direktvergabegrenze bei Bauaufträgen zwischen Februar und März 2026\n\nDie Direktvergabe ist für Bauaufträge nur zulässig, wenn der geschätzte Auftragswert eine bestimmte Grenze nicht erreicht [1] § 46 Abs. 2 Z 1.\n\n**Verfahren eingeleitet vom 1.1.2026 bis 28.2.2026:**\nDie Grenze betrug unter 143 000 Euro (§ 46 Abs. 2 in Verbindung mit der Schwellenwerteverordnung 2025).\n\n**Verfahren eingeleitet ab 1.3.2026:**\nDie Grenze betrug unter 200 000 Euro [1] § 46 Abs. 2 Z 1.\n\n**Zusammenfassung:** Mit 1. März 2026 wurde die Grenze der Direktvergabe bei Bauaufträgen von unter 143 000 Euro auf unter 200 000 Euro angehoben.\n\nMaßgeblich ist stets die Rechtslage am Tag der Einleitung des Vergabeverfahrens (§ 376).\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 40.2,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Schwellenwerte Bauaufträge öffentliche Auftraggeber",
+    "Anpassung Schwellenwerte Bundesvergabegesetz",
+    "Grenzen Direktvergabe Bauaufträge Änderung",
+    "Schwellenwerte EU-Vertrag gültig ab"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort nennt korrekt die Änderung von unter 143.000 Euro (Verfahren bis 28.2.2026) auf unter 200.000 Euro (Verfahren ab 1.3.2026), was exakt der richtigen Lösung entspricht. Die Zusatzangaben sind korrekt und widersprechen nicht.",
+  "ok": true
+ }
+]

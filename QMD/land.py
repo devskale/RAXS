@@ -27,6 +27,10 @@ def states_in(question: str) -> list[str]:
     return found
 
 
+def is_federal(question: str) -> bool:
+    return bool(re.search(FEDERAL, question, re.I)) and not re.search(LOCAL, question, re.I)
+
+
 def wanted(question: str, review: bool = False) -> list[str]:
     """States whose review law the question needs; all nine if the state is open, none for authorities of the federation (even "in Wien").
 
@@ -34,9 +38,9 @@ def wanted(question: str, review: bool = False) -> list[str]:
     """
     if not (review or re.search(REVIEW, question, re.I)) or not (LAND / "manifest.json").exists():
         return []
-    local = re.search(LOCAL, question, re.I)
-    if re.search(FEDERAL, question, re.I) and not local:
+    if is_federal(question):
         return []
+    local = re.search(LOCAL, question, re.I)
     return states_in(question) or (list(STATES) if local else [])
 
 
@@ -124,8 +128,9 @@ def documents(question: str, states: list[str], per_state: int = 4) -> list[dict
     entries = {(collection(d["state"]), re.sub(r"[^a-z0-9]", "", d["file"].rsplit("/", 1)[-1].lower())): d for d in manifest()["documents"]}
     chosen: dict[str, list[dict]] = {s: [] for s in states}
     if re.search(r"gebühr|\bkoste|teu(?:er|re)|günstig|billig|\bzahl", question, re.I):  # the table of fees always comes along
-        for d in manifest()["documents"]:
-            if d["state"] in states and d["kind"] == "fees" and "Direktvergaben: " in text_of(f"{d['short']} {d['section']}"):
+        for d in manifest()["documents"]:  # and for one or two states also its reductions and surcharges
+            if d["state"] in states and d["kind"] == "fees" and (len(states) <= 2 and re.search("gebühr", d["title"], re.I)
+                                                                 or "Direktvergaben: " in text_of(f"{d['short']} {d['section']}")):
                 chosen[d["state"]].append(d)
     # a missed deadline decides every review, so its section never depends on the search
     if len(states) <= 2 or re.search(r"\b(?:frist\w*|wann|lange|noch|tage?n?|wochen?|monate?n?|rechtzeitig|spät\w*)\b", question, re.I):

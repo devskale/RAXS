@@ -61,6 +61,17 @@ def split_long(text: str) -> list[str]:
     return pieces + [current]
 
 
+def older_versions(law: dict) -> dict[str, list[dict]]:
+    """Section -> its former wordings, oldest first. Procedures keep the wording of the day they were started."""
+    result: dict[str, list[dict]] = {}
+    for unit in law["einheiten"]:
+        if unit["amStichtag"] or unit["bezeichnung"] == "§ 0" or not unit["bis"] or unit["bis"] < unit["ab"]:
+            continue
+        text = "\n\n".join(f"({nr}) {t}" if nr else t for nr, t in split_absaetze(unit["textMitNummern"].strip()))
+        result.setdefault(unit["bezeichnung"], []).append({"from": unit["ab"], "to": unit["bis"], "doknr": unit["dokument"], "text": text})
+    return {k: sorted(v, key=lambda x: x["from"]) for k, v in result.items()}
+
+
 def write_corpus(law: dict, out: Path, split: bool = False) -> dict:
     if out.exists() and any(out.glob("*.md")):
         manifest = out / "manifest.json"
@@ -118,7 +129,8 @@ def write_corpus(law: dict, out: Path, split: bool = False) -> dict:
     manifest = {**head, "source": f"{BASE}/{law['kennung']}.json", "source_hash": law["sammelhash"],
                 "attribution": law["quelle"], "document_count": len(docs), "documents": docs}
     graph = {**head, "forward": forward, "backlinks": dict(sorted(backlinks.items()))}
-    for name, obj in (("manifest.json", manifest), ("references_graph.json", graph)):
+    files = [("manifest.json", manifest), ("references_graph.json", graph)] + ([] if split else [("versions.json", older_versions(law))])
+    for name, obj in files:
         (out / name).write_text(json.dumps(obj, indent=2, ensure_ascii=False), encoding="utf-8")
     if empty:
         print(f"WARNING: no text in dataset for: {', '.join(empty)}", file=sys.stderr)

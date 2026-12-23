@@ -91,7 +91,7 @@
     "städte",
     "gemeinde\\w*",
     "kommunal\\w*",
-    "land(?:es\\w*)?",
+    "land(?:es(?!verwaltungsgericht|gericht|gesetz|recht)\\w*)?",
     "bundesland",
     "bundesländer",
     "bürgermeister\\w*",
@@ -105,19 +105,22 @@
     "bvwg",
     "bbg",
     "öbb",
-    "asfinag"
+    "asfinag",
+    "bundesbahn\\w*",
+    "bundesbeschaffung\\w*",
+    "bundeskanzleramt\\w*"
   ],
-  "sector_activities": [
-    "strom",
-    "gas",
-    "waerme",
-    "wasser",
-    "verkehr",
-    "flughafen",
-    "hafen",
-    "post",
-    "brennstoffe"
-  ],
+  "sector_activities": {
+    "strom": "§ 170",
+    "gas": "§ 170",
+    "waerme": "§ 170",
+    "wasser": "§ 171",
+    "verkehr": "§ 172",
+    "post": "§ 173",
+    "brennstoffe": "§ 174",
+    "flughafen": "§ 175",
+    "hafen": "§ 175"
+  },
   "numbers": {
     "ein": 1,
     "eins": 1,

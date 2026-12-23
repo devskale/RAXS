@@ -1,6 +1,8 @@
 import datetime
 import unittest
 
+import ask
+import land
 import rules
 
 from citations import find_citations
@@ -15,18 +17,18 @@ class RulesTest(unittest.TestCase):
     """2026 amounts, so every question names the year."""
 
     def test_authority_decides_threshold_not_direct_award(self):
-        self.assertEqual(result("Ministerium, Dienstleistungsauftrag über 150 000 Euro ausschreiben, 2026"), [("Auftraggeber in Anhang III g", True, False, False)])
-        self.assertEqual(result("Eine Stadt vergibt 2026 Reinigung um 150.000 €"), [("Auftraggeber nicht in Anhang", False, False, False)])
-        self.assertEqual(len(result("Lieferauftrag über 150 000 Euro 2026 vergeben")), 2)
+        self.assertEqual(result("Ministerium, Dienstleistungsauftrag über 150 000 Euro ausschreiben, Mai 2026"), [("Auftraggeber in Anhang III g", True, False, False)])
+        self.assertEqual(result("Eine Stadt vergibt im Mai 2026 Reinigung um 150.000 €"), [("Auftraggeber nicht in Anhang", False, False, False)])
+        self.assertEqual(len(result("Lieferauftrag über 150 000 Euro im Mai 2026 vergeben")), 2)
 
     def test_limits_are_exclusive_except_annex_16(self):
-        self.assertFalse(decide("Bauauftrag um 200 000 Euro direkt vergeben, 2026")[0]["direct_award"])
-        self.assertTrue(decide("Bauauftrag um 199 999 Euro direkt vergeben, 2026")[0]["direct_award"])
-        self.assertTrue(decide("Besondere Dienstleistung um 200 000 Euro direkt vergeben, 2026")[0]["direct_award"])
-        self.assertTrue(decide("Bauauftrag um 5 404 000 Euro ausschreiben, 2026")[0]["above_threshold"])
+        self.assertFalse(decide("Bauauftrag um 200 000 Euro direkt vergeben, Mai 2026")[0]["direct_award"])
+        self.assertTrue(decide("Bauauftrag um 199 999 Euro direkt vergeben, Mai 2026")[0]["direct_award"])
+        self.assertTrue(decide("Besondere Dienstleistung um 200 000 Euro direkt vergeben, Mai 2026")[0]["direct_award"])
+        self.assertTrue(decide("Bauauftrag um 5 404 000 Euro ausschreiben, Mai 2026")[0]["above_threshold"])
 
     def test_sectors_and_years(self):
-        self.assertEqual(result("Lieferungen um 190 000 Euro direkt vergeben, 2026", True), [("", False, False, True)])
+        self.assertEqual(result("Lieferungen um 190 000 Euro direkt vergeben, Mai 2026", True), [("", False, False, True)])
         self.assertEqual(limits(False, datetime.date(2024, 5, 1))["threshold"]["works"], 5_538_000)
         self.assertEqual(limits(True, datetime.date(2026, 5, 1))["threshold"]["goods"], 432_000)
 
@@ -108,6 +110,32 @@ class DeadlineTest(unittest.TestCase):
         late = {"late": True, "text": "zu spät"}
         self.assertEqual(rules.contradiction("**Ergebnis: Ja,** noch möglich", [], late), "zu spät")
         self.assertIsNone(rules.contradiction("**Ergebnis: Nein**, zu spät", [], late))
+
+
+class DayOfTest(unittest.TestCase):
+    def test_year_of_a_decision_is_not_the_year_of_the_contract(self):
+        self.assertEqual(rules.day_of("Welche Schwellenwerte galten 2024?").year, 2024)
+        self.assertEqual(rules.day_of("Wie hat der Verwaltungsgerichtshof 2024 zur Aufteilung entschieden?"), rules.datetime.date.today())
+
+
+class DirectAwardVerdictTest(unittest.TestCase):
+    def test_verdict_against_the_rule(self):
+        decided = rules.decide("Darf eine Gemeinde die Architektenplanung für einen Schulbau um 180 000 Euro direkt vergeben?")
+        self.assertTrue(rules.contradiction("**Ergebnis:** Ja, die Gemeinde darf die Planung um 180 000 Euro direkt vergeben.", decided, None))
+        for text in ("**Ergebnis:** Nein, 180 000 Euro darf sie nicht direkt vergeben.", "Ergebnis: Ja, es muss ausgeschrieben werden, eine Direktvergabe ist nicht zulässig."):
+            self.assertIsNone(rules.contradiction(text, decided, None))
+
+
+class CorrectionTest(unittest.TestCase):
+    def test_sector_case_answered_with_classic_rules(self):
+        self.assertTrue(ask.uses_classic_rules("Die Laufzeit beträgt vier Jahre (§ 154 Abs. 4).\n*Hinweis:* Für Sektoren gilt § 315."))
+        self.assertFalse(ask.uses_classic_rules("Acht Jahre (§ 315 Abs. 3).\n*Hinweis:* Sonst gilt § 154 Abs. 4."))
+
+    @unittest.skipUnless(land.sections(), "corpus/land missing")
+    def test_invented_state_section(self):
+        hits = [{"file": "x", "state": "Wien", "law": "WVPVO 2020", "section": "§ 3", "title": "x", "body": ""}]
+        self.assertIn("[1] = WVPVO 2020 § 3", ask.correction("Frage", hits, "", "25 % nach § 9 Abs. 1 WVPVO 2020") or "")
+        self.assertIsNone(ask.correction("Frage", hits, "", "25 % nach § 3 Abs. 1 WVPVO 2020"))
 
 
 if __name__ == "__main__":

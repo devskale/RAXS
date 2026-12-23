@@ -6,11 +6,13 @@ Both are plain rules, no language model. On 2026-12-23 § 12 matched all 185 amo
 from __future__ import annotations
 
 import datetime
+import functools
 import json
 import re
 from pathlib import Path
 
 CORPUS = Path(__file__).resolve().parents[1] / "corpus/bvergg_2018"
+REGULATIONS = Path(__file__).resolve().parents[1] / "config/threshold_regulations.json"
 NOTES = re.compile(r"\(_+\s*(Anm\. 1:.*)\)", re.S)
 
 
@@ -42,7 +44,7 @@ def resolve_references(text: str, thresholds: dict[str, str]) -> str:
 
 def thresholds_12(day: datetime.date | None = None) -> dict[str, str]:
     """Ziffer of § 12 Abs. 1 -> amount in force."""
-    absatz = re.search(r"^\(1\) .*$", current(section("§ 12"), day), re.M)[0]
+    absatz = re.search(r"^\(1\) .*$", current(section("§ 12", day), day), re.M)[0]
     return dict(re.findall(r"(?:^| )([1-4])\. bei .*?mindestens ([\d ]*\d) Euro", absatz))
 
 
@@ -56,7 +58,47 @@ def current(text: str, day: datetime.date | None = None) -> str:
                   lambda m: f" {amounts[m[1]][0]} Euro [geltender Betrag seit {amounts[m[1]][1]}]" if m[1] in amounts else m[0], body)
 
 
-def section(name: str) -> str:
+@functools.lru_cache(maxsize=None)
+def versions() -> dict[str, list[dict]]:
+    """Section -> former wordings (written by lean_import.py)."""
+    file = CORPUS / "versions.json"
+    if not file.exists():  # without it, today's limits would silently be applied to old procedures
+        raise RuntimeError(f"{file} is missing, run: python3 corpus_builder/lean_import.py")
+    return json.loads(file.read_text(encoding="utf-8"))
+
+
+@functools.lru_cache(maxsize=None)
+def regulations() -> list[dict]:
+    return json.loads(REGULATIONS.read_text(encoding="utf-8"))["regulations"]
+
+
+def regulation(name: str, day: datetime.date) -> dict | None:
+    """The regulation that replaced amounts of this section on this day."""
+    return next((r for r in regulations() if r["from"] <= day.isoformat() <= r["to"] and name in r["amounts"]), None)
+
+
+def former(name: str, day: datetime.date | None) -> dict | None:
+    """The former wording of a section that applied on this day, None if today's wording did."""
+    return next((v for v in versions().get(name, []) if v["from"] <= day.isoformat() <= v["to"]), None) if day else None
+
+
+def former_text(name: str, day: datetime.date) -> str | None:
+    """Its text with the amounts of the regulation in force that day."""
+    if not (version := former(name, day)):
+        return None
+    text = version["text"]
+    if "Schwellenwerteverordnung" not in text and not regulation(name, day):
+        return text
+    text = re.sub(r"\s*\(_{5,}.*\)\s*\Z", "", text, flags=re.S)  # the note names the amounts of the last regulation only
+    if applied := regulation(name, day):
+        for old, new in applied["amounts"][name].items():
+            text = re.sub(rf"(?<!\d)(?<!\d ){old} Euro(?: \(Anm\. \d\))?", f"{new} Euro [statt {old} nach der {applied['name']}]", text)
+    return re.sub(r" \(Anm\. \d\)", "", text)
+
+
+def section(name: str, day: datetime.date | None = None) -> str:
+    if day and (text := former_text(name, day)):
+        return "\n" + text
     documents = json.loads((CORPUS / "manifest.json").read_text(encoding="utf-8"))["documents"]
     file = next(d["file"] for d in documents if d["section"] == name)
     return (CORPUS / file).read_text(encoding="utf-8").split("\n---\n", 1)[1]
@@ -66,12 +108,13 @@ def facts(day: datetime.date | None = None) -> str:
     """Abs. 1 of §§ 12 and 185 with the amounts in force, and the authorities in Anhang III that § 12 refers to."""
     parts = []
     for name, who in (("§ 12", "öffentliche Auftraggeber"), ("§ 185", "Sektorenauftraggeber")):
-        absatz = re.search(r"^\(1\) .*$", current(section(name), day), re.M)[0]
+        absatz = re.search(r"^\(1\) .*$", current(section(name, day), day), re.M)[0]
         parts.append(f"{name} Abs. 1 ({who}): {absatz[4:]}")
     limit = thresholds_12(day)["1"]
-    parts.append(f"Davon zu unterscheiden ist die Grenze der Direktvergabe (§ 46 Abs. 2 Z 2, § 47 Abs. 2 Z 1) bei Liefer- und Dienstleistungen: "
-                 f"unter {limit} Euro für jeden öffentlichen Auftraggeber, ob in Anhang III genannt oder nicht. "
-                 "Für besondere Dienstleistungen nach Anhang XVI gelten stattdessen die höheren Grenzen in § 151 Abs. 6.")
+    if not former("§ 46", day):
+        parts.append(f"Davon zu unterscheiden ist die Grenze der Direktvergabe (§ 46 Abs. 2 Z 2, § 47 Abs. 2 Z 1) bei Liefer- und Dienstleistungen: "
+                     f"unter {limit} Euro für jeden öffentlichen Auftraggeber, ob in Anhang III genannt oder nicht. "
+                     "Für besondere Dienstleistungen nach Anhang XVI gelten stattdessen die höheren Grenzen in § 151 Abs. 6.")
     listed = re.sub(r"\A.*?(?=1\. )", "", section("Anl. 3").split("> Anl. 3")[-1], flags=re.S).strip()
     parts.append(f"In Anhang III genannt sind nur diese zentralen öffentlichen Auftraggeber, also keine Länder, Städte oder Gemeinden: {listed}")
     return "\n".join(parts)

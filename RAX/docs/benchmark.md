@@ -145,9 +145,49 @@ What the failures taught:
 - Fee tables of the states are read row by row: a naive conversion had assigned one amount to the wrong procedure.
 
 Limits: solutions and judgement were not reviewed by lawyers, the judge is the answering model, and results fluctuate by one or two questions.
-Case law is not covered.
+Full texts of decisions are not covered, only holdings (next section).
 
 ```bash
 export QMD_OPENAI_BASE_URL=http://localhost:7995/v1 QMD_OPENAI_CHAT=nvidia/Qwen4-35B-A3B-NVFP4
 python3 benchmarks/eval_answers.py --suite answers_land2 --think off     # add --repeat 3 to see fluctuation
 ```
+
+### Court Decisions (2026-12-23)
+
+495 holdings (Rechtssätze) of VwGH, VfGH, OGH and state administrative courts, 2019 to 2026, in a separate index. The questions need case law
+to be answered safely; the evidence stands verbatim in a holding. Two of 16 (`answers_cases`) and one of 10 (`answers_cases2`) are traps, such as an invented case number.
+
+| Set | Without decisions | With decisions |
+|---|---|---|
+| cases, first try | 9 of 16 | 15 of 16 |
+| cases2, first try after changes made for cases | not measured | 9 of 10 |
+
+The one failure had a simple cause: at most two holdings per decision were supplied, and the third one was the answer. Now it is three.
+132 of the 399 sections and annexes have a wording that is in force only since 2026, so answers warn if a decision is older than the section it applies.
+
+### All Sets Again
+
+Before decisions were added, all 267 questions gave **259**: 230 of the 237 older ones (233 before) and 29 of 30 on state law. Of the 8 failures, 3 were due to a wrong,
+outdated or unclear solution (corrected since, not counted as correct), 1 to a too strict judge, 1 is legally disputable, 3 were errors of the system.
+
+After decisions were added, all 293 questions gave **283**: 26 of 26 on decisions (repeated, not a first try) and 257 of the 267 above, so two fewer than before.
+A single run varies by a few questions; whether the decisions distract the model is not settled. Of the 10 failures, 1 is legally disputable (hard 18), the others are errors
+of the system: planning work taken for a works contract (hard 9), a 2026 decision listed under 2024 (hard 39), a village taken for a Sektorenauftraggeber (hard2 6),
+no clear verdict or a contradictory one (hard2 7, yesno 5), a penalty not found (gold 21), a wrong section number (land2 8), an incomplete condition (rules 17)
+and a maximum period read as a minimum (yesno 15).
+
+### Former Wordings (2026-12-23)
+
+Procedures keep the law of the day they were started (§ 376). Until now the direct award limits in force since 1 March 2026 were applied to every year. Now each section is read in the
+wording of that day, and the three threshold regulations are kept in `config/threshold_regulations.json`, because the RIS note names only the amounts of the last one.
+
+| Procedure started | Direct award, § 46 |
+|---|---|
+| 21.8.2018 to 31.12.2022 | below 100 000 Euro |
+| 1.1.2023 to 6.2.2023 | below 50 000 Euro (no regulation in force) |
+| 7.2.2023 to 21.7.2025 | below 100 000 Euro |
+| 22.7.2025 to 28.2.2026 | below 143 000 Euro |
+| since 1.3.2026 | works below 200 000 Euro, supplies and services below 140 000 Euro |
+
+A year alone can mean several wordings; the answer then gives the result for each. New set `answers_versions`: **12 of 13** at the first try, the one failure has the right verdict but
+a shorter reason than the solution. Only 7 of the 293 older questions name a time and are affected; asked again, all 7 were right (read by hand). The other 286 were not run again.

@@ -25,7 +25,7 @@ sys.path[:0] = [str(ROOT / "QMD"), str(ROOT / "benchmarks"), str(ROOT / "web")]
 
 import core  # noqa: E402
 from amounts import facts  # noqa: E402
-from rules import LABELS, SOURCES, euro, limits  # noqa: E402
+from rules import LABELS, SOURCES, euro, limits, limits_text  # noqa: E402
 from ask import answer, retrieve, retrieve_case  # noqa: E402
 from generate_questions import chat  # noqa: E402
 
@@ -80,6 +80,12 @@ def ask_json(prompt: str, field: str, max_tokens: int, temperature: float = 0) -
     return {"correct": None, "errors": ["Prüfung nicht auswertbar"], "reason": "Prüfer ohne auswertbares Urteil"}
 
 
+def facts_for(question: str) -> str:
+    """Today's amounts would mislead the judge about procedures started under a former wording."""
+    former = limits_text(question)
+    return f"Maßgeblich ist der Tag, an dem das Verfahren eingeleitet wurde:\n{former}\nNur zum Vergleich, heute:\n{FACTS}" if former else FACTS
+
+
 def has_value(text: str, alternatives: str) -> bool:
     text = re.sub(r"(?<=\d)[ .\u00a0\u202f](?=\d{3}\b)", "", text.lower().replace("**", ""))
     return any(re.search(rf"(?<![\d,]){re.escape(v)}(?![\d])" if v.isdigit() else rf"\b{re.escape(v)}\b", text)
@@ -105,13 +111,13 @@ def main() -> int:
         steps = len(list(core.collect(q["question"], hits, None))) if args.agent else 0
         text = answer(q["question"], hits, assumed, amounts=not args.no_amounts, think=think)
         seconds = time.perf_counter() - t0
-        prompt = JUDGE.format(question=q["question"], gold=q["answer"], facts=FACTS, answer=text)
+        prompt = JUDGE.format(question=q["question"], gold=q["answer"], facts=facts_for(q["question"]), answer=text)
         votes = [ask_json(prompt, "correct", 800, t) for t in (0, 0.6, 0.6)]  # one vote alone was wrong in about one of 25 verdicts
         verdict = sorted(votes, key=lambda v: v["correct"] is True)[1]
         side = ask_json(SIDE.format(question=q["question"], facts=FACTS, answer=text, context="\n\n".join(f"{h['file']}\n{h.get('body') or ''}"[:9000] for h in hits)), "errors", 1500)["errors"] if args.side else []
         values = all(has_value(text, v) for v in q["values"])
         return {**{k: q[k] for k in ("id", "category", "question")}, "gold": q["answer"], "text": text, "seconds": round(seconds, 1), "steps": steps, "plan": planned,
-                "found": not q["section"] or any(h["file"].startswith(q["section"] + " ") or h["file"] == q["section"] for h in hits),
+                "found": not q["section"] or any(h["file"].startswith(q["section"] + " ") or h["file"] == q["section"] or h.get("number") == q["section"] for h in hits),
                 "values": values, "judge": verdict["correct"], "votes": sum(v["correct"] is True for v in votes), "side": side, "reason": verdict["reason"], "ok": values and verdict["correct"] is True}
 
     name = f"{args.suite}_amounts-{'off' if args.no_amounts else 'on'}_think-{args.think or 'default'}{'_agent' if args.agent else ''}{'_simple' if args.simple else ''}"

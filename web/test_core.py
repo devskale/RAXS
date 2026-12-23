@@ -73,6 +73,16 @@ class StateLawTest(unittest.TestCase):
         got = core.check("Zehn Tage [2] § 1 Abs. 1 Vlbg. VNG. Gilt für Gemeinden [1] § 1 Vlbg. VNG.", hits)["citations"]
         self.assertEqual([(c["status"], c.get("hint")) for c in got], [("wrong_source", "§ 7"), ("ok", None)])
 
+    @unittest.skipUnless(core.cases.by_id(), "corpus/cases missing")
+    def test_court_decisions(self):
+        hit = next(d for d in core.cases.by_id().values() if core.cases.changed_since(d))
+        hits = [{"file": core.cases.label(hit), "case": hit["id"], "number": hit["number"], "date": hit["date"], "changed": ["§ 46"], "ris_url": "", "body": core.cases.text_of(hit)}]
+        got = core.check(f"So {core.cases.label(hit)} [1], anders VwGH Ra 2020/04/9999.", hits)["citations"]
+        self.assertEqual([(c["section"], c["status"]) for c in got if c.get("case")], [(hit["id"], "ok"), ("Ra 2020/04/9999", "missing")])
+        page = core.get_section(hit["id"])
+        self.assertTrue(page["older_wording"] and page["decided"] == hit["date"])
+        self.assertEqual(core.describe(hits)[0]["label"], core.cases.label(hit))
+
     def test_states(self):
         self.assertEqual(core.land.wanted("Frist für die Nachprüfung in Wiener Neustadt"), ["Niederösterreich"])
         self.assertEqual(core.land.wanted("Nachprüfung gegen ein Bundesministerium in Wien"), [])

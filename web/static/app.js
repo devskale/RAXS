@@ -65,12 +65,13 @@ function link(root, targets) {
 }
 const cite = (section, absatz, status = "ok") => (text) => el("a", {
   href: "#", className: `cite ${status}`, textContent: text, onclick: (e) => { e.preventDefault(); open(section, absatz, e.currentTarget); },
-  title: status === "wrong_source" ? "Der Paragraf passt nicht zur genannten Quelle" : status === "wrong_item" ? "Die Ziffer passt nicht zum genannten Inhalt" : status === "missing" ? "Diese Fundstelle steht nicht in den verwendeten Bestimmungen" : "Gesetzestext anzeigen",
+  title: /^[JL][A-Z]+_/.test(section) ? "Entscheidung anzeigen" : status === "wrong_source" ? "Der Paragraf passt nicht zur genannten Quelle" : status === "wrong_item" ? "Die Ziffer passt nicht zum genannten Inhalt" : status === "missing" ? "Diese Fundstelle steht nicht in den verwendeten Bestimmungen" : "Gesetzestext anzeigen",
 });
 
 // --- Law text ---
 async function open(section, absatz = null, from = null) {
-  const response = await fetch(`/api/section/${encodeURIComponent(section)}`).catch(() => null);
+  const until = $("result").contains(from) ? sources.find((s) => s.section === section)?.in_force_until : null;
+  const response = await fetch(`/api/section/${encodeURIComponent(section)}${until ? `?on=${until}` : ""}`).catch(() => null);
   const text = $("text");
   if (!response?.ok) {
     text.replaceChildren(el("p", {}, response?.status === 404 ? `${section} gibt es hier nicht.` : "Der Gesetzestext konnte nicht geladen werden."));
@@ -88,10 +89,12 @@ async function open(section, absatz = null, from = null) {
     text.replaceChildren(
       el("p", { className: "path" }, s.breadcrumb.split(" > ").slice(/^(§|Anl)/.test(s.section) ? 1 : 0, -1).join(" › ")),
       el("h2", {}, `${s.section} ${s.title}`),
-      el("p", { className: "meta" }, `In Kraft seit ${date(s.in_force_since)}, Stand ${date(s.as_of)}. `,
+      el("p", { className: "meta" }, s.decided ? `Entschieden am ${date(s.decided)}. ` : s.in_force_until ? `Frühere Fassung, in Kraft von ${date(s.in_force_since)} bis ${date(s.in_force_until)}. ` : `In Kraft seit ${date(s.in_force_since)}, Stand ${date(s.as_of)}. `,
         el("a", { href: s.ris_url, target: "_blank", rel: "noopener noreferrer" }, "Im RIS öffnen")),
+      ...(s.older_wording?.length ? [el("p", { className: "older" }, `Diese Entscheidung kann eine frühere Fassung betreffen: ${s.older_wording.map((o) => `${o.section} gilt in der heutigen Fassung seit ${date(o.in_force_since)}`).join(", ")}.`)] : []),
       ...rows,
-      ...(/\[(?:das sind|geltender|[\d ]+ Euro)/.test(s.paragraphs.map((p) => p.text).join(" "))
+      ...(s.also?.length ? [el("p", { className: "meta" }, `Wortgleich auch in ${s.also.join(", ")}.`)] : []),
+      ...(/\[(?:statt|das sind|geltender|[\d ]+ Euro)/.test(s.paragraphs.map((p) => p.text).join(" "))
         ? [el("p", { className: "meta" }, "In eckigen Klammern: geltende Beträge, ergänzt nach den Anmerkungen im RIS.")] : []));
     for (const row of rows) link(row.querySelector("p"), s.citations.filter((c) => c.section !== s.section).map((c) => ({ text: c.text, make: cite(c.section, c.absatz) })));
   }
@@ -113,7 +116,8 @@ addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("reader").hidd
 function showSources() {
   $("sources").replaceChildren(...sources.map((s) => el("li", {}, s.section
     ? el("button", { type: "button", onclick: (e) => open(s.section, null, e.currentTarget) },
-      el("span", { className: "n" }, String(s.number)), el("span", {}, s.section), el("span", { className: "title" }, s.title))
+      el("span", { className: "n" }, String(s.number)), el("span", {}, s.label || s.section),
+      el("span", { className: "title" }, s.title, s.older_wording?.length ? el("em", {}, " (ältere Fassung)") : s.in_force_until ? el("em", {}, ` (Fassung bis ${date(s.in_force_until)})`) : ""))
     : el("span", {}, `${s.number} Muster: ${s.title}`))));
 }
 function showCheck(result, text) {
@@ -136,7 +140,7 @@ function showCheck(result, text) {
   $("check").className = notes.length ? "warn" : "";
   $("check").textContent = notes.join(" ") || "Die genannten Paragrafen und Absätze liegen der Antwort zugrunde. Ob sie richtig ausgelegt sind, zeigt nur der Gesetzestext.";
   $("check").hidden = false;
-  const first = result.citations.find((c) => c.status === "ok");
+  const first = result.citations.find((c) => c.status === "ok" && !c.case) || result.citations.find((c) => c.status === "ok");
   if (first && matchMedia("(min-width: 56.01rem)").matches) open(first.section, first.absatz);
 }
 const euro = (n) => glue(`${n.toLocaleString("de-AT", { useGrouping: true }).replace(/[^\d]/g, " ")} Euro`);

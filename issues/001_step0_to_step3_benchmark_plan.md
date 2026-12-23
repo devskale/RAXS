@@ -2,7 +2,7 @@
 
 > **Typ:** Roadmap / Handoff-Issue (selbstständig ausführbar für den nächsten Coder / die nächste Session in `~/code/RAXS`)  
 > **Repo:** `devskale/RAXS` (**PUBLIC** — strikte Daten-Policy beachten!)  
-> **Ziel:** Super rasche Durchsuchbarkeit (< 200 ms Instant Retrieval) für **österreichische Rechtstexte** (RIS OGD API v2.6) + **eigene Abteilungsbibliotheken**, objektiv gemessen im Kopf-an-Kopf-Vergleich **Upstream `tobi/qmd v2.9+`** vs. **modernisiertes `RAX`**, perspektivisch kombiniert mit **`devskale/AustrianLegalLean`**.
+> **Ziel:** Super rasche Durchsuchbarkeit (< 200 ms Instant Retrieval) für **österreichische Rechtstexte** (RIS OGD API v2.6) + **eigene Abteilungsbibliotheken**, objektiv gemessen im Kopf-an-Kopf-Vergleich **Upstream `tobi/qmd v2.9+`** vs. **modernisiertes `RAX`**, perspektivisch kombiniert mit **`devskale/lean4austrianlaw`**.
 
 ---
 
@@ -45,8 +45,8 @@
     --title "Plan: Step 0 → Step 3 — RIS-Korpus, DGX-Inference & QMD vs. RAX Benchmark" \
     --body-file issues/001_step0_to_step3_benchmark_plan.md
   ```
-- [ ] **0.2 `devskale/AustrianLegalLean` prüfen:**
-  - Via `gh repo view devskale/AustrianLegalLean` (und ggf. lokal klonen) nachsehen, wie dort archivierte RIS-Texte & die 4 Bundesgesetze strukturiert sind → falls kompatibel, gemeinsames RIS-Metadaten-Schema abstimmen.
+- [ ] **0.2 `devskale/lean4austrianlaw` prüfen:**
+  - Via `gh repo view devskale/lean4austrianlaw` (und ggf. lokal klonen) nachsehen, wie dort archivierte RIS-Texte & die 4 Bundesgesetze strukturiert sind → falls kompatibel, gemeinsames RIS-Metadaten-Schema abstimmen.
 - [ ] **0.3 RIS-Ingest Smoketest & Korpus-Aufbau:**
   ```bash
   # Smoketest (15 §§, dauert ~35s)
@@ -145,7 +145,7 @@
   - QMD v2.9+ als schnellen Motor mit dünnem Python-Legal-Layer behalten **oder** RAX v2 als Haupt-Engine ausbauen **oder** 2-Ebenen-Kombination.
 - [ ] **4.3 Optional (Phase 5 — Ausbau):**
   - **RIS-Judikatur (`BVwG` / `LVwG` / `VwGH` Rechtssätze):** per Norm-Feld direkt an BVergG-`§` verknüpfen.
-  - **`devskale/AustrianLegalLean` andocken:** als deterministisches `verify`-Tool (Schwellenwerte & Querverweise mit 0 % Halluzination) + automatisches Benchmark-Orakel.
+  - **`devskale/lean4austrianlaw` andocken:** als deterministisches `verify`-Tool (Schwellenwerte & Querverweise mit 0 % Halluzination) + automatisches Benchmark-Orakel.
   - **DGX-Offline-Enrichment:** pro `§` einmalig Alltagsfragen, Komposita-Zerlegung und 2-Zeilen-Klartext erzeugen.
 
 ---

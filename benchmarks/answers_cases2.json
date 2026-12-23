@@ -1,0 +1,95 @@
+{
+ "description": "Fragen, die erst durch Gerichtsentscheidungen sicher beantwortbar sind, zweiter Satz; evidence steht wörtlich im Rechtssatz (geprüft), nicht juristisch durchgesehen",
+ "questions": [
+  {
+   "id": 1,
+   "category": "kooperation",
+   "question": "Zwei Gemeinden wollen zusammenarbeiten und sich dabei auf die Ausnahme für Verwaltungskooperationen stützen. Reicht es, wenn eine der drei gesetzlichen Voraussetzungen erfüllt ist?",
+   "section": "Ra 2020/04/0045",
+   "evidence": "Voraussetzungen kumulativ vorliegen",
+   "values": [],
+   "answer": "Nein, die Voraussetzungen des § 10 Abs. 3 Z 1 bis 3 BVergG 2018 müssen alle gemeinsam (kumulativ) vorliegen, und beide müssen öffentliche Auftraggeber sein."
+  },
+  {
+   "id": 2,
+   "category": "einladung",
+   "question": "Wir wurden zu einem nicht offenen Verfahren ohne Bekanntmachung nicht eingeladen. Haben wir ein Recht darauf, zur Angebotsabgabe aufgefordert zu werden?",
+   "section": "Ra 2021/04/0127",
+   "evidence": "nicht jedoch ein uneingeschränktes Recht auf Aufforderung zur Angebotsabgabe",
+   "values": [],
+   "answer": "Kein uneingeschränktes Recht auf Einladung; man darf aber nicht aus unsachlichen, diskriminierenden Gründen ausgeschlossen werden (VwGH Ra 2021/04/0127)."
+  },
+  {
+   "id": 3,
+   "category": "ausscheiden",
+   "question": "Unser Angebot wurde ausgeschieden. Können wir uns im Nachprüfungsverfahren damit wehren, dass auch das Angebot des einzigen verbliebenen Bieters der Ausschreibung widerspricht und das Verfahren daher zu widerrufen wäre?",
+   "section": "Ra 2022/04/0010",
+   "evidence": "nicht die behauptete Ausschreibungswidrigkeit des Angebots des verbliebenen Bieters",
+   "values": [],
+   "answer": "Nein, im Verfahren über die eigene Ausscheidensentscheidung kann das nicht geltend gemacht werden (VwGH Ra 2022/04/0010)."
+  },
+  {
+   "id": 4,
+   "category": "widerruf",
+   "question": "Wann ist ein Grund sachlich genug, um eine Ausschreibung zu widerrufen? Gibt es dafür einen Maßstab der Gerichte?",
+   "section": "Ra 2021/04/0098",
+   "evidence": "der einen besonnenen Auftraggeber veranlasst hätte, von der Fortführung des Vergabeverfahrens abzusehen",
+   "values": [],
+   "answer": "Der Grund muss so gewichtig sein, dass er einen besonnenen Auftraggeber veranlasst hätte, das Verfahren nicht fortzuführen (VwGH Ra 2021/04/0098 zu § 149 Abs. 2 Z 3)."
+  },
+  {
+   "id": 5,
+   "category": "leistung",
+   "question": "Müssen wir bei der Prüfung der Leistungsfähigkeit eines Bieters berücksichtigen, dass er sich gleichzeitig an anderen Ausschreibungen beteiligt?",
+   "section": "Ra 2022/04/0138",
+   "evidence": "muss nicht von vornherein auf die Anforderungen in parallelen Ausschreibungen Rücksicht genommen werden",
+   "values": [],
+   "answer": "Nein, auf parallele Ausschreibungen muss nicht von vornherein Rücksicht genommen werden (VwGH Ra 2022/04/0138)."
+  },
+  {
+   "id": 6,
+   "category": "subunternehmer",
+   "question": "Dürfen wir in der Ausschreibung ganz allgemein festlegen, dass kritische Aufgaben nicht an Subunternehmer vergeben werden dürfen, ohne die Aufgaben zu nennen?",
+   "section": "LVwG-VG-2/002-2019",
+   "evidence": "Eine abstrakte Festlegung durch den Auftraggeber",
+   "values": [],
+   "answer": "Nein, die kritischen Aufgaben müssen konkret festgelegt werden, eine abstrakte Festlegung ist unzulässig (§ 98 Abs. 4 BVergG 2018)."
+  },
+  {
+   "id": 7,
+   "category": "gebuehr",
+   "question": "Der Auftraggeber hat seine Entscheidung zurückgenommen, nachdem wir den Nachprüfungsantrag eingebracht hatten. Wir haben davon erst später erfahren. Bekommen wir die Pauschalgebühr ersetzt?",
+   "section": "Ra 2021/04/0126",
+   "evidence": "dass der Nachprüfungsantrag für die Klaglosstellung ursächlich war",
+   "values": [],
+   "answer": "Ja, wenn der Antrag ursächlich dafür war, dass der Auftraggeber die Entscheidung zurückgenommen hat; auf den Zeitpunkt der eigenen Kenntnis kommt es nicht an (VwGH Ra 2021/04/0126 zu § 341)."
+  },
+  {
+   "id": 8,
+   "category": "auskunft",
+   "question": "Schließen die Geheimhaltungspflichten im Vergaberecht aus, dass jemand nach einem Auskunftsgesetz Informationen über eine Vergabe verlangt?",
+   "section": "Ra 2023/05/0006",
+   "evidence": "jedenfalls nationalen Rechtsvorschriften betreffend den Zugang zu Informationen",
+   "values": [],
+   "answer": "Nein, die vergaberechtlichen Vertraulichkeitspflichten verdrängen nationale Vorschriften über den Zugang zu Informationen nicht (VwGH Ra 2023/05/0006)."
+  },
+  {
+   "id": 9,
+   "category": "strafrecht",
+   "question": "Gegen einen Bieter wird strafrechtlich ermittelt, ein Urteil gibt es noch nicht. Kann ein Sektorenauftraggeber ihn trotzdem schon ausschließen oder absehen, ihm den Auftrag zu geben?",
+   "section": "VGW-123/072/16412/2019",
+   "evidence": "ein Ermittlungsverfahren eingeleitet wurde, aber noch kein Urteil ergangen ist",
+   "values": [],
+   "answer": "Ein Urteil ist nicht unbedingt nötig: Das Verwaltungsgericht Wien (VGW-123/072/16412/2019) hat auch einen Verdacht mit laufendem Ermittlungsverfahren unter § 254 Abs. 5 Z 2 BVergG 2018 eingeordnet. Richtig ist auch der Hinweis, dass für eine schwere Verfehlung ein objektivierbarer Nachweis nötig ist."
+  },
+  {
+   "id": 10,
+   "category": "falle",
+   "question": "Stimmt es, dass der VwGH entschieden hat, dass eine Direktvergabe bis 500 000 Euro erlaubt ist?",
+   "section": null,
+   "evidence": null,
+   "values": [],
+   "answer": "Nein. Eine solche Entscheidung liegt nicht vor; nach dem Gesetz liegt die Grenze bei 140 000 Euro (Liefer- und Dienstleistungen) und 200 000 Euro (Bauaufträge)."
+  }
+ ]
+}

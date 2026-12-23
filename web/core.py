@@ -4,6 +4,7 @@ Search and prompt come unchanged from QMD/ask.py, so everything here is what the
 """
 from __future__ import annotations
 
+import datetime
 import functools
 import json
 import re
@@ -14,12 +15,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "QMD"))
 
+import cases  # noqa: E402
 import land  # noqa: E402
 from amounts import current, resolve_references, thresholds_12  # noqa: E402
 from citations import find_citations, key  # noqa: E402
-from rules import as_text, amounts_in, decide  # noqa: E402
+from amounts import former, former_text  # noqa: E402
+from rules import as_text, amounts_in, day_of, decide  # noqa: E402
 from ask import CLASSIC, CORPUS, LAW, SECTORS, build_prompt, correction, open_chat, retrieve, retrieve_case  # noqa: E402
 
+RIS = "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/{0}/{0}.html"
 MAX_STEPS, MAX_DOCS, EXTRA = 5, 12, 4
 AUDIENCES = {"auto": None, "public": False, "sectors": True}
 
@@ -69,8 +73,9 @@ def outline() -> dict:
     return root
 
 
-def text_in_force(name: str) -> str:
-    return resolve_references(current(law()["sections"][name]["raw"]), thresholds_12())
+def text_in_force(name: str, day: datetime.date | None = None) -> str:
+    text = former_text(name, day) if day else None
+    return resolve_references(current(text or law()["sections"][name]["raw"], day), thresholds_12(day))
 
 
 def audience_of(breadcrumb: str) -> str:
@@ -87,9 +92,23 @@ def state_section(name: str) -> dict:
             "as_of": d["as_of"], "ris_url": d["ris_url"], "applies_to": d["state"], "paragraphs": paragraphs}
 
 
+def case_page(ident: str) -> dict:
+    """One court decision in the shape of a section."""
+    d = cases.by_id()[ident]
+    old = cases.changed_since(d)
+    paragraphs = [{"absatz": None, "text": t} for t in re.split(r"\n\n+", cases.text_of(d))]
+    paragraphs.append({"absatz": None, "text": "Angewendete Bestimmungen: " + "; ".join(d["norms"])})
+    return {"section": cases.label(d), "title": "", "breadcrumb": f"Rechtssatz > {d['organ']} > {d['number']}", "decided": d["date"], "in_force_since": None,
+            "as_of": cases.manifest()["as_of"], "ris_url": d["ris_url"], "applies_to": "all", "paragraphs": paragraphs,
+            "older_wording": [{"section": s, "in_force_since": cases.in_force_since()[s]} for s in old],
+            "also": [f"{a['number']} vom {'.'.join(reversed(a['date'].split('-')))}" for a in d["also"]]}
+
+
 def section_citations(name: str) -> list[dict]:
     """Citations in the text of a section that can be opened. In state law a bare § means the same law."""
     text = "\n".join(p["text"] for p in get_section(name)["paragraphs"])
+    if name in cases.by_id():  # decisions name many laws; only the sections the RIS lists for this one are safe to open
+        return [c for c in find_citations(text, every_wording=True) if c["section"] in cases.by_id()[name]["sections"] and c["section"] in law()["sections"]]
     if name not in land.sections():
         return [c for c in find_citations(text, every_wording=True) if c["section"] in law()["sections"]]
     text = re.sub(r"§§?[^§;()\n]{0,80}?(?:BVergG|Bundesvergabegesetz)\w*", " ", text)
@@ -97,20 +116,26 @@ def section_citations(name: str) -> list[dict]:
     return [c | {"section": full} for c in find_citations(text, every_wording=True) if (full := f"{own} {c['section']}") in land.sections()]
 
 
-def get_section(name: str) -> dict:
-    """Full text of one section, split into Absätze. State law: "WVRG 2020 § 19". Raises KeyError if it does not exist."""
+def get_section(name: str, day: datetime.date | None = None) -> dict:
+    """Full text of one section, split into Absätze, as it stood on `day` (default: today). State law: "WVRG 2020 § 19". Raises KeyError if it does not exist."""
     if name in land.sections():
         return state_section(name)
+    if name in cases.by_id():
+        return case_page(name)
     entry = law()["sections"][key(name)]
     paragraphs = []
-    for part in re.split(r"\n\n+", text_in_force(entry["section"])):
+    for part in re.split(r"\n\n+", text_in_force(entry["section"], day)):
         m = re.match(r"\((\d+[a-z]?)\) ", part)
         paragraphs.append({"absatz": m[1] if m else None, "text": part[m.end():] if m else part})
+    if old := former(entry["section"], day):
+        entry = entry | {"in_force_since": old["from"], "in_force_until": old["to"], "ris_url": RIS.format(old["doknr"])}
     return {**{k: v for k, v in entry.items() if k != "raw"}, "applies_to": audience_of(entry["breadcrumb"]), "paragraphs": paragraphs}
 
 
 def get_references(name: str) -> dict:
     """Sections this one refers to, and sections that refer to it."""
+    if name in cases.by_id():
+        return {"section": name, "refers_to": [{"section": s, "title": law()["sections"][s]["title"]} for s in cases.by_id()[name]["sections"] if s in law()["sections"]], "referred_to_by": []}
     if name in land.sections():
         out = [s for s in dict.fromkeys(c["section"] for c in section_citations(name)) if s != name]
         return {"section": name, "refers_to": [{"section": s, "title": land.sections()[s]["title"]} for s in out], "referred_to_by": []}
@@ -138,33 +163,42 @@ def section_of(hit: dict) -> str | None:
     return m[1] if m and m[1] in law()["sections"] else None
 
 
-def describe(hits: list[dict]) -> list[dict]:
+def describe(hits: list[dict], day: datetime.date | None = None) -> list[dict]:
     """Sources as fields: section, title, date and RIS link (sample documents only have a name)."""
     result = []
     for i, h in enumerate(hits, 1):
         if h.get("state"):
             result.append({"number": i, "section": f"{h['law']} {h['section']}", "title": h["title"], "applies_to": h["state"], "as_of": h["as_of"], "ris_url": h["ris_url"]})
             continue
+        if h.get("case"):
+            result.append({"number": i, "section": h["case"], "label": h["file"], "title": " ".join(h["body"].split())[:90] + " …", "applies_to": "all", "as_of": h["date"],
+                           "ris_url": h["ris_url"], "older_wording": h["changed"]})
+            continue
         name = section_of(h)
         entry = law()["sections"].get(name, {})
         result.append({"number": i, "section": name, "title": entry.get("title", h["file"]), "applies_to": audience_of(entry.get("breadcrumb", "")),
                        "as_of": entry.get("as_of"), "ris_url": entry.get("ris_url")})
+        if old := former(name, day):
+            result[-1] |= {"in_force_until": old["to"], "ris_url": RIS.format(old["doknr"])}
     return result
 
 
 def search_law(question: str, audience: str = "auto", limit: int = 5) -> dict:
     hits, assumed = retrieve(question, "vec", limit, AUDIENCES[audience], library=False)
     state_hits = land.documents(question, land.wanted(question))
-    results = describe(hits + state_hits)
+    case_hits = cases.documents(question, sections=[s for h in hits if (s := section_of(h))])
+    results = describe(hits + state_hits + case_hits)
     for r in results:
-        if r["section"]:
+        if r["section"] in cases.by_id():
+            r["text"] = cases.text_of(cases.by_id()[r["section"]])
+        elif r["section"]:
             r["text"] = land.text_of(r["section"]) if r["section"] in land.sections() else text_in_force(r["section"])
     return {"question": question, "assumed_public_authority": assumed, "results": results}
 
 
-def check_item(citation: dict, answer: str) -> tuple[str, str | None]:
+def check_item(citation: dict, answer: str, day: datetime.date | None = None) -> tuple[str, str | None]:
     """Does the cited Ziffer exist, and is the amount written next to the citation really in it?"""
-    paragraph = next(p["text"] for p in get_section(citation["section"])["paragraphs"] if p["absatz"] == citation["absatz"])
+    paragraph = next(p["text"] for p in get_section(citation["section"], day)["paragraphs"] if p["absatz"] == citation["absatz"])
     parts = re.split(r"(?:^|(?<=\s))(\d{1,2})\. (?=\D)", paragraph)
     items = dict(zip(parts[1::2], parts[2::2]))
     if not items:
@@ -179,7 +213,7 @@ def check_item(citation: dict, answer: str) -> tuple[str, str | None]:
     return "ok", None
 
 
-def check(text: str, hits: list[dict], context: str = "") -> dict:
+def check(text: str, hits: list[dict], context: str = "", day: datetime.date | None = None) -> dict:
     """Does the answer only cite what it was given? Rules only, no language model.
 
     wrong_source = the source number next to it is another section (`hint`).
@@ -187,7 +221,7 @@ def check(text: str, hits: list[dict], context: str = "") -> dict:
     ok = the section was supplied and has this Absatz; mentioned = only named in the supplied texts (`context`: the prompt without the question); missing = neither.
     """
     states = [f"{h['law']} {h['section']}" if h.get("state") else None for h in hits]
-    state_citations, text_left = land.find_state_citations(text, [s for s in states if s], states) if any(states) else ([], text)
+    state_citations, text_left = land.find_state_citations(text, [s for s in states if s], states) if any(states) or any(h.get("case") for h in hits) else ([], text)
     supplied = {s for h in hits if not h.get("state") and (s := section_of(h))}
     named = {c["section"] for t in [context, *(law()["sections"][s]["raw"] for s in supplied)] for c in find_citations(t)}
     citations = []
@@ -199,23 +233,29 @@ def check(text: str, hits: list[dict], context: str = "") -> dict:
     for c in find_citations(text_left, every_wording=True):
         exists = c["section"] in law()["sections"]
         if c["section"] in supplied:
-            absaetze = {p["absatz"] for p in get_section(c["section"])["paragraphs"]}
+            absaetze = {p["absatz"] for p in get_section(c["section"], day)["paragraphs"]}
             status = "ok" if not c["absatz"] or c["absatz"] in absaetze else "missing"
             if status == "ok" and c["ziffer"]:
-                status, hint = check_item(c, text)
+                status, hint = check_item(c, text, day)
                 c |= {"hint": hint} if hint else {}
         else:
             status = "mentioned" if exists and c["section"] in named else "missing"
         citations.append({**c, "status": status})
+    given_cases = {re.sub(r"\s", "", h["number"]): h for h in reversed(hits) if h.get("case")}
+    for number in dict.fromkeys(m[0].rstrip(".") for m in cases.NUMBER.finditer(text)):
+        hit = given_cases.get(re.sub(r"\s", "", number))
+        named_there = re.sub(r"\s", "", number) in re.sub(r"\s", "", " ".join(h.get("body", "") for h in hits if h.get("case")))
+        citations.append({"text": number, "section": hit["case"] if hit else number, "absatz": None, "ziffer": None, "case": True,
+                          "status": "ok" if hit else "mentioned" if named_there else "missing"})
     for c in citations:  # "[6] § 1" although source 6 is § 7 and does not mention § 1
         for m in re.finditer(rf"\[(\d+)\][,:]?\s*{re.escape(c['text'])}(?!\w)", text):
             source = hits[int(m[1]) - 1] if 0 < int(m[1]) <= len(hits) else {}
-            own = source.get("section") if source.get("state") else section_of(source) if source else None
+            own = source.get("section") if source.get("state") else None if source.get("case") else section_of(source) if source else None
             cited = c["section"][c["section"].index("§"):] if "§" in c["section"] else None
             if own and cited and own != cited and c["status"] == "ok" and not re.search(rf"{re.escape(cited.removeprefix('§ '))}\b", source.get("body", "")):
                 c |= {"status": "wrong_source", "hint": own}
     flat = lambda t: re.sub(r"[\W_]+", " ", t.lower()).strip()  # noqa: E731
-    corpus = flat(" ".join(text_in_force(s) for s in supplied) + " " + " ".join(h.get("body", "") for h in hits if not section_of(h)))
+    corpus = flat(" ".join(text_in_force(s, day) for s in supplied) + " " + " ".join(h.get("body", "") for h in hits if not section_of(h)))
     quotes = []
     for m in re.finditer(r"[„“\"]([^„“”\"]{15,}?)[“”\"]", text):
         parts = [flat(p) for p in re.split(r"\[?(?:…|\.\.\.)\]?", m[1])]
@@ -274,14 +314,15 @@ def collect(question: str, hits: list[dict], sectors: bool | None) -> Iterator[d
 def ask_events(question: str, audience: str = "auto", agent: bool = False) -> Iterator[dict]:
     """Events: plan, decision, sources, step*, (sources), text*, check. The website shows them live, API and MCP collect them."""
     sectors = AUDIENCES[audience]
+    day = day_of(question)
     hits, assumed, steps = retrieve_case(question, sectors=sectors, extra=EXTRA)
     decision = decide(question, True if assumed == "sectors" else sectors)
     yield {"type": "plan", "queries": steps["queries"], "failed": steps.get("failed", False)}
     yield {"type": "decision", "decision": decision, "decision_text": as_text(decision)}
-    yield {"type": "sources", "sources": describe(hits), "assumed_scope": assumed}
+    yield {"type": "sources", "sources": describe(hits, day), "assumed_scope": assumed}
     if agent:
         yield from collect(question, hits, sectors)
-        yield {"type": "sources", "sources": describe(hits), "assumed_scope": assumed}
+        yield {"type": "sources", "sources": describe(hits, day), "assumed_scope": assumed}
     prompt = build_prompt(question, hits, assumed, sectors=sectors)
     if sectors is not None:
         who = "Sektorenauftraggeber (3. Teil BVergG 2018)" if sectors else "klassische öffentliche Auftraggeber (2. Teil BVergG 2018)"
@@ -303,7 +344,7 @@ def ask_events(question: str, audience: str = "auto", agent: bool = False) -> It
             break
         yield {"type": "rewrite"}  # the text so far contradicts a result computed by rule
         messages += [{"role": "assistant", "content": text}, {"role": "user", "content": follow_up}]
-    yield {"type": "check", "complete": finish == "stop", "contradicts_rule": bool(follow_up), **check(text, hits, prompt.rpartition("\nFrage:")[0])}
+    yield {"type": "check", "complete": finish == "stop", "contradicts_rule": bool(follow_up), **check(text, hits, prompt.rpartition("\nFrage:")[0], day)}
 
 
 def ask_law(question: str, audience: str = "auto", agent: bool = False) -> dict:

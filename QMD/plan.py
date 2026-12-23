@@ -12,7 +12,7 @@ import urllib.request
 from words import WORDS
 
 # §§ 170 to 175
-ACTIVITIES = set(WORDS["sector_activities"])
+ACTIVITIES = WORDS["sector_activities"]  # activity: section that defines it
 PROMPT = """Du bereitest eine Suche im österreichischen Bundesvergabegesetz 2018 vor. Beantworte die Frage nicht.
 Zerlege sie in die Rechtsfragen, die man nachschlagen muss, und formuliere jede als kurze Suchanfrage im Wortlaut eines Gesetzes.
 
@@ -53,7 +53,7 @@ def plan(question: str) -> dict:
             with urllib.request.urlopen(request, timeout=60) as resp:
                 result = json.loads(json.load(resp)["choices"][0]["message"]["content"])
             queries = [q.strip()[:200] for q in result["queries"] if isinstance(q, str) and q.strip()][:4]
-            return {"queries": queries, "sector": result.get("activity") in ACTIVITIES, "review": result.get("review") == "ja"}
+            return {"queries": queries, "sector": result.get("activity") in ACTIVITIES, "activity_section": ACTIVITIES.get(result.get("activity")), "review": result.get("review") == "ja"}
         except (OSError, ValueError, KeyError, TypeError):
             continue
     return {**empty, "failed": True}

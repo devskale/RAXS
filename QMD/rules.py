@@ -6,9 +6,11 @@ from __future__ import annotations
 
 import datetime
 import functools
+import itertools
 import re
 
-from amounts import current, resolve_references, section, thresholds_12
+from amounts import current, former, regulation, regulations, resolve_references, section, thresholds_12, versions
+from period import IN_FORCE, period
 from words import WORDS, either
 
 KINDS = {kind: "|".join(patterns) for kind, patterns in WORDS["contract_kinds"].items()}
@@ -109,7 +111,7 @@ def contract_value(question: str, services: bool | None, sectors: bool = False) 
 
 
 def paragraph(name: str, absatz: str, day: datetime.date) -> str:
-    text = resolve_references(current(section(name), day), thresholds_12(day))
+    text = resolve_references(current(section(name, day), day), thresholds_12(day))
     return re.search(rf"^\({absatz}\) .*$", text, re.M)[0] if absatz else text  # some sections have no numbered Absätze
 
 
@@ -118,7 +120,11 @@ def limits(sectors: bool, day: datetime.date) -> dict:
     """{"threshold": {kind: amount}, "direct": ..., "announced": ...}. Direct award limits must stay below, Anhang XVI: up to."""
     def item(name: str, absatz: str, marker: str) -> float:
         text = paragraph(name, absatz, day)
-        return amounts_in(text[re.search(marker, text).start():])[0]
+        found = re.search(marker, text)  # until 28.2.2026 one amount applied to every kind of contract
+        return amounts_in(text[found.start() if found else 0:])[0]
+    closed = {"works": item("§ 43", "", "geschätzte Auftragswert")}
+    if former("§ 43", day):
+        closed["goods"] = item("§ 43", "", "bei Liefer-")
     if sectors:
         return {"threshold": {"annex16": item("§ 185", "1", "gemäß Anhang XVI"), "goods": item("§ 185", "1", "bei Lieferaufträgen"),
                               "works": item("§ 185", "1", "bei Bauaufträgen")},
@@ -130,7 +136,7 @@ def limits(sectors: bool, day: datetime.date) -> dict:
     return {"threshold": {"annex16": t["2"], "central": t["1"], "goods": t["3"], "works": t["4"]},
             "direct": {"works": item("§ 46", "2", "bei Bauaufträgen"), "goods": item("§ 46", "2", "bei Liefer-"),
                        "annex16": item("§ 151", "6", "gemäß § 46")},
-            "closed": {"works": item("§ 43", "", "geschätzte Auftragswert")},
+            "closed": closed,
             "announced": {"works": item("§ 47", "2", "bei Bauaufträgen"), "goods": item("§ 47", "2", "bei Liefer-"),
                           "annex16": item("§ 151", "6", "gemäß § 47")}}
 
@@ -143,14 +149,68 @@ SOURCES = {False: {"threshold": {"works": "§ 12 Abs. 1 Z 4", "central": "§ 12 
                   "announced": {"works": "§ 214 Abs. 2 Z 2", "goods": "§ 214 Abs. 2 Z 1", "annex16": "§ 312 Abs. 6"}}}
 
 
-def day_of(question: str) -> datetime.date:
-    """Day whose amounts apply. The notices always change them on 1 January, so a year in the question is precise enough.
+def sources(sectors: bool, day: datetime.date) -> dict:
+    """Where the amounts of this day stand. The former §§ 46 and 213 had no Ziffern, and regulations replaced amounts."""
+    result = {k: dict(v) for k, v in SOURCES[sectors].items()}
+    for kind, name in (("direct", "§ 213" if sectors else "§ 46"), ("announced", "§ 214" if sectors else "§ 47")):
+        applied = regulation(name, day) if former(name, day) else None
+        for group in ("works", "goods"):
+            if kind == "direct" and former(name, day):
+                result[kind][group] = f"{name} Abs. 2"
+            if applied and (kind == "direct" or group == "goods"):
+                result[kind][group] += f" in Verbindung mit der {applied['name']}"
+    return result
 
-    The year in a law's name ("BVergG 2018") or gazette number is not a point in time, and before 2018 this law did not exist.
-    """
-    text = re.sub(r"\b(?:bverg\w*|\w*gesetz\w*(?: konzessionen)?|(?-i:\w+G)|ÖNORM[^,.?;]*?)\s*(?:19|20)\d\d\b", "", question, flags=re.I)
-    year = re.search(r"(?<![/\d])\b(20[12]\d)\b(?!\s*(?:Euro|EUR|€|Stück))", text)
-    return datetime.date(int(year[1]), 12, 31) if year and int(year[1]) >= 2018 else datetime.date.today()
+
+@functools.lru_cache(maxsize=2)
+def history(sectors: bool) -> list[tuple[datetime.date, datetime.date | None, dict]]:
+    """Every period with the same limits: (first day, last day or None, limits)."""
+    one, days = datetime.timedelta(days=1), {IN_FORCE}
+    for name in ("§ 12", "§ 43", "§ 46", "§ 47", "§ 151", "§ 185", "§ 213", "§ 214", "§ 312"):
+        days |= {datetime.date.fromisoformat(v["to"]) + one for v in versions().get(name, [])}
+        days |= {datetime.date(int(y), int(m), int(d)) for d, m, y in re.findall(r"\bab (\d+)\.(\d+)\.(\d{4}): [\d ]+ Euro", section(name))}
+    for r in regulations():
+        days |= {datetime.date.fromisoformat(r["from"]), datetime.date.fromisoformat(r["to"]) + one}
+    result: list = []
+    for day in sorted(d for d in days if d >= IN_FORCE):
+        found = limits(sectors, day)
+        if not result or result[-1][2] != found:
+            if result:
+                result[-1] = (result[-1][0], day - one, result[-1][2])
+            result.append((day, None, found))
+    return result
+
+
+def in_period(first: datetime.date, last: datetime.date, sectors: bool) -> list[tuple[datetime.date, datetime.date | None, dict]]:
+    return [h for h in history(sectors) if h[0] <= last and (h[1] is None or h[1] >= first)]
+
+
+def period_name(first: datetime.date, last: datetime.date | None) -> str:
+    show = lambda d: f"{d.day}.{d.month}.{d.year}"  # noqa: E731
+    return f"ab {show(first)}" if last is None else f"bis {show(last)}" if first == IN_FORCE else f"vom {show(first)} bis {show(last)}"
+
+
+def limits_text(question: str, sectors: bool | None = None) -> str:
+    """Direct award limits of every wording the question can mean, "" if it is only about today."""
+    first, last = period(question) or (None, None)
+    if not first or first == last == datetime.date.today():
+        return ""
+    sectors = bool(re.search(r"sektor", question, re.I)) if sectors is None else sectors
+    lines = []
+    for start, end, limit in in_period(first, last, sectors):
+        source = sources(sectors, start)
+        parts = [f"{name}: " + ", ".join(f"{LABELS[g]} {'bis' if g == 'annex16' else 'unter'} {euro(v)} ({source[k][g]})" for g, v in limit[k].items())
+                 for k, name in (("direct", "Direktvergabe"), ("announced", "Direktvergabe mit vorheriger Bekanntmachung"))]
+        if "closed" in limit:
+            parts.append("Nicht offenes Verfahren ohne vorherige Bekanntmachung (§ 43): " + ", ".join(f"{LABELS[g]} unter {euro(v)}" for g, v in limit["closed"].items()))
+        lines.append(f"- Verfahren eingeleitet {period_name(start, end)}: " + ". ".join(parts) + ".")
+    return "\n".join(lines)
+
+
+def day_of(question: str) -> datetime.date:
+    """Day whose wording is shown: the last one the question can mean."""
+    found = period(question)
+    return found[1] if found else datetime.date.today()
 
 
 def decide(question: str, sectors: bool | None = None) -> list[dict]:
@@ -162,7 +222,9 @@ def decide(question: str, sectors: bool | None = None) -> list[dict]:
     estimate = contract_value(question, services=True if "services" in kinds else False if kinds else None, sectors=sectors)
     if not estimate:
         return []
-    (value, derivation), day = estimate, day_of(question)
+    (value, derivation), asked = estimate, period(question)
+    if not asked:  # before this law
+        return []
     if re.search(r"Anhang XVI\b|besondere\w* Dienstleistung|soziale\w* Dienstleistung", question, re.I):
         groups = ["annex16"]
     elif kinds == ["works"]:
@@ -173,8 +235,9 @@ def decide(question: str, sectors: bool | None = None) -> list[dict]:
         groups = ["works", "goods"]
     if groups == ["goods"] and re.search(MAYBE_ANNEX16, question, re.I):
         groups.append("annex16")
-    limit, source, results = limits(sectors, day), SOURCES[sectors], []
-    for group in groups:
+    results, dated = [], asked != (datetime.date.today(),) * 2
+    for (start, end, limit), group in itertools.product(in_period(*asked, sectors), groups):
+        source = sources(sectors, start)
         cases = [(group, "falls die Leistung in Anhang XVI genannt ist" if group == "annex16" and "goods" in groups else "")]
         if group == "goods" and not sectors:
             central = ("central", "Auftraggeber in Anhang III genannt")
@@ -183,6 +246,8 @@ def decide(question: str, sectors: bool | None = None) -> list[dict]:
             is_central, is_other = re.search(CENTRAL, question, re.I), re.search(OTHER, question, re.I)
             cases = [central, other] if defence or bool(is_central) == bool(is_other) else [central] if is_central else [other]
         for case, condition in cases:
+            if dated and (len(in_period(*asked, sectors)) > 1 or end):
+                condition = ", ".join(filter(None, (f"Verfahren eingeleitet {period_name(start, end)}", condition)))
             below = (lambda a, b: a <= b) if group == "annex16" else (lambda a, b: a < b)
             results.append({
                 "value": value, "derivation": derivation, "contract": LABELS[group], "condition": condition, "sectors": sectors,
@@ -190,10 +255,8 @@ def decide(question: str, sectors: bool | None = None) -> list[dict]:
                 "direct_award": below(value, limit["direct"][group]), "direct_limit": limit["direct"][group], "direct_source": source["direct"][group],
                 "announced_award": below(value, limit["announced"][group]), "announced_limit": limit["announced"][group],
                 "announced_source": source["announced"][group]})
-    if not sectors and re.search(r"nicht[ -]offen", question, re.I):
-        for r in results:
-            if r["contract"] == LABELS["works"]:
-                r["closed_award"], r["closed_limit"] = value < limit["closed"]["works"], limit["closed"]["works"]
+            if not sectors and group in limit["closed"] and re.search(r"nicht[ -]offen", question, re.I):
+                results[-1] |= {"closed_award": value < limit["closed"][group], "closed_limit": limit["closed"][group]}
     return results
 
 
@@ -278,6 +341,12 @@ def contradiction(text: str, decided: list[dict], deadline: dict | None) -> str 
     plain = text.replace("*", "")
     if decided and decided[0]["derivation"] and not any(abs(a - decided[0]["value"]) < 1.5 for a in amounts_in(plain)):
         return as_text(decided)
+    if decided and not any(r["direct_award"] or r["announced_award"] for r in decided):
+        result = re.split(r"Ergebnis:?", plain)[-1][:400]
+        first = re.split(r"(?<=[a-zß)])\.\s|\n", result.strip())[0]  # the sentence with the verdict
+        allowed = re.search(r"direkt vergeben|Direktvergabe", first) and re.match(r"\W*Ja\b|.*\b(?:darf|dürfen|kann|können|zulässig|möglich)\b", first)
+        if allowed and not re.search(r"\b(?:nicht|kein\w*|unzulässig|nein|nur)\b", first, re.I):
+            return as_text(decided)
     if deadline:
         verdicts = re.findall(r"Ergebnis:?\s*(Ja|Nein)\b", plain) or re.findall(r"\A\s*(Ja|Nein)\b", plain)
         in_time = re.search(r"(?<!nicht )(?:noch|daher|damit|also) (?:fristgerecht|rechtzeitig)", plain)

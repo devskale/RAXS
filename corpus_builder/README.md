@@ -13,8 +13,13 @@ python3 corpus_builder/lean_import.py --list   # weitere Gesetze
 python3 corpus_builder/check_current.py       # Korpus gegen die heute geltende RIS-Fassung prüfen
 ```
 
+`lean_import.py` schreibt auch `versions.json` mit allen früheren Fassungen. Ohne diese Datei beantwortet `QMD/` keine Fragen, der direkte RIS-Abruf unten erzeugt sie nicht.
+
 **Landesrecht:** `python3 corpus_builder/land_ingest.py` holt die neun Landesgesetze zum Vergaberechtsschutz und ihre Gebührenverordnungen
 (Liste in `config/bundeslaender.json`) nach `corpus/land`. `--check` vergleicht mit dem heutigen Stand im RIS.
+
+**Gerichtsentscheidungen:** `python3 corpus_builder/case_ingest.py` holt die Rechtssätze zum BVergG 2018 nach `corpus/cases` (495 am 23.12.2026). Wortgleiche
+Wiederholungen werden zusammengefasst. Vom Bundesverwaltungsgericht gibt es nur Volltexte (rund 1.330), sie sind nicht enthalten. Erneut starten aktualisiert.
 
 Quelle: Rechtsinformationssystem des Bundes (RIS), Bundeskanzleramt, CC BY 4.0; rechtlich nicht verbindlich.
 Der Datensatz enthält keine Ziffern-/Litera-Nummern. Wer sie braucht, nutzt den direkten RIS-Abruf:

@@ -1,6 +1,6 @@
 # RAXS — Vision, Ideen & Experimentierplan
 
-> **Kernidee:** **Super rasche Durchsuchbarkeit für österreichische Rechtstexte** (RIS / BVergG 2018, Landesrecht, Judikatur, EU-Vergaberecht) **kombiniert mit eigenen Abteilungsbibliotheken** (interne Richtlinien, Muster-AAB, Checklisten) — und perspektivisch gekoppelt mit **formaler Verifikation** (`devskale/AustrianLegalLean`).
+> **Kernidee:** **Super rasche Durchsuchbarkeit für österreichische Rechtstexte** (RIS / BVergG 2018, Landesrecht, Judikatur, EU-Vergaberecht) **kombiniert mit eigenen Abteilungsbibliotheken** (interne Richtlinien, Muster-AAB, Checklisten) — und perspektivisch gekoppelt mit **formaler Verifikation** (`devskale/lean4austrianlaw`).
 
 ---
 
@@ -28,7 +28,7 @@
 |---|---|---|---|
 | **QMD** | Schnelles Gedächtnis & Agent-Suche | Upstream [`tobi/qmd`](https://github.com/tobi/qmd) v2.9+ (unverändert) | Zero-DB (1 SQLite-Datei), Collections, Source Fingerprints, Query-Cache, Remote OpenAI Embeddings (`remote-openai:<sha256>`), fertiger MCP-Server |
 | **RAX** | Professionelle Legal-RAG-Pipeline | `RAXS/RAX/` (Python + DGX) | Deutsches BM25 / `BGE-M3` Sparse (Komposita!), Neural Reranking, §-Querverweis-Graph, Stichtags-SQL, Rechtsglossar, Synthese, Multi-User-ACLs |
-| **Lean 4** | Deterministische Prüf- & Beweis-Engine | `devskale/AustrianLegalLean` (eigenes Repo) | **0 % Halluzination** bei harten Rechtsregeln (Schwellenwerte, Verfahrensarten, 4-Gesetze-Querverweise) + verifiziertes Benchmark-Orakel |
+| **Lean 4** | Deterministische Prüf- & Beweis-Engine | `devskale/lean4austrianlaw` (eigenes Repo) | **0 % Halluzination** bei harten Rechtsregeln (Schwellenwerte, Verfahrensarten, 4-Gesetze-Querverweise) + verifiziertes Benchmark-Orakel |
 
 **Kopplungsprinzip:**
 - Repos bleiben **getrennt** (kein Lean + Bun + Python Build-Monolith).
@@ -57,7 +57,7 @@
 |---|---|
 | **1. Power-User & AI-Agenten (MCP, < 50k Chunks, lokal/DGX)** | **QMD v2.9+** (schnellster Start, Zero-Ops, Cache) |
 | **2. Multi-User-Abteilungs-Webportal mit ACLs** | **RAX** (Postgres `pgvector`+`pg_search` oder Qdrant) |
-| **3. Juristische Tiefenprüfung (Querverweise, Stichtag, Synthese)** | **RAX** (+ `AustrianLegalLean` als `verify`-Tool) |
+| **3. Juristische Tiefenprüfung (Querverweise, Stichtag, Synthese)** | **RAX** (+ `lean4austrianlaw` als `verify`-Tool) |
 | **4. Gesamtes RIS + große Judikatur (> 100k Chunks)** | **RAX** (Qdrant oder Postgres HNSW + Tantivy BM25) |
 
 ---
@@ -75,4 +75,4 @@
    - **Test B:** **RAX** (sanitized + Bugfixes + Reranker) auf demselben `corpus/` + `sample_libraries/` + DGX
    - Messgrößen: `Recall@5`, `MRR`, `nDCG@10`, Latenz (ms), Abstention auf negativen Fragen, Abteilungsregel-Erkennung.
 4. **Step 3 — Entscheidung & Ausbau:**
-   - Auf Basis echter Messwerte entscheiden: QMD außen herum aufpimpen, RAX v2 als Haupt-Engine ausbauen, oder beide als 2-Ebenen-System (+ `AustrianLegalLean` als `verify`-Orakel) kombinieren.
+   - Auf Basis echter Messwerte entscheiden: QMD außen herum aufpimpen, RAX v2 als Haupt-Engine ausbauen, oder beide als 2-Ebenen-System (+ `lean4austrianlaw` als `verify`-Orakel) kombinieren.

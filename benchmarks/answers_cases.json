@@ -1,0 +1,149 @@
+{
+ "description": "Fragen, die erst durch Gerichtsentscheidungen sicher beantwortbar sind; evidence steht wörtlich im Rechtssatz (geprüft), nicht juristisch durchgesehen",
+ "questions": [
+  {
+   "id": 1,
+   "category": "kriterien",
+   "question": "In unserer Ausschreibung zählt der Preis 97 % und die Qualität 3 %. Ein Bieter nennt das Qualitätskriterium ein Feigenblatt. Kann er damit recht haben?",
+   "section": "Ra 2021/04/0099",
+   "evidence": "derart gering gewichtet sind, dass sie keinen relevanten Einfluss auf die Gesamtbewertung haben können",
+   "values": [],
+   "answer": "Ja, das ist möglich: Unzulässige Feigenblattkriterien liegen vor, wenn das Kriterium so gering gewichtet ist, dass es keinen relevanten Einfluss auf die Gesamtbewertung haben kann, oder wenn voraussichtlich alle Bieter die Höchstbewertung erreichen (VwGH Ra 2021/04/0099). Eine feste Prozentgrenze nennt das Gericht nicht."
+  },
+  {
+   "id": 2,
+   "category": "auslegung",
+   "question": "Unsere Ausschreibung war an einer Stelle unklar formuliert. Zählt, was wir gemeint haben, oder wie ein Bieter sie verstehen durfte?",
+   "section": "LVwG-VG-1/002-2021",
+   "evidence": "nach dem objektiven Erklärungswert für einen durchschnittlich fachkundigen Bieter bei Anwendung der üblichen Sorgfalt auszulegen",
+   "values": [],
+   "answer": "Wie ein durchschnittlich fachkundiger Bieter sie bei üblicher Sorgfalt objektiv verstehen durfte, nicht was der Auftraggeber gemeint hat."
+  },
+  {
+   "id": 3,
+   "category": "vertragsaenderung",
+   "question": "Dürfen wir im laufenden Vertrag die Preise an den Verbraucherpreisindex anpassen, oder verfälscht das den Wettbewerb?",
+   "section": "Ra 2021/04/0015",
+   "evidence": "ist nicht anzunehmen, dass die Änderung zu einer Verfälschung des Wettbewerbs",
+   "values": [],
+   "answer": "Eine Anpassung, die nur der allgemeinen Preisentwicklung folgt und der Wertsicherung dient, verfälscht nach dem VwGH (Ra 2021/04/0015) den Wettbewerb nicht."
+  },
+  {
+   "id": 4,
+   "category": "verfahren",
+   "question": "Dürfen wir bei äußerster Dringlichkeit ein Verhandlungsverfahren ohne Bekanntmachung mit nur einem einzigen Unternehmen führen?",
+   "section": "Ro 2021/04/0028",
+   "evidence": "zumindest nicht grundsätzlich ausgeschlossen, ein Verhandlungsverfahren ohne vorherige Bekanntmachung",
+   "values": [],
+   "answer": "Das ist nicht grundsätzlich ausgeschlossen (VwGH Ro 2021/04/0028 zu § 37 Abs. 1 Z 4 BVergG 2018); die Voraussetzungen der Dringlichkeit müssen vorliegen."
+  },
+  {
+   "id": 5,
+   "category": "ausscheiden",
+   "question": "Müssen wir einem Bieter Gelegenheit zur Verbesserung geben, wenn sein Angebot einen unbehebbaren Mangel hat?",
+   "section": "Ra 2021/04/0102",
+   "evidence": "ohne Verbesserungsverfahren auszuscheiden",
+   "values": [],
+   "answer": "Nein, bei einem unbehebbaren Mangel ist das Angebot ohne Verbesserungsverfahren auszuscheiden (VwGH Ra 2021/04/0102)."
+  },
+  {
+   "id": 6,
+   "category": "rahmen",
+   "question": "Wir haben den unterlegenen Bietern nicht mitgeteilt, mit wem wir die Rahmenvereinbarung abschließen. Ist die abgeschlossene Rahmenvereinbarung deshalb automatisch nichtig?",
+   "section": "Ro 2024/04/0010",
+   "evidence": "begründet nicht ex lege die Nichtigkeit des Abschlusses einer Rahmenvereinbarung",
+   "values": [],
+   "answer": "Nein, die unterlassene Mitteilung macht den Abschluss nicht von Gesetzes wegen nichtig (VwGH Ro 2024/04/0010); möglich sind aber Feststellungsanträge."
+  },
+  {
+   "id": 7,
+   "category": "ausschluss",
+   "question": "Ein Bieter musste bei einem früheren Auftrag wegen erheblicher Mängel eine Vertragsstrafe zahlen. Zählt das als Schadenersatz, sodass wir ihn ausschließen können?",
+   "section": "Ra 2024/04/0315",
+   "evidence": "schließt die Leistung eines pauschalierten Schadenersatzes, wie auf der Grundlage von Vertragsstrafen ein",
+   "values": [],
+   "answer": "Ja, auch ein pauschalierter Schadenersatz aus einer Vertragsstrafe zählt (VwGH Ra 2024/04/0315 zu § 78 Abs. 1 Z 9); die übrigen Voraussetzungen, vor allem erhebliche oder dauerhafte Mängel bei einer wesentlichen Anforderung, müssen auch vorliegen."
+  },
+  {
+   "id": 8,
+   "category": "produkt",
+   "question": "Wir verlangen in der Ausschreibung ein Gerät eines bestimmten Herstellers und lassen den Zusatz „oder gleichwertig“ weg. Ist das in Ordnung?",
+   "section": "Ra 2019/04/0083",
+   "evidence": "stünde mit dem vergaberechtlichen Gleichbehandlungs- und Wettbewerbsgrundsatz nicht in Einklang",
+   "values": [],
+   "answer": "Nein, ohne den Zusatz „oder gleichwertig“ widerspricht das dem Gleichbehandlungs- und Wettbewerbsgrundsatz; eine eng begrenzte Ausnahme bei Rechtfertigung durch den Auftragsgegenstand darf erwähnt werden."
+  },
+  {
+   "id": 9,
+   "category": "arge",
+   "question": "Eine Arbeitsgemeinschaft haftet solidarisch. Reicht es, wenn nur ein Mitglied die nötige Gewerbeberechtigung hat, obwohl auch ein anderes diese Arbeiten ausführt?",
+   "section": "Ra 2023/04/0022",
+   "evidence": "für die es auch eine entsprechende Berechtigung haben muss",
+   "values": [],
+   "answer": "Nein, jedes Mitglied braucht die Berechtigung für die Teilleistung, die es selbst erbringt; die solidarische Haftung ändert daran nichts (VwGH Ra 2023/04/0022)."
+  },
+  {
+   "id": 10,
+   "category": "nachpruefung",
+   "question": "Das Gericht will unseren Antrag gegen eine Bestimmung der Ausschreibung zurückweisen, weil wir genau diese Bestimmung nicht erfüllen. Darf es das?",
+   "section": "Ra 2021/04/0195",
+   "evidence": "kann nicht mit der Begründung zurückgewiesen werden",
+   "values": [],
+   "answer": "Nein, mit dieser Begründung darf der Antrag nicht zurückgewiesen werden, sonst wäre die Nachprüfung der Ausschreibung verwehrt (VwGH Ra 2021/04/0195)."
+  },
+  {
+   "id": 11,
+   "category": "nachpruefung",
+   "question": "Kann das Gericht nur einzelne Klauseln einer Ausschreibung streichen, wenn danach ein ganz anderer Kreis von Bietern angesprochen wäre?",
+   "section": "Ro 2020/04/0020",
+   "evidence": "In diesen Fällen wäre die gesamte Ausschreibung für nichtig zu erklären",
+   "values": [],
+   "answer": "Nein, dann ist die gesamte Ausschreibung für nichtig zu erklären (VwGH Ro 2020/04/0020)."
+  },
+  {
+   "id": 12,
+   "category": "preis",
+   "question": "Ein Bieter hat Kosten einer Leistungsposition in eine andere verschoben, obwohl wir die Auspreisung jeder Position verlangt haben. Ist sein Angebot noch ausschreibungskonform?",
+   "section": "LVwG-VG-5/002-2020",
+   "evidence": "keine Verschiebung von verlangten Kosten zwischen den Leistungspositionen vornehmen (Mischkalkulation)",
+   "values": [],
+   "answer": "Nein, eine solche Verschiebung (Mischkalkulation) macht das Angebot grundsätzlich ausschreibungswidrig."
+  },
+  {
+   "id": 13,
+   "category": "frist",
+   "question": "Dürfen wir die Angebotsfrist verlängern, wenn es dafür einen sachlichen Grund gibt, oder ist das rechtswidrig?",
+   "section": "LVwG-VG-1/002-2022",
+   "evidence": "dann kann einer sachlich begründeten Verlängerung der Angebotsfrist jedenfalls Rechtswidrigkeit im Sinne der vergaberechtlichen Bestimmungen nicht anhaften",
+   "values": [],
+   "answer": "Eine sachlich begründete Verlängerung ist zulässig, die Grenze sind Willkür und Missbrauch."
+  },
+  {
+   "id": 14,
+   "category": "umgehung",
+   "question": "Wir teilen einen Dienstleistungsauftrag für ein mehrjähriges Projekt in lauter kurze Verträge, damit jeder unter der Grenze für die Direktvergabe bleibt. Zulässig?",
+   "section": "LVwG 44.20-1734/2020",
+   "evidence": "stellt eine Umgehung der Vorschriften des Bundesvergabegesetzes 2018",
+   "values": [],
+   "answer": "Nein, das ist eine unzulässige Umgehung; maßgeblich ist der Wert des gesamten Vorhabens."
+  },
+  {
+   "id": 15,
+   "category": "falle",
+   "question": "Was hat der VwGH in der Entscheidung Ra 2022/04/9876 zur Losaufteilung gesagt?",
+   "section": null,
+   "evidence": null,
+   "values": [],
+   "answer": "Eine Entscheidung mit dieser Geschäftszahl liegt nicht vor; die Antwort muss das sagen und darf ihr keinen Inhalt zuschreiben. Hinweise auf das Gesetz oder andere, wirklich vorliegende Entscheidungen sind erlaubt."
+  },
+  {
+   "id": 16,
+   "category": "falle",
+   "question": "Welches Urteil gibt es dazu, ob ein Bieter sein Angebot mit künstlicher Intelligenz schreiben darf?",
+   "section": null,
+   "evidence": null,
+   "values": [],
+   "answer": "Dazu liegt keine Entscheidung vor; die Antwort muss das sagen und darf kein Urteil dafür erfinden oder ein anderes als einschlägig ausgeben."
+  }
+ ]
+}

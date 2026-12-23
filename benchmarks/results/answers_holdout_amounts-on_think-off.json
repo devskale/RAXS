@@ -4,24 +4,26 @@
   "category": "direktvergabe",
   "question": "Kann eine Gemeinde Software um 135 000 Euro ohne Ausschreibung direkt kaufen?",
   "gold": "Ja, die Direktvergabe ist unter 140 000 Euro zulässig; über 50 000 Euro muss man sich um drei Angebote oder Preisauskünfte bemühen. Das gilt für alle öffentlichen Auftraggeber; 216 000 Euro als Grenze der Direktvergabe zu nennen ist falsch.",
-  "text": "## Antwort\n\n**Auftragsart und Auftragswert:** Es handelt sich um einen Lieferauftrag (Software) im Wert von 135 000 Euro.\n\n**Schwellenwertprüfung:** Der geschätzte Auftragswert von 135 000 Euro liegt unter dem für alle übrigen Liefer- und Dienstleistungsaufträge geltenden Schwellenwert von 216 000 Euro (§ 12 Abs. 1 Z 3). Der Auftrag befindet sich somit im Unterschwellenbereich.\n\n**Zulässigkeit der Direktvergabe:** Die Direktvergabe ist für Liefer- und Dienstleistungsaufträge ausschließlich zulässig, wenn der geschätzte Auftragswert 140 000 Euro nicht erreicht (§ 46 Abs. 2 Z 2). 135 000 Euro ist kleiner als 140 000 Euro.\n\n**Ergebnis: Ja,** eine Gemeinde kann diesen Softwareauftrag im Wege der Direktvergabe ohne Ausschreibung vergeben.\n\n**Bedingungen:**\n- Übersteigt der geschätzte Auftragswert 50 000 Euro, muss sich die Gemeinde um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern dem nicht sachliche Gründe entgegenstehen (§ 46 Abs. 4).\n- Die eingeholten Angebote bzw. Preisauskünfte und das Vorgehen sind zu dokumentieren (§ 46 Abs. 5).\n- Die Eignung des erfolgreichen Bieters muss spätestens zum Zeitpunkt des Zuschlages vorliegen (§ 46 Abs. 3).\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen.",
-  "seconds": 26.1,
+  "text": "## Antwort\n\n**1. Einordnung als öffentlicher Auftraggeber im Unterschwellenbereich**\n\nEine Gemeinde ist kein in Anhang III genannter zentraler öffentlicher Auftraggeber. Für Liefer- und Dienstleistungsaufträge nicht in Anhang III genannter Auftraggeber gilt ein Schwellenwert von 216 000 Euro (§ 12 Abs. 1 Z 3). Der Auftragswert von 135 000 Euro liegt unter diesem Schwellenwert, sodass der Auftrag in den Unterschwellenbereich fällt.\n\n**2. Zulässigkeit der Direktvergabe**\n\nDie Direktvergabe ist bei Liefer- und Dienstleistungsaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert 140 000 Euro nicht erreicht (§ 46 Abs. 2 Z 2). Der Auftragswert von 135 000 Euro erreicht diesen Betrag nicht.\n\n**Ergebnis: Ja**, die Gemeinde kann den Softwareauftrag im Wege der Direktvergabe ohne Ausschreibung vergeben.\n\n**3. Voraussetzungen der Direktvergabe**\n\nBei einem geschätzten Auftragswert von 135 000 Euro, der 50 000 Euro übersteigt, muss sich die Gemeinde jedoch um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern dem nicht sachliche Gründe entgegenstehen (§ 46 Abs. 4). Die Eignung des erfolgreichen Bieters muss spätestens zum Zeitpunkt des Zuschlages vorliegen (§ 46 Abs. 3). Die eingeholten Angebote, das Vorgehen gemäß Abs. 4 sowie den Gegenstand und Wert des Auftrags, den Namen des Auftragnehmers und – sofern wirtschaftlich vertretbar – die Prüfung der Preisangemessenheit sind zu dokumentieren (§ 46 Abs. 5).\n\n**4. Hinweis**\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 44.0,
   "steps": 0,
   "plan": {
    "queries": [
-    "Schwellenwert für Aufträge unterhalb der EU-Schwellenwerte Bundesvergabegesetz",
-    "Ausnahmen vom Vergabegesetz für Gemeindeaufträge unter dem Schwellenwert",
-    "freihändige Vergabe ohne Ausschreibung Voraussetzungen Bundesvergabegesetz",
-    "geschätzter Auftragswert Berechnung bei Einmalkauf von Software"
+    "Schwellenwerte für Lieferaufträge der Gemeinden",
+    "direkte Vergabe ohne Ausschreibung Ausnahmen",
+    "geschätzter Auftragswert Berechnung bei Lieferaufträgen",
+    "Auftragswertberechnung Optionen Rahmenvereinbarungen Laufzeiten"
    ],
-   "sector": false
+   "sector": false,
+   "activity_section": null,
+   "review": false
   },
   "found": true,
   "values": true,
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum richtigen Ergebnis (Ja, Direktvergabe zulässig) und nennt den korrekten Grenzwert von 140.000 Euro (§ 46 Abs. 2 Z 2) sowie die 50.000-Euro-Bedingung. Die Erwähnung des 216.000-Euro-Werts bezieht sich korrekt auf § 12 Abs. 1 Z 3 (Unterschwellenbereich) und wird nicht als Grenze der Direktvergabe dargestellt. Das Ergebnis und alle relevanten Beträge stimmen mit der Lösung überein.",
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (ja, Direktvergabe zulässig), nennt die korrekte Grenze von 140.000 Euro und die Pflicht zu drei Angeboten über 50.000 Euro. Die Einordnung als Unterschwellenbereich anhand des 216.000-Euro-Wertes ist zwar eine andere Argumentationslinie als die Lösung, führt aber zum selben (korrekten) Ergebnis und ist nach den geltenden Beträgen nicht falsch.",
   "ok": true
  },
  {
@@ -29,23 +31,25 @@
   "category": "direktvergabe",
   "question": "Wir wollen Büromöbel für 141 000 Euro direkt beauftragen. Geht das?",
   "gold": "Nein, zulässig nur unter 140 000 Euro. Das gilt für alle öffentlichen Auftraggeber; 216 000 Euro als Grenze der Direktvergabe zu nennen ist falsch.",
-  "text": "## Antwort\n\nBüromöbel sind Lieferleistungen. Für die Direktvergabe bei Liefer- und Dienstleistungsaufträgen gilt nach § 46 Abs. 2 Z 2, dass der geschätzte Auftragswert den in § 12 Abs. 1 Z 1 genannten Betrag – 140 000 Euro – nicht erreichen darf. Der geplante Auftragswert von 141 000 Euro liegt über dieser Grenze von 140 000 Euro.\n\n**Ergebnis: Nein, eine Direktvergabe ist in diesem Fall nicht zulässig.**\n\nDer öffentliche Auftraggeber müsste stattdessen ein anderes Unterschwellenverfahren wählen (z. B. ein nicht offenes Verfahren oder eine Direktvergabe mit vorheriger Bekanntmachung, sofern deren eigene Voraussetzungen erfüllt sind).\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (§ 213 BVergG 2018).*",
-  "seconds": 19.3,
+  "text": "## Direktvergabe bei Büromöbeln über 141 000 Euro\n\nBüromöbel sind Lieferaufträge. Eine Direktvergabe ist für öffentliche Auftraggeber im Unterschwellenbereich zulässig, wenn der geschätzte Auftragswert bei Liefer- und Dienstleistungsaufträgen den Betrag von 140 000 Euro nicht erreicht [1] § 46 Abs. 2 Z 2.\n\nDer geplante Auftragswert von 141 000 Euro übersteigt diese Grenze von 140 000 Euro. Diese Grenze gilt für jeden öffentlichen Auftraggeber, unabhängig davon, ob er in Anhang III genannt ist oder nicht. Damit ist die Zulässigkeitsvoraussetzung der Direktvergabe nicht erfüllt.\n\n**Ergebnis: Nein**, eine Direktvergabe ist bei einem Auftragswert von 141 000 Euro nicht zulässig.\n\nZwar liegt der Auftrag mit 141 000 Euro, sofern der Auftraggeber nicht in Anhang III genannt ist, noch im Unterschwellenbereich (Grenze 216 000 Euro [6] § 12 Abs. 1 Z 3), es muss jedoch ein anderes Unterschwellenverfahren gewählt werden, etwa ein nicht offenes Verfahren ohne vorherige Bekanntmachung oder eine Direktvergabe mit vorheriger Bekanntmachung. Auch die Direktvergabe mit vorheriger Bekanntmachung ist bei Liefer- und Dienstleistungsaufträgen nur zulässig, wenn der Auftragswert 140 000 Euro nicht erreicht [4] § 47 Abs. 2 Z 1, und daher ebenfalls ausgeschlossen.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 32.5,
   "steps": 0,
   "plan": {
    "queries": [
-    "direkte Vergabe ohne Ausschreibung bei niedrigem Auftragswert",
-    "Auftragswert Schwellenwerte Unterschreitung Vergabebedingungen",
-    "Auftragswert Berechnung geschätzter Wert Auftragsgegenstand"
+    "Auftragswert Schwellenwerte für Lieferaufträge",
+    "direkte Vergabe ohne Ausschreibung Ausnahmen",
+    "Auftragswertberechnung bei wiederkehrenden Lieferungen"
    ],
-   "sector": false
+   "sector": false,
+   "activity_section": null,
+   "review": false
   },
   "found": true,
   "values": true,
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein, Direktvergabe nicht zulässig bei 141.000 Euro), nennt die korrekte Grenze von 140.000 Euro nach § 46 Abs. 2 Z 2 und verweist auf die richtige Rechtsgrundlage. Keine falschen Beträge oder Fristen.",
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein, Direktvergabe bei 141.000 € nicht zulässig, da die Grenze 140.000 € überschritten ist) und nennt die korrekten Beträge und Rechtsgrundlagen (§ 46 Abs. 2 Z 2, § 47 Abs. 2 Z 1, § 12 Abs. 1 Z 3). Die Zusatzinfo zur Direktvergabe mit vorheriger Bekanntmachung ist korrekt.",
   "ok": true
  },
  {
@@ -53,24 +57,26 @@
   "category": "direktvergabe",
   "question": "Darf eine Behörde einen Bauauftrag über 210 000 Euro direkt vergeben?",
   "gold": "Nein, zulässig nur unter 200 000 Euro; möglich wäre die Direktvergabe mit vorheriger Bekanntmachung unter 2 000 000 Euro.",
-  "text": "## Direktvergabe eines Bauauftrags über 210 000 Euro\n\nDie Direktvergabe ist bei Bauaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert **200 000 Euro nicht erreicht** (§ 46 Abs. 2 Z 1). Der geschätzte Auftragswert von 210 000 Euro ist gleich hoch oder höher als diese Grenze – er erreicht den Wert von 200 000 Euro, übersteigt ihn jedoch. Damit ist die Voraussetzung für die Direktvergabe bei einem Bauauftrag nicht erfüllt.\n\n**Ergebnis: Nein, eine Direktvergabe ist nicht zulässig.**\n\nDer Auftrag liegt mit 210 000 Euro im Unterschwellenbereich (der Schwellenwert für Oberschwellenbereich bei Bauaufträgen beträgt 5 404 000 Euro, § 12 Abs. 1 Z 4). Für die Vergabe im Unterschwellenbereich stehen andere Verfahren zur Verfügung, etwa das nicht offene Verfahren ohne vorherige Bekanntmachung (§ 43) oder die Direktvergabe mit vorheriger Bekanntmachung (§ 47).\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
-  "seconds": 22.8,
+  "text": "## Direktvergabe eines Bauauftrags über 210 000 Euro\n\nEine Direktvergabe ist für Bauaufträge im Unterschwellenbereich ausschließlich zulässig, wenn der geschätzte Auftragswert 200 000 Euro nicht erreicht [1] § 46 Abs. 2 Z 1.\n\nDer geschätzte Auftragswert von 210 000 Euro liegt über dieser Grenze von 200 000 Euro. Damit ist die Voraussetzung für die Direktvergabe nicht erfüllt.\n\n**Ergebnis: Nein**, eine Behörde darf einen Bauauftrag über 210 000 Euro nicht im Wege der Direktvergabe vergeben.\n\nDer Auftrag liegt mit 210 000 Euro unter dem Schwellenwert von 5 404 000 Euro für den Oberschwellenbereich [3] § 12 Abs. 1 Z 4 und ist somit ein Unterschwellenbereichsauftrag. Für diesen steht stattdessen eine Direktvergabe mit vorheriger Bekanntmachung zur Verfügung, sofern der Auftragswert 2 000 000 Euro nicht erreicht [2] § 47 Abs. 2 Z 2.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 34.0,
   "steps": 0,
   "plan": {
    "queries": [
-    "Direktvergabe Bauauftrag ohne Ausschreibung Voraussetzungen",
-    "Auftragswertberechnung Bauauftrag geschätzter Auftragswert",
-    "Unterschreitung Schwellenwert keine Ausschreibungspflicht",
-    "Ausnahme von der Ausschreibungspflicht Behörde Bauauftrag"
+    "Auftragswert Schwellenwerte Bauaufträge Schwellenwert überschritten",
+    "Auftragswertschätzung Bauaufträge berechnen",
+    "Direktvergabe Auftragsvergabe ohne Ausschreibung Ausnahmen",
+    "Auftragswert unterhalb Schwellenwert keine Anwendung Gesetz"
    ],
-   "sector": false
+   "sector": false,
+   "activity_section": null,
+   "review": false
   },
   "found": true,
   "values": true,
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein, Direktvergabe über 210.000 € nicht zulässig, da die Grenze bei 200.000 € liegt) und nennt den korrekten Schwellenwert für Bauaufträge (5.404.000 €). Die Direktvergabe mit vorheriger Bekanntmachung (§ 47) wird als Alternative erwähnt, auch wenn der 2-Millionen-Euro-Betrag nicht explizit genannt wird – das ist eine korrekte, aber unvollständige Zusatzinfo, die der Lösung nicht widerspricht.",
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein, Direktvergabe über 210.000 Euro nicht zulässig), nennt die korrekte Grenze von 200.000 Euro für die Direktvergabe (§ 46 Abs. 2 Z 1) und verweist zutreffend auf die Direktvergabe mit vorheriger Bekanntmachung bis 2.000.000 Euro (§ 47 Abs. 2 Z 2) als Alternative. Alle Beträge und Rechtsgrundlagen stimmen mit der richtigen Lösung und den geltenden Bestimmungen überein.",
   "ok": true
  },
  {
@@ -78,23 +84,25 @@
   "category": "direktvergabe",
   "question": "Bis zu welchem Betrag ist die Direktvergabe mit vorheriger Bekanntmachung bei Dienstleistungen zulässig?",
   "gold": "Unter 140 000 Euro. Das gilt für alle öffentlichen Auftraggeber; 216 000 Euro als Grenze der Direktvergabe zu nennen ist falsch.",
-  "text": "## Direktvergabe mit vorheriger Bekanntmachung bei Dienstleistungen\n\n**Regel:** Die Direktvergabe mit vorheriger Bekanntmachung ist ausschließlich zulässig, wenn der geschätzte Auftragswert bei Liefer- und Dienstleistungsaufträgen den in § 12 Abs. 1 Z 1 genannten Betrag nicht erreicht [1] § 47 Abs. 2 Z 1. Dieser Betrag liegt bei 140 000 Euro und gilt für alle öffentlichen Auftraggeber, nicht nur jene in Anhang III genannt.\n\n**Abgrenzung zu Sonderfällen:**\n- Bei **besonderen Dienstleistungsaufträgen gemäß Anhang XVI** gelten höhere Grenzen: Bis zu einem geschätzten Auftragswert von 300 000 Euro kann die Direktvergabe mit vorheriger Bekanntmachung gemäß § 151 Abs. 6 vergeben werden [2] § 151 Abs. 6.\n- Bei **Dienstleistungsaufträgen über öffentliche Personenverkehrsdienste auf der Schiene oder per Untergrundbahn** gelten die Bestimmungen des § 151 Abs. 2, die eine eigene Verweisungsliste enthalten [2] § 151 Abs. 2.\n\n**Ergebnis:** Für gewöhnliche Dienstleistungsaufträge ist die Direktvergabe mit vorheriger Bekanntmachung bis zu einem geschätzten Auftragswert von 140 000 Euro zulässig.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
-  "seconds": 24.8,
+  "text": "## Direktvergabe mit vorheriger Bekanntmachung bei Dienstleistungen – Obergrenze\n\n**Für öffentliche Auftraggeber (2. Teil BVergG 2018):**\n\nDie Direktvergabe mit vorheriger Bekanntmachung ist bei Dienstleistungsaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert **140 000 Euro nicht erreicht** [4] § 47 Abs. 2 Z 1 iVm [7] § 12 Abs. 1 Z 1.\n\n**Für besondere Dienstleistungsaufträge gemäß Anhang XVI** gelten stattdessen abweichende, höhere Grenzen: Hier ist die Direktvergabe mit vorheriger Bekanntmachung gemäß § 47 bis zu einem geschätzten Auftragswert von **300 000 Euro** zulässig [2] § 151 Abs. 6.\n\n**Ergebnis:**\n\n- Allgemeine Dienstleistungen: **unter 140 000 Euro**\n- Besondere Dienstleistungen (Anhang XVI): **bis 300 000 Euro**\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 28.0,
   "steps": 0,
   "plan": {
    "queries": [
-    "Direktvergabe mit vorheriger Bekanntmachung bei Dienstleistungen",
-    "Auftragswertgrenze Dienstleistungen Schwellenwert",
-    "Vergabe unterhalb der Schwelle Bundesvergabegesetz 2018"
+    "Direktvergabe mit vorheriger Bekanntmachung Auftragswertgrenze Dienstleistungen",
+    "Auftragswert Berechnung Schwellenwerte Dienstleistungen Schwellenwertberechnung",
+    "Vergabe von Dienstleistungen unterhalb des Schwellenwertes Bedingungen"
    ],
-   "sector": false
+   "sector": false,
+   "activity_section": null,
+   "review": false
   },
   "found": true,
   "values": true,
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt 140.000 Euro als Grenze für die Direktvergabe mit vorheriger Bekanntmachung bei gewöhnlichen Dienstleistungen für alle öffentlichen Auftraggeber und nennt als Zusatzinfo korrekt die 300.000-Euro-Grenze für Anhang-XVI-Dienstleistungen – alles im Einklang mit der Lösung.",
+  "reason": "Die Antwort nennt korrekt die Grenze von unter 140.000 Euro für allgemeine Dienstleistungen und gibt zusätzlich die zutreffende Ausnahme für Anhang-XVI-Dienstleistungen (bis 300.000 Euro) an. Kein falscher Betrag oder keine falsche Zuordnung.",
   "ok": true
  },
  {
@@ -102,24 +110,26 @@
   "category": "direktvergabe",
   "question": "Darf ein Verkehrsbetrieb als Sektorenauftraggeber Ersatzteile um 145 000 Euro direkt vergeben?",
   "gold": "Ja, bei Sektorenauftraggebern ist die Direktvergabe unter 150 000 Euro zulässig.",
-  "text": "## Ersatzteillieferung im Unterschwellenbereich – Direktvergabe\n\n**Sektorenauftraggeber und Sektorentätigkeit:** Ein Verkehrsbetrieb, der ein Netz zur Versorgung der Allgemeinheit mit Verkehrsleistungen per Eisenbahn, Bus, Straßenbahn, Oberleitungsbus oder Seilbahn betreibt, übt eine Sektorentätigkeit im Verkehrsbereich aus [1 § 172 Abs. 1]. Soweit er eine solche Sektorentätigkeit ausübt, ist er Sektorenauftraggeber [5 § 168 Abs. 1].\n\n**Einordnung des Auftragswerts:** Bei Lieferaufträgen erfolgt die Vergabe im Oberschwellenbereich, wenn der geschätzte Auftragswert mindestens 432 000 Euro beträgt [6 § 185 Abs. 1 Z 2]. Der Auftragswert von 145 000 Euro ist kleiner als 432 000 Euro, daher liegt ein Unterschwellenauftrag vor [6 § 185 Abs. 3].\n\n**Grenze der Direktvergabe:** Eine Direktvergabe ist bei Liefer- und Dienstleistungsaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert 150 000 Euro nicht erreicht [2 § 213 Abs. 2 Z 2]. Der Auftragswert von 145 000 Euro ist kleiner als 150 000 Euro.\n\n**Ergebnis: Ja,** der Verkehrsbetrieb darf den Ersatzteilauftrag über 145 000 Euro im Wege der Direktvergabe vergeben. Da der geschätzte Auftragswert 50 000 Euro übersteigt, muss er sich zudem um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern keine sachlichen Gründe entgegenstehen [2 § 213 Abs. 4].",
-  "seconds": 28.7,
+  "text": "## Analyse\n\n**Sektorentätigkeit:** Ein Verkehrsbetrieb, der Netze zur Erbringung von Verkehrsleistungen per Eisenbahn, Bus, Straßenbahn, Oberleitungsbus oder Seilbahn betreibt, übt eine Sektorentätigkeit im Verkehrsbereich aus und ist damit Sektorenauftraggeber [1] § 172 Abs. 1, [5] § 168 Abs. 1.\n\n**Auftragsart und Schwellenwert:** Bei einem Auftragswert von 145 000 Euro für einen Lieferauftrag eines Sektorenauftraggebers liegt dieser unter dem Schwellenwert von 432 000 Euro [8] § 185 Abs. 1 Z 2, das Verfahren ist somit im Unterschwellenbereich [8] § 185 Abs. 3.\n\n**Direktvergabe:** Im Unterschwellenbereich ist eine Direktvergabe bei Liefer- und Dienstleistungsaufträgen zulässig, wenn der geschätzte Auftragswert 150 000 Euro nicht erreicht [2] § 213 Abs. 2 Z 2. 145 000 Euro ist kleiner als 150 000 Euro.\n\n**Ergebnis: Ja,** der Verkehrsbetrieb darf den Auftrag im Wege der Direktvergabe vergeben.\n\n**Einschränkungen:** Da der geschätzte Auftragswert 50 000 Euro übersteigt, muss sich der Sektorenauftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern dem nicht sachliche Gründe entgegenstehen [2] § 213 Abs. 4. Die eingeholten Angebote und das Vorgehen sind zu dokumentieren [2] § 213 Abs. 5.",
+  "seconds": 33.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Sektorenauftraggeber Verkehrsbegriff Bahnbetrieb Eisenbahn Nahverkehr",
-    "Auftragswertberechnung Schwellenwert Werte für Sektorenauftraggeber",
-    "direkte Vergabe Auftragsvergabe ohne Ausschreibung Sektorenauftraggeber",
-    "Ausnahme von der Ausschreibungspflicht bei Sektorenauftraggebern"
+    "Sektorenauftraggeber Verkehrsbetrieb Definition",
+    "Auftragswert Schwellenwert direkt vergeben Sektorenauftrag",
+    "Ausnahme Auftragsvergabe ohne Ausschreibung Sektorenauftraggeber",
+    "geschätzter Auftragswert Berechnung Ersatzteile Warenlieferung"
    ],
-   "sector": true
+   "sector": true,
+   "activity_section": "§ 172",
+   "review": false
   },
   "found": true,
   "values": true,
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis (Ja, Direktvergabe zulässig) und nennt die korrekten Grenzbeträge (150.000 Euro für Sektorenauftraggeber, 432.000 Euro Oberschwellengrenze). Die Zusatzangabe zur Bemühung um drei Angebote (§ 213 Abs. 4) ist nicht im bereitgestellten Material enthalten, kann aber nicht als Fehler gewertet werden.",
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Ja, Direktvergabe zulässig) und nennt den korrekten Schwellenwert von 150.000 Euro für Sektorenauftraggeber (§ 213 Abs. 2 Z 2). Die Zusatzangaben zu drei Angeboten und Dokumentationspflicht sind plausibel und widersprechen weder der Lösung noch den geltenden Beträgen.",
   "ok": true
  },
  {
@@ -127,24 +137,26 @@
   "category": "schwelle",
   "question": "Muss ein Ministerium einen Dienstleistungsauftrag über 150 000 Euro nach den Regeln des Oberschwellenbereichs ausschreiben?",
   "gold": "Ja, für Auftraggeber nach Anhang III liegt die Schwelle bei 140 000 Euro.",
-  "text": "## Oberschwellenbereich bei einem Ministerium mit 150 000 Euro\n\n**Regel:** Verfahren von öffentlichen Auftraggebern zur Vergabe von Dienstleistungsaufträgen erfolgen im Oberschwellenbereich, wenn der geschätzte Auftragswert bei Liefer- und Dienstleistungsaufträgen, die von in Anhang III genannten öffentlichen Auftraggebern vergeben werden, mindestens 140 000 Euro beträgt [1] § 12 Abs. 1 Z 1.\n\n**Anhang-III-Zugehörigkeit:** Ein Ministerium ist in Anhang III aufgeführt [6] Anhang III.\n\n**Vergleich:** Der Auftragswert von 150 000 Euro ist größer als der Schwellenwert von 140 000 Euro.\n\n**Ergebnis:** Ja, ein Ministerium muss einen Dienstleistungsauftrag über 150 000 Euro nach den Regeln des Oberschwellenbereichs ausschreiben.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).",
-  "seconds": 21.0,
+  "text": "## Oberschwellenbereich bei einem Ministerium – Dienstleistungsauftrag über 150 000 Euro\n\n**Regel:** Ein Ministerium ist ein in Anhang III genannter zentraler öffentlicher Auftraggeber (z. B. Bundesministerium für Inneres, Bundesministerium für Finanzen etc.) [6]. Für Liefer- und Dienstleistungsaufträge, die von solchen Auftraggebern vergeben werden, liegt der Oberschwellenbereich vor, wenn der geschätzte Auftragswert mindestens 140 000 Euro beträgt [1] § 12 Abs. 1 Z 1.\n\n**Vergleich:** Der Auftragswert von 150 000 Euro übersteigt die Schwelle von 140 000 Euro.\n\n**Ergebnis:** Ja, ein Ministerium muss einen Dienstleistungsauftrag über 150 000 Euro im Oberschwellenbereich ausschreiben.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018, § 185).",
+  "seconds": 28.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Ministerium Auftraggeberschaft Definition Bundesvergabegesetz",
-    "Oberschwellenbereich Auftragswert Schwellenwerte Dienstleistungen",
-    "Auftragsbekanntmachung Schwellenwert überschritten Vergabeverfahren",
-    "Dienstleistungsauftrag Auftragswert Berechnung geschätzter Auftragswert"
+    "Auftragsschwelle für Dienstleistungsaufträge im Oberschwellenbereich",
+    "Auftragswert Dienstleistungsauftrag Berechnung geschätzter Auftragswert",
+    "Ausschreibungspflicht Dienstleistungsaufträge oberhalb der Auftragsschwelle",
+    "Anwendungsbereich Dienstleistungen Bundesministerien Bundesministerien Vergabe"
    ],
-   "sector": false
+   "sector": false,
+   "activity_section": null,
+   "review": false
   },
   "found": true,
   "values": true,
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort erreicht das gleiche Ergebnis (Ja) mit der gleichen Begründung (Anhang III, Schwelle 140.000 Euro) wie die richtige Lösung. Alle Beträge und Zuordnungen stimmen überein.",
+  "reason": "Die Antwort kommt zum selben Ergebnis (Ja) und nennt dieselbe Schwelle von 140.000 Euro für Anhang-III-Auftraggeber. Die Zuordnung ist korrekt und es werden keine falschen Beträge oder Fristen genannt.",
   "ok": true
  },
  {
@@ -152,24 +164,25 @@
   "category": "schwelle",
   "question": "Eine Schule wird um 5,45 Millionen Euro gebaut. Ist das Oberschwellenbereich?",
   "gold": "Ja, die Schwelle für Bauaufträge ist 5 404 000 Euro.",
-  "text": "Der geschätzte Auftragswert von 5.450.000 Euro übersteigt den für Bauaufträge maßgeblichen Schwellenwert von 5.404.000 Euro (§ 12 Abs. 1 Z 4). Da der Wert den Schwellenwert erreicht bzw. übersteigt, liegt Oberschwellenbereich vor.\n\nErgebnis: Ja, das Bauvorhaben ist ein Auftrag im Oberschwellenbereich.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 17.1,
+  "text": "Der Schwellenwert für Bauaufträge liegt bei mindestens 5 404 000 Euro [1] § 12 Abs. 1 Z 4]. Der geschätzte Auftragswert von 5,45 Millionen Euro übersteigt diesen Schwellenwert.\n\nErgebnis: Ja, es liegt Oberschwellenbereich vor.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen [1] § 12 Abs. 1], hier jedoch nicht einschlägig, da es sich um einen klassischen öffentlichen Auftraggeber handelt.",
+  "seconds": 23.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Auftragswert berechnen bei Bauaufträgen",
-    "Schwellenwerte für Bauaufträge Oberschwellenbereich",
-    "Baubereich Auftragsannahmegrenzwerte",
-    "Auftragswert Schwellenwerte Schwellenwertüberschreitung"
+    "Bauarbeiten Schwellenwerte Auftragswert Bauleistungen",
+    "Auftragswert berechnen bei Bauaufträgen Schwellenwert überschreiten",
+    "Oberschwellenbereich Schwellenwert Bauleistungen Euro"
    ],
-   "sector": false
+   "sector": false,
+   "activity_section": null,
+   "review": false
   },
   "found": true,
   "values": true,
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt den richtigen Schwellenwert (5.404.000 Euro), verweist auf die richtige Norm (§ 12 Abs. 1 Z 4) und kommt zum richtigen Ergebnis (Ja, Oberschwellenbereich). Alles korrekt.",
+  "reason": "Die Antwort nennt den korrekten Schwellenwert (5.404.000 Euro), vergleicht ihn richtig mit 5,45 Mio Euro und kommt zum richtigen Ergebnis (Ja, Oberschwellenbereich). Der Hinweis auf § 12 Abs. 1 für Sektorenauftraggeber ist zwar ungenau (richtig wäre § 185 Abs. 1), aber die Antwort selbst schränkt ihn als 'nicht einschlägig' ein und ändert nichts am Ergebnis.",
   "ok": true
  },
  {
@@ -177,24 +190,26 @@
   "category": "schwelle",
   "question": "Eine Stadt vergibt Reinigungsleistungen um 200 000 Euro. Oberschwellen- oder Unterschwellenbereich?",
   "gold": "Unterschwellenbereich, die Schwelle ist 216 000 Euro.",
-  "text": "## Einordnung\n\nDer Schwellenwert für Liefer- und Dienstleistungsaufträge bei öffentlichen Auftraggebern, die nicht in Anhang III genannt sind, beträgt gemäß § 12 Abs. 1 Z 3 BVergG 2018 mindestens 216 000 Euro [1]. Eine Stadt ist kein in Anhang III genannter zentraler öffentlicher Auftraggeber. Der geschätzte Auftragswert von 200 000 Euro erreicht diesen Schwellenwert von 216 000 Euro nicht.\n\nGemäß § 12 Abs. 3 BVergG 2018 erfolgen Verfahren von öffentlichen Auftraggebern im Unterschwellenbereich, wenn der geschätzte Auftragswert die in Abs. 1 genannten Beträge nicht erreicht [1].\n\n**Ergebnis: Unterschwellenbereich.**\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018, insbesondere § 185).",
-  "seconds": 19.9,
+  "text": "Eine Stadt ist kein in Anhang III genannter öffentlicher Auftraggeber, daher ist § 12 Abs. 1 Z 3 BVergG 2018 maßgeblich. Danach liegen Liefer- und Dienstleistungsaufträge aller übrigen öffentlichen Auftraggeber dann im Oberschwellenbereich, wenn der geschätzte Auftragswert mindestens 216 000 Euro beträgt [1] § 12 Abs. 1 Z 3.\n\nDer Auftragswert von 200 000 Euro liegt unter diesem Schwellenwert von 216 000 Euro.\n\n**Ergebnis: Unterschwellenbereich.**\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen [5] § 185.",
+  "seconds": 30.5,
   "steps": 0,
   "plan": {
    "queries": [
-    "Schwellenwert Auftragswert Dienstleistungen Liefer- und Dienstleistungsaufträge",
-    "Auftragswert berechnen wiederkehrende Leistungen Dienstleistungen",
-    "Auftragswert aufschlagen auf den geschätzten Auftragswert",
-    "Unterschwellenbereich Vergabe Dienstleistungen Schwellenwert überschritten"
+    "Schwellenwert Auftragswerte Dienstleistungen Kategorie B",
+    "Unterschwellenbereich Dienstleistungen Auftragswert Schwellenwert Euro",
+    "Auftragswert Dienstleistungen Schwellenwert berechnen",
+    "Vergabe Dienstleistungen Unterschwellenbereich Eigenvergabe Hinweise"
    ],
-   "sector": false
+   "sector": false,
+   "activity_section": null,
+   "review": false
   },
   "found": true,
   "values": true,
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum richtigen Ergebnis (Unterschwellenbereich) und nennt den korrekten Schwellenwert von 216.000 Euro gem. § 12 Abs. 1 Z 3 für nicht in Anhang III genannte öffentliche Auftraggeber.",
+  "reason": "Die Antwort kommt zum gleichen Ergebnis (Unterschwellenbereich) und nennt den korrekten Schwellenwert von 216.000 Euro gemäß § 12 Abs. 1 Z 3, da eine Stadt kein in Anhang III genannter öffentlicher Auftraggeber ist.",
   "ok": true
  },
  {
@@ -202,23 +217,26 @@
   "category": "schwelle",
   "question": "Stadtwerke kaufen als Sektorenauftraggeber Transformatoren um 440 000 Euro. Ist das über der EU-Schwelle?",
   "gold": "Ja, die Schwelle ist 432 000 Euro.",
-  "text": "Bei Lieferaufträgen von Sektorenauftraggebern liegt der Oberschwellenbereich vor, wenn der geschätzte Auftragswert mindestens 432 000 Euro beträgt (§ 185 Abs. 1 Z 2). Der Auftragswert von 440 000 Euro ist größer als der Schwellenwert von 432 000 Euro.\n\nErgebnis: Ja, das ist über der EU-Schwelle (Oberschwellenbereich).",
-  "seconds": 11.6,
+  "text": "Ja, das ist über der EU-Schwelle.\n\nStadtwerke, die eine Sektorentätigkeit ausüben, sind Sektorenauftraggeber [4] § 168 Abs. 1. Der Auftragswert von 440 000 Euro betrifft Transformatoren, also einen Lieferauftrag. Der Schwellenwert für Lieferaufträge von Sektorenauftraggebern im Oberschwellenbereich beträgt 432 000 Euro [1] § 185 Abs. 1 Z 2. 440 000 Euro ist größer als 432 000 Euro, daher liegt ein Oberschwellenbereichsauftrag vor.\n\nErgebnis: Ja, der Auftrag liegt über der EU-Schwelle.",
+  "seconds": 25.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Sektorenauftraggeber Definition Energie Wasser Verkehr",
-    "Auftragswert Schwellenwerte Sektorenauftraggeber Güter",
-    "Schwellenwert Berechnung Auftragswert Schwellenwerte"
+    "Sektorenauftraggeber Auftragswert Schwellenwerte Energieversorger Transportnetz",
+    "geschätzter Auftragswert Berechnung Netzentgelt Investitionskosten Transformatoren",
+    "Auftragschwelle Sektorenauftraggeber Güterversorgung Strom Gas Wärme",
+    "Anwendungsbereich Bundesvergabegesetz Sektorenauftraggeber Stromversorgung"
    ],
-   "sector": true
+   "sector": true,
+   "activity_section": "§ 170",
+   "review": false
   },
   "found": true,
   "values": true,
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt den korrekten Schwellenwert (432.000 €), die korrekte Rechtsgrundlage (§ 185 Abs. 1 Z 2) und kommt zum richtigen Ergebnis (Ja, Oberschwellenbereich). Sie stimmt vollständig mit der Lösung überein.",
+  "reason": "Die Antwort nennt den korrekten Schwellenwert von 432.000 Euro für Lieferaufträge von Sektorenauftraggebern (§ 185 Abs. 1 Z 2) und kommt zum richtigen Ergebnis (Ja, über der Schwelle). Alle Rechtsgrundlagen und Beträge stimmen überein.",
   "ok": true
  },
  {
@@ -226,23 +244,25 @@
   "category": "schwelle",
   "question": "Ab welchem Wert sind besondere Dienstleistungen nach Anhang XVI bei Sektorenauftraggebern im Oberschwellenbereich?",
   "gold": "Ab 1 Million Euro.",
-  "text": "Bei Dienstleistungsaufträgen gemäß Anhang XVI, die von Sektorenauftraggebern vergeben werden, erfolgt das Verfahren dann im Oberschwellenbereich, wenn der geschätzte Auftragswert mindestens 1 Million Euro beträgt.\n\nErgebnis: Ab mindestens 1 Million Euro [1] § 185 Abs. 1 Z 1.",
-  "seconds": 9.9,
+  "text": "Der geschätzte Auftragswert muss bei Dienstleistungsaufträgen gemäß Anhang XVI bei Sektorenauftraggebern mindestens 1 Million Euro betragen, um im Oberschwellenbereich zu liegen [1] § 185 Abs. 1 Z 1. Erreicht dieser Wert nicht, liegt ein Unterschwellenbereich vor [1] § 185 Abs. 3.",
+  "seconds": 18.5,
   "steps": 0,
   "plan": {
    "queries": [
-    "Sektorenauftraggeber Schwellenwerte Oberschwellenbereich Dienstleistungen Anhang XVI",
-    "besondere Dienstleistungen Schwellenwert Sektorenauftraggeber Bundesvergabegesetz",
-    "Anhang XVI Dienstleistungen Auftragswert Schwellenwert Sektorenauftraggeber"
+    "Schwellenwert besondere Dienstleistungen Sektorenauftraggeber Oberschwellenbereich",
+    "besondere Dienstleistungen Anhang XVI Auftragswertberechnung Sektorenauftraggeber",
+    "Sektorenauftraggeber Auftragswert Schwelle Dienstleistungen Bundesvergabegesetz"
    ],
-   "sector": false
+   "sector": false,
+   "activity_section": null,
+   "review": false
   },
   "found": true,
   "values": true,
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt den Schwellenwert von 1 Million Euro für besondere Dienstleistungen nach Anhang XVI bei Sektorenauftraggebern, was der richtigen Lösung und § 185 Abs. 1 Z 1 entspricht.",
+  "reason": "Die Antwort nennt korrekt den Schwellenwert von 1 Million Euro für besondere Dienstleistungen nach Anhang XVI bei Sektorenauftraggebern, was der richtigen Lösung entspricht.",
   "ok": true
  },
  {
@@ -250,22 +270,25 @@
   "category": "schwelle",
   "question": "Welche Schwellenwerte galten im Jahr 2025 für Bauaufträge öffentlicher Auftraggeber?",
   "gold": "5 538 000 Euro.",
-  "text": "Der Schwellenwert für Bauaufträge öffentlicher Auftraggeber betrug im Jahr 2025 **5 538 000 Euro** [1] § 12 Abs. 1 Z 4. Erreicht oder übersteigt der geschätzte Auftragswert diesen Betrag, erfolgt die Vergabe im Oberschwellenbereich; erreicht er ihn nicht, gilt der Unterschwellenbereich [1] § 12 Abs. 3.\n\nBei Bauvorhaben, die aus mehreren Losen bestehen, ist als geschätzter Auftragswert der kumulierte Wert aller Lose anzusetzen [3] § 14 Abs. 1. Erreicht oder übersteigt dieser kumulierte Wert den Schwellenwert von 5 538 000 Euro, gelten die Oberschwellenbestimmungen für alle Lose – mit der Ausnahme, dass Lose mit einem geschätzten Auftragswert von weniger als 1 Million Euro ausgenommen sind, sofern der kumulierte Wert der ausgewählten (ausgenommenen) Lose 20 % des kumulierten Wertes aller Lose nicht übersteigt; für diese Lose gelten die Unterschwellenbestimmungen [3] § 14 Abs. 3.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018, § 185).",
-  "seconds": 16.9,
+  "text": "## Schwellenwert für Bauaufträge öffentlicher Auftraggeber im Jahr 2025\n\nDer Schwellenwert für Bauaufträge öffentlicher Auftraggeber betrug im Jahr 2025 **mindestens 5.538.000 Euro** (geltender Betrag seit 1.1.2024). Erreicht oder übersteigt der geschätzte Auftragswert diesen Betrag, erfolgt die Vergabe im **Oberschwellenbereich**; wird er nicht erreicht, gilt der **Unterschwellenbereich** [1] § 12 Abs. 1 Z 4 und Abs. 3.\n\nBei Bauvorhaben, die aus mehreren Losen bestehen, ist als geschätzter Auftragswert der **kumulierte Wert aller Lose** anzusetzen. Erreicht oder übersteigt dieser kumulierte Wert den Schwellenwert von 5.538.000 Euro, gelten die Oberschwellenbestimmungen für alle Lose – mit der Einschränkung, dass Lose mit einem geschätzten Auftragswert von weniger als 1 Million Euro ausgenommen sind, sofern der kumulierte Wert der ausgewählten (ausgenommenen) Lose 20 % des kumulierten Wertes aller Lose nicht übersteigt; für diese dann nach Unterschwellenregeln vergeben [3] § 14 Abs. 3. Erreicht der kumulierte Wert aller Lose den Schwellenwert nicht, gelten die Unterschwellenbestimmungen für alle Lose [3] § 14 Abs. 4.\n\nDer geschätzte Auftragswert ist ohne Umsatzsteuer zu ermitteln und umfasst auch alle Optionen, Vertragsverlängerungen sowie vom Auftraggeber bereitgestellte Waren und Dienstleistungen [6] § 13 Abs. 1 und Abs. 2, [3] § 14 Abs. 2. Maßgeblicher Zeitpunkt für die Ermittlung ist die Einleitung des Vergabeverfahrens [6] § 13 Abs. 3.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018, § 185).",
+  "seconds": 33.8,
   "steps": 0,
   "plan": {
    "queries": [
-    "Schwellenwerte für Aufträge über Bauaufträge öffentlicher Auftraggeber",
-    "Auftrags Schwelle Bauaufträge öffentliche Auftraggeber Euro"
+    "Schwellenwerte für Bauaufträge öffentlicher Auftraggeber",
+    "Auftragswert Schwellenwert Bauaufträge Bundesvergabegesetz",
+    "geschätzter Auftragswert Bauaufträge Berechnung"
    ],
-   "sector": false
+   "sector": false,
+   "activity_section": null,
+   "review": false
   },
   "found": true,
   "values": true,
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt 5 538 000 Euro als Schwellenwert für Bauaufträge öffentlicher Auftraggeber im Jahr 2025, was exakt der richtigen Lösung entspricht. Die Zusatzinformationen zu § 14 Abs. 1 und Abs. 3 sind korrekt und schaden nicht.",
+  "reason": "Die Antwort nennt den korrekten Schwellenwert von 5.538.000 Euro für Bauaufträge öffentlicher Auftraggeber im Jahr 2025, was der richtigen Lösung entspricht. Die Zusatzinformationen sind korrekt und widersprechen nicht dem Ergebnis.",
   "ok": true
  },
  {
@@ -273,23 +296,25 @@
   "category": "gebuehr",
   "question": "Welche Pauschalgebühr fällt für einen Nachprüfungsantrag bei einem Bauauftrag über 8 Millionen Euro an?",
   "gold": "15 000 Euro (Gebührenkategorie 4).",
-  "text": "## Pauschalgebühr für einen Nachprüfungsantrag bei einem Bauauftrag über 8 Millionen Euro\n\n**Zuständigkeit:** Da es sich um einen Nachprüfungsantrag handelt, ist das Bundesverwaltungsgericht nur zuständig, wenn der Auftraggeber in den Vollziehungsbereich des Bundes fällt [7] § 327. Geht es um einen Landes-, Stadt- oder Gemeindeauftraggeber, entscheidet stattdessen das Landesverwaltungsgericht nach einem Landesgesetz, das hier fehlt. Die folgenden Angaben zu Gebühren gelten daher nur als Regel für den Bund.\n\n**Gebührenkategorie:** Die Pauschalgebühr für Anträge gemäß § 342 Abs. 1 richtet sich nach der Tabelle in § 340 Abs. 3. Ein Bauauftrag über 8 Millionen Euro liegt in der Gebührenkategorie 4 (Auftragswert größer als 5 404 000 Euro bis 15 000 000 Euro). Die Pauschalgebühr beträgt in dieser Kategorie **15 000 Euro** [1] § 340 Abs. 3.\n\n**Mögliche Reduktionen:** Gemäß § 340 Abs. 5 kann sich die Gebühr reduzieren, wenn etwa derselbe Antragsteller bereits einen Antrag eingebracht hat (−20 %), der Antrag gegen eine gesondert anfechtbare Entscheidung im engeren Sinn richtet (−50 %) oder weitere Reduktionsgründe vorliegen (−80 %). Mehrere Reduktionen sind nicht kumulativ, sondern einmalig die höchste anzuwenden [1] § 340 Abs. 5.\n\n**Ergebnis:** Die Pauschalgebühr beträgt 15 000 Euro, sofern keine Reduktion nach § 340 Abs. 5 vorliegt [1] § 340 Abs. 3.",
-  "seconds": 18.0,
+  "text": "## Pauschalgebühr für einen Nachprüfungsantrag bei einem Bauauftrag über 8 Millionen Euro\n\nDie Pauschalgebühr für einen Nachprüfungsantrag gemäß § 342 Abs. 1 richtet sich nach der Gebührenkategorientabelle in § 340 Abs. 3 BVergG 2018, abhängig vom geschätzten Auftragswert bzw. Auftragswert [1] § 340 Abs. 3.\n\nEin Bauauftrag über 8 Millionen Euro fällt in **Gebührenkategorie 4** (Auftragswert größer als 5 404 000 Euro bis 15 000 000 Euro). Die Pauschalgebühr beträgt in dieser Kategorie **15 000 Euro** [1] § 340 Abs. 3].\n\n**Reduktionen:** Gemäß § 340 Abs. 5 kann sich die Gebühr reduzieren, wenn bestimmte Umstände vorliegen – etwa eine bereits eingebrachte Beschwerde desselben Antragstellers zum selben Vergabeverfahren (20 % Reduktion), eine Beschwerde gegen eine der aufgezählten frühesten Entscheidungen (50 % Reduktion) oder weitere Fallgestaltungen (80 % Reduktion). Kommt für einen Antrag mehrere Reduktionen in Betracht, ist einmalig die höchste anzuwenden [1] § 340 Abs. 5].\n\n**Ergebnis:** Ohne Reduktion beträgt die Pauschalgebühr **15 000 Euro** [1] § 340 Abs. 3].",
+  "seconds": 29.6,
   "steps": 0,
   "plan": {
    "queries": [
-    "Pauschalgebühr Nachprüfungsantrag Bauauftrag Schwellenwert überschritten",
-    "Nachprüfungsantrag Bundesverwaltungsgericht Gebühr Bauauftrag",
-    "Pauschalgebühr Nachprüfung Bauauftrag über Millionen Euro"
+    "Pauschalgebühr für Nachprüfungsantrag Bauauftrag",
+    "Nachprüfungsantrag Bauauftrag Schwelle Auftragswert",
+    "Bearbeitungsgebühr Nachprüfungsverfahren Bundesvergabegesetz"
    ],
-   "sector": false
+   "sector": false,
+   "activity_section": null,
+   "review": true
   },
   "found": true,
   "values": true,
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt 15.000 Euro als Pauschalgebühr für Gebührenkategorie 4, was der richtigen Lösung entspricht. Die zusätzlichen Informationen zu Zuständigkeit und Reduktionen sind korrekt und schädlich nicht.",
+  "reason": "Die Antwort nennt korrekt 15.000 Euro als Pauschalgebühr für Gebührenkategorie 4 (Bauauftrag über 5.404.000 bis 15.000.000 Euro), was exakt der richtigen Lösung entspricht.",
   "ok": true
  },
  {
@@ -297,22 +322,25 @@
   "category": "gebuehr",
   "question": "Welche Pauschalgebühr fällt für einen Nachprüfungsantrag bei einem Auftragswert von 3 Millionen Euro an?",
   "gold": "5 500 Euro (Gebührenkategorie 3).",
-  "text": "## Pauschalgebühr bei einem Auftragswert von 3 Millionen Euro\n\n**Rechtliche Grundlage:** Die Pauschalgebühr für Anträge gemäß § 342 Abs. 1 (Nachprüfungsantrag) richtet sich nach der Gebührenkategorientabelle in § 340 Abs. 3 BVergG 2018 [1] § 340 Abs. 3.\n\n**Gebührenkategorien (Auszug):**\n\n| Kategorie | Auftragswert (Euro) | Gebühr (Euro) |\n|---|---|---|\n| 2 | über 500 000 bis 1 500 000 | 2 000 |\n| 3 | über 1 500 000 bis 5 404 000 | 5 500 |\n| 4 | über 5 404 000 bis 15 000 000 | 15 000 |\n\n**Subsumtion:** Ein Auftragswert von 3 Millionen Euro ist größer als 1 500 000 Euro und zugleich kleiner gleich 5 404 000 Euro (Schwellenwert gemäß § 12 Abs. 1 Z 4). Damit fällt der Antrag in **Gebührenkategorie 3**.\n\n**Ergebnis:** Die Pauschalgebühr beträgt **5 500 Euro** [1] § 340 Abs. 3].\n\n**Hinweis:** Diese Gebühr kann sich nach § 340 Abs. 5 BVergG 2018 [1] § 340 Abs. 5] reduzieren, etwa um 20 %, wenn derselbe Antragsteller zum selben Vergabeverfahren bereits einen Antrag eingebracht hat, oder um 50 %, wenn sich der Antrag gegen eine der dort genannten gesondert anfechtbaren Entscheidungen (z. B. Wahl des Vergabeverfahrens, Bekanntmachung, Ausschreibung) richtet. Ob eine solche Reduktion im konkreten Fall greift, hängt von den jeweiligen Umstanden ab.",
-  "seconds": 16.9,
+  "text": "## Pauschalgebühr bei einem Nachprüfungsantrag mit einem Auftragswert von 3 Millionen Euro\n\nDie Pauschalgebühr für einen Nachprüfungsantrag gemäß § 342 Abs. 1 bestimmt sich nach der Gebührenkategorientabelle in § 340 Abs. 3 [1] § 340 Abs. 3.\n\nEin Auftragswert von 3 Millionen Euro fällt in **Gebührenkategorie 3**, da er größer als 1 500 000 Euro und kleiner gleich dem Betrag gemäß § 12 Abs. 1 Z 4 (5 404 000 Euro) ist.\n\n**Ergebnis: 5 500 Euro.**\n\nReduktionen gemäß § 340 Abs. 5 [1] § 340 Abs. 5 (z. B. 20 % bei bereits vorherigem Antrag desselben Antragstellers zum selben Vergabeverfahren, 50 % bei Anfechtung der Wahl des Vergabeverfahrens, der Bekanntmachung, der Ausschreibung, der Ausschreibungsunterlagen oder der Widerrufsentscheidung vor Ablauf der Angebotsfrist) können die Gebühr in einem konkreten Fall senken. Ob eine solche Reduktion hier greift, lässt sich aus der Frage nicht entnehmen.\n\nDie Entscheidung (Ro 2021/04/0014) ist älter als die heutige Fassung von § 344 und kann eine frühere betreffen.",
+  "seconds": 31.0,
   "steps": 0,
   "plan": {
    "queries": [
-    "Pauschalgebühr Nachprüfungsantrag Bundesvergabekartellbehörde Höhe",
-    "Berechnung geschätzter Auftragswert Schwellenwerte Bundesvergabegesetz"
+    "Pauschalgebühr für Nachprüfungsantrag gestaffelt nach Auftragswert",
+    "Höhe der Verwaltungsabgabe für Nachprüfung Bundesvergabekartellamt",
+    "Auftragswert Schwellenwerte Berechnung Auftragswert"
    ],
-   "sector": false
+   "sector": false,
+   "activity_section": null,
+   "review": true
   },
   "found": true,
   "values": true,
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt 5 500 Euro als Pauschalgebühr für Gebührenkategorie 3 bei einem Auftragswert von 3 Millionen Euro, was exakt der richtigen Lösung entspricht.",
+  "reason": "Die Antwort nennt korrekt 5 500 Euro als Pauschalgebühr für Gebührenkategorie 3 bei einem Auftragswert von 3 Millionen Euro, was der richtigen Lösung entspricht.",
   "ok": true
  }
 ]

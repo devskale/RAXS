@@ -8,6 +8,7 @@ Env: QMD_OPENAI_BASE_URL, QMD_OPENAI_CHAT (both required), QMD_OPENAI_KEY (optio
 from __future__ import annotations
 
 import argparse
+import datetime
 import json
 import os
 import re
@@ -16,14 +17,18 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from amounts import current, facts, resolve_references, thresholds_12
+from amounts import current, facts, former, former_text, resolve_references, thresholds_12
+import cases
 import land
+from citations import find_citations
 from glossary import matches
 from plan import plan
 from qmd_client import search
-from rules import as_text, contradiction, day_of, deadline_check, decide, required_sections
+from period import period
+from rules import as_text, contradiction, day_of, deadline_check, decide, limits_text, required_sections
 
 PROMPT = """Beantworte die Frage nur anhand der Dokumente. Nenne die Quelle als [Nummer] mit § und Absatz.
+Die Nummer in eckigen Klammern zählt nur die Dokumente. Den Paragrafen nimm aus der Überschrift des Dokuments.
 Setze Anführungszeichen nur bei wörtlich übernommenem Text. Steht die Antwort nicht darin, sage das ausdrücklich. Regelt das erkennbar ein anderes Gesetz, eine Norm oder die Rechtsprechung, nenne sie,
 aber keine Inhalte daraus.
 Aufbau des BVergG 2018: 2. Teil öffentliche Auftraggeber, 3. Teil Sektorenauftraggeber, 4. Teil Rechtsschutz. Nicht darin geregelt sind
@@ -42,6 +47,7 @@ Lässt sich nicht erkennen, was gemeint ist, zum Beispiel bei einem einzelnen Wo
 mögliche Bedeutungen mit je einem Satz und Fundstelle und frage, welche gemeint ist.
 Bei Fragen, die Ja oder Nein verlangen: Beginne nicht mit Ja oder Nein. Schreibe zuerst die Regel mit ihrer Grenze, vergleiche dann
 den Wert aus der Frage damit (kleiner, gleich oder größer) und schreibe erst danach das Ergebnis als „Ergebnis: Ja, …“ oder „Ergebnis: Nein, …“.
+Gibt es eine Regel mit Ausnahme und sagt die Frage nichts, was die Ausnahme erfüllt, richtet sich das Ja oder Nein nach der Regel: „Nein, außer …“ oder „Ja, außer …“. Hängt es von einer Voraussetzung ab, schreibe „Ja, wenn …“ und nenne die Voraussetzung ohne Verneinung.
 {scope}
 {context}
 {terms}
@@ -59,8 +65,9 @@ Die Frage nennt keine Art von Auftraggeber. Antworte für klassische öffentlich
 und weise in einem Satz darauf hin, dass für Sektorenauftraggeber eigene Bestimmungen gelten.
 """,
     "sectors": """
-Die beschriebene Tätigkeit ist nach den §§ 170 bis 175 BVergG 2018 voraussichtlich eine Sektorentätigkeit. Antworte für Sektorenauftraggeber
-(3. Teil BVergG 2018) und weise in einem Satz darauf hin, dass sonst die Bestimmungen für öffentliche Auftraggeber gelten.
+Die beschriebene Tätigkeit wurde als Sektorentätigkeit nach den §§ 170 bis 175 BVergG 2018 eingeordnet. Ein Auftraggeber der öffentlichen Hand ist dabei
+Sektorenauftraggeber. Das Ergebnis muss daher aus dem 3. Teil (§§ 166 bis 326) stammen. Weise nur in einem Schlusssatz darauf hin, dass ohne
+Sektorentätigkeit die Bestimmungen für öffentliche Auftraggeber (2. Teil) gelten.
 """}
 
 
@@ -106,6 +113,13 @@ def law_document(section: str) -> dict:
             "classic": CLASSIC in text.split("\n---\n", 1)[0], "body": re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)}
 
 
+def contestable_decisions() -> dict:
+    """§ 2 is too long to supply whole; for reviews only the list of decisions that can be contested matters."""
+    entry = law_document("§ 2")
+    item = re.search(r"\b15\. Entscheidung .*?(?=\s16\. )", entry["body"], re.S)[0]
+    return {**entry, "body": f"Auszug, nur Z 15:\n{item}"}
+
+
 def retrieve_case(question: str, n: int = 5, sectors: bool | None = None, extra: int = 4) -> tuple[list[dict], str, dict]:
     """`retrieve` plus the provisions behind the legal questions a concrete case raises (plan.py), law only.
 
@@ -125,9 +139,14 @@ def retrieve_case(question: str, n: int = 5, sectors: bool | None = None, extra:
             known.add(d["file"])
             docs.append(d)
     docs += [law_document(s) for s in required_sections(question, wanted, steps["review"]) if not any(f.startswith(f"{s} ") for f in known)]
+    if steps.get("activity_section") and by_activity and not any(d["file"].startswith(steps["activity_section"] + " ") for d in docs):
+        docs.append(law_document(steps["activity_section"]))
+    if any(d["file"].startswith("§ 343 ") for d in docs) and not any(d["file"].startswith("§ 2 ") for d in docs):
+        docs.append(contestable_decisions())
     if states := land.wanted(question, steps["review"]):
         # the review rules for the federation would contradict those of the state; § 327 explains the split
         docs = [d for d in docs if d["file"].startswith("§ 327 ") or FEDERAL_REVIEW not in d["body"][:600]] + land.documents(question, states)
+    docs += cases.documents(question, steps["queries"], [d["file"].split(" ")[0] + " " + d["file"].split(" ")[1] for d in docs if d["file"].startswith("§ ") and not d.get("state")])
     return docs, "sectors" if by_activity else "public" if assumed else "", steps
 
 
@@ -141,18 +160,55 @@ ONLY_FOR = {s: "gilt nur für besondere Dienstleistungsaufträge nach Anhang XVI
                "nicht für andere Aufträge" for s in ("§ 151", "§ 312")}
 
 
+def wording_on(hit: dict, day: datetime.date) -> dict | None:
+    """The former wording of a supplied section if it applied on this day."""
+    name = re.match(r"(§ \d+[a-z]?|Anl\. \d+)\b", hit["file"])
+    return None if not name or hit.get("state") or hit.get("case") else former(name[1], day)
+
+
+def in_wording_of(hit: dict, text: str, day: datetime.date) -> str:
+    if not (version := wording_on(hit, day)):
+        return text
+    if text.startswith("Auszug"):  # § 2 Z 15 only
+        return text
+    head = re.match(r"\s*# .*\n+(?:> .*\n+)?", text)
+    until = ".".join(str(int(x)) for x in reversed(version["to"].split("-")))
+    return (head[0] if head else "") + f"[Fassung, die bis {until} galt]\n" + former_text(re.match(r"\S+ \w+", hit["file"])[0], day)
+
+
+DATED = """
+
+Für ein Vergabeverfahren gilt die Rechtslage am Tag seiner Einleitung, auch wenn das Gesetz später geändert wurde (§ 376). Die Frage nennt eine Zeit.
+Die Bestimmungen oben stehen in der Fassung vom {day}. Nenne im Ergebnis, für welchen Zeitraum es gilt, und keine Beträge aus anderen Fassungen.
+Sind mehrere Zeiträume möglich, nenne das Ergebnis für jeden.
+"""
+TOO_OLD = """
+
+Die Frage nennt eine Zeit vor dem 21.8.2018. Damals galt das BVergG 2006, das hier fehlt. Sage das zuerst und beantworte die Frage nicht nach dem BVergG 2018.
+"""
+
+
 def build_prompt(question: str, hits: list[dict], assumed: str | bool, *, amounts: bool = True, sectors: bool | None = None) -> str:
     """Question and retrieved documents. `amounts` adds the thresholds in force and, for a contract value, the result by rule."""
     texts = [(h.get("body") or h.get("snippet") or "")[:30000] for h in hits]
     if amounts:
         needed = any(re.search(r"§ 12\b|§ 185\b|Anm\. 1:", f"{h['file']} {t}") for h, t in zip(hits, texts))
-        day = day_of(question)
+        day, asked = day_of(question), period(question)
+        texts = [in_wording_of(h, t, day) for h, t in zip(hits, texts)]
+        if asked and day != datetime.date.today():  # a decision is not outdated for a question about the same former wording
+            hits = [h | {"changed": [s for s in h["changed"] if not former(s, day)]} if h.get("case") else h for h in hits]
         decided = decide(question, True if assumed == "sectors" else sectors)
         texts = [resolve_references(current(t, day), thresholds_12(day)) for t in texts]
-    context = "\n\n".join(f"[{i}] {h['file']}{scope_of(h['file'])}\n{t}" for i, (h, t) in enumerate(zip(hits, texts), 1))
+    context = "\n\n".join(f"[{i}] {h['file']}{scope_of(h['file'])}{cases.heading_note(h)}\n{t}" for i, (h, t) in enumerate(zip(hits, texts), 1))
     if amounts and needed:
         context += (f"\n\nGeltende Schwellenwerte im Jahr {day.year}, auch dort maßgeblich, wo andere Paragrafen darauf verweisen:\n"
                     + facts(day))
+    if amounts and not asked:
+        context += TOO_OLD
+    elif amounts and asked != (datetime.date.today(),) * 2:
+        context += DATED.format(day=f"{day.day}.{day.month}.{day.year}")
+        if limits_note := limits_text(question, True if assumed == "sectors" else sectors):
+            context += f"Betragsgrenzen je nach Tag der Einleitung, per Regel aus den Fassungen gelesen und verbindlich:\n{limits_note}"
     if amounts and decided:
         context += ("\n\nErgebnis der Betragsprüfung, per Regel aus dem Gesetz berechnet und verbindlich. Übernimm es, soweit die Frage es "
                     "betrifft, und widersprich ihm nicht. Berechne den Auftragswert nicht selbst anders:\n" + as_text(decided))
@@ -160,13 +216,37 @@ def build_prompt(question: str, hits: list[dict], assumed: str | bool, *, amount
         context += f"\n\nErgebnis der Fristprüfung, per Regel berechnet und verbindlich:\n{deadline['text']}"
     terms = "".join(f"\nBegriff: {t} = im Gesetz: {s}" for t, s in matches(question)) + "\n"
     states = list(dict.fromkeys(h["state"] for h in hits if h.get("state")))
-    note = land.prompt_note(states) if states else "Fragt jemand danach, sage, dass dieses hier fehlt, und nenne Fristen und Gebühren des 4. Teils nur als Regel für den Bund. "
-    return PROMPT.format(scope=SCOPE_NOTES.get("public" if assumed is True else assumed or "", ""), land=note, context=context, terms=terms, question=question)
+    federal = "Der Auftraggeber dieser Frage gehört zum Bund oder steht in seinem Eigentum (per Regel am Namen erkannt): Zuständig ist das Bundesverwaltungsgericht nach dem 4. Teil. "
+    note = land.prompt_note(states) if states else federal if land.is_federal(question) else "Fragt jemand danach, sage, dass dieses hier fehlt, und nenne Fristen und Gebühren des 4. Teils nur als Regel für den Bund. "
+    return PROMPT.format(scope=SCOPE_NOTES.get("public" if assumed is True else assumed or "", ""), land=note + cases.prompt_note(hits, question), context=context, terms=terms, question=question)
+
+
+def uses_classic_rules(text: str) -> bool:
+    """Does the result (from "Ergebnis" on, else the whole answer) rest on the 2nd part of the law only?"""
+    def numbers(part: str) -> set[int]:
+        return {int(re.sub(r"\D", "", c["section"])) for c in find_citations(part) if c["section"].startswith("§")}
+    plain = text.replace("*", "")
+    main = re.split(r"(?m)^.{0,4}(?:Hinweis|Wäre|Sonst)\b", plain)[0]  # the closing remark names the other part on purpose
+    found = numbers(main)
+    denied = re.search(r"(?:kein\w*|nicht (?:unter|als)\b[^.]{0,80}) Sektoren(?:tätigkeit|auftraggeber)|Daher gelten[^.]{0,60}öffentliche Auftraggeber", main)
+    return bool(any(20 <= n <= 165 for n in found) and (denied or not any(176 < n <= 326 for n in found)))
 
 
 def correction(question: str, hits: list[dict], assumed: str | bool, text: str, sectors: bool | None = None) -> str | None:
     """Follow-up message if a finished answer contradicts a result computed by rule, None if it fits."""
     ignored = contradiction(text, decide(question, True if assumed == "sectors" else sectors), deadline_check(question, hits))
+    if not ignored and assumed == "sectors" and uses_classic_rules(text):
+        ignored = "Der Auftrag gehört zu einer Sektorentätigkeit. Das Ergebnis richtet sich nach dem 3. Teil (§§ 166 bis 326), nicht nach dem 2. Teil (§§ 4 bis 165)."
+    names = [f"{h['law']} {h['section']}" if h.get("state") else None for h in hits]
+    if not ignored and any(names):
+        cited = land.find_state_citations(text, [n for n in names if n], names)[0]
+        if invented := sorted({c["section"] for c in cited if c["section"] not in land.sections()}):  # often the source number taken for the section
+            ignored = (f"Diese Fundstellen gibt es nicht: {', '.join(invented)}. Vorgelegt wurden: "
+                       + ", ".join(f"[{i}] = {n}" for i, n in enumerate(names, 1) if n) + ".")
+    if not ignored and (unknown := cases.invented(text, hits, question)):
+        ignored = f"Diese Geschäftszahlen stehen in keinem vorgelegten Dokument: {', '.join(unknown)}. Nenne nur Entscheidungen, die vorgelegt wurden."
+    if not ignored and (dates := cases.wrong_dates(text, hits)):
+        ignored = "Falsches Datum: " + "; ".join(dates) + "."
     return ignored and (f"Deine Antwort widerspricht diesem per Regel berechneten, verbindlichen Ergebnis:\n{ignored}\n\n"
                         "Schreibe die ganze Antwort neu, sodass Begründung und Ergebnis dazu passen. Erwähne weder diese Korrektur noch die erste Fassung.")
 

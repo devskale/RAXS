@@ -25,6 +25,7 @@ Claude Code verbinden: `claude mcp add --transport http raxs http://127.0.0.1:80
 - **Fundstellen:** Jede Fundstelle und jedes wörtliche Zitat der Antwort wird per Regel gegen die gelieferten Paragrafen geprüft.
   Bei Ziffern wird auch geprüft, ob der danebenstehende Betrag dort steht. Ob die Stelle richtig ausgelegt ist, prüft das nicht.
 - **Landesrecht:** Geht es um die Nachprüfung bei Land, Stadt oder Gemeinde, kommen Fristen, Gebühren und Gericht aus dem Landesgesetz (`QMD/land.py`).
+- **Gerichtsentscheidungen:** Passende Rechtssätze stehen bei den Quellen und öffnen sich im Leser, mit RIS-Link und Hinweis auf geänderte Paragrafen (`QMD/cases.py`).
 - **Gesetz ansehen (`/#gesetz`):** BVergG und Landesgesetze als zoombare Blasen (Mausrad, Ziehen) oder als Baum mit Filter (`static/map.js`, ohne Bibliothek).
 - **Aktualität:** Einmal täglich wird der Korpus mit dem RIS verglichen (`corpus_builder/check_current.py`, `land_ingest.py --check`), Abweichungen meldet die Seite.
 - **Datenschutz:** Fragen werden weder gespeichert noch protokolliert. Rückmeldungen landen nur nach Zustimmung in `web/data/` (gitignored).

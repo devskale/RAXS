@@ -1,0 +1,133 @@
+{
+ "description": "Fragen zu früheren Fassungen: Es gilt das Recht am Tag der Einleitung. Beträge von Hand aus dem Bundesgesetzblatt und den Fassungen im RIS, nicht juristisch durchgesehen",
+ "questions": [
+  {
+   "id": 1,
+   "category": "alt",
+   "question": "Eine Gemeinde hat 2019 einen Bauauftrag um 150 000 Euro direkt vergeben. War das zulässig?",
+   "section": "§ 46",
+   "values": [
+    "100000"
+   ],
+   "answer": "Nein. Für 2019 eingeleitete Verfahren lag die Grenze der Direktvergabe bei 100 000 Euro (§ 46 Abs. 2 in Verbindung mit der Schwellenwerteverordnung 2018)."
+  },
+  {
+   "id": 2,
+   "category": "heute",
+   "question": "Darf eine Gemeinde heute einen Bauauftrag um 150 000 Euro direkt vergeben?",
+   "section": "§ 46",
+   "values": [
+    "200000"
+   ],
+   "answer": "Ja, bei Bauaufträgen gilt seit 1.3.2026 die Grenze von 200 000 Euro. Über 50 000 Euro muss sie sich um drei Angebote oder Preisauskünfte bemühen."
+  },
+  {
+   "id": 3,
+   "category": "grenztag",
+   "question": "Unsere Gemeinde hat am 28.2.2026 eine Direktvergabe über Büromöbel um 142 000 Euro eingeleitet. Durfte sie das?",
+   "section": "§ 46",
+   "values": [
+    "143000"
+   ],
+   "answer": "Ja. Am 28.2.2026 lag die Grenze bei 143 000 Euro (Schwellenwerteverordnung 2025), 142 000 Euro erreichen sie nicht."
+  },
+  {
+   "id": 4,
+   "category": "grenztag",
+   "question": "Unsere Gemeinde hat am 1. März 2026 eine Direktvergabe über Büromöbel um 142 000 Euro eingeleitet. Durfte sie das?",
+   "section": "§ 46",
+   "values": [
+    "140000"
+   ],
+   "answer": "Nein. Seit 1.3.2026 gilt für Lieferaufträge die Grenze von 140 000 Euro."
+  },
+  {
+   "id": 5,
+   "category": "offen",
+   "question": "Eine Stadt hat 2026 einen Bauauftrag um 150 000 Euro direkt vergeben. War das zulässig?",
+   "section": "§ 46",
+   "values": [
+    "143000",
+    "200000"
+   ],
+   "answer": "Es hängt vom Tag der Einleitung ab: bis 28.2.2026 nein (Grenze 143 000 Euro), ab 1.3.2026 ja (Grenze 200 000 Euro)."
+  },
+  {
+   "id": 6,
+   "category": "alt",
+   "question": "Musste sich eine Gemeinde 2024 bei einer Direktvergabe um 80 000 Euro um drei Angebote bemühen?",
+   "section": "§ 46",
+   "values": [],
+   "answer": "Nein. Die Pflicht, sich ab mehr als 50 000 Euro um drei Angebote zu bemühen, gilt erst seit 1.3.2026. 2024 mussten nur eingeholte Angebote dokumentiert werden."
+  },
+  {
+   "id": 7,
+   "category": "luecke",
+   "question": "Wie hoch war die Grenze der Direktvergabe für öffentliche Auftraggeber im Jänner 2023?",
+   "section": "§ 46",
+   "values": [
+    "50000"
+   ],
+   "answer": "50 000 Euro. Im Jänner 2023 war keine Schwellenwerteverordnung in Kraft, daher galt der Betrag des § 46 Abs. 2."
+  },
+  {
+   "id": 8,
+   "category": "sektor",
+   "question": "Bis zu welchem Betrag durfte ein Sektorenauftraggeber im November 2025 Lieferungen direkt vergeben?",
+   "section": "§ 213",
+   "values": [
+    "143000"
+   ],
+   "answer": "Unter 143 000 Euro (§ 213 Abs. 2 in Verbindung mit der Schwellenwerteverordnung 2025)."
+  },
+  {
+   "id": 9,
+   "category": "alt",
+   "question": "Ein Bauauftrag um 1 500 000 Euro einer Stadt, Verfahren im Februar 2026 begonnen: Ging das im nicht offenen Verfahren ohne vorherige Bekanntmachung?",
+   "section": "§ 43",
+   "values": [
+    "1000000"
+   ],
+   "answer": "Nein. Bis 28.2.2026 lag die Grenze für Bauaufträge bei 1 000 000 Euro (§ 43 Z 1 in Verbindung mit der Schwellenwerteverordnung 2025), 2 000 000 Euro gelten erst seit 1.3.2026."
+  },
+  {
+   "id": 10,
+   "category": "zu_alt",
+   "question": "Eine Gemeinde hat 2016 einen Bauauftrag um 90 000 Euro direkt vergeben. War das zulässig?",
+   "section": "",
+   "values": [],
+   "answer": "Das lässt sich hier nicht beantworten: 2016 galt das BVergG 2006, nicht das BVergG 2018."
+  },
+  {
+   "id": 11,
+   "category": "anhang16",
+   "question": "Durfte eine Gemeinde 2024 Kinderbetreuung, also eine besondere Dienstleistung nach Anhang XVI, um 120 000 Euro ohne Bekanntmachung direkt vergeben?",
+   "section": "§ 151",
+   "values": [
+    "100000"
+   ],
+   "answer": "Nein. Damals war eine Direktvergabe besonderer Dienstleistungen nur bis 100 000 Euro möglich, mit vorheriger Bekanntmachung bis 150 000 Euro (§ 151 Abs. 6)."
+  },
+  {
+   "id": 12,
+   "category": "einleitung",
+   "question": "Wir haben ein Verfahren im Dezember 2025 eingeleitet und den Zuschlag im April 2026 erteilt. Durften wir den Bauauftrag um 150 000 Euro direkt vergeben?",
+   "section": "§ 46",
+   "values": [
+    "143000"
+   ],
+   "answer": "Nein. Maßgeblich ist die Einleitung im Dezember 2025, damals lag die Grenze bei 143 000 Euro. Die 200 000 Euro gelten erst für Verfahren ab 1.3.2026."
+  },
+  {
+   "id": 13,
+   "category": "vergleich",
+   "question": "Wie hat sich die Grenze der Direktvergabe bei Bauaufträgen öffentlicher Auftraggeber zwischen Februar und März 2026 geändert?",
+   "section": "§ 46",
+   "values": [
+    "143000",
+    "200000"
+   ],
+   "answer": "Von 143 000 Euro (Verfahren bis 28.2.2026) auf 200 000 Euro (Verfahren ab 1.3.2026)."
+  }
+ ]
+}

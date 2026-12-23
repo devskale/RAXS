@@ -1,0 +1,71 @@
+{
+  "about": "Verordnungen, die Beträge des BVergG 2018 für Verfahren ersetzt haben, die während ihrer Geltung eingeleitet wurden. Aus dem Bundesgesetzblatt, weil die Anmerkung im RIS für alle drei Verordnungen nur die Beträge der letzten nennt.",
+  "regulations": [
+    {
+      "name": "Schwellenwerteverordnung 2018",
+      "from": "2018-08-21",
+      "to": "2022-12-31",
+      "source": "BGBl. II Nr. 211/2018, verlängert durch BGBl. II Nr. 605/2020",
+      "amounts": {
+        "§ 43": {
+          "300 000": "1 000 000",
+          "80 000": "100 000"
+        },
+        "§ 44": {
+          "80 000": "100 000"
+        },
+        "§ 46": {
+          "50 000": "100 000"
+        },
+        "§ 213": {
+          "75 000": "100 000"
+        }
+      }
+    },
+    {
+      "name": "Schwellenwerteverordnung 2023",
+      "from": "2023-02-07",
+      "to": "2025-07-21",
+      "source": "BGBl. II Nr. 34/2023, verlängert durch BGBl. II Nr. 148/2023, 202/2023 und 405/2023, abgelöst durch BGBl. II Nr. 167/2025",
+      "amounts": {
+        "§ 43": {
+          "300 000": "1 000 000",
+          "80 000": "100 000"
+        },
+        "§ 44": {
+          "80 000": "100 000"
+        },
+        "§ 46": {
+          "50 000": "100 000"
+        },
+        "§ 213": {
+          "75 000": "100 000"
+        }
+      }
+    },
+    {
+      "name": "Schwellenwerteverordnung 2025",
+      "from": "2025-07-22",
+      "to": "2026-03-31",
+      "source": "BGBl. II Nr. 167/2025",
+      "amounts": {
+        "§ 43": {
+          "300 000": "1 000 000",
+          "80 000": "143 000"
+        },
+        "§ 44": {
+          "80 000": "143 000"
+        },
+        "§ 46": {
+          "50 000": "143 000"
+        },
+        "§ 47": {
+          "130 000": "143 000"
+        },
+        "§ 213": {
+          "75 000": "143 000"
+        }
+      }
+    }
+  ]
+}
