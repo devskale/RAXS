@@ -8,6 +8,8 @@ import subprocess
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+from glossary import expand
+
 ROOT = Path(__file__).resolve().parent
 QMD_BIN = os.environ.get("QMD_BIN", str(ROOT / "node_modules" / ".bin" / "qmd"))
 
@@ -38,6 +40,8 @@ def keyword_search(question: str, collections: list[str], n: int = 10, full: boo
 
 def search(question: str, collections: list[str], mode: str = "search", n: int = 10, full: bool = False) -> list[dict]:
     """Run `qmd search|vsearch|query`, or mode "keywords" / "vec". Raises RuntimeError if QMD fails."""
+    if mode in ("keywords", "vec"):
+        question = expand(question)
     if mode == "keywords":
         return keyword_search(question, collections, n, full)
     if mode == "vec":  # embeddings only: skips QMD's local expansion and rerank models

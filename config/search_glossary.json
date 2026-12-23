@@ -1,0 +1,111 @@
+{
+  "description": "Alltags- und Praxisbegriffe -> Wortlaut im BVergG 2018. Nur Begriffe, die im Gesetz nicht (so) vorkommen. Keine §-Nummern eintragen: Sie würden den Benchmark verfälschen.",
+  "entries": [
+    {
+      "terms": [
+        "Bestbieterprinzip",
+        "Bestbieter",
+        "Bestangebotsprinzip"
+      ],
+      "statute": "Zuschlag auf das technisch und wirtschaftlich günstigste Angebot"
+    },
+    {
+      "terms": [
+        "Billigstbieterprinzip",
+        "Billigstbieter",
+        "Billigstangebotsprinzip"
+      ],
+      "statute": "Zuschlag auf das Angebot mit dem niedrigsten Preis"
+    },
+    {
+      "terms": [
+        "Inhouse-Vergabe",
+        "In-House-Vergabe",
+        "Inhouse",
+        "In-House"
+      ],
+      "statute": "Auftrag an einen Rechtsträger, über den der Auftraggeber eine ähnliche Kontrolle wie über eigene Dienststellen ausübt"
+    },
+    {
+      "terms": [
+        "Selbstreinigung"
+      ],
+      "statute": "Nachweis der beruflichen Zuverlässigkeit trotz Vorliegens eines Ausschlussgrundes durch getroffene Maßnahmen"
+    },
+    {
+      "terms": [
+        "Eignungsleihe"
+      ],
+      "statute": "Nachweis der Eignung durch andere Unternehmer, Stützen auf Kapazitäten anderer Unternehmer"
+    },
+    {
+      "terms": [
+        "Subauftragnehmer",
+        "Nachunternehmer",
+        "Subfirma",
+        "Subfirmen"
+      ],
+      "statute": "Subunternehmer"
+    },
+    {
+      "terms": [
+        "Standstill",
+        "Standstill-Frist",
+        "Standstill-Periode"
+      ],
+      "statute": "Stillhaltefrist"
+    },
+    {
+      "terms": [
+        "ARGE",
+        "ARGEs"
+      ],
+      "statute": "Arbeitsgemeinschaft, Bietergemeinschaft"
+    },
+    {
+      "terms": [
+        "Freihändige Vergabe",
+        "Freihandvergabe"
+      ],
+      "statute": "Direktvergabe"
+    },
+    {
+      "terms": [
+        "Unterkostenangebot",
+        "Dumpingangebot",
+        "Dumpingpreis"
+      ],
+      "statute": "ungewöhnlich niedriger Preis, vertiefte Angebotsprüfung"
+    },
+    {
+      "terms": [
+        "Spekulationsangebot"
+      ],
+      "statute": "spekulative Preisgestaltung, nicht plausible Zusammensetzung des Gesamtpreises"
+    },
+    {
+      "terms": [
+        "Nachforderung von Unterlagen",
+        "verbesserungsfähiger Mangel",
+        "verbesserungsfähige Mängel"
+      ],
+      "statute": "behebbarer Mangel, Aufklärung und Mängelbehebung"
+    },
+    {
+      "terms": [
+        "Befangenheit",
+        "befangen"
+      ],
+      "statute": "Interessenkonflikt"
+    },
+    {
+      "terms": [
+        "Projektantenproblematik",
+        "Projektant",
+        "vorbefasst",
+        "Vorbefasstheit"
+      ],
+      "statute": "Beteiligung eines Bieters an den Vorarbeiten des Vergabeverfahrens"
+    }
+  ]
+}

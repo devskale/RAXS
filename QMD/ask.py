@@ -10,18 +10,58 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 import urllib.request
+from pathlib import Path
 
+from glossary import matches
 from qmd_client import search
 
-PROMPT = """Beantworte die Frage nur anhand der Dokumente. Nenne die Quelle als [Nummer].
-Steht die Antwort nicht darin, sage das ausdrücklich.
-
+PROMPT = """Beantworte die Frage nur anhand der Dokumente. Nenne die Quelle als [Nummer] mit § und Absatz.
+Setze Anführungszeichen nur bei wörtlich übernommenem Text. Steht die Antwort nicht darin, sage das ausdrücklich.
+{scope}
 {context}
-
+{terms}
 Frage: {question}
 Antwort:"""
+
+
+CORPUS = Path(__file__).resolve().parents[1] / "corpus"
+LAW, LAW_PARTS, LIBRARY = "bvergg_2018", "bvergg_2018_abs", "abt_einkauf_muster"
+SECTORS = "Vergabeverfahren für Sektorenauftraggeber"
+SCOPE_NOTE = """
+Die Frage nennt keine Art von Auftraggeber. Antworte für klassische öffentliche Auftraggeber (2. Teil BVergG 2018)
+und weise in einem Satz darauf hin, dass für Sektorenauftraggeber eigene Bestimmungen gelten.
+"""
+
+
+def retrieve(question: str, mode: str, n: int = 5) -> tuple[list[dict], bool]:
+    """Search single Absätze, return whole §§ (parent documents).
+
+    If the question does not mention Sektoren, rules for Sektorenauftraggeber are ranked last.
+    Returns (documents, scope_assumed).
+    """
+    hits = search(question, [LAW_PARTS, LIBRARY], mode, n=40)
+    manifest = json.loads((CORPUS / LAW / "manifest.json").read_text(encoding="utf-8"))["documents"]
+    parents = {d["file"].split("_", 1)[0]: d for d in manifest}
+    docs: dict[str, dict] = {}
+    for h in hits:
+        name = h["file"].rsplit("/", 1)[-1]
+        if f"//{LAW_PARTS}/" in h["file"]:
+            parent = parents[name.split("_", 1)[0]]
+            path, label = CORPUS / LAW / parent["file"], f"{parent['section']} {parent['title']}".strip()
+        else:
+            path, label = CORPUS.parent / "sample_libraries" / LIBRARY / name, name
+        if label not in docs:
+            text = path.read_text(encoding="utf-8")
+            docs[label] = {"file": label, "sectors": SECTORS in text.split("\n---\n", 1)[0],
+                           "body": re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)}
+    ranked = list(docs.values())
+    assume = not re.search(r"sektor", question, re.I) and any(d["sectors"] for d in ranked[:n])
+    if assume:
+        ranked.sort(key=lambda d: d["sectors"])
+    return ranked[:n], assume
 
 
 def main() -> int:
@@ -31,7 +71,10 @@ def main() -> int:
     ap.add_argument("--mode", default="keywords", choices=["vec", "keywords", "search", "vsearch", "query"])
     args = ap.parse_args()
 
-    hits = search(args.question, args.collection or ["bvergg_2018", "abt_einkauf_muster"], args.mode, n=5, full=True)
+    if args.collection:
+        hits, assumed = search(args.question, args.collection, args.mode, n=5, full=True), False
+    else:
+        hits, assumed = retrieve(args.question, args.mode)
     if not hits:
         print("Keine relevanten Dokumente gefunden.")
         return 1
@@ -41,9 +84,10 @@ def main() -> int:
     if not base or not model:
         print("Keine Antwortsynthese: QMD_OPENAI_BASE_URL und QMD_OPENAI_CHAT setzen.", file=sys.stderr)
         return 0
-    context = "\n\n".join(f"[{i}] {h['file']}\n{(h.get('body') or h.get('snippet') or '')[:8000]}" for i, h in enumerate(hits, 1))
+    context = "\n\n".join(f"[{i}] {h['file']}\n{(h.get('body') or h.get('snippet') or '')[:30000]}" for i, h in enumerate(hits, 1))
+    terms = "".join(f"\nBegriff: {t} = im Gesetz: {s}" for t, s in matches(args.question)) + "\n"
     payload = {"model": model, "temperature": 0.1,
-               "messages": [{"role": "user", "content": PROMPT.format(context=context, question=args.question)}]}
+               "messages": [{"role": "user", "content": PROMPT.format(scope=SCOPE_NOTE if assumed else "", context=context, terms=terms, question=args.question)}]}
     headers = {"Content-Type": "application/json"}
     if key := os.environ.get("QMD_OPENAI_KEY"):
         headers["Authorization"] = f"Bearer {key}"

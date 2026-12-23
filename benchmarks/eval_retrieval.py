@@ -18,13 +18,18 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CORPORA = {"bvergg_2018": ROOT / "corpus/bvergg_2018", "abt_einkauf_muster": ROOT / "sample_libraries/abt_einkauf_muster"}
+CORPORA = {"bvergg_2018": ROOT / "corpus" / os.environ.get("BVERGG_CORPUS", "bvergg_2018"), "abt_einkauf_muster": ROOT / "sample_libraries/abt_einkauf_muster"}
 
 
 def qmd_engine(question: str, collections: list[str], mode: str) -> list[str]:
     sys.path.insert(0, str(ROOT / "QMD"))
+    if mode == "ask":  # exactly what QMD/ask.py uses: Absätze -> §§, default scope
+        from ask import retrieve
+        return [d["file"].split(" ")[0] + " " + d["file"].split(" ")[1] if d["file"].startswith(("§", "Anl"))
+                else d["file"] for d in retrieve(question, "vec", 10)[0]]
     from qmd_client import search
-    return [h["file"].rsplit("/", 1)[-1] for h in search(question, collections, mode, n=10)]
+    names = [CORPORA[c].name for c in collections]
+    return [h["file"].rsplit("/", 1)[-1] for h in search(question, names, mode, n=40)]
 
 
 _dense = None
@@ -36,9 +41,11 @@ def dense_engine(question: str, collections: list[str], mode: str) -> list[str]:
     if _dense is None:
         from dense_engine import DenseIndex
         _dense = DenseIndex(CORPORA)
+    sys.path.insert(0, str(ROOT / "QMD"))
+    from glossary import expand
     if mode == "dense":
-        return _dense.search(question, collections)
-    rankings = [_dense.search(question, collections, 20), qmd_engine(question, collections, "keywords")]
+        return _dense.search(expand(question), collections, 50)
+    rankings = [_dense.search(expand(question), collections, 20), qmd_engine(question, collections, "keywords")]
     scores: dict[str, float] = {}
     for ranking in rankings:
         for rank, f in enumerate(ranking, 1):
@@ -62,12 +69,13 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--engine", choices=ENGINES, default="qmd")
     ap.add_argument("--mode", default="search")
+    ap.add_argument("--suite", default="bvergg_30q", help="question file in benchmarks/, without .json")
     ap.add_argument("--rerank", action="store_true", help="rerank the top 10 with the cross-encoder")
     args = ap.parse_args()
 
     labels = load_labels()
     known = set(labels.values())
-    questions = json.loads((ROOT / "benchmarks/bvergg_30q.json").read_text(encoding="utf-8"))["questions"]
+    questions = json.loads((ROOT / f"benchmarks/{args.suite}.json").read_text(encoding="utf-8"))["questions"]
     if args.engine == "dense":  # build/load the index outside of the latency measurement
         if args.mode not in ("dense", "hybrid"):
             ap.error("--engine dense needs --mode dense or hybrid")
@@ -88,7 +96,7 @@ def main() -> int:
             scores = rerank(q["question"], [paths[f] for f in files])
             files = [f for f, _ in scores]
         latencies.append((time.perf_counter() - t0) * 1000)
-        ranked = list(dict.fromkeys(labels.get(f, f) for f in files))
+        ranked = list(dict.fromkeys(labels.get(f, f) for f in files))[:10]
         row = {"id": q["id"], "category": q["category"], "answerable": q["answerable"], "ranked": ranked}
         if scores is not None:
             row["rerank_scores"] = [round(s, 3) for _, s in scores]
@@ -106,7 +114,8 @@ def main() -> int:
     negative = [r for r in rows if not r["answerable"]]
     lat = sorted(latencies)
     summary = {
-        "engine": args.engine, "mode": args.mode, "rerank": args.rerank,
+        "suite": args.suite, "glossary": os.environ.get("SEARCH_GLOSSARY") != "off",
+        "corpus": CORPORA["bvergg_2018"].name, "engine": args.engine, "mode": args.mode, "rerank": args.rerank,
         **({"model": os.environ["EMBED_MODEL"]} if args.engine == "dense" else {}), "corpus_documents": len(labels),
         "scored": len(scored), "not_scored_missing_docs": not_scored,
         **{m: round(statistics.mean(r[m] for r in scored), 3) if scored else None for m in ("recall@5", "mrr@5", "ndcg@10")},

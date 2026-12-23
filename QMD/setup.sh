@@ -6,7 +6,7 @@ cd "$(dirname "$0")"
 [ -x node_modules/.bin/qmd ] || npm ci
 export INDEX_PATH="$PWD/index.sqlite" QMD_CONFIG_DIR="$PWD/.qmd-config"
 mkdir -p "$QMD_CONFIG_DIR"
-for dir in ../corpus/bvergg_2018 ../sample_libraries/abt_einkauf_muster; do
+for dir in ../corpus/bvergg_2018 ../corpus/bvergg_2018_abs ../sample_libraries/abt_einkauf_muster; do
   name=$(basename "$dir")
   [ -d "$dir" ] || { echo "missing: $dir (see corpus_builder/README.md)" >&2; exit 1; }
   ./node_modules/.bin/qmd collection show "$name" >/dev/null 2>&1 || ./node_modules/.bin/qmd collection add "$dir" --name "$name"

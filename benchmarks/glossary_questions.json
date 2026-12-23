@@ -1,0 +1,149 @@
+{
+  "name": "glossary_v1",
+  "description": "Fragen in Praxissprache zum Suchglossar. split=dev: Anlass für das Glossar; split=new: vor der Messung neu formuliert, aber mit Glossarbegriffen. Kein unabhängiger Testsatz.",
+  "questions": [
+    {
+      "id": 1,
+      "category": "praxisbegriffe",
+      "split": "dev",
+      "corpus": "bvergg_2018",
+      "question": "Wann ist das Bestbieterprinzip zwingend?",
+      "expected_sections": [
+        "§ 91"
+      ],
+      "answerable": true
+    },
+    {
+      "id": 2,
+      "category": "praxisbegriffe",
+      "split": "dev",
+      "corpus": "bvergg_2018",
+      "question": "Wann darf ein öffentlicher Auftraggeber nach dem Billigstbieterprinzip vergeben?",
+      "expected_sections": [
+        "§ 91"
+      ],
+      "answerable": true
+    },
+    {
+      "id": 3,
+      "category": "praxisbegriffe",
+      "split": "new",
+      "corpus": "bvergg_2018",
+      "question": "Welche Voraussetzungen gelten für eine Inhouse-Vergabe an die eigene Tochtergesellschaft?",
+      "expected_sections": [
+        "§ 10"
+      ],
+      "answerable": true
+    },
+    {
+      "id": 4,
+      "category": "praxisbegriffe",
+      "split": "new",
+      "corpus": "bvergg_2018",
+      "question": "Wie funktioniert die Selbstreinigung eines Unternehmens?",
+      "expected_sections": [
+        "§ 83"
+      ],
+      "answerable": true
+    },
+    {
+      "id": 5,
+      "category": "praxisbegriffe",
+      "split": "new",
+      "corpus": "bvergg_2018",
+      "question": "Ist eine Eignungsleihe bei einem Partnerbetrieb möglich?",
+      "expected_sections": [
+        "§ 86"
+      ],
+      "answerable": true
+    },
+    {
+      "id": 6,
+      "category": "praxisbegriffe",
+      "split": "new",
+      "corpus": "bvergg_2018",
+      "question": "Muss der Bieter seine Nachunternehmer schon im Angebot nennen?",
+      "expected_sections": [
+        "§ 98"
+      ],
+      "answerable": true
+    },
+    {
+      "id": 7,
+      "category": "praxisbegriffe",
+      "split": "new",
+      "corpus": "bvergg_2018",
+      "question": "Wie lang ist die Standstill-Periode für öffentliche Auftraggeber?",
+      "expected_sections": [
+        "§ 144"
+      ],
+      "answerable": true
+    },
+    {
+      "id": 8,
+      "category": "praxisbegriffe",
+      "split": "new",
+      "corpus": "bvergg_2018",
+      "question": "Darf sich eine ARGE an einer Ausschreibung beteiligen?",
+      "expected_sections": [
+        "§ 21"
+      ],
+      "answerable": true
+    },
+    {
+      "id": 9,
+      "category": "praxisbegriffe",
+      "split": "new",
+      "corpus": "bvergg_2018",
+      "question": "Bis zu welchem Betrag ist eine freihändige Vergabe erlaubt?",
+      "expected_sections": [
+        "§ 46"
+      ],
+      "answerable": true
+    },
+    {
+      "id": 10,
+      "category": "praxisbegriffe",
+      "split": "new",
+      "corpus": "bvergg_2018",
+      "question": "Was tun bei einem Dumpingangebot?",
+      "expected_sections": [
+        "§ 137"
+      ],
+      "answerable": true
+    },
+    {
+      "id": 11,
+      "category": "praxisbegriffe",
+      "split": "new",
+      "corpus": "bvergg_2018",
+      "question": "Muss ein Spekulationsangebot ausgeschieden werden?",
+      "expected_sections": [
+        "§ 141"
+      ],
+      "answerable": true
+    },
+    {
+      "id": 12,
+      "category": "praxisbegriffe",
+      "split": "new",
+      "corpus": "bvergg_2018",
+      "question": "Was gilt bei Befangenheit eines Mitarbeiters des Auftraggebers?",
+      "expected_sections": [
+        "§ 26"
+      ],
+      "answerable": true
+    },
+    {
+      "id": 13,
+      "category": "praxisbegriffe",
+      "split": "new",
+      "corpus": "bvergg_2018",
+      "question": "Darf ein vorbefasster Projektant mitbieten?",
+      "expected_sections": [
+        "§ 25"
+      ],
+      "answerable": true
+    }
+  ]
+}

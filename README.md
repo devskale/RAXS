@@ -17,6 +17,7 @@ RAXS/
 ├── benchmarks/                 # Engine-neutral evaluation suites (QMD vs. RAX)
 │   ├── bvergg_30q.json         # 30Q suite: facts, German compounds, cross-refs, dept vs. law, negative
 │   └── eval_retrieval.py       # Recall@5, MRR@5, nDCG@10, latency, abstention
+├── config/search_glossary.json # Everyday procurement terms -> statute wording (used by search and prompt)
 ├── QMD/                        # Pinned upstream QMD (no fork) + thin Python layer
 └── RAX/                        # Python Hybrid RAG baseline + docs/review & SOTA reports
 ```
@@ -26,6 +27,7 @@ RAXS/
 ```bash
 # Default: published lean4austrianlaw dataset (RIS, CC BY 4.0), takes seconds
 python3 corpus_builder/lean_import.py
+python3 corpus_builder/lean_import.py --split --out corpus/bvergg_2018_abs   # one file per Absatz, used for search
 
 # Alternative: fetch directly from RIS (BKA fair-use: 2.1s/req, ~15 min)
 python3 corpus_builder/ris_ingest.py --law "BVergG 2018" --out corpus/bvergg_2018
@@ -38,7 +40,7 @@ This creates `corpus/bvergg_2018/*.md` (1 structured Markdown file with YAML fro
 | Track | Engine | Storage | Focus / Role | Status |
 |---|---|---|---|---|
 | **Step 0 (`corpus_builder/` + `benchmarks/`)** | Shared RIS + synthetic dept corpus | Engine-neutral Markdown + JSON | Single source of truth for fair A/B tests | Ready |
-| [`QMD/`](QMD/) *(Step 1)* | Upstream [`tobi/qmd`](https://github.com/tobi/qmd) v2.9+ | SQLite (`FTS5` + `sqlite-vec`) | Zero-infra instant search, Collections, DGX remote embeddings, Cache & MCP | BM25 runs, embeddings open |
+| [`QMD/`](QMD/) *(Step 1)* | Upstream [`tobi/qmd`](https://github.com/tobi/qmd) v2.9+ | SQLite (`FTS5` + `sqlite-vec`) | Zero-infra instant search, Collections, DGX remote embeddings, Cache & MCP | Runs: Nemotron embeddings, Absatz search, answers |
 | [`RAX/`](RAX/) | Python Hybrid RAG | Postgres (`pgvector`+`pg_search`) / Qdrant *(TBD)* | German BM25/Sparse, DGX reranker, §-graph, legal glossary, synthesis & ACLs | Baseline + Review done |
 | [`devskale/AustrianLegalLean`](https://github.com/devskale/AustrianLegalLean) *(external)* | Lean 4 formal proofs | Separate repo | Deterministic `verify` layer for thresholds & 4-law cross-references | External integration planned |
 

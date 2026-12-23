@@ -8,6 +8,7 @@ Erzeugt aus der offiziellen österreichischen **RIS OGD API v2.6** (`data.bka.gv
 
 ```bash
 python3 corpus_builder/lean_import.py          # BVergG 2018 -> corpus/bvergg_2018
+python3 corpus_builder/lean_import.py --split --out corpus/bvergg_2018_abs   # ein Dokument je Absatz, für die Suche
 python3 corpus_builder/lean_import.py --list   # weitere Gesetze
 ```
 

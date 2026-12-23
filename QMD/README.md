@@ -9,7 +9,20 @@ python3 QMD/ask.py "Direktvergabe"               # Quellen, mit LLM-Endpoint auc
 python3 benchmarks/eval_retrieval.py --engine qmd --mode keywords
 ```
 
-`setup.sh` setzt voraus, dass `corpus/bvergg_2018` existiert (siehe `corpus_builder/README.md`).
+`setup.sh` setzt voraus, dass beide Korpora existieren:
+
+```bash
+python3 corpus_builder/lean_import.py                                    # ganze Paragrafen
+python3 corpus_builder/lean_import.py --split --out corpus/bvergg_2018_abs  # einzelne Absätze
+```
+
+## So sucht `ask.py`
+
+1. Glossar übersetzt Praxisbegriffe in den Gesetzeswortlaut.
+2. Gesucht wird in einzelnen Absätzen, das Sprachmodell bekommt den ganzen Paragrafen.
+3. Nennt die Frage keine Sektoren, werden Regeln für Sektorenauftraggeber nachgereiht. Die Antwort weist darauf hin.
+
+Messen: `python3 benchmarks/eval_retrieval.py --engine qmd --mode ask`
 
 - `qmd_client.py`: dünner Wrapper um das QMD-CLI
 - `ask.py`: Retrieval + Antwort; Env `QMD_OPENAI_BASE_URL`, `QMD_OPENAI_CHAT`, optional `QMD_OPENAI_KEY`
@@ -18,6 +31,16 @@ python3 benchmarks/eval_retrieval.py --engine qmd --mode keywords
 `search` (BM25) läuft ohne Modelle, verlangt aber jedes Wort der Anfrage und findet bei ganzen Fragen meist nichts.
 `keywords` (Standard in `ask.py`) sucht deshalb jedes Schlüsselwort einzeln und führt die Treffer zusammen. `vsearch` und `query` laden zusätzlich
 lokale GGUF-Modelle für die Query-Expansion.
+
+## Suchglossar
+
+`config/search_glossary.json` übersetzt Praxisbegriffe, die im Gesetz nicht vorkommen (Bestbieterprinzip, Inhouse,
+Eignungsleihe …), in den Gesetzeswortlaut. Es wirkt in `keywords`, `vec` und im Prompt von `ask.py`.
+Neue Begriffe einfach dort eintragen, ohne §-Nummern. Vergleich ohne Glossar: `SEARCH_GLOSSARY=off`.
+
+```bash
+python3 benchmarks/eval_retrieval.py --suite glossary_questions --mode vec
+```
 
 ## Embeddings (Modus `vec`, empfohlen)
 

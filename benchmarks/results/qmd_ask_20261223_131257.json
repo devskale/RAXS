@@ -1,0 +1,268 @@
+{
+  "summary": {
+    "suite": "glossary_questions",
+    "glossary": true,
+    "corpus": "bvergg_2018",
+    "engine": "qmd",
+    "mode": "ask",
+    "rerank": false,
+    "corpus_documents": 400,
+    "scored": 13,
+    "not_scored_missing_docs": [],
+    "recall@5": 1.0,
+    "mrr@5": 1.0,
+    "ndcg@10": 1.0,
+    "answerable_without_any_hit": 0,
+    "abstention": "0/0",
+    "latency_ms_p50": 272,
+    "latency_ms_p95": 304
+  },
+  "questions": [
+    {
+      "id": 1,
+      "category": "praxisbegriffe",
+      "answerable": true,
+      "ranked": [
+        "§ 91",
+        "§ 142",
+        "§ 20",
+        "§ 2",
+        "§ 117",
+        "Anl. 20",
+        "Anl. 6",
+        "§ 159",
+        "§ 88",
+        "§ 29"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 2,
+      "category": "praxisbegriffe",
+      "answerable": true,
+      "ranked": [
+        "§ 91",
+        "§ 142",
+        "§ 2",
+        "§ 117",
+        "§ 20",
+        "§ 158",
+        "§ 29",
+        "§ 88",
+        "§ 262",
+        "§ 304"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 3,
+      "category": "praxisbegriffe",
+      "answerable": true,
+      "ranked": [
+        "§ 10",
+        "§ 2",
+        "§ 9",
+        "Anl. 11",
+        "§ 179",
+        "§ 181",
+        "§ 178",
+        "§ 262",
+        "§ 168"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 4,
+      "category": "praxisbegriffe",
+      "answerable": true,
+      "ranked": [
+        "§ 83",
+        "§ 82",
+        "§ 254",
+        "§ 253"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 5,
+      "category": "praxisbegriffe",
+      "answerable": true,
+      "ranked": [
+        "§ 86",
+        "§ 84",
+        "§ 80",
+        "§ 79",
+        "§ 81",
+        "§ 85",
+        "§ 257",
+        "§ 256",
+        "§ 251",
+        "§ 255"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 6,
+      "category": "praxisbegriffe",
+      "answerable": true,
+      "ranked": [
+        "§ 98",
+        "§ 127",
+        "§ 363",
+        "§ 367",
+        "Anl. 11",
+        "§ 138",
+        "§ 126",
+        "§ 268",
+        "§ 294",
+        "§ 194"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 7,
+      "category": "praxisbegriffe",
+      "answerable": true,
+      "ranked": [
+        "§ 144",
+        "§ 151",
+        "§ 150",
+        "§ 306",
+        "§ 312",
+        "§ 311"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 8,
+      "category": "praxisbegriffe",
+      "answerable": true,
+      "ranked": [
+        "§ 21",
+        "§ 22",
+        "§ 2",
+        "§ 80",
+        "§ 20",
+        "§ 25",
+        "§ 119",
+        "§ 352",
+        "§ 355",
+        "§ 88"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 9,
+      "category": "praxisbegriffe",
+      "answerable": true,
+      "ranked": [
+        "§ 46",
+        "§ 31",
+        "01_richtlinie_direktvergabe",
+        "§ 47",
+        "§ 151",
+        "§ 213",
+        "§ 203",
+        "§ 214",
+        "§ 312"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 10,
+      "category": "praxisbegriffe",
+      "answerable": true,
+      "ranked": [
+        "§ 137",
+        "§ 138",
+        "§ 135",
+        "§ 141",
+        "§ 140",
+        "§ 300",
+        "§ 299",
+        "§ 301"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 11,
+      "category": "praxisbegriffe",
+      "answerable": true,
+      "ranked": [
+        "§ 141",
+        "§ 138",
+        "§ 136",
+        "§ 137",
+        "§ 2",
+        "§ 125",
+        "§ 302",
+        "§ 301",
+        "§ 303",
+        "§ 259"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 12,
+      "category": "praxisbegriffe",
+      "answerable": true,
+      "ranked": [
+        "§ 26",
+        "§ 124",
+        "§ 25",
+        "Anl. 20",
+        "Anl. 6",
+        "§ 147",
+        "Anl. 15",
+        "§ 356",
+        "§ 110",
+        "§ 21"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    },
+    {
+      "id": 13,
+      "category": "praxisbegriffe",
+      "answerable": true,
+      "ranked": [
+        "§ 25",
+        "§ 21",
+        "§ 123",
+        "§ 20",
+        "§ 164",
+        "§ 125",
+        "§ 88",
+        "§ 198",
+        "§ 194",
+        "§ 290"
+      ],
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@10": 1.0
+    }
+  ]
+}
