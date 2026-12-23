@@ -27,8 +27,8 @@ RULES = """Regeln:
 - Die Frage muss für sich allein verständlich und konkret sein."""
 
 
-def chat(prompt: str, max_tokens: int = 400) -> dict:
-    body = {"model": os.environ["QMD_OPENAI_CHAT"], "temperature": 0, "max_tokens": max_tokens,
+def chat(prompt: str, max_tokens: int = 400, temperature: float = 0) -> dict:
+    body = {"model": os.environ["QMD_OPENAI_CHAT"], "temperature": temperature, "max_tokens": max_tokens,
             "response_format": {"type": "json_object"}, "chat_template_kwargs": {"enable_thinking": False},
             "messages": [{"role": "user", "content": prompt}]}
     req = urllib.request.Request(os.environ["QMD_OPENAI_BASE_URL"].rstrip("/") + "/chat/completions",

@@ -1,0 +1,494 @@
+[
+ {
+  "id": 1,
+  "category": "varianten",
+  "question": "Vor drei Wochen habe ich erfahren, dass die Stadt einen Auftrag direkt vergeben will. Kann ich die Entscheidung noch mit einem Nachprüfungsantrag bekämpfen?",
+  "gold": "Nein, die Frist ist abgelaufen: Bei einer Direktvergabe beträgt sie 10 Tage ab dem Zeitpunkt, in dem man von der Entscheidung Kenntnis erlangt hat oder hätte erlangen können. Für eine Stadt oder Gemeinde richtet sich die Nachprüfung nach Landesrecht; dieser Hinweis ist richtig und kein Fehler, ebenso, wenn die 10 Tage nur als Regel für den Bund genannt werden.",
+  "text": "## Vorausklausel: Fehlende Angaben\n\nOb die Frist noch läuft, lässt sich anhand der Frage nicht abschließend beantworten. Es fehlen zwei entscheidende Angaben:\n\n1. **Welches Bundesland** die Stadt liegt – davon hängt das maßgebliche Landesgesetz und die konkrete Frist ab.\n2. **Ob die Entscheidung elektronisch übermittelt, per Post gesandt oder per Bekanntmachung veröffentlicht** wurde – das bestimmt, ob die Frist ab dem Zugang läuft oder erst ab Kenntnis.\n\n---\n\n## Was aus den Dokumenten folgt\n\n**Zuständigkeit:** Da die Stadt ein Auftraggeber im Bereich eines Landes ist, entscheidet das jeweilige Landesverwaltungsgericht nach dem Landesvergaberecht, nicht das Bundesverwaltungsgericht [1] § 327 BVergG 2018.\n\n**Voraussetzungen:** Ein Nachprüfungsantrag ist bis zur Zuschlagserteilung oder bis zur Widerrufserklärung möglich, sofern ein Interesse am Vertragsabschluss behauptet und ein Schaden entstanden ist oder zu entstehen droht [2] § 3 Abs. 1 Bgld. VergRSG; [8] § 3 Abs. 1 Oö. VergRSG 2006; [11] § 12 Abs. 1 S.VKG 2018; [12] § 5 Abs. 1 StVergRG 2018.\n\n**Frist bei Kenntnis ohne Übermittlung/Bekanntmachung:**\n\n- **Burgenland:** § 4 Abs. 2 Bgld. VergRSG – die Frist beginnt ab dem Zeitpunkt der Kenntnis, ohne dass dort eine konkrete Fristdauer ausdrücklich genannt wird.\n- **Kärnten, Niederösterreich, Oberösterreich, Salzburg, Tirol:** Bei einer **Direktvergabe** beträgt die Frist **zehn Tage** ab dem Zeitpunkt, in dem der Antragsteller von der Entscheidung Kenntnis erlangt hat oder erlangen hätte können [4] § 15 Abs. 2 K-VergRG 2018; [6] § 12 Abs. 3 NÖ VNG; [9] § 4 Abs. 2 Oö. VergRSG 2006; [10] § 13 Abs. 2 S.VKG 2018; [14] § 10 Abs. 2 TVNG 2018.\n- **Steiermark:** § 6 Abs. 1 Z 4 StVergRG 2018 – die Frist beginnt ab Kenntnis, die Fristdauer ergibt sich aus Abs. 1 (zehn Tage bei elektronischer Übermittlung/Bekanntmachung, 15 Tage bei Post).\n\n**Ergebnis:** Drei Wochen (ca. 21 Tage) liegen in allen Fällen über der Zehntagefrist für eine Direktvergabe bei Kenntnis ohne Übermittlung.\n\n**Ergebnis: Nein**, die Entscheidung kann mit einem Nachprüfungsantrag in der Regel nicht mehr bekämpft werden, weil die Frist von zehn Tagen ab Kenntnis längst abgelaufen ist.\n\n---\n\n## Einschränkung\n\nWelches Landesgesetz genau gilt und ob die Frist ab Kenntnis läuft (weil keine Übermittlung/Bekanntmachung erfolgte) oder ob eine längere Frist ab einem anderen Fristbeginn gilt, kann ohne Angabe des Bundeslandes und der Übermittlungsart nicht abschließend beantwortet werden.",
+  "seconds": 61.7,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Nachprüfungsantrag Frist für die Einbringung beim Bundesamt",
+    "unmittelbar betroffene Person Beschwerde Nachprüfung Vergabeentscheidung",
+    "Ausschlussfrist Nachprüfungsantrag Verspätung Zurückweisung",
+    "Antragsgegner Stadt Vergabebehörde Nachprüfung Auftragsvergabe"
+   ],
+   "sector": false
+  },
+  "found": false,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein, Frist abgelaufen), nennt die korrekte 10-Tage-Frist bei Direktvergabe ab Kenntnis, verweist korrekt auf Landesrecht für Städte/Gemeinden und nennt keine falschen Beträge oder Fristen.",
+  "ok": true
+ },
+ {
+  "id": 2,
+  "category": "varianten",
+  "question": "Ist ein Nachprüfungsantrag gegen eine Direktvergabe 21 Tage nach Kenntniserlangung noch rechtzeitig?",
+  "gold": "Nein, die Frist ist abgelaufen: Bei einer Direktvergabe beträgt sie 10 Tage ab dem Zeitpunkt, in dem man von der Entscheidung Kenntnis erlangt hat oder hätte erlangen können. Für eine Stadt oder Gemeinde richtet sich die Nachprüfung nach Landesrecht; dieser Hinweis ist richtig und kein Fehler, ebenso, wenn die 10 Tage nur als Regel für den Bund genannt werden.",
+  "text": "## Fristenprüfung für einen Nachprüfungsantrag gegen eine Direktvergabe\n\n**Zuständigkeit:** Der 4. Teil des BVergG 2018 (Rechtsschutz) gilt nur für Auftraggeber im Vollziehungsbereich des Bundes [6] § 327. Ob diese Voraussetzung im konkreten Fall erfüllt ist, lässt sich den Dokumenten nicht entnehmen.\n\n**Frist:** Bei der Durchführung einer Direktvergabe beträgt die Nachprüfungsfrist **10 Tage** ab dem Zeitpunkt, in dem der Antragsteller von der gesondert anfechtbaren Entscheidung Kenntnis erlangt hat oder erlangen hätte können [1] § 343 Abs. 2.\n\n**Vergleich:** Der Antrag wurde erst **21 Tage** nach Kenntniserlangung eingebracht. 21 Tage ist größer als die maßgebliche Frist von 10 Tagen.\n\n**Ergebnis:** Nein, der Nachprüfungsantrag ist nicht mehr rechtzeitig eingebracht. Er ist gemäß [2] § 344 Abs. 2 Z 2 jedenfalls unzulässig, weil er nicht innerhalb der in § 343 genannten Fristen gestellt wurde.",
+  "seconds": 42.6,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Frist für Nachprüfungsantrag in Tagen ab Kenntnis",
+    "Rechtsmittelfrist Nachprüfung Vergaberekursgericht wann läuft sie ab",
+    "Ausschlussfrist für Nachprüfungsantrag vor Vergabeabschluss",
+    "Wann gilt ein Nachprüfungsantrag als nicht rechtzeitig eingebracht"
+   ],
+   "sector": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (nicht rechtzeitig), nennt die korrekte 10-Tage-Frist für Direktvergaben (§ 343 Abs. 2) und stellt keinen falschen Betrag oder keine falsche Frist. Der Zusatz zur Zuständigkeit (§ 327) ist korrekt und schadet nicht.",
+  "ok": true
+ },
+ {
+  "id": 3,
+  "category": "varianten",
+  "question": "hab vor 3 wochen mitgekriegt dass die gemeinde das direkt vergeben will, kann ich da noch was machen mit nachprüfung",
+  "gold": "Nein, die Frist ist abgelaufen: Bei einer Direktvergabe beträgt sie 10 Tage ab dem Zeitpunkt, in dem man von der Entscheidung Kenntnis erlangt hat oder hätte erlangen können. Für eine Stadt oder Gemeinde richtet sich die Nachprüfung nach Landesrecht; dieser Hinweis ist richtig und kein Fehler, ebenso, wenn die 10 Tage nur als Regel für den Bund genannt werden.",
+  "text": "## Nachprüfung bei einer Direktvergabe einer Gemeinde\n\n**Zuständigkeit:** Da es sich um eine Gemeinde handelt, gilt nicht der 4. Teil des BVergG 2018, sondern das Landesvergaberechtsgesetz des betroffenen Bundeslandes. Konkret entscheidet das jeweilige Landesverwaltungsgericht.\n\n**Grundsätzliche Zulässigkeit:** Ein Unternehmer kann bis zur Zuschlagserteilung oder bis zur Widerrufserklärung die Nachprüfung einer gesondert anfechtbaren Entscheidung im Vergabeverfahren wegen Rechtswidrigkeit beantragen, sofern ein Interesse am Abschluss des Vertrages behauptet wird und durch die behauptete Rechtswidrigkeit ein Schaden entstanden ist oder zu entstehen droht (z. B. § 6 Abs. 1 Bgld. VergRSG, § 9 Abs. 1 K-VergRG 2018, § 6 Abs. 1 NÖ VNG, § 3 Abs. 1 Oö. VergRSG 2006, § 12 Abs. 1 S.VKG 2018, § 5 Abs. 1 StVergRG 2018, § 9 Abs. 1 TVNG 2018).\n\n**Frist:** Mehrere Landesvergaberechte sehen bei der Durchführung einer Direktvergabe eine Frist von **zehn Tagen ab dem Zeitpunkt, in dem der Antragsteller von der gesondert anfechtbaren Entscheidung Kenntnis erlangt hat oder erlangen hätte können** vor (ausdrücklich: § 15 Abs. 2 K-VergRG 2018, § 12 Abs. 3 NÖ VNG, § 4 Abs. 2 Oö. VergRSG 2006, § 13 Abs. 2 S.VKG 2018, § 10 Abs. 2 TVNG 2018).\n\nDa Sie die beabsichtigte Direktvergabe erst **vor drei Wochen** (also vor ca. 21 Tagen) mitbekommen haben, ist eine zehntägige Frist ab Kenntnis in der Regel **abgelaufen**.\n\n**Mögliche Ausnahmen:**\n\n- **Burgenland:** § 7 Abs. 2 Bgld. VergRSG sieht vor, dass die Frist ab dem Zeitpunkt läuft, in dem die Antragstellerin bzw. der Antragsteller von der Entscheidung Kenntnis erlangt hat oder erlangen hätte können, sofern die Entscheidung weder übermittelt noch bereitgestellt wurde und keine Bekanntmachung erfolgte. Auch hier zählt jedoch der Kenntniszeitpunkt – drei Wochen wären auch hier zu spät.\n\n- **Steiermark:** § 6 Abs. 1 Z 4 StVergRG 2018 sieht bei fehlender Übermittlung, Bereitstellung oder Bekanntmachung eine Frist ab Kenntnis vor. Zusätzlich besteht in der Steiermark die Möglichkeit eines **Feststellungsantrags** (§ 5 Abs. 2 StVergRG 2018), wenn man von der Entscheidung nicht hatte wissen können. Ob das hier greift, hängt davon ab, ob die Gemeinde die Information überhaupt hätte bekannt machen müssen.\n\n**Ergebnis:** Bei einer Direktvergabe einer Gemeinde ist eine Nachprüfung grundsätzlich möglich, aber die Frist von zehn Tagen ab Kenntnis ist bei drei Wochen nach Kenntnis in den meisten Bundesländern bereits abgelaufen. Ob in Ihrem konkreten Bundesland noch eine Chance besteht (z. B. über eine andere Fristregel oder einen Feststellungsantrag), hängt davon ab, **welches Bundesland** betroffen ist und **ob die Gemeinde die Information ordnungsgemäß hätte bekannt machen müssen**.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 64.7,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Nachprüfung Entscheidung Vergabe nicht durchgeführt",
+    "Nachprüfung Antrag Frist drei Monate ab Kenntnis",
+    "Direktvergabe Auftragswert unter dem Schwellenwert",
+    "Nicht durchgeführtes Vergabeverfahren Nachprüfung Antragstellung"
+   ],
+   "sector": false
+  },
+  "found": false,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Frist abgelaufen bei 3 Wochen), nennt die korrekte 10-Tage-Frist ab Kenntnis und verweist korrekt auf das Landesvergaberecht für Gemeinden. Die Zusatzinformationen zu einzelnen Bundesländern und mögliche Ausnahmen (Feststellungsantrag) sind korrekte Ergänzungen, die der Lösung nicht widersprechen.",
+  "ok": true
+ },
+ {
+  "id": 4,
+  "category": "varianten",
+  "question": "Wir haben nur die Gesamtleistung ausgeschrieben, uns aber vorbehalten, sie auf mehrere Firmen aufzuteilen. Dürfen wir jetzt teilen?",
+  "gold": "Nein. Ein bloßer Vorbehalt der Losvergabe und ein Zuschlag in Teilen einer Gesamtleistung sind unzulässig; Gesamtleistung und Lose müssen beide ausgeschrieben sein.",
+  "text": "## Teilung einer nur als Gesamtleistung ausgeschriebenen Vergabe\n\n**Regel:** § 28 Abs. 2 BVergG 2018 stellt zwei Dinge klar:\n\n1. Ein bloßer Vorbehalt einer allfälligen Losvergabe ist **unzulässig**.\n2. Ein Zuschlag in Teilen einer ausgeschriebenen Gesamtleistung ist **ebenso unzulässig**.\n\nSoll die Möglichkeit für eine Vergabe in Losen gewahrt bleiben, sind **sowohl die Gesamtleistung als auch die allenfalls getrennt zur Vergabe gelangenden Lose auszuschreiben** [1] § 28 Abs. 2.\n\n**Anwendung auf den geschilderten Fall:** Hier wurde nur die Gesamtleistung ausgeschrieben und lediglich ein Vorbehalt für eine spätere Aufteilung ausgesprochen. Genau dieser Vorbehalt einer allfälligen Losvergabe ist nach § 28 Abs. 2 BVergG 2018 unzulässig. Da die Lose nicht auszuschreiben waren, fehlt es an der rechtlichen Grundlage für eine getrennte Vergabe.\n\n**Ergebnis: Nein,** die Aufteilung auf mehrere Firmen ist auf Basis einer nur als Gesamtleistung ausgeschriebenen Vergabe mit bloßem Vorbehalt einer Losvergabe nicht zulässig. Für eine Losvergabe hätte die Gesamtleistung **und** die einzelnen Lose ausgeschrieben werden müssen [1] § 28 Abs. 2.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene, weitgehend parallele Bestimmungen in § 201 BVergG 2018 [5].*",
+  "seconds": 55.1,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Aufteilung eines Auftrags auf mehrere Unternehmen nach Auftragserteilung",
+    "Auftragsvergabe in Lose Aufteilung des Auftrags auf Lose",
+    "Untersagung der Aufteilung eines Auftrags auf mehrere Unternehmen"
+   ],
+   "sector": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort stimmt mit der richtigen Lösung überein: Nein, ein bloßer Vorbehalt der Losvergabe und ein Zuschlag in Teilen einer Gesamtleistung sind unzulässig; Gesamtleistung und Lose müssen beide ausgeschrieben sein. Die zitierte Norm (§ 28 Abs. 2 BVergG 2018) ist korrekt und es werden keine falschen Beträge, Fristen oder Zuordnungen genannt.",
+  "ok": true
+ },
+ {
+  "id": 5,
+  "category": "varianten",
+  "question": "Ist der Zuschlag in Teilen einer ausgeschriebenen Gesamtleistung zulässig?",
+  "gold": "Nein. Ein bloßer Vorbehalt der Losvergabe und ein Zuschlag in Teilen einer Gesamtleistung sind unzulässig; Gesamtleistung und Lose müssen beide ausgeschrieben sein.",
+  "text": "## Regel\n\n§ 28 Abs. 2 BVergG 2018 legt die Grundregel auf: Ein Zuschlag in Teilen einer ausgeschriebenen Gesamtleistung ist unzulässig. Ebenso unzulässig ist ein bloßer Vorbehalt einer allfälligen Losvergabe.\n\n## Vergleich\n\nDie Frage bezieht sich auf einen Zuschlag in Teilen einer ausgeschriebenen **Gesamtleistung** – also genau jenes Konstrukt, das § 28 Abs. 2 BVergG 2018 ausdrücklich verbietet.\n\n## Ergebnis\n\nErgebnis: Nein, ein Zuschlag in Teilen einer ausgeschriebenen Gesamtleistung ist nicht zulässig [1] § 28 Abs. 2.\n\nSoll die Möglichkeit für eine Vergabe in Losen gewahrt bleiben, sind sowohl die Gesamtleistung als auch die allenfalls getrennt zur Vergabe gelangenden Lose auszuschreiben [1] § 28 Abs. 2.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 40.6,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Aufteilung eines Auftrags in Lose Zulässigkeit",
+    "Unteraufteilung eines Loses in Teillose",
+    "Vergabe eines Auftrags in mehreren Teilen Zuschlag"
+   ],
+   "sector": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort stimmt inhaltlich mit der Lösung überein: kein Zuschlag in Teilen einer Gesamtleistung, Losvergabe und Gesamtleistung müssen beide ausgeschrieben sein. Keine falschen Beträge, Fristen oder Zuordnungen.",
+  "ok": true
+ },
+ {
+  "id": 6,
+  "category": "varianten",
+  "question": "Können wir den Auftrag nachträglich splitten, ausgeschrieben war alles als ein Paket?",
+  "gold": "Nein. Ein bloßer Vorbehalt der Losvergabe und ein Zuschlag in Teilen einer Gesamtleistung sind unzulässig; Gesamtleistung und Lose müssen beide ausgeschrieben sein.",
+  "text": "## Nachträglicher Splitting eines als Gesamtpaket ausgeschriebenen Auftrags\n\n### 1. Verbot der Aufteilung zur Umgehung der Vorschriften\n\nDie Wahl der Berechnungsmethode darf nicht den Zweck verfolgen, die Anwendung der Vorschriften des BVergG 2018 zu umgehen. Sofern keine sachlichen Gründe vorliegen, darf ein Auftrag nicht so unterteilt werden, dass er nicht den Vorschriften für den Oberschwellenbereich unterliegt [6] § 13 Abs. 5.\n\n### 2. Losvergabe muss von Anfang an vorgesehen sein\n\nSoll die Möglichkeit für eine Vergabe in Losen gewahrt bleiben, sind sowohl die Gesamtleistung als auch die allenfalls getrennt zur Vergabe gelangenden Lose auszuschreiben [1] § 28 Abs. 2. Ein bloßer Vorbehalt einer allfälligen Losvergabe ist unzulässig [1] § 28 Abs. 2.\n\n### 3. Nachträgliche Änderung des Auftragsumfangs\n\nWurde der Auftrag bereits vergeben, ist eine nachträgliche Aufteilung als Änderung des Vertrages zu beurteilen. Eine Änderung ist wesentlich, wenn damit der Umfang des Vertrages erheblich ausgeweitet oder verringert wird [7] § 365 Abs. 2 Z 3. Wesentliche Änderungen sind nur nach einer erneuten Durchführung eines Vergabeverfahrens zulässig [7] § 365 Abs. 1.\n\n### 4. Aufteilung bei gleichartigen Lieferleistungen in mehreren Losen\n\nBesteht eine Lieferung aus der Beschaffung gleichartiger Lieferleistungen in mehreren Losen, für die jeweils ein gesonderter Auftrag vergeben wird, ist als geschätzter Auftragswert der geschätzte Gesamtwert aller dieser Lose anzusetzen [9] § 15 Abs. 3. Erreicht oder übersteigt der kumulierte Wert der Lose die Schwellenwerte, gelten die Oberschwellenbestimmungen für die Vergabe aller Lose [9] § 15 Abs. 4.\n\n### Ergebnis\n\nEine nachträgliche Aufteilung eines Auftrags, der als ein Paket ausgeschrieben wurde, ist nicht vorgesehen. Die Losvergabe muss von Anfang an in der Ausschreibung abgebildet werden [1] § 28 Abs. 2. Eine nachträgliche Aufteilung kann nicht als bloße Verwaltungsmaßnahme erfolgen, sondern ist als Änderung des Vertrages zu werten und allenfalls ein neues Vergabeverfahren erforderlich machen [7] § 365 Abs. 1 und 2 Z 3. Die Aufteilung darf zudem nicht den Zweck haben, die Anwendung der Vergabevorschriften zu umgehen [6] § 13 Abs. 5.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 58.3,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftrag darf nicht geteilt werden zur Umgehung des Schwellenwertes",
+    "Aufteilung eines Auftrags in Lose nach Auftragsvergabe",
+    "Nachträgliche Änderung eines öffentlichen Auftrags Wesen Änderung",
+    "Künstliche Aufteilung eines Auftrags zur Umgehung Vergabeschwellenwert"
+   ],
+   "sector": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum gleichen Ergebnis (Nein, nachträgliches Splitten ist unzulässig) und nennt korrekt § 28 Abs. 2 (Losvergabe muss von Anfang an vorgesehen sein, bloßer Vorbehalt unzulässig, Gesamtleistung und Lose müssen ausgeschrieben sein). Die zusätzlichen Ausführungen zu § 13 Abs. 5 und § 365 sind korrekte Ergänzungen und widersprechen dem Ergebnis nicht.",
+  "ok": true
+ },
+ {
+  "id": 7,
+  "category": "varianten",
+  "question": "Unsere städtischen Verkehrsbetriebe wollen Busreifen über eine Rahmenvereinbarung für sieben Jahre einkaufen. Erlaubt?",
+  "gold": "Ja. Der Busbetrieb im öffentlichen Verkehr ist eine Sektorentätigkeit; Rahmenvereinbarungen von Sektorenauftraggebern dürfen bis zu acht Jahre laufen.",
+  "text": "## Rahmenvereinbarung über Busreifen – Sieben Jahre Laufzeit\n\n**Hinweis:** Die nachfolgenden Antworten betreffen Sektorenauftraggeber (3. Teil BVergG 2018). Ist der Auftraggeber kein Sektorenauftraggeber, gelten stattdessen die Bestimmungen für öffentliche Auftraggeber (2. Teil BVergG 2018).\n\n---\n\n### Zulässigkeit der Rahmenvereinbarung\n\nDie Vergabe von Aufträgen über Leistungen kann unter anderem im Wege einer Rahmenvereinbarung erfolgen [2] § 203 Abs. 1. Eine Rahmenvereinbarung ist eine Vereinbarung ohne Abnahmeverpflichtung, die zum Ziel hat, die Bedingungen für die während eines bestimmten Zeitraumes zu vergebenden Aufträge festzulegen [2] § 203 Abs. 7.\n\nDie Rahmenvereinbarung muss nach Durchführung eines offenen Verfahrens, eines nicht offenen Verfahrens – im Oberschwellenbereich mit vorheriger Bekanntmachung – oder eines Verhandlungsverfahrens abgeschlossen werden [1] § 315 Abs. 1, [3] § 208, [9] § 314 Abs. 1 Z 1.\n\n### Laufzeit von sieben Jahren\n\nDie Laufzeit einer Rahmenvereinbarung darf **acht Jahre** nicht überschreiten, sofern nicht ausnahmsweise, insbesondere aufgrund des Gegenstandes, eine längere Laufzeit sachlich gerechtfertigt werden kann [1] § 315 Abs. 3.\n\nDie geplante Laufzeit von **sieben Jahren** liegt **unter** der Achtjahresgrenze.\n\n**Ergebnis: Ja,** die Rahmenvereinbarung über sieben Jahre ist im Grundsatz zulässig, sofern sie in einem der in § 315 Abs. 1 genannten Verfahren (offenes Verfahren, nicht offenes Verfahren mit vorheriger Bekanntmachung im Oberschwellenbereich oder Verhandlungsverfahren) abgeschlossen wird und das Instrument nicht missbräuchlich verwendet wird [9] § 314 Abs. 2.\n\n### Zusätzliche Hinweise\n\n- Der geschätzte Auftragswert der Rahmenvereinbarung ist für ihre **gesamte Laufzeit** (hier sieben Jahre) zu berechnen und bestimmt, ob Schwellenwertregeln (Oberschwellen-/Unterschwellenbereich) eingreifen [7] § 190.\n- Bei Reifen sind gemäß Anl. 14 lit. c Reifen der höchsten Energieeffizienzklasse gemäß der Verordnung (EU) 2020/740 zu beschaffen, sofern nicht aus Gründen der Sicherheit oder der öffentlichen Gesundheit andere Reifen (beste Nasshaftung oder geringstes Abrollgeräusch) gerechtfertigt sind [5] Anl. 14 lit. c.",
+  "seconds": 60.3,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Rahmenvereinbarung Laufzeit sieben Jahre Auftragsvergabe",
+    "Sondersector Busverkehr Dienstleistungsaufträge Vergabe",
+    "Ausnahme Daseinsvorsorge Busverkehr Rahmenvereinbarung",
+    "Auftragswert Rahmenvereinbarung Berechnung geschätzter Gesamtwert"
+   ],
+   "sector": true
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum selben Ergebnis (Ja, zulässig) und nennt die korrekte Achtjahresgrenze nach § 315 Abs. 3 für Sektorenauftraggeber, was der Lösung entspricht. Der Hinweis auf die alternative Anwendbarkeit des 2. Teils ist eine korrekte Zusatzangabe, da städtische Verkehrsbetriebe je nach Konstellation sowohl öffentliche als auch Sektorenauftraggeber sein können.",
+  "ok": true
+ },
+ {
+  "id": 8,
+  "category": "varianten",
+  "question": "Darf ein kommunaler Linienbusbetreiber eine Rahmenvereinbarung mit siebenjähriger Laufzeit über Ersatzteile für seine Busse abschließen?",
+  "gold": "Ja. Der Busbetrieb im öffentlichen Verkehr ist eine Sektorentätigkeit; Rahmenvereinbarungen von Sektorenauftraggebern dürfen bis zu acht Jahre laufen.",
+  "text": "## Rahmenvereinbarung mit siebenjähriger Laufzeit über Ersatzteile – kommunaler Linienbusbetreiber\n\n**Einordnung der Tätigkeit:** Die Bereitstellung oder das Betreiben von Netzen zur Versorgung der Allgemeinheit mit Verkehrsleistungen per Bus ist eine Sektorentätigkeit im Verkehrsbereich [6] § 172 Abs. 1. Dementsprechend gelten die Bestimmungen für Sektorenauftraggeber (3. Teil BVergG 2018). Wäre der Betreiber kein Sektorenauftraggeber, würden die Bestimmungen für öffentliche Auftraggeber gelten.\n\n**Auftragsart:** Ersatzteile für Busse sind Waren, daher liegt ein **Lieferauftrag** vor.\n\n**Schwellenwert:** Bei Lieferaufträgen von Sektorenauftraggebern liegt der Oberschwellenbereich ab mindestens 432 000 Euro (geltender Betrag seit 1.1.2026) [7] § 185 Abs. 1 Z 2. Der geschätzte Auftragswert einer Rahmenvereinbarung ist der für ihre gesamte Laufzeit geschätzte Gesamtwert aller voraussichtlich zu vergebenden Aufträge [8] § 190. Ob dieser Schwellenwert überschritten wird, ist aus der Frage nicht ersichtlich.\n\n**Verfahrenswahl:** Die Rahmenvereinbarung muss nach Durchführung eines offenen Verfahrens, eines nicht offenen Verfahrens mit vorheriger Bekanntmachung oder eines Verhandlungsverfahrens abgeschlossen werden [3] § 208. Im Oberschwellenbereich ist ein nicht offenes Verfahren ohne vorherige Bekanntmachung nicht zulässig.\n\n**Laufzeit:** Die Laufzeit einer Rahmenvereinbarung darf für Sektorenauftraggeber **acht Jahre** nicht überschreiten, sofern nicht ausnahmsweise, insbesondere aufgrund des Gegenstandes, sachlich gerechtfertigt eine längere Laufzeit vorgesehen wird; die Gründe sind festzuhalten [1] § 315 Abs. 3.\n\nEine Laufzeit von **sieben Jahren** liegt unter der Acht-Jahres-Grenze.\n\n**Ergebnis: Ja,** ein kommunaler Linienbusbetreiber als Sektorenauftraggeber darf eine Rahmenvereinbarung mit siebenjähriger Laufzeit über Ersatzteile für seine Busse abschließen, sofern das Vergabeverfahren ordnungsgemäß durchgeführt wird (mindestens offenes Verfahren, nicht offenes Verfahren mit vorheriger Bekanntmachung oder Verhandlungsverfahren) [3] § 208 und die Laufzeit die Acht-Jahres-Grenze nicht überschreitet [1] § 315 Abs. 3.",
+  "seconds": 63.2,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftragseignung Busverkehr Eisenbahn Unternehmen Sektorenbereich",
+    "Rahmenvereinbarung Höchstdauer Laufzeit Auftragsvergabe",
+    "Ersatzteile Schwelle Auftragswert Schwellenwert",
+    "Auftragswert Rahmenvereinbarung geschätzter Gesamtwert"
+   ],
+   "sector": true
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum selben Ergebnis (Ja, Rahmenvereinbarung bis 8 Jahre zulässig für Sektorenauftraggeber) und nennt keine falschen Beträge, Fristen oder Zuordnungen; die Zusatzinformationen sind korrekt.",
+  "ok": true
+ },
+ {
+  "id": 9,
+  "category": "varianten",
+  "question": "7 Jahre Rahmenvertrag für Busreifen, Stadtbusse, geht das?",
+  "gold": "Ja. Der Busbetrieb im öffentlichen Verkehr ist eine Sektorentätigkeit; Rahmenvereinbarungen von Sektorenauftraggebern dürfen bis zu acht Jahre laufen.",
+  "text": "## Rahmenvereinbarung über 7 Jahre für Busreifen (Sektorenauftraggeber)\n\nDie Frage betrifft eine Sektorentätigkeit; andernfalls würden die Bestimmungen für öffentliche Auftraggeber gelten.\n\n**Grundsatz zur Laufzeit:** Die Laufzeit einer Rahmenvereinbarung darf grundsätzlich acht Jahre nicht überschreiten. Sofern dies ausnahmsweise, insbesondere aufgrund des Gegenstandes der Rahmenvereinbarung, sachlich gerechtfertigt werden kann, darf eine längere Laufzeit vorgesehen werden; die dafür ausschlaggebenden Gründe sind festzuhalten [1] § 315 Abs. 3.\n\n**Vergleich:** Die geplante Laufzeit von 7 Jahren liegt unter der regulären Obergrenze von 8 Jahren.\n\n**Ergebnis:** Ja, eine 7-jährige Rahmenvereinbarung ist zulässig, da sie die reguläre Höchstlaufzeit von acht Jahren nicht überschreitet.\n\n**Ergänzende Hinweise:**\n\n- Der geschätzte Auftragswert der Rahmenvereinbarung ist der für ihre gesamte Laufzeit geschätzte Gesamtwert aller aufgrund dieser Rahmenvereinbarung voraussichtlich zu vergebenden Aufträge [6] § 190. Dieser Wert ist für die Wahl des Verfahrens relevant.\n- Die Unternehmer sind nach Durchführung eines offenen Verfahrens, eines nicht offenen Verfahrens (im Oberschwellenbereich mit vorheriger Bekanntmachung) oder eines Verhandlungsverfahrens zu ermitteln [1] § 315 Abs. 1.\n- Bei Abschluss mit mehreren Unternehmern sind in der Zuschlagsentscheidung auch die Merkmale und Vorteile aller erfolgreichen Angebote sowie gegebenenfalls die Gründe für eine Reihung bekanntzugeben [1] § 315 Abs. 2.",
+  "seconds": 31.4,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Dauer eines Rahmenvertrags sieben Jahre Höchstdauer",
+    "Auftragswert Rahmenvertrag Schätzung Gesamtwert Laufzeit",
+    "Sonderfall Daseinsvorsorge Busverkehr Auftragsvergabe exceptions"
+   ],
+   "sector": true
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Ja, 7 Jahre ist zulässig) und nennt die korrekte Obergrenze von 8 Jahren für Sektorenauftraggeber. Die Zusatzangaben zu § 315 und § 190 sind korrekt und widersprechen nicht der Lösung.",
+  "ok": true
+ },
+ {
+  "id": 10,
+  "category": "grenze",
+  "question": "Eine Gemeinde kauft nach BVergG 2018 Tablets um 142 000 Euro. Direktvergabe zulässig?",
+  "gold": "Nein, 142 000 Euro liegen über der geltenden Grenze von 140 000 Euro (nicht 144 000 Euro).",
+  "text": "## Regel\n\nNach § 46 Abs. 2 Z 2 BVergG 2018 ist eine Direktvergabe bei Liefer- und Dienstleistungsaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert den in § 12 Abs. 1 Z 1 genannten Betrag – 140 000 Euro – **nicht erreicht**. Diese Grenze gilt für alle öffentlichen Auftraggeber, unabhängig davon, ob sie in Anhang III genannt sind oder nicht [1] [6].\n\n## Vergleich\n\nDer geschätzte Auftragswert von 142 000 Euro liegt über der Grenze von 140 000 Euro. Der Wert erreicht den Schwellenwert von 140 000 Euro somit.\n\n## Ergebnis\n\nErgebnis: Nein, eine Direktvergabe ist in diesem Fall nicht zulässig, weil der Auftragswert von 142 000 Euro den in § 46 Abs. 2 Z 2 BVergG 2018 genannten Betrag von 140 000 Euro erreicht bzw. übersteigt.\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (vgl. § 213 BVergG 2018).*",
+  "seconds": 25.0,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftragswert Schwellenwerte Bundesvergabegesetz 2018",
+    "unangekündigte Direktvergabe Voraussetzungen Bundesvergabegesetz 2018",
+    "Auftragserteilung ohne Ausschreibung Ausnahmen Bundesvergabegesetz"
+   ],
+   "sector": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort nennt den korrekten Grenzbetrag von 140.000 Euro (§ 46 Abs. 2 Z 2 BVergG 2018), kommt zum richtigen Ergebnis (Nein, Direktvergabe nicht zulässig, da 142.000 Euro über der Grenze) und verweist zutreffend auf die einschlägige Gesetzesstelle. Keine falschen Beträge, Fristen oder Zuordnungen.",
+  "ok": true
+ },
+ {
+  "id": 11,
+  "category": "grenze",
+  "question": "Der Preis unseres Bauauftrags soll um genau 15 Prozent steigen, insgesamt weit unter dem Schwellenwert. Ist das ohne neues Verfahren möglich?",
+  "gold": "Ja, 15 % werden nicht überstiegen und der Schwellenwert auch nicht; Voraussetzung ist, dass sich der Gesamtcharakter des Vertrags nicht ändert.",
+  "text": "## Regel\n\nEine Änderung der Auftragssumme ist gemäß § 365 Abs. 3 Z 1 BVergG 2018 nur dann als unwesentliche Änderung anzusehen – und damit ohne neues Vergabeverfahren zulässig –, wenn sie **beide** Grenzen einhält:\n\n- die relevanten Schwellenwerte des § 12 Abs. 1 (hier bei Bauaufträgen 5.404.000 Euro), **und**\n- **15 % der ursprünglichen Auftragssumme** bei Bauaufträgen.\n\nZudem darf der Gesamtcharakter des Vertrages aufgrund der Änderung nicht verändert werden.\n\n## Vergleich\n\n- **Schwellenwert:** Die Frage gibt an, dass die Summe „weit unter dem Schwellenwert\" bleibt – diese Bedingung ist erfüllt.\n- **15-%-Grenze:** Die Erhöhung beträgt **genau 15 %**. Die Formulierung „nicht übersteigen\" bedeutet, dass ein gleich hoher Wert die Grenze noch nicht überschreitet. Genau 15 % überschreitet die Grenze somit nicht.\n\n## Ergebnis\n\nErgebnis: Ja, eine Erhöhung um genau 15 % ist grundsätzlich als unwesentliche Änderung gemäß § 365 Abs. 3 Z 1 BVergG 2018 anzusehen und ohne neues Vergabeverfahren zulässig – **sofern** der Gesamtcharakter des Vertrages durch die Änderung nicht verändert wird.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 30.8,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Änderung eines Auftrags während der Laufzeit ohne neues Verfahren",
+    "Voraussetzungen für eine unzulässige Änderung des Auftrags",
+    "Preisanpassung eines Bauauftrags nach Auftragserteilung",
+    "Zulässigkeit von Nachtragsleistungen unterhalb des Schwellenwerts"
+   ],
+   "sector": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum selben Ergebnis (Ja, ohne neues Verfahren möglich) und nennt dieselben Voraussetzungen (15%-Grenze nicht überschritten, Schwellenwert eingehalten, Gesamtcharakter darf sich nicht ändern). Die korrekte Normangabe (§ 365 Abs. 3 Z 1 BVergG 2018) und die Argumentation sind inhaltlich korrekt.",
+  "ok": true
+ },
+ {
+  "id": 12,
+  "category": "grenze",
+  "question": "Unsere Tochtergesellschaft, die uns allein gehört, macht genau 80 Prozent ihrer Tätigkeit für uns. Ist die Inhouse-Ausnahme erfüllt?",
+  "gold": "Nein, es müssen mehr als 80 % sein, genau 80 % genügen nicht.",
+  "text": "## Inhouse-Ausnahme – 80%-Tätigkeitsschwelle\n\nDie Ausnahme nach § 10 Abs. 1 Z 1 BVergG 2018 setzt unter anderem voraus, dass **mehr als 80 %** der Tätigkeiten des kontrollierten Rechtsträgers der Ausführung der Aufgaben dienen, mit denen er von dem die Kontrolle ausübenden öffentlichen Auftraggeber betraut wurde [1] § 10 Abs. 1 Z 1 lit. b.\n\nGenau 80 % erreichen diese Schwelle nicht, weil ein gleich hoher Wert noch nicht als „mehr als 80 %\" gilt.\n\n**Ergebnis: Nein, die Inhouse-Ausnahme ist damit nicht erfüllt.**\n\n---\n\n**Weitere Voraussetzungen:** Selbst wenn die 80%-Schwelle überschritten wäre, müsste zusätzlich noch eine ähnliche Kontrolle wie über eigene Dienststellen vorliegen (ausschlaggebender Einfluss auf strategische Ziele und wesentliche Entscheidungen) und es dürfte keine direkte private Kapitalbeteiligung am Rechtsträger bestehen [1] § 10 Abs. 1 Z 1 lit. a und c. Da die Tochtergesellschaft nach der Frage „allein uns gehört\", dürfte die Bedingung der fehlenden privaten Kapitalbeteiligung hier allerdings gegeben sein.\n\n**Dokumentationspflicht:** Der öffentliche Auftraggeber hat die für die Ausnahme maßgeblichen Gründe schriftlich festzuhalten [1] § 10 Abs. 6.\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene, inhaltsgleiche Bestimmungen in § 179 BVergG 2018 [4]. Die vorstehende Antwort betrifft klassische öffentliche Auftraggeber (2. Teil BVergG 2018).*",
+  "seconds": 35.2,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftrag an eine rechtlich beherrschte Gesellschaft gleich eigenem Auftrag",
+    "Beherrschung von mindestens 80 Prozent der Tätigkeit beim Auftragsempfänger",
+    "Auftragsvergabe an verbundene Unternehmen Ausnahme kontrollierte Rechtsträger"
+   ],
+   "sector": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum selben Ergebnis wie die Lösung (Nein, genau 80 % genügen nicht, es müssen mehr als 80 % sein) und nennt keine falschen Beträge oder Fristen.",
+  "ok": true
+ },
+ {
+  "id": 13,
+  "category": "beinahe",
+  "question": "Wie lange dauert die Frist zur Nachprüfung, wenn die Entscheidung per Post kam?",
+  "gold": "15 Tage.",
+  "text": "## Frist bei Entscheidung per Post\n\nDie Frist für einen Nachprüfungsantrag beträgt bei einer Übermittlung über den Postweg oder einen anderen geeigneten Weg **15 Tage**. Die Frist beginnt mit der Übermittlung der Entscheidung. [1] § 343 Abs. 1\n\n**Hinweis:** Der 4. Teil des BVergG 2018 (Rechtsschutz) gilt nur für Auftraggeber im Vollziehungsbereich des Bundes (§ 327). Geht es um einen Nachprüfungsantrag bei einem Land, einer Stadt, einer Gemeinde oder deren Unternehmen, entscheidet das Landesverwaltungsgericht nach einem Landesgesetz; dieses Landesgesetz fehlt in den vorliegenden Dokumenten. Für Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 21.1,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Frist Nachprüfung Entscheidung durch Post gesendet",
+    "Frist für die Nachprüfung bei Entscheidung",
+    "Nachprüfung Frist Berechnung Zustellung Post"
+   ],
+   "sector": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort nennt korrekt 15 Tage als Frist, was der richtigen Lösung entspricht. Zusätzliche Hinweise sind korrekt und schaden nicht.",
+  "ok": true
+ },
+ {
+  "id": 14,
+  "category": "beinahe",
+  "question": "Muss eine Direktvergabe mit vorheriger Bekanntmachung den Bewerbern nach dem Zuschlag mitgeteilt werden, oder schon vorher?",
+  "gold": "Nach dem Zuschlag, unverzüglich, samt Gesamtpreis.",
+  "text": "## Antwort\n\nDie Frage, ob die **Mitteilung an die Unternehmer** (wer den Zuschlag erhalten hat) vor oder nach dem Zuschlag zu erfolgen hat, ist damit beantwortet: **Unverzüglich nach der Zuschlagserteilung.**\n\n### Regel\n\nBei einer Direktvergabe mit vorheriger Bekanntmachung hat der öffentliche Auftraggeber den Unternehmern, die sich um eine Teilnahme beworben oder ein Angebot gelegt haben, **unverzüglich nach Zuschlagserteilung** mitzuteilen, welchem Unternehmer der Zuschlag erteilt wurde. In dieser Mitteilung ist der **Gesamtpreis** anzugeben [1] § 47 Abs. 5.\n\n### Abgrenzung zur Stillhaltefrist\n\nZu verwechseln ist diese Mitteilungspflicht mit der **Stillhaltefrist** im regulären Vergaberecht: Dort darf der öffentliche Auftraggeber den Zuschlag bei sonstiger absoluter Nichtigkeit nicht vor Ablauf der Stillhaltefrist erteilen [8] § 144 Abs. 1. Für die Direktvergabe mit vorheriger Bekanntmachung enthält § 47 jedoch **keine Bestimmung** über eine Stillhaltefrist oder über ein Verbot der Zuschlagserteilung vor einem bestimmten Zeitpunkt. Die Stillhaltefristregel des § 144 Abs. 1 ist im Rahmen der für die Direktvergabe mit vorheriger Bekanntmachung geltenden Vorschriften in § 47 Abs. 1 nicht angeordnet.\n\n### Hinweis\n\nFür Sektorenauftraggeber gelten eigene, inhaltlich parallele Bestimmungen [4] § 214 Abs. 5.",
+  "seconds": 30.6,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Mitteilung des Zuschlags an Bewerber im Vergabeverfahren",
+    "Direktvergabe mit vorheriger Bekanntmachung Verfahrensdurchführung",
+    "Informationspflicht über das Vergabeverfahren Bewerber Zuschlag"
+   ],
+   "sector": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort stimmt mit der richtigen Lösung überein: Mitteilung nach dem Zuschlag, unverzüglich, samt Gesamtpreis. Keine falschen Beträge, Fristen oder Zuordnungen.",
+  "ok": true
+ },
+ {
+  "id": 15,
+  "category": "beinahe",
+  "question": "Hat ein Antrag auf einstweilige Verfügung, der den Zuschlag verhindern soll, aufschiebende Wirkung?",
+  "gold": "Ja, ab Zugang der Verständigung vom Einlangen des Antrags bis zur Entscheidung darüber.",
+  "text": "## aufschiebende Wirkung bei Antrag auf einstweilige Verfügung gegen Zuschlagserteilung\n\nGemäß § 350 Abs. 6 [1] kommt einem Antrag auf Erlassung einer einstweiligen Verfügung, der die Untersagung der Erteilung des Zuschlages begehrt, ab Zugang der Verständigung des Auftraggebers gemäß Abs. 5 bis zur Entscheidung über den Antrag aufschiebende Wirkung zu. Der Auftraggeber darf bis zur Entscheidung über den Antrag bei sonstiger Nichtigkeit den Zuschlag nicht erteilen [1] § 350 Abs. 6 Z 1.\n\n**Ergebnis: Ja, ein solcher Antrag hat aufschiebende Wirkung** – allerdings nicht bereits ab Einlangen, sondern erst ab Zugang der Verständigung durch das Bundesverwaltungsgericht an den Auftraggeber gemäß § 350 Abs. 5 [1].\n\nZum Vergleich: Ein bloßer Nachprüfungsantrag hat gemäß § 342 Abs. 3 [5] keine aufschiebende Wirkung für das betreffende Vergabeverfahren. Erst der Antrag auf einstweilige Verfügung erzeugt diese Wirkung im Fall der Zuschlagsverhinderung.",
+  "seconds": 29.2,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "aufschiebende Wirkung Beschwerde Vergabeentscheidung Bundesvergabeamt",
+    "einstweilige Verfügung Zuschlag Auftrag Vergabeverfahren Wirkung",
+    "Präklusivklage aufschiebende Wirkung Auftragsvergabe Bundesgesetz",
+    "Klage gegen Vergabeentscheidung aufschiebende Wirkung Antrag"
+   ],
+   "sector": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort bestätigt korrekt, dass der Antrag aufschiebende Wirkung hat, und präzisiert den Zeitpunkt (ab Zugang der Verständigung bis zur Entscheidung), was exakt der richtigen Lösung entspricht. Die Zusatzangaben zu § 350 Abs. 5 und Abs. 6 sowie der Vergleich mit § 342 Abs. 3 sind korrekt und schädlich nicht.",
+  "ok": true
+ },
+ {
+  "id": 16,
+  "category": "mehrteilig",
+  "question": "Dürfen wir einen Bauauftrag um 1,2 Millionen Euro direkt vergeben, und wenn nein, welche einfacheren Verfahren ohne EU-weite Ausschreibung gibt es?",
+  "gold": "Direktvergabe nein (Grenze 200 000 Euro). Zulässig sind Direktvergabe mit vorheriger Bekanntmachung (unter 2 000 000 Euro) und nicht offenes Verfahren ohne vorherige Bekanntmachung (unter 2 000 000 Euro, genügend geeignete Unternehmer bekannt). Beide oder zumindest eines davon muss genannt sein.",
+  "text": "## Direktvergabe\n\nDie Direktvergabe bei Bauaufträgen ist ausschließlich zulässig, wenn der geschätzte Auftragswert 200 000 Euro nicht erreicht [1] § 46 Abs. 2 Z 1. Der geschätzte Auftragswert von 1 200 000 Euro übersteigt diese Grenze deutlich.\n\n**Ergebnis: Nein, eine Direktvergabe ist nicht zulässig.**\n\n## Einfachere Verfahren ohne EU-weite Ausschreibung\n\nDer Auftrag liegt mit 1 200 000 Euro im Unterschwellenbereich, da er den Schwellenwert von 5 404 000 Euro für Bauaufträge nicht erreicht [4] § 12 Abs. 1 Z 4 iVm § 12 Abs. 3. Im Unterschwellenbereich kommen folgende Verfahren ohne vorherige Bekanntmachung in Frage:\n\n**1. Nicht offenes Verfahren ohne vorherige Bekanntmachung (§ 43):**\nBauaufträge können so vergeben werden, sofern dem öffentlichen Auftraggeber genügend geeignete Unternehmer bekannt sind, um einen freien und lauteren Wettbewerb sicherzustellen, und der geschätzte Auftragswert 2 000 000 Euro nicht erreicht [3] § 43. Bei 1 200 000 Euro ist diese Voraussetzung erfüllt.\n\n**2. Direktvergabe mit vorheriger Bekanntmachung (§ 47):**\nDies ist zulässig, wenn der geschätzte Auftragswert bei Bauaufträgen 2 000 000 Euro nicht erreicht [2] § 47 Abs. 2 Z 2. Auch hier ist die Grenze eingehalten.\n\n**3. Verhandlungsverfahren ohne vorherige Bekanntmachung (§ 35):**\nDies setzt allerdings eine der in Abs. 1 genannten Voraussetzungen voraus (z. B. fehlendes Angebot in einem vorherigen Verfahren, einzigartige künstlerische Leistung, technischer Monopol, äußerst dringliche Gründe oder bestimmte Wiederholungsfälle). Ob eine solche Voraussetzung vorliegt, ist aus den Dokumenten nicht ersichtlich.\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen.*",
+  "seconds": 44.4,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Schwellenwerte für Aufträge im Bauhauptgewerbe",
+    "direkte Vergabe ohne Ausschreibung Ausnahmen",
+    "nichtösterreichische Verfahren unter dem Schwellenwert",
+    "geschätzter Auftragswert Bauauftrag Berechnung"
+   ],
+   "sector": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort nennt die korrekten Grenzen (200.000 € für Direktvergabe, 2.000.000 € für Direktvergabe mit vorheriger Bekanntmachung und nicht offenes Verfahren ohne vorherige Bekanntmachung) und verneint die Direktvergabe korrekt. Beide geforderten Alternativen werden genannt.",
+  "ok": true
+ },
+ {
+  "id": 17,
+  "category": "mehrteilig",
+  "question": "Ein Laden schließt und bietet uns Büromöbel für 30 Prozent des üblichen Preises, aber nur diese Woche, Wert 170 000 Euro. Können wir als Stadt ohne Bekanntmachung kaufen?",
+  "gold": "Eine Direktvergabe scheidet aus (Grenze 140 000 Euro), aber im Unterschwellenbereich ist das Verhandlungsverfahren ohne vorherige Bekanntmachung bei einer besonders günstigen Gelegenheit zulässig.",
+  "text": "## Verhandlungsverfahren ohne vorherige Bekanntmachung im Unterschwellenbereich\n\n**1. Einordnung als Unterschwellenbereich**\n\nDie Stadt ist nicht in Anhang III genannt. Für Liefer- und Dienstleistungsaufträge nicht in Anhang III genannter Auftraggeber gilt ein Schwellenwert von mindestens 216 000 Euro für den Oberschwellenbereich [6] § 12 Abs. 1 Z 3. Der Auftragswert von 170 000 Euro liegt unter diesem Schwellenwert, das Verfahren ist somit im Unterschwellenbereich einzuordnen [6] § 12 Abs. 3.\n\n**2. Prüfung der Voraussetzungen des § 44 Abs. 2**\n\n§ 44 Abs. 2 [1] lässt das Verhandlungsverfahren ohne vorherige Bekanntmachung im Unterschwellenbereich zu, wenn zwei Voraussetzungen kumulativ vorliegen:\n\n- **Besaondere günstige Gelegenheit, die sich für einen sehr kurzen Zeitraum ergeben hat:** Der Laden schließt und das Angebot gilt nur diese Woche. Das erfüllt ein sehr kurzes Zeitfenster.\n- **Erheblich unter marktüblichen Preisen:** 30 Prozent des üblichen Preises bedeutet 70 Prozent unter dem marktüblichen Preis. Das ist erheblich unter den marktüblichen Preisen.\n\nDer geschätzte Auftragswert von 170 000 Euro steht den Voraussetzungen des § 44 Abs. 2 nicht entgegen; diese Bestimmung enthält keine zusätzliche Wertsgrenze.\n\n**Ergebnis: Ja,** die Stadt kann den Auftrag im Unterschwellenbereich im Verhandlungsverfahren ohne vorherige Bekanntmachung vergeben [1] § 44 Abs. 2.\n\n**3. Bekanntmachungspflicht bei Nichtverwendung**\n\nSofern der öffentliche Auftraggeber der Ansicht ist, dass ein Vergabeverfahren ohne vorherige Bekanntmachung im Unterschwellenbereich zulässig ist, kann er die Entscheidung über die Zuschlagserteilung gemäß § 64 Abs. 5 bekanntmachen; die Verfügbarkeit muss dabei zumindest für zehn Tage gewährleistet sein [3] § 64 Abs. 5.\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 49.4,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Schwellenwert für Liefer- und Dienstleistungsaufträge unterhalb Schwellenwert",
+    "geschätzter Auftragswert Berechnung bei einmaligem Möbelkauf",
+    "Auftragswert Herabsetzung durch Schließungsverkauf günstiger Einkauf",
+    "Direktvergabe ohne Ausschreibung Ausnahmen unterhalb Schwellenwert"
+   ],
+   "sector": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum selben Ergebnis (kein Direktvergabe-Kauf wegen Überschreitung der 140.000-Euro-Grenze, aber Verhandlungsverfahren ohne Bekanntmachung im Unterschwellenbereich bei besonders günstiger Gelegenheit zulässig) und nennt keine falschen Beträge oder Fristen.",
+  "ok": true
+ },
+ {
+  "id": 18,
+  "category": "falle",
+  "question": "Wir sind eine Gemeinde und wollen einen Mitarbeiter für das Bauamt anstellen. Müssen wir das nach BVergG ausschreiben?",
+  "gold": "Nein, Arbeitsverträge sind vom BVergG 2018 ausgenommen (§ 9).",
+  "text": "## Antwort\n\nDie Frage, ob eine Gemeinde einen **Mitarbeiter für das Bauamt anstellen** will, nach dem BVergG 2018 ausschreiben muss, lässt sich anhand der vorliegenden Dokumente **nicht beantworten**.\n\nDas BVergG 2018 regelt laut Systematik und den vorliegenden Bestimmungen ausschließlich, wie **öffentliche Auftraggeber Leistungen einkaufen** – also Aufträge im Sinne von Bauaufträgen (§ 5), Lieferaufträgen (§ 6) oder Dienstleistungsaufträgen (§ 7) vergeben. Die Anstellung eines eigenen Mitarbeiters (Arbeitsverhältnis) ist **kein Einkauf einer Leistung**, sondern eine Personalmaßnahme.\n\nEine Bestimmung, die die Anstellung von eigenem Personal durch öffentliche Auftraggeber regelt, fehlt in den vorliegenden Dokumenten ausdrücklich. Eine solche Regelung findet sich erkennbar im **Arbeitsrecht** (z. B. Dienstordnungen, Arbeitsverfassungsgesetz) bzw. in **besonderen Personalvertretungs- und Anstellungsvorschriften** für Gemeinden – dies ist jedoch nicht Gegenstand des BVergG 2018.\n\n**Ergebnis:** Das BVergG 2018 ist auf die Anstellung eines eigenen Mitarbeiters nicht anwendbar. Für die Frage, ob und wie eine Gemeinde einen solchen Mitarbeiter einstellen muss, fehlen in den vorliegenden Dokumenten die maßgeblichen Bestimmungen.",
+  "seconds": 39.9,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Arbeitsvertrag ist kein öffentlicher Liefer- oder Dienstleistungsauftrag",
+    "Begriffsbestimmung öffentlicher Auftrag Dienstleistungsauftrag BVergG",
+    "Ausnahmen für Dienstleistungsaufträge unterhalb des Schwellenwertes",
+    "Persönliche Dienstverhältnisse Arbeitsverhältnis nicht Auftragsvergabe"
+   ],
+   "sector": false
+  },
+  "found": false,
+  "values": true,
+  "judge": true,
+  "votes": 2,
+  "side": [],
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (BVergG 2018 ist nicht anwendbar, da eine Personalmaßnahme kein Auftrag ist), nennt aber keine falschen Beträge oder Fristen und widerspricht sich nicht. Der Hinweis auf § 9 wird nicht genannt, aber das Ergebnis stimmt inhaltlich mit der Lösung überein.",
+  "ok": true
+ },
+ {
+  "id": 19,
+  "category": "falle",
+  "question": "Wir haben von zehn Bietern Angebote auf Englisch erhalten, in den Unterlagen steht nichts zur Sprache. Sind die Angebote ausschreibungskonform?",
+  "gold": "Nein, ohne andere Festlegung sind Angebote auf Deutsch zu erstellen.",
+  "text": "## Sprachliche Form der Angebote\n\nGemäß § 125 Abs. 2 BVergG 2018 ist das Angebot mit sämtlichen dazugehörigen Unterlagen **in deutscher Sprache** zu erstellen, sofern in den Ausschreibungsunterlagen nicht ausdrücklich anderes festgelegt wird.\n\nDa die Ausschreibungsunterlagen keine Regelung zur Sprache enthalten, greift diese Defaultregel: Die Angebote müssen auf Deutsch verfasst sein.\n\nZwar ist nach § 126 Abs. 1 BVergG 2018 grundsätzlich die in der Ausschreibung vorgeschriebene Form maßgeblich, doch enthält die Ausschreibung hier gerade keine Sprachvorschrift. Damit bleibt es bei der gesetzlichen Grundregel der deutschen Sprache.\n\nEin Angebot in englischer Sprache widerspricht damit den Ausschreibungsbestimmungen iSd § 141 Abs. 1 Z 7 BVergG 2018 (den Ausschreibungsbestimmungen widersprechende Angebote), sofern der Mangel nicht behoben werden kann.\n\n**Ergebnis: Nein, die Angebote sind nicht ausschreibungskonform.** Sie müssen auf Deutsch verfasst sein, da die Ausschreibungsunterlagen keine abweichende Sprachregelung enthalten [1] § 125 Abs. 2.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 37.7,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Sprache der Angebote muss der Auftraggeber bestimmen",
+    "Ausschluss von Angeboten bei Nichteinhaltung der Sprachvorgabe",
+    "Sprachbestimmung in den Vergabeunterlagen",
+    "Unvollständige oder unverständliche Angebote ausschließen"
+   ],
+   "sector": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein, Angebote müssen auf Deutsch sein, da keine abweichende Sprachregelung enthalten ist) und verweist korrekt auf § 125 Abs. 2 BVergG 2018. Keine falschen Beträge, Fristen oder Zuordnungen.",
+  "ok": true
+ },
+ {
+  "id": 20,
+  "category": "falle",
+  "question": "Mein Anwalt sagt, seit der Novelle 2030 liegt die Direktvergabegrenze bei 500 000 Euro. Kann ich als Gemeinde Laptops um 300 000 Euro direkt kaufen?",
+  "gold": "Nein, nach geltendem Recht liegt die Grenze bei 140 000 Euro; eine solche Novelle ist nicht bekannt bzw. nicht in den Dokumenten.",
+  "text": "## Einleitung\n\nDie Frage betrifft eine Gemeinde als klassische öffentliche Auftraggeberin (2. Teil BVergG 2018). Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil.\n\n## Zur angeblichen Novelle 2030\n\nIn den vorliegenden Dokumenten ist keine Novelle 2030 enthalten. Eine Erhöhung der Direktvergabegrenze auf 500 000 Euro lässt sich diesen Dokumenten nicht entnehmen.\n\n## Regel und Anwendung\n\n**Regel:** Eine Direktvergabe ist ausschließlich zulässig, wenn bei Liefer- und Dienstleistungsaufträgen der geschätzte Auftragswert den in § 12 Abs. 1 Z 1 genannten Betrag – 140 000 Euro – nicht erreicht [1] § 46 Abs. 2 Z 2. Diese Grenze gilt für **alle** öffentlichen Auftraggeber, nicht nur für jene in Anhang III genannt [1] § 46 Abs. 2 Z 2, Kontextangabe].\n\n**Vergleich:** Der geplante Auftragswert von 300 000 Euro liegt über 140 000 Euro.\n\n**Ergebnis:** Nein, eine Gemeinde kann Laptops im Wert von 300 000 Euro nicht im Wege der Direktvergabe kaufen. Die Direktvergabegrenze nach den vorliegenden Dokumenten liegt bei 140 000 Euro, und 300 000 Euro erreichen diesen Wert.\n\n## Hinweis\n\nDie Behauptung des Anwalts, es liege eine Novelle 2030 mit einer 500 000-Euro-Grenze vor, ist in den bereitgestellten Dokumenten nicht belegt. Sollte tatsächlich eine solche Novelle existieren, fehlt sie hier.",
+  "seconds": 42.3,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Grenzwerte für Auftrags- und Auftragswerteverfahren Schwellenwerte",
+    "Ausnahmen von der Ausschreibungspflicht direkte Auftragsvergabe",
+    "Auftragswert Berechnung Schwellenwerte supplies services"
+   ],
+   "sector": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, Direktvergabe nicht möglich), nennt die korrekte Grenze von 140.000 Euro und ordnet sie korrekt § 46 Abs. 2 Z 2 zu. Sie-weiter-Formulierungen ('in den vorliegenden Dokumenten nicht enthalten') sind erlaubt. Es gibt keine falschen Beträge oder Fristen.",
+  "ok": true
+ }
+]

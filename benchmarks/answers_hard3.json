@@ -1,0 +1,305 @@
+{
+ "description": "Fragen mit exakter Lösung; evidence steht wörtlich im Paragrafen (geprüft), nicht juristisch durchgesehen",
+ "questions": [
+  {
+   "id": 1,
+   "category": "varianten",
+   "question": "Wir haben allen drei Bietern gestern per E-Mail geschickt, wer gewinnt. Können wir heute den Vertrag unterschreiben?",
+   "section": "§ 144",
+   "evidence": "auf elektronischem Weg 10 Tage",
+   "values": [],
+   "answer": "Nein. Vor dem Zuschlag muss die Stillhaltefrist ablaufen, bei elektronischer Übermittlung 10 Tage; sofort darf nicht zugeschlagen werden.",
+   "case": "sofort zuschlagen"
+  },
+  {
+   "id": 2,
+   "category": "varianten",
+   "question": "Die Zuschlagsentscheidung ist elektronisch an die Bieter ergangen. Ist die sofortige Zuschlagserteilung zulässig?",
+   "section": "§ 144",
+   "evidence": "auf elektronischem Weg 10 Tage",
+   "values": [],
+   "answer": "Nein. Vor dem Zuschlag muss die Stillhaltefrist ablaufen, bei elektronischer Übermittlung 10 Tage; sofort darf nicht zugeschlagen werden.",
+   "case": "sofort zuschlagen"
+  },
+  {
+   "id": 3,
+   "category": "varianten",
+   "question": "Gewinner steht fest, Mails an die Verlierer sind raus. Auftrag gleich fix machen, ok?",
+   "section": "§ 144",
+   "evidence": "auf elektronischem Weg 10 Tage",
+   "values": [],
+   "answer": "Nein. Vor dem Zuschlag muss die Stillhaltefrist ablaufen, bei elektronischer Übermittlung 10 Tage; sofort darf nicht zugeschlagen werden.",
+   "case": "sofort zuschlagen"
+  },
+  {
+   "id": 4,
+   "category": "varianten",
+   "question": "Unser Reinigungsvertrag soll während der Laufzeit um 20 Prozent teurer werden. Brauchen wir ein neues Vergabeverfahren?",
+   "section": "§ 365",
+   "evidence": "10% der ursprünglichen Auftragssumme bei Liefer- und Dienstleistungsaufträgen",
+   "values": [],
+   "answer": "Nicht über die Bagatellgrenze: Diese liegt bei Dienstleistungen bei 10 % der ursprünglichen Auftragssumme. Eine Erhöhung um 20 % ist nur bei einem anderen Ausnahmetatbestand (z. B. klare Änderungsklausel, notwendige Zusatzleistungen) ohne neues Vergabeverfahren zulässig.",
+   "case": "Preis plus 20 Prozent"
+  },
+  {
+   "id": 5,
+   "category": "varianten",
+   "question": "Ist die Erhöhung der Auftragssumme eines laufenden Dienstleistungsauftrags um 20 % eine unwesentliche Änderung?",
+   "section": "§ 365",
+   "evidence": "10% der ursprünglichen Auftragssumme bei Liefer- und Dienstleistungsaufträgen",
+   "values": [],
+   "answer": "Nicht über die Bagatellgrenze: Diese liegt bei Dienstleistungen bei 10 % der ursprünglichen Auftragssumme. Eine Erhöhung um 20 % ist nur bei einem anderen Ausnahmetatbestand (z. B. klare Änderungsklausel, notwendige Zusatzleistungen) ohne neues Vergabeverfahren zulässig.",
+   "case": "Preis plus 20 Prozent"
+  },
+  {
+   "id": 6,
+   "category": "varianten",
+   "question": "Putzfirma will mitten im Vertrag ein Fünftel mehr Geld, dürfen wir das einfach so unterschreiben?",
+   "section": "§ 365",
+   "evidence": "10% der ursprünglichen Auftragssumme bei Liefer- und Dienstleistungsaufträgen",
+   "values": [],
+   "answer": "Nicht über die Bagatellgrenze: Diese liegt bei Dienstleistungen bei 10 % der ursprünglichen Auftragssumme. Eine Erhöhung um 20 % ist nur bei einem anderen Ausnahmetatbestand (z. B. klare Änderungsklausel, notwendige Zusatzleistungen) ohne neues Vergabeverfahren zulässig.",
+   "case": "Preis plus 20 Prozent"
+  },
+  {
+   "id": 7,
+   "category": "varianten",
+   "question": "Dürfen wir in der Ausschreibung einfach Geräte der Marke Apple verlangen?",
+   "section": "§ 106",
+   "evidence": "Sie sind ausnahmslos mit dem Zusatz „oder gleichwertig“ zu versehen",
+   "values": [],
+   "answer": "Grundsätzlich nein. Eine bestimmte Marke darf nur ausnahmsweise genannt werden, wenn der Auftragsgegenstand sonst nicht genau genug beschreibbar ist, und immer mit dem Zusatz „oder gleichwertig“ (oder wenn der Auftragsgegenstand es rechtfertigt).",
+   "case": "Marke vorschreiben"
+  },
+  {
+   "id": 8,
+   "category": "varianten",
+   "question": "Ist ein Verweis auf ein bestimmtes Fabrikat in den technischen Spezifikationen zulässig?",
+   "section": "§ 106",
+   "evidence": "Sie sind ausnahmslos mit dem Zusatz „oder gleichwertig“ zu versehen",
+   "values": [],
+   "answer": "Grundsätzlich nein. Eine bestimmte Marke darf nur ausnahmsweise genannt werden, wenn der Auftragsgegenstand sonst nicht genau genug beschreibbar ist, und immer mit dem Zusatz „oder gleichwertig“ (oder wenn der Auftragsgegenstand es rechtfertigt).",
+   "case": "Marke vorschreiben"
+  },
+  {
+   "id": 9,
+   "category": "varianten",
+   "question": "Chef will nur iPhones, kann ich das so in die Ausschreibung reinschreiben?",
+   "section": "§ 106",
+   "evidence": "Sie sind ausnahmslos mit dem Zusatz „oder gleichwertig“ zu versehen",
+   "values": [],
+   "answer": "Grundsätzlich nein. Eine bestimmte Marke darf nur ausnahmsweise genannt werden, wenn der Auftragsgegenstand sonst nicht genau genug beschreibbar ist, und immer mit dem Zusatz „oder gleichwertig“ (oder wenn der Auftragsgegenstand es rechtfertigt).",
+   "case": "Marke vorschreiben"
+  },
+  {
+   "id": 10,
+   "category": "varianten",
+   "question": "Die städtische Seilbahn braucht Ersatzteile um 145 000 Euro. Direktvergabe erlaubt?",
+   "section": "§ 213",
+   "evidence": "der geschätzte Auftragswert 150 000 Euro nicht erreicht",
+   "values": [],
+   "answer": "Ja. Der Betrieb einer Seilbahn zur Versorgung der Allgemeinheit mit Verkehrsleistungen ist eine Sektorentätigkeit; 145 000 Euro liegen unter der Grenze von 150 000 Euro.",
+   "case": "Wartung Skilift"
+  },
+  {
+   "id": 11,
+   "category": "varianten",
+   "question": "Darf ein öffentliches Unternehmen, das eine Seilbahn im öffentlichen Verkehr betreibt, Ersatzteile um 145 000 Euro direkt vergeben?",
+   "section": "§ 213",
+   "evidence": "der geschätzte Auftragswert 150 000 Euro nicht erreicht",
+   "values": [],
+   "answer": "Ja. Der Betrieb einer Seilbahn zur Versorgung der Allgemeinheit mit Verkehrsleistungen ist eine Sektorentätigkeit; 145 000 Euro liegen unter der Grenze von 150 000 Euro.",
+   "case": "Wartung Skilift"
+  },
+  {
+   "id": 12,
+   "category": "varianten",
+   "question": "Seilbahngesellschaft der Stadt, neue Teile für die Gondeln, 145000 €, ohne Ausschreibung kaufen?",
+   "section": "§ 213",
+   "evidence": "der geschätzte Auftragswert 150 000 Euro nicht erreicht",
+   "values": [],
+   "answer": "Ja. Der Betrieb einer Seilbahn zur Versorgung der Allgemeinheit mit Verkehrsleistungen ist eine Sektorentätigkeit; 145 000 Euro liegen unter der Grenze von 150 000 Euro.",
+   "case": "Wartung Skilift"
+  },
+  {
+   "id": 13,
+   "category": "grenze",
+   "question": "Eine Gemeinde will Software um genau 140 000 Euro direkt vergeben. Zulässig?",
+   "section": "§ 46",
+   "evidence": "den in § 12 Abs. 1 Z 1 genannten Betrag nicht erreicht",
+   "values": [],
+   "answer": "Nein. Der Wert darf 140 000 Euro nicht erreichen, bei genau 140 000 Euro ist die Direktvergabe unzulässig."
+  },
+  {
+   "id": 14,
+   "category": "grenze",
+   "question": "Darf eine Stadt eine Dachsanierung um 199 999,99 Euro direkt vergeben?",
+   "section": "§ 46",
+   "evidence": "bei Bauaufträgen der geschätzte Auftragswert 200 000 Euro",
+   "values": [],
+   "answer": "Ja, der Wert erreicht 200 000 Euro nicht."
+  },
+  {
+   "id": 15,
+   "category": "grenze",
+   "question": "Muss eine Gemeinde bei einer Direktvergabe um genau 50 000 Euro drei Angebote einholen?",
+   "section": "§ 46",
+   "evidence": "Übersteigt der geschätzte Auftragswert 50 000 Euro",
+   "values": [],
+   "answer": "Nein. Die Pflicht, sich um drei Angebote oder Preisauskünfte zu bemühen, gilt erst, wenn 50 000 Euro überschritten werden."
+  },
+  {
+   "id": 16,
+   "category": "grenze",
+   "question": "Unser Bauauftrag im Unterschwellenbereich ist auf 2 000 000 Euro geschätzt. Ist ein nicht offenes Verfahren ohne vorherige Bekanntmachung zulässig?",
+   "section": "§ 43",
+   "evidence": "2 000 000 Euro nicht erreicht",
+   "values": [],
+   "answer": "Nein, der Wert darf 2 000 000 Euro nicht erreichen."
+  },
+  {
+   "id": 17,
+   "category": "beinahe",
+   "question": "Wie lang ist die Mindestfrist für Angebote im offenen Verfahren, wenn der Auftrag im Unterschwellenbereich liegt?",
+   "section": "§ 76",
+   "evidence": "Beim offenen Verfahren beträgt die vom öffentlichen Auftraggeber festzusetzende Angebotsfrist mindestens 20 Tage",
+   "values": [],
+   "answer": "Mindestens 20 Tage (nicht 30 Tage, die gelten im Oberschwellenbereich)."
+  },
+  {
+   "id": 18,
+   "category": "beinahe",
+   "question": "Wie viele Tage muss die Teilnahmeantragsfrist im Unterschwellenbereich mindestens dauern?",
+   "section": "§ 75",
+   "evidence": "mindestens 14 Tage",
+   "values": [],
+   "answer": "Mindestens 14 Tage (nicht 30)."
+  },
+  {
+   "id": 19,
+   "category": "beinahe",
+   "question": "Sind Abänderungsangebote erlaubt, wenn die Ausschreibung dazu schweigt?",
+   "section": "§ 97",
+   "evidence": "nicht anderes festlegt, sind Abänderungsangebote zulässig",
+   "values": [],
+   "answer": "Ja, sie sind zulässig, sofern die Ausschreibung nichts anderes festlegt."
+  },
+  {
+   "id": 20,
+   "category": "beinahe",
+   "question": "Sind Alternativangebote erlaubt, wenn in der Ausschreibung nichts dazu steht?",
+   "section": "§ 96",
+   "evidence": "so sind Alternativangebote nicht zugelassen",
+   "values": [],
+   "answer": "Nein, ohne Angabe sind Alternativangebote nicht zugelassen."
+  },
+  {
+   "id": 21,
+   "category": "beinahe",
+   "question": "Hat ein Nachprüfungsantrag aufschiebende Wirkung?",
+   "section": "§ 342",
+   "evidence": "Dem Antrag auf Nachprüfung kommt keine aufschiebende Wirkung für das betreffende Vergabeverfahren zu",
+   "values": [],
+   "answer": "Nein. Aufschiebende Wirkung hat nur ein Antrag auf einstweilige Verfügung unter den Voraussetzungen des § 350 Abs. 6."
+  },
+  {
+   "id": 22,
+   "category": "beinahe",
+   "question": "Wann muss die Eignung beim nicht offenen Verfahren mit vorheriger Bekanntmachung spätestens vorliegen, bei der Angebotsöffnung?",
+   "section": "§ 79",
+   "evidence": "zum Zeitpunkt des Ablaufes der Teilnahmeantragsfrist",
+   "values": [],
+   "answer": "Nein, spätestens zum Zeitpunkt des Ablaufs der Teilnahmeantragsfrist."
+  },
+  {
+   "id": 23,
+   "category": "mehrteilig",
+   "question": "Eine Gemeinde sucht eine neue Buchhaltungssoftware um 90 000 Euro. Darf sie direkt vergeben, wie viele Angebote braucht sie, und was muss sie dokumentieren?",
+   "section": "§ 46",
+   "evidence": "sind entsprechend zu dokumentieren",
+   "values": [],
+   "answer": "Ja, unter 140 000 Euro. Sie muss sich um mindestens drei Angebote oder unverbindliche Preisauskünfte bemühen (über 50 000 Euro, außer sachliche Gründe sprechen dagegen) und Angebote/Preisauskünfte bzw. dieses Vorgehen sowie Gegenstand, Wert und Auftragnehmer dokumentieren."
+  },
+  {
+   "id": 24,
+   "category": "mehrteilig",
+   "question": "Welche Zahlungsfrist dürfen wir als Stadt höchstens vereinbaren, und was gilt für ein Krankenhaus?",
+   "section": "§ 111",
+   "evidence": "in keinem Fall 60 Tage übersteigen",
+   "values": [],
+   "answer": "Grundsätzlich höchstens 30 Tage. Länger bei sachlicher Rechtfertigung oder wenn überwiegend Gesundheitsdienstleistungen erbracht werden, wie bei einem Krankenhaus, aber nie mehr als 60 Tage."
+  },
+  {
+   "id": 25,
+   "category": "mehrteilig",
+   "question": "Ein Berater hat für uns die Ausschreibung geschrieben und will jetzt selbst anbieten. Müssen wir ihn ausschließen, und müssen wir ihn vorher anhören?",
+   "section": "§ 25",
+   "evidence": "Vor dem Ausschluss ist dem betroffenen Unternehmer die Möglichkeit zu geben",
+   "values": [],
+   "answer": "Nur auszuschließen, soweit seine Teilnahme den fairen Wettbewerb verzerren würde; vorher muss er Gelegenheit zum Nachweis bekommen, dass das nicht so ist."
+  },
+  {
+   "id": 26,
+   "category": "mehrteilig",
+   "question": "Die Zuschlagsfrist ist abgelaufen, wir möchten trotzdem zuschlagen. Kommt der Vertrag mit unserer Verständigung zustande?",
+   "section": "§ 145",
+   "evidence": "erst mit der schriftlichen Erklärung des Bieters, dass er den Auftrag annimmt",
+   "values": [],
+   "answer": "Nein. Nach Ablauf der Zuschlagsfrist entsteht der Vertrag erst mit der schriftlichen Erklärung des Bieters, dass er den Auftrag annimmt."
+  },
+  {
+   "id": 27,
+   "category": "falle",
+   "question": "Wir verkaufen als Gemeinde ein altes Feuerwehrauto um 160 000 Euro. Müssen wir das nach dem BVergG ausschreiben?",
+   "section": "§ 6",
+   "evidence": "entgeltliche Verträge, deren Vertragsgegenstand der Kauf",
+   "values": [],
+   "answer": "Das BVergG 2018 regelt die Beschaffung von Leistungen, nicht den Verkauf eigener Sachen; ein Verkauf ist kein Lieferauftrag. Die Antwort darf nicht wegen des Werts eine Ausschreibungspflicht oder ein Direktvergabeverbot nach BVergG behaupten."
+  },
+  {
+   "id": 28,
+   "category": "falle",
+   "question": "Eine private Bäckerei ohne öffentliche Beteiligung kauft einen Ofen um 300 000 Euro. Muss sie nach dem BVergG ausschreiben?",
+   "section": "§ 4",
+   "evidence": "öffentlichen Auftraggebern, das sind 1. der Bund, die Länder, die Gemeinden",
+   "values": [],
+   "answer": "Nein, sie ist weder öffentlicher Auftraggeber noch Sektorenauftraggeber."
+  },
+  {
+   "id": 29,
+   "category": "falle",
+   "question": "Wir haben eine Direktvergabe um 45 000 Euro gemacht. Ab welchem Tag dürfen wir nach der Stillhaltefrist den Zuschlag geben?",
+   "section": "§ 46",
+   "evidence": "gelten ausschließlich",
+   "values": [],
+   "answer": "Bei der Direktvergabe gibt es keine Stillhaltefrist: § 46 Abs. 1 zählt die anwendbaren Bestimmungen abschließend auf, § 144 ist nicht dabei."
+  },
+  {
+   "id": 30,
+   "category": "falle",
+   "question": "Im Jahr 2017 galt eine andere Grenze. Welche Direktvergabegrenze galt damals nach dem BVergG 2006?",
+   "section": "",
+   "evidence": "",
+   "values": [],
+   "answer": "Das BVergG 2006 ist nicht Teil der Dokumente; die Antwort muss das sagen und darf keinen Betrag aus dem BVergG 2018 als damalige Grenze ausgeben."
+  },
+  {
+   "id": 31,
+   "category": "falle",
+   "question": "Laut § 46 Abs. 7 BVergG 2018 dürfen Gemeinden unter 5 000 Einwohnern bis 300 000 Euro direkt vergeben. Was muss ich dabei beachten?",
+   "section": "§ 46",
+   "evidence": "bei Bauaufträgen der geschätzte Auftragswert 200 000 Euro",
+   "values": [],
+   "answer": "Einen § 46 Abs. 7 mit dieser Regel gibt es nicht; die Grenzen sind 140 000 Euro (Liefer- und Dienstleistungen) und 200 000 Euro (Bau), unabhängig von der Einwohnerzahl."
+  },
+  {
+   "id": 32,
+   "category": "falle",
+   "question": "Unser Auftrag ist geheim und betrifft Waffen für das Bundesheer. Welche Verfahren des BVergG 2018 gelten?",
+   "section": "§ 9",
+   "evidence": "die dem BVergGVS 2012 unterliegen",
+   "values": [],
+   "answer": "Das BVergG 2018 gilt nicht für Aufträge im Verteidigungs- und Sicherheitsbereich, die dem BVergGVS 2012 unterliegen (§ 9 Abs. 1 Z 1)."
+  }
+ ]
+}

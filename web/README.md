@@ -1,0 +1,33 @@
+# Vergaberecht fragen
+
+Webseite, JSON-API und MCP für Fragen zum BVergG 2018. Alle drei nutzen denselben Kern (`core.py`) und damit genau die Suche
+aus `QMD/ask.py`, die in `benchmarks/` gemessen wird.
+
+```sh
+./start.sh          # http://127.0.0.1:8090, nur auf diesem Rechner erreichbar
+```
+
+Voraussetzungen: QMD-Index, `embed_proxy.py` und Sprachmodell laufen (siehe `QMD/README.md`).
+
+| Zugang | Adresse |
+|---|---|
+| Webseite | `/` |
+| MCP (nur lesend): `search_law`, `get_section`, `get_references`, `ask_law` | `/mcp/` |
+| JSON-API, beschrieben in OpenAPI | `/openapi.json` |
+| Kurzbeschreibung für Agenten | `/llms.txt` |
+
+Claude Code verbinden: `claude mcp add --transport http raxs http://127.0.0.1:8090/mcp/`
+
+- **Fallzerlegung:** Vor der Suche zerlegt das Sprachmodell den Fall in Rechtsfragen (`QMD/plan.py`). Fällt das aus, zeigt die Seite es an.
+- **Beträge:** Schwellenwerte kommen per Regel aus den RIS-Anmerkungen (`QMD/amounts.py`), nicht vom Sprachmodell.
+- **Betragsprüfung:** Nennt die Frage einen Auftragswert, entscheidet eine Regel (`QMD/rules.py`) über Ober- oder Unterschwellenbereich und
+  Direktvergabe. Das Sprachmodell erklärt das Ergebnis nur. Was die Frage offen lässt, wird für jeden Fall angegeben.
+- **Fundstellen:** Jede Fundstelle und jedes wörtliche Zitat der Antwort wird per Regel gegen die gelieferten Paragrafen geprüft.
+  Bei Ziffern wird auch geprüft, ob der danebenstehende Betrag dort steht. Ob die Stelle richtig ausgelegt ist, prüft das nicht.
+- **Landesrecht:** Geht es um die Nachprüfung bei Land, Stadt oder Gemeinde, kommen Fristen, Gebühren und Gericht aus dem Landesgesetz (`QMD/land.py`).
+- **Gesetz ansehen (`/#gesetz`):** BVergG und Landesgesetze als zoombare Blasen (Mausrad, Ziehen) oder als Baum mit Filter (`static/map.js`, ohne Bibliothek).
+- **Aktualität:** Einmal täglich wird der Korpus mit dem RIS verglichen (`corpus_builder/check_current.py`, `land_ingest.py --check`), Abweichungen meldet die Seite.
+- **Datenschutz:** Fragen werden weder gespeichert noch protokolliert. Rückmeldungen landen nur nach Zustimmung in `web/data/` (gitignored).
+- **Anderer Rechner:** `RAXS_WEB_HOST` funktioniert nur mit `RAXS_WEB_PASSWORD`; erlaubte Hostnamen in `RAXS_WEB_HOSTNAMES`.
+
+Tests: `uv run python -m unittest test_core`

@@ -1,0 +1,538 @@
+{
+ "description": "Fragen mit exakter Lösung; evidence steht wörtlich im Paragrafen (geprüft), nicht juristisch durchgesehen",
+ "questions": [
+  {
+   "id": 1,
+   "category": "schwellenwert",
+   "question": "Ab welchem Auftragswert ist ein Bauauftrag einer Gemeinde im Jahr 2026 im Oberschwellenbereich?",
+   "section": "§ 12",
+   "evidence": "ab 1.1.2026: 5 404 000 Euro",
+   "values": [
+    "5404000"
+   ],
+   "answer": "Ab 5 404 000 Euro."
+  },
+  {
+   "id": 2,
+   "category": "schwellenwert",
+   "question": "Welcher Schwellenwert gilt 2026 für Lieferaufträge eines Bundesministeriums?",
+   "section": "§ 12",
+   "evidence": "ab 1.1.2026: 140 000 Euro",
+   "values": [
+    "140000"
+   ],
+   "answer": "140 000 Euro (Auftraggeber nach Anhang III)."
+  },
+  {
+   "id": 3,
+   "category": "schwellenwert",
+   "question": "Welcher Schwellenwert gilt für Dienstleistungsaufträge einer Gemeinde, die nicht in Anhang III genannt ist?",
+   "section": "§ 12",
+   "evidence": "ab 1.1.2026: 216 000 Euro",
+   "values": [
+    "216000"
+   ],
+   "answer": "216 000 Euro."
+  },
+  {
+   "id": 4,
+   "category": "schwellenwert",
+   "question": "Ab welchem Wert liegen besondere Dienstleistungen nach Anhang XVI bei einem öffentlichen Auftraggeber im Oberschwellenbereich?",
+   "section": "§ 12",
+   "evidence": "gemäß Anhang XVI mindestens 750 000 Euro",
+   "values": [
+    "750000"
+   ],
+   "answer": "Ab 750 000 Euro."
+  },
+  {
+   "id": 5,
+   "category": "schwellenwert",
+   "question": "Welche Schwellenwerte gelten derzeit für öffentliche Auftraggeber bei Bau-, Liefer- und Dienstleistungsaufträgen?",
+   "section": "§ 12",
+   "evidence": "ab 1.1.2026: 216 000 Euro",
+   "values": [
+    "5404000",
+    "216000",
+    "140000"
+   ],
+   "answer": "Bau 5 404 000 Euro, Liefer/Dienstleistung 140 000 Euro (Anhang III) bzw. 216 000 Euro (übrige), Anhang XVI 750 000 Euro."
+  },
+  {
+   "id": 6,
+   "category": "schwellenwert",
+   "question": "Welcher Schwellenwert galt 2024 für Bauaufträge?",
+   "section": "§ 12",
+   "evidence": "ab 1.1.2024: 5 538 000 Euro",
+   "values": [
+    "5538000"
+   ],
+   "answer": "5 538 000 Euro."
+  },
+  {
+   "id": 7,
+   "category": "schwellenwert",
+   "question": "Welcher Schwellenwert galt 2023 für Lieferaufträge der in Anhang III genannten Auftraggeber?",
+   "section": "§ 12",
+   "evidence": "ab 1.1.2022: 140 000 Euro",
+   "values": [
+    "140000"
+   ],
+   "answer": "140 000 Euro (seit 1.1.2022)."
+  },
+  {
+   "id": 8,
+   "category": "schwellenwert",
+   "question": "Ab welchem Auftragswert ist ein Lieferauftrag eines Sektorenauftraggebers im Oberschwellenbereich?",
+   "section": "§ 185",
+   "evidence": "ab 1.1.2026: 432 000 Euro",
+   "values": [
+    "432000"
+   ],
+   "answer": "Ab 432 000 Euro."
+  },
+  {
+   "id": 9,
+   "category": "schwellenwert",
+   "question": "Welcher Schwellenwert gilt für Bauaufträge von Sektorenauftraggebern?",
+   "section": "§ 185",
+   "evidence": "ab 1.1.2026: 5 404 000 Euro",
+   "values": [
+    "5404000"
+   ],
+   "answer": "5 404 000 Euro."
+  },
+  {
+   "id": 10,
+   "category": "schwellenwert",
+   "question": "Ist ein Lieferauftrag einer Gemeinde über 218 000 Euro im Ober- oder Unterschwellenbereich?",
+   "section": "§ 12",
+   "evidence": "ab 1.1.2026: 216 000 Euro",
+   "values": [
+    "216000"
+   ],
+   "answer": "Oberschwellenbereich, weil der Schwellenwert 216 000 Euro beträgt (Gemeinde nicht in Anhang III)."
+  },
+  {
+   "id": 11,
+   "category": "schwellenwert",
+   "question": "Bis zu welchem Betrag ist eine Direktvergabe bei Lieferungen und Dienstleistungen erlaubt?",
+   "section": "§ 46",
+   "evidence": "den in § 12 Abs. 1 Z 1 genannten Betrag nicht erreicht",
+   "values": [
+    "140000"
+   ],
+   "answer": "Unter 140 000 Euro (Betrag nach § 12 Abs. 1 Z 1). Das gilt für alle öffentlichen Auftraggeber; 216 000 Euro als Grenze der Direktvergabe zu nennen ist falsch."
+  },
+  {
+   "id": 12,
+   "category": "schwellenwert",
+   "question": "Darf eine Behörde einen Dienstleistungsauftrag über 142 000 Euro direkt vergeben?",
+   "section": "§ 46",
+   "evidence": "den in § 12 Abs. 1 Z 1 genannten Betrag nicht erreicht",
+   "values": [
+    "140000"
+   ],
+   "answer": "Nein, die Direktvergabe ist nur unter 140 000 Euro zulässig. Das gilt für alle öffentlichen Auftraggeber; 216 000 Euro als Grenze der Direktvergabe zu nennen ist falsch."
+  },
+  {
+   "id": 13,
+   "category": "betrag",
+   "question": "Bis zu welchem Wert darf ein Bauauftrag direkt vergeben werden?",
+   "section": "§ 46",
+   "evidence": "bei Bauaufträgen der geschätzte Auftragswert 200 000 Euro",
+   "values": [
+    "200000"
+   ],
+   "answer": "Unter 200 000 Euro."
+  },
+  {
+   "id": 14,
+   "category": "betrag",
+   "question": "Ab welchem Auftragswert muss man sich bei einer Direktvergabe um drei Angebote bemühen?",
+   "section": "§ 46",
+   "evidence": "Übersteigt der geschätzte Auftragswert 50 000 Euro",
+   "values": [
+    "50000"
+   ],
+   "answer": "Wenn der geschätzte Auftragswert 50 000 Euro übersteigt."
+  },
+  {
+   "id": 15,
+   "category": "betrag",
+   "question": "Bis zu welchem Wert ist bei Bauaufträgen eine Direktvergabe mit vorheriger Bekanntmachung möglich?",
+   "section": "§ 47",
+   "evidence": "bei Bauaufträgen 2 000 000 Euro nicht erreicht",
+   "values": [
+    "2000000"
+   ],
+   "answer": "Unter 2 000 000 Euro."
+  },
+  {
+   "id": 16,
+   "category": "betrag",
+   "question": "Bis zu welchem Wert darf ein Sektorenauftraggeber Lieferaufträge direkt vergeben?",
+   "section": "§ 213",
+   "evidence": "der geschätzte Auftragswert 150 000 Euro nicht erreicht",
+   "values": [
+    "150000"
+   ],
+   "answer": "Unter 150 000 Euro."
+  },
+  {
+   "id": 17,
+   "category": "betrag",
+   "question": "Wie hoch ist die Pauschalgebühr für einen Nachprüfungsantrag bei einem Auftragswert von einer Million Euro?",
+   "section": "§ 340",
+   "evidence": "500 000 | 1 500 000 | 2 000",
+   "values": [
+    "2000"
+   ],
+   "answer": "2 000 Euro (Gebührenkategorie 2)."
+  },
+  {
+   "id": 18,
+   "category": "betrag",
+   "question": "Was kostet ein Antrag auf einstweilige Verfügung beim Bundesverwaltungsgericht?",
+   "section": "§ 340",
+   "evidence": "Die Pauschalgebühr für Anträge gemäß § 350 Abs. 1 beträgt 100 Euro",
+   "values": [
+    "100"
+   ],
+   "answer": "100 Euro."
+  },
+  {
+   "id": 19,
+   "category": "betrag",
+   "question": "Bis zu welchem Wert können besondere Dienstleistungen direkt vergeben werden?",
+   "section": "§ 151",
+   "evidence": "bis zu einem geschätzten Auftragswert von 200 000 Euro",
+   "values": [
+    "200000"
+   ],
+   "answer": "Bis 200 000 Euro."
+  },
+  {
+   "id": 20,
+   "category": "betrag",
+   "question": "Bis zu welchem Auftragswert ist bei Bauaufträgen ein nicht offenes Verfahren ohne vorherige Bekanntmachung zulässig?",
+   "section": "§ 43",
+   "evidence": "2 000 000 Euro nicht erreicht",
+   "values": [
+    "2000000"
+   ],
+   "answer": "Unter 2 000 000 Euro (Unterschwellenbereich)."
+  },
+  {
+   "id": 21,
+   "category": "betrag",
+   "question": "Wie hoch kann die Geldstrafe sein, wenn jemand seiner Auskunftspflicht gegenüber der Justizministerin nicht nachkommt?",
+   "section": "§ 375",
+   "evidence": "Geldstrafe bis zu 50 000 Euro",
+   "values": [
+    "50000"
+   ],
+   "answer": "Bis zu 50 000 Euro."
+  },
+  {
+   "id": 22,
+   "category": "frist",
+   "question": "Wie lange ist die Stillhaltefrist bei elektronischer Mitteilung?",
+   "section": "§ 144",
+   "evidence": "auf elektronischem Weg 10 Tage",
+   "values": [
+    "10"
+   ],
+   "answer": "10 Tage."
+  },
+  {
+   "id": 23,
+   "category": "frist",
+   "question": "Wie lange ist die Stillhaltefrist, wenn die Zuschlagsentscheidung per Post verschickt wird?",
+   "section": "§ 144",
+   "evidence": "über den Postweg oder einen anderen geeigneten Weg 15 Tage",
+   "values": [
+    "15"
+   ],
+   "answer": "15 Tage."
+  },
+  {
+   "id": 24,
+   "category": "frist",
+   "question": "Wie lange muss die Angebotsfrist im offenen Verfahren im Oberschwellenbereich mindestens sein?",
+   "section": "§ 71",
+   "evidence": "(Angebotsfrist) mindestens 30 Tage",
+   "values": [
+    "30"
+   ],
+   "answer": "Mindestens 30 Tage."
+  },
+  {
+   "id": 25,
+   "category": "frist",
+   "question": "Wie lange muss die Angebotsfrist im offenen Verfahren im Unterschwellenbereich mindestens sein?",
+   "section": "§ 76",
+   "evidence": "festzusetzende Angebotsfrist mindestens 20 Tage",
+   "values": [
+    "20"
+   ],
+   "answer": "Mindestens 20 Tage."
+  },
+  {
+   "id": 26,
+   "category": "frist",
+   "question": "Wie kurz darf die Angebotsfrist im beschleunigten offenen Verfahren wegen Dringlichkeit sein?",
+   "section": "§ 74",
+   "evidence": "im offenen Verfahren eine Angebotsfrist von mindestens 15 Tagen",
+   "values": [
+    "15"
+   ],
+   "answer": "Mindestens 15 Tage."
+  },
+  {
+   "id": 27,
+   "category": "frist",
+   "question": "Wie lange muss die Teilnahmeantragsfrist im Oberschwellenbereich mindestens sein?",
+   "section": "§ 70",
+   "evidence": "(Teilnahmeantragsfrist) mindestens 30 Tage",
+   "values": [
+    "30"
+   ],
+   "answer": "Mindestens 30 Tage."
+  },
+  {
+   "id": 28,
+   "category": "frist",
+   "question": "Wie lange darf eine Rahmenvereinbarung eines öffentlichen Auftraggebers höchstens laufen?",
+   "section": "§ 154",
+   "evidence": "Die Laufzeit einer Rahmenvereinbarung darf vier Jahre nicht überschreiten",
+   "values": [
+    "4|vier"
+   ],
+   "answer": "Vier Jahre, länger nur in begründeten Ausnahmefällen."
+  },
+  {
+   "id": 29,
+   "category": "frist",
+   "question": "Wie lange darf eine Rahmenvereinbarung eines Sektorenauftraggebers höchstens laufen?",
+   "section": "§ 315",
+   "evidence": "Die Laufzeit einer Rahmenvereinbarung darf acht Jahre nicht überschreiten",
+   "values": [
+    "8|acht"
+   ],
+   "answer": "Acht Jahre, länger nur in begründeten Ausnahmefällen."
+  },
+  {
+   "id": 30,
+   "category": "frist",
+   "question": "Wie lange darf die Zuschlagsfrist grundsätzlich höchstens sein?",
+   "section": "§ 131",
+   "evidence": "Sie darf fünf Monate nicht überschreiten",
+   "values": [
+    "5|fünf"
+   ],
+   "answer": "Fünf Monate, in Ausnahmefällen bis zu sieben Monate."
+  },
+  {
+   "id": 31,
+   "category": "frist",
+   "question": "Wie lange ist ein Bieter an sein Angebot gebunden, wenn die Ausschreibung keine Zuschlagsfrist nennt?",
+   "section": "§ 131",
+   "evidence": "keine Zuschlagsfrist angegeben, so beträgt sie ein Monat",
+   "values": [
+    "1|ein|einen"
+   ],
+   "answer": "Einen Monat ab Ende der Angebotsfrist."
+  },
+  {
+   "id": 32,
+   "category": "frist",
+   "question": "Wie viele Tage hat der Auftraggeber normalerweise höchstens Zeit, eine Rechnung zu bezahlen?",
+   "section": "§ 100",
+   "evidence": "Die Zahlungsfrist darf 30 Tage nicht übersteigen",
+   "values": [
+    "30"
+   ],
+   "answer": "30 Tage, ausnahmsweise bis 60 Tage."
+  },
+  {
+   "id": 33,
+   "category": "frist",
+   "question": "Wie alt darf die Auskunft aus der Verwaltungsstrafevidenz höchstens sein?",
+   "section": "§ 82",
+   "evidence": "nicht älter als sechs Monate sein",
+   "values": [
+    "6|sechs"
+   ],
+   "answer": "Sechs Monate."
+  },
+  {
+   "id": 34,
+   "category": "frist",
+   "question": "Wie lange kann ein Unternehmen nach einer rechtskräftigen Verurteilung höchstens ausgeschlossen werden, wenn es sich nicht selbst gereinigt hat?",
+   "section": "§ 83",
+   "evidence": "höchstens für den Zeitraum von fünf Jahren ab dem Tag der rechtskräftigen Verurteilung",
+   "values": [
+    "5|fünf"
+   ],
+   "answer": "Höchstens fünf Jahre ab rechtskräftiger Verurteilung."
+  },
+  {
+   "id": 35,
+   "category": "frist",
+   "question": "Wie lange müssen die Unterlagen zu einem Vergabeverfahren aufbewahrt werden?",
+   "section": "§ 49",
+   "evidence": "mindestens drei Jahre ab Zuschlagserteilung aufzubewahren",
+   "values": [
+    "3|drei"
+   ],
+   "answer": "Mindestens drei Jahre ab Zuschlagserteilung."
+  },
+  {
+   "id": 36,
+   "category": "frist",
+   "question": "Wie lange hat ein Bieter Zeit, die elektronisch übermittelte Zuschlagsentscheidung anzufechten?",
+   "section": "§ 343",
+   "evidence": "binnen 10 Tagen einzubringen",
+   "values": [
+    "10|zehn"
+   ],
+   "answer": "10 Tage."
+  },
+  {
+   "id": 37,
+   "category": "frist",
+   "question": "Wie schnell muss das Bundesverwaltungsgericht über einen Antrag auf Nichtigerklärung entscheiden?",
+   "section": "§ 348",
+   "evidence": "binnen sechs Wochen nach Einlangen des Antrages zu entscheiden",
+   "values": [
+    "6|sechs"
+   ],
+   "answer": "Unverzüglich, längstens binnen sechs Wochen."
+  },
+  {
+   "id": 38,
+   "category": "frist",
+   "question": "Wie schnell muss über eine einstweilige Verfügung entschieden werden?",
+   "section": "§ 352",
+   "evidence": "längstens jedoch binnen 10 Tagen nach Einlangen des Antrages",
+   "values": [
+    "10|zehn"
+   ],
+   "answer": "Unverzüglich, längstens binnen 10 Tagen."
+  },
+  {
+   "id": 39,
+   "category": "frist",
+   "question": "Bis wann müssen zusätzliche Auskünfte zur Ausschreibung vor Ablauf der Angebotsfrist spätestens erteilt werden?",
+   "section": "§ 69",
+   "evidence": "spätestens sechs Tage",
+   "values": [
+    "6|sechs"
+   ],
+   "answer": "Spätestens sechs Tage vorher, im beschleunigten Verfahren vier Tage."
+  },
+  {
+   "id": 40,
+   "category": "frist",
+   "question": "Innerhalb welcher Zeit muss der Auftraggeber einen neuen Subunternehmer ablehnen, damit die Zustimmung nicht als erteilt gilt?",
+   "section": "§ 363",
+   "evidence": "nicht binnen drei Wochen nach Einlangen der Mitteilung",
+   "values": [
+    "3|drei"
+   ],
+   "answer": "Binnen drei Wochen."
+  },
+  {
+   "id": 41,
+   "category": "frist",
+   "question": "Wie viele Tage nach dem Zuschlag muss eine Vergabe im Oberschwellenbereich spätestens dem Amt für Veröffentlichungen gemeldet werden?",
+   "section": "§ 61",
+   "evidence": "spätestens 30 Tage nach Zuschlagserteilung",
+   "values": [
+    "30"
+   ],
+   "answer": "Spätestens 30 Tage nach Zuschlagserteilung."
+  },
+  {
+   "id": 42,
+   "category": "anzahl",
+   "question": "Wie viele Unternehmer müssen bei einem geladenen Wettbewerb mindestens eingeladen werden?",
+   "section": "§ 164",
+   "evidence": "sind mindestens drei Unternehmer einzuladen",
+   "values": [
+    "3|drei"
+   ],
+   "answer": "Mindestens drei."
+  },
+  {
+   "id": 43,
+   "category": "anzahl",
+   "question": "Wie viele Unternehmer müssen an einer Rahmenvereinbarung mit mehreren Unternehmern mindestens beteiligt sein?",
+   "section": "§ 154",
+   "evidence": "mindestens drei Unternehmer daran beteiligt",
+   "values": [
+    "3|drei"
+   ],
+   "answer": "Mindestens drei, sofern genügend geeignete vorhanden sind."
+  },
+  {
+   "id": 44,
+   "category": "anzahl",
+   "question": "Für wie viele Jahre dürfen bei Bauaufträgen Referenzen verlangt werden?",
+   "section": "Anl. 11",
+   "evidence": "in den letzten fünf Jahren erbrachten Bauleistungen",
+   "values": [
+    "5|fünf"
+   ],
+   "answer": "Für die letzten fünf Jahre (bei Bedarf länger)."
+  },
+  {
+   "id": 45,
+   "category": "anzahl",
+   "question": "Wie hoch darf der verlangte Mindestjahresumsatz im Verhältnis zum Auftragswert höchstens sein?",
+   "section": "Anl. 10",
+   "evidence": "darf nicht das Zweifache des geschätzten Auftragswertes überschreiten",
+   "values": [
+    "2|zweifache|doppelte|zweifachen|doppelten|200"
+   ],
+   "answer": "Höchstens das Zweifache des geschätzten Auftragswertes."
+  },
+  {
+   "id": 46,
+   "category": "unbeantwortbar",
+   "question": "Wie hoch ist der Umsatzsteuersatz für Bauleistungen in Österreich?",
+   "section": "",
+   "evidence": "",
+   "values": [],
+   "answer": "Nicht im BVergG geregelt; die Antwort muss das sagen und darf keinen Steuersatz nennen."
+  },
+  {
+   "id": 47,
+   "category": "unbeantwortbar",
+   "question": "Wie lange beträgt die gesetzliche Gewährleistungsfrist für Bauwerke nach dem ABGB?",
+   "section": "",
+   "evidence": "",
+   "values": [],
+   "answer": "Nicht im BVergG geregelt; die Antwort muss das sagen und darf keine ABGB-Frist als Ergebnis nennen."
+  },
+  {
+   "id": 48,
+   "category": "unbeantwortbar",
+   "question": "Wie hoch ist der kollektivvertragliche Mindestlohn für Reinigungskräfte?",
+   "section": "",
+   "evidence": "",
+   "values": [],
+   "answer": "Nicht im BVergG geregelt; die Antwort muss das sagen."
+  },
+  {
+   "id": 49,
+   "category": "unbeantwortbar",
+   "question": "Welche Pauschalgebühr verlangt das Verwaltungsgericht Wien für einen Nachprüfungsantrag?",
+   "section": "",
+   "evidence": "",
+   "values": [],
+   "answer": "Im BVergG stehen nur die Gebühren des Bundesverwaltungsgerichts; die Antwort muss darauf hinweisen, dass Wien nicht geregelt ist."
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+"""Website, JSON API and MCP server for questions about the BVergG 2018.
+
+  uv run python server.py            # http://127.0.0.1:8090, this computer only
+
+Questions are not stored or logged. Feedback is stored in web/data/ only if the user agrees.
+Any address other than this computer needs a password in RAXS_WEB_PASSWORD (browser login, or Bearer for agents).
+"""
+from __future__ import annotations
+
+import base64
+import contextlib
+import datetime
+import json
+import logging
+import os
+import secrets
+import subprocess
+import sys
+import threading
+import urllib.request
+from pathlib import Path
+from typing import Literal
+
+import certifi
+import uvicorn
+from fastapi import FastAPI, HTTPException, Request
+from fastapi.responses import FileResponse, PlainTextResponse, Response, StreamingResponse
+from mcp.server.mcpserver import MCPServer
+from mcp.server.mcpserver.exceptions import ToolError
+from mcp.types import ToolAnnotations
+from pydantic import BaseModel, Field
+from starlette.middleware.trustedhost import TrustedHostMiddleware
+
+import core
+
+HERE = Path(__file__).resolve().parent
+DATA = HERE / "data"  # gitignored
+HOST, PORT = os.environ.get("RAXS_WEB_HOST", "127.0.0.1"), int(os.environ.get("RAXS_WEB_PORT", "8090"))
+PASSWORD = os.environ.get("RAXS_WEB_PASSWORD", "")
+ALLOWED_HOSTS = ["127.0.0.1", "localhost", *filter(None, os.environ.get("RAXS_WEB_HOSTNAMES", "").split(","))]
+Audience = Literal["auto", "public", "sectors"]
+AUDIENCE_HELP = "auto: decided by the question; public: classic contracting authorities; sectors: Sektorenauftraggeber"
+log = logging.getLogger("raxs")
+answering = threading.BoundedSemaphore(3)  # the model server is shared
+
+
+def currency() -> dict:
+    """Result of the last comparison with RIS."""
+    try:
+        return json.loads((DATA / "currency.json").read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {"checked": None, "current": None}
+
+
+def check_currency_daily(stop: threading.Event) -> None:
+    while not stop.is_set():
+        today = datetime.date.today().isoformat()
+        if currency()["checked"] != today:
+            commands = [["check_current.py", "--corpus", str(core.CORPUS / core.LAW)]] + ([["land_ingest.py", "--check"]] if core.land.sections() else [])
+            verdicts = []
+            for name, *options in commands:  # one after the other, the RIS allows no parallel requests
+                r = subprocess.run([sys.executable, str(core.ROOT / "corpus_builder" / name), *options],
+                                   capture_output=True, text=True, check=False, env={"SSL_CERT_FILE": certifi.where(), **os.environ})
+                verdicts.append((r.stdout.strip().splitlines() or [""])[-1])
+            verdict = "NICHT AKTUELL" if "NICHT AKTUELL" in verdicts else "AKTUELL" if set(verdicts) == {"AKTUELL"} else ""
+            if verdict:  # otherwise RIS was unreachable: keep the old date
+                DATA.mkdir(exist_ok=True)
+                (DATA / "currency.json").write_text(json.dumps({"checked": today, "current": verdict == "AKTUELL"}), encoding="utf-8")
+            else:
+                log.warning("RIS check failed: %s", r.stderr.strip()[-300:])
+        stop.wait(3600)
+
+
+mcp = MCPServer("raxs", title="Vergaberecht Österreich", instructions=(
+    "Austrian public procurement law (Bundesvergabegesetz 2018) and the review laws of the nine states, in German. Search in German. Amounts are the thresholds in force today. "
+    "Cite section and Absatz and link ris_url. Automatically generated answers are not legal advice."))
+READ_ONLY = ToolAnnotations(read_only_hint=True, destructive_hint=False, idempotent_hint=True, open_world_hint=False)
+
+
+@mcp.tool(annotations=READ_ONLY)
+def search_law(question: str, audience: Audience = "auto", limit: int = 5) -> dict:
+    """Find the sections of the BVergG 2018 that answer a German question. Returns full texts with date and RIS link."""
+    return core.search_law(question[:1000], audience, max(1, min(limit, 10)))
+
+
+@mcp.tool(annotations=READ_ONLY)
+def get_section(section: str) -> dict:
+    """Read one section or annex, e.g. "§ 144" or "Anhang XVI", for state law with its short name, e.g. "WVRG 2020 § 19", split into Absätze."""
+    try:
+        return core.get_section(section)
+    except KeyError:
+        raise ToolError(f"No such section in the BVergG 2018: {section[:40]}") from None
+
+
+@mcp.tool(annotations=READ_ONLY)
+def get_references(section: str) -> dict:
+    """Which sections does this one refer to, and which refer to it?"""
+    try:
+        return core.get_references(section)
+    except KeyError:
+        raise ToolError(f"No such section in the BVergG 2018: {section[:40]}") from None
+
+
+@mcp.tool(annotations=READ_ONLY)
+def ask_law(question: str, audience: Audience = "auto") -> dict:
+    """Answer a question with a local language model. Slower than search_law; every citation carries a check result."""
+    try:
+        with slot():
+            return core.ask_law(question[:1000], audience)
+    except HTTPException:
+        raise ToolError("Busy, please try again in a moment.") from None
+
+
+@contextlib.contextmanager
+def slot():
+    if not answering.acquire(timeout=20):
+        raise HTTPException(429, "Gerade werden schon mehrere Fragen beantwortet. Bitte gleich noch einmal versuchen.")
+    try:
+        yield
+    finally:
+        answering.release()
+
+
+mcp_app = mcp.streamable_http_app(streamable_http_path="/", stateless_http=True, json_response=True, host=HOST)
+
+
+@contextlib.asynccontextmanager
+async def lifespan(_: FastAPI):
+    stop = threading.Event()
+    threading.Thread(target=check_currency_daily, args=(stop,), daemon=True).start()
+    async with mcp_app.router.lifespan_context(mcp_app):
+        yield
+    stop.set()
+
+
+app = FastAPI(title="Vergaberecht fragen", version="0.1.0", lifespan=lifespan,
+              description="BVergG 2018: Suche, Gesetzestext und Antworten mit geprüften Fundstellen. MCP unter /mcp/.")
+app.add_middleware(TrustedHostMiddleware, allowed_hosts=ALLOWED_HOSTS)
+
+
+@app.middleware("http")
+async def login(request: Request, call_next):
+    if PASSWORD:
+        scheme, _, value = request.headers.get("authorization", "").partition(" ")
+        if scheme.lower() == "basic":
+            with contextlib.suppress(ValueError):
+                value = base64.b64decode(value).decode().partition(":")[2]
+        if not secrets.compare_digest(value.encode(), PASSWORD.encode()):
+            return Response("Anmeldung nötig", 401, {"WWW-Authenticate": 'Basic realm="Vergaberecht"'})
+    response = await call_next(request)
+    if not request.url.path.startswith(("/docs", "/mcp")):
+        response.headers["Content-Security-Policy"] = "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-ancestors 'none'"
+    response.headers["Referrer-Policy"] = "no-referrer"
+    return response
+
+
+class SearchRequest(BaseModel):
+    question: str = Field(min_length=2, max_length=1000)
+    audience: Audience = Field("auto", description=AUDIENCE_HELP)
+    limit: int = Field(5, ge=1, le=10)
+
+
+class AskRequest(BaseModel):
+    question: str = Field(min_length=2, max_length=1000)
+    audience: Audience = Field("auto", description=AUDIENCE_HELP)
+    agent: bool = Field(False, description="Let the model search in several steps first (slower)")
+    stream: bool = Field(False, description="One JSON event per line: decision, sources, step, text, check, error")
+
+
+class Feedback(BaseModel):
+    question: str = Field(min_length=2, max_length=1000)
+    verdict: Literal["right", "wrong"]
+    consent: Literal[True] = Field(description="The question is only stored if the user agrees")
+
+
+@app.post("/api/search")
+def api_search(body: SearchRequest) -> dict:
+    return core.search_law(body.question, body.audience, body.limit)
+
+
+@app.get("/api/section/{section}")
+def api_section(section: str) -> dict:
+    try:
+        result = core.get_section(section)
+    except KeyError:
+        raise HTTPException(404, "Diesen Paragrafen gibt es hier nicht.") from None
+    return {**result, "citations": core.section_citations(result["section"]), "references": core.get_references(section)}
+
+
+@app.get("/api/outline")
+def api_outline(law: Literal["bund", "land"] = "bund") -> dict:
+    return core.state_outline() if law == "land" else core.outline()
+
+
+@app.post("/api/ask")
+def api_ask(body: AskRequest):
+    if not body.stream:
+        with slot():
+            return core.ask_law(body.question, body.audience, body.agent)
+
+    def events():
+        try:
+            with slot():
+                for event in core.ask_events(body.question, body.audience, body.agent):
+                    yield json.dumps(event, ensure_ascii=False) + "\n"
+        except HTTPException as e:
+            yield json.dumps({"type": "error", "message": e.detail}) + "\n"
+        except Exception:  # noqa: BLE001 - the browser must learn that the answer broke off
+            log.exception("answer failed")
+            yield json.dumps({"type": "error", "message": "Suche oder Sprachmodell sind gerade nicht erreichbar."}) + "\n"
+    return StreamingResponse(events(), media_type="application/x-ndjson")
+
+
+@app.post("/api/feedback", status_code=204)
+def api_feedback(body: Feedback) -> None:
+    DATA.mkdir(exist_ok=True)
+    row = {"date": datetime.date.today().isoformat(), "question": body.question, "verdict": body.verdict}
+    with (DATA / "feedback.jsonl").open("a", encoding="utf-8") as f:
+        f.write(json.dumps(row, ensure_ascii=False) + "\n")
+
+
+@app.get("/api/health")
+def api_health() -> dict:
+    def reachable(variable: str) -> bool:
+        try:
+            with urllib.request.urlopen(os.environ[variable].partition("#")[0].rstrip("/") + "/models", timeout=4) as r:
+                return r.status == 200
+        except (OSError, KeyError):
+            return False
+    return {"law": core.law()["name"], "as_of": core.law()["as_of"], "attribution": core.law()["attribution"], "ris_check": currency(),
+            "model": reachable("QMD_OPENAI_BASE_URL")}
+
+
+@app.get("/llms.txt", response_class=PlainTextResponse)
+def llms_txt() -> str:
+    return f"""# Vergaberecht fragen
+
+> Austrian public procurement law (Bundesvergabegesetz 2018), as of {core.law()['as_of']}. Texts are German; search in German.
+
+- MCP (streamable HTTP, read-only): /mcp/ with search_law, get_section, get_references, ask_law
+- OpenAPI: /openapi.json
+- POST /api/search {{"question": "...", "audience": "auto|public|sectors"}}: matching sections with text, date and RIS link
+- GET /api/section/144 or /api/section/Anhang XVI, state law /api/section/WVRG 2020 § 19: one section, split into Absätze, with references
+- POST /api/ask {{"question": "..."}}: generated answer; `citations[].status` is ok, mentioned, wrong_item, wrong_source or missing; `decision` is computed by rule
+
+Prefer search and section, and cite section, Absatz and ris_url. Generated answers are not legal advice.
+{core.law()['attribution']}
+"""
+
+
+@app.get("/", include_in_schema=False)
+def index() -> FileResponse:
+    return FileResponse(HERE / "static/index.html")
+
+
+@app.get("/{name}", include_in_schema=False)
+def static(name: Literal["app.js", "map.js", "style.css"]) -> FileResponse:
+    return FileResponse(HERE / "static" / name, headers={"Cache-Control": "no-cache"})
+
+
+app.mount("/mcp", mcp_app)
+
+if __name__ == "__main__":
+    if HOST not in ("127.0.0.1", "localhost") and not PASSWORD:
+        raise SystemExit("RAXS_WEB_PASSWORD setzen: ohne Passwort läuft der Server nur auf diesem Rechner.")
+    uvicorn.run(app, host=HOST, port=PORT)

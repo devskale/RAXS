@@ -12,3 +12,4 @@ index.sqlite-wal
 data/
 node_modules/
 .qmd-config/
+.qmd-land/

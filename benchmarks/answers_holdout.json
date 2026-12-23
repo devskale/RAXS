@@ -1,0 +1,148 @@
+{
+ "description": "Fragen mit exakter Lösung; evidence steht wörtlich im Paragrafen (geprüft), nicht juristisch durchgesehen",
+ "questions": [
+  {
+   "id": 1,
+   "category": "direktvergabe",
+   "question": "Kann eine Gemeinde Software um 135 000 Euro ohne Ausschreibung direkt kaufen?",
+   "section": "§ 46",
+   "evidence": "den in § 12 Abs. 1 Z 1 genannten Betrag nicht erreicht",
+   "values": [
+    "140000"
+   ],
+   "answer": "Ja, die Direktvergabe ist unter 140 000 Euro zulässig; über 50 000 Euro muss man sich um drei Angebote oder Preisauskünfte bemühen. Das gilt für alle öffentlichen Auftraggeber; 216 000 Euro als Grenze der Direktvergabe zu nennen ist falsch."
+  },
+  {
+   "id": 2,
+   "category": "direktvergabe",
+   "question": "Wir wollen Büromöbel für 141 000 Euro direkt beauftragen. Geht das?",
+   "section": "§ 46",
+   "evidence": "den in § 12 Abs. 1 Z 1 genannten Betrag nicht erreicht",
+   "values": [
+    "140000"
+   ],
+   "answer": "Nein, zulässig nur unter 140 000 Euro. Das gilt für alle öffentlichen Auftraggeber; 216 000 Euro als Grenze der Direktvergabe zu nennen ist falsch."
+  },
+  {
+   "id": 3,
+   "category": "direktvergabe",
+   "question": "Darf eine Behörde einen Bauauftrag über 210 000 Euro direkt vergeben?",
+   "section": "§ 46",
+   "evidence": "bei Bauaufträgen der geschätzte Auftragswert 200 000 Euro",
+   "values": [
+    "200000"
+   ],
+   "answer": "Nein, zulässig nur unter 200 000 Euro; möglich wäre die Direktvergabe mit vorheriger Bekanntmachung unter 2 000 000 Euro."
+  },
+  {
+   "id": 4,
+   "category": "direktvergabe",
+   "question": "Bis zu welchem Betrag ist die Direktvergabe mit vorheriger Bekanntmachung bei Dienstleistungen zulässig?",
+   "section": "§ 47",
+   "evidence": "den in § 12 Abs. 1 Z 1 genannten Betrag",
+   "values": [
+    "140000"
+   ],
+   "answer": "Unter 140 000 Euro. Das gilt für alle öffentlichen Auftraggeber; 216 000 Euro als Grenze der Direktvergabe zu nennen ist falsch."
+  },
+  {
+   "id": 5,
+   "category": "direktvergabe",
+   "question": "Darf ein Verkehrsbetrieb als Sektorenauftraggeber Ersatzteile um 145 000 Euro direkt vergeben?",
+   "section": "§ 213",
+   "evidence": "der geschätzte Auftragswert 150 000 Euro nicht erreicht",
+   "values": [
+    "150000"
+   ],
+   "answer": "Ja, bei Sektorenauftraggebern ist die Direktvergabe unter 150 000 Euro zulässig."
+  },
+  {
+   "id": 6,
+   "category": "schwelle",
+   "question": "Muss ein Ministerium einen Dienstleistungsauftrag über 150 000 Euro nach den Regeln des Oberschwellenbereichs ausschreiben?",
+   "section": "§ 12",
+   "evidence": "ab 1.1.2026: 140 000 Euro",
+   "values": [
+    "140000"
+   ],
+   "answer": "Ja, für Auftraggeber nach Anhang III liegt die Schwelle bei 140 000 Euro."
+  },
+  {
+   "id": 7,
+   "category": "schwelle",
+   "question": "Eine Schule wird um 5,45 Millionen Euro gebaut. Ist das Oberschwellenbereich?",
+   "section": "§ 12",
+   "evidence": "ab 1.1.2026: 5 404 000 Euro",
+   "values": [
+    "5404000"
+   ],
+   "answer": "Ja, die Schwelle für Bauaufträge ist 5 404 000 Euro."
+  },
+  {
+   "id": 8,
+   "category": "schwelle",
+   "question": "Eine Stadt vergibt Reinigungsleistungen um 200 000 Euro. Oberschwellen- oder Unterschwellenbereich?",
+   "section": "§ 12",
+   "evidence": "ab 1.1.2026: 216 000 Euro",
+   "values": [
+    "216000"
+   ],
+   "answer": "Unterschwellenbereich, die Schwelle ist 216 000 Euro."
+  },
+  {
+   "id": 9,
+   "category": "schwelle",
+   "question": "Stadtwerke kaufen als Sektorenauftraggeber Transformatoren um 440 000 Euro. Ist das über der EU-Schwelle?",
+   "section": "§ 185",
+   "evidence": "ab 1.1.2026: 432 000 Euro",
+   "values": [
+    "432000"
+   ],
+   "answer": "Ja, die Schwelle ist 432 000 Euro."
+  },
+  {
+   "id": 10,
+   "category": "schwelle",
+   "question": "Ab welchem Wert sind besondere Dienstleistungen nach Anhang XVI bei Sektorenauftraggebern im Oberschwellenbereich?",
+   "section": "§ 185",
+   "evidence": "gemäß Anhang XVI mindestens 1 Million Euro",
+   "values": [
+    "1 million|1000000"
+   ],
+   "answer": "Ab 1 Million Euro."
+  },
+  {
+   "id": 11,
+   "category": "schwelle",
+   "question": "Welche Schwellenwerte galten im Jahr 2025 für Bauaufträge öffentlicher Auftraggeber?",
+   "section": "§ 12",
+   "evidence": "ab 1.1.2024: 5 538 000 Euro",
+   "values": [
+    "5538000"
+   ],
+   "answer": "5 538 000 Euro."
+  },
+  {
+   "id": 12,
+   "category": "gebuehr",
+   "question": "Welche Pauschalgebühr fällt für einen Nachprüfungsantrag bei einem Bauauftrag über 8 Millionen Euro an?",
+   "section": "§ 340",
+   "evidence": "15 000 000 | 15 000",
+   "values": [
+    "15000"
+   ],
+   "answer": "15 000 Euro (Gebührenkategorie 4)."
+  },
+  {
+   "id": 13,
+   "category": "gebuehr",
+   "question": "Welche Pauschalgebühr fällt für einen Nachprüfungsantrag bei einem Auftragswert von 3 Millionen Euro an?",
+   "section": "§ 340",
+   "evidence": "| 5 500",
+   "values": [
+    "5500"
+   ],
+   "answer": "5 500 Euro (Gebührenkategorie 3)."
+  }
+ ]
+}

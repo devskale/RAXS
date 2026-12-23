@@ -1,0 +1,216 @@
+{
+  "description": "Bundesländer: Ortsnamen, an denen eine Frage erkannt wird (reguläre Ausdrücke), und die Gesetze zum Vergaberechtsschutz im RIS. Niederösterreich steht vor Wien, damit „Wiener Neustadt“ nicht als Wien gilt.",
+  "states": {
+    "Burgenland": {
+      "places": [
+        "burgenl\\w*",
+        "bgld\\b",
+        "eisenstadt\\w*",
+        "oberwart",
+        "mattersburg"
+      ],
+      "laws": [
+        {
+          "kind": "law",
+          "short": "Bgld. VergRSG",
+          "ris_number": "20000601",
+          "ris_title": "Vergaberechtsschutz*"
+        },
+        {
+          "kind": "fees",
+          "short": "Bgld. VPG-VO",
+          "ris_number": "20000620",
+          "ris_title": "Vergabe-Pauschalgebühr*"
+        }
+      ]
+    },
+    "Kärnten": {
+      "places": [
+        "kärnt\\w*",
+        "klagenfurt\\w*",
+        "villach\\w*",
+        "wolfsberg"
+      ],
+      "laws": [
+        {
+          "kind": "law",
+          "short": "K-VergRG 2018",
+          "ris_number": "20000328",
+          "ris_title": "Vergaberechtsschutz*"
+        },
+        {
+          "kind": "fees",
+          "short": "K-VPV 2019",
+          "ris_number": "20000342",
+          "ris_title": "Vergabe-Pauschalgebühr*"
+        }
+      ]
+    },
+    "Niederösterreich": {
+      "places": [
+        "nieder-?österr\\w*",
+        "nö\\b",
+        "st\\. ?pölten",
+        "sankt pölten",
+        "wiener neustadt",
+        "wiener neudorf",
+        "krems",
+        "amstetten",
+        "baden bei wien",
+        "mödling",
+        "klosterneuburg",
+        "tulln"
+      ],
+      "laws": [
+        {
+          "kind": "law",
+          "short": "NÖ VNG",
+          "ris_number": "20000628",
+          "ris_title": "Vergabe-Nachprüfung*"
+        },
+        {
+          "kind": "fees",
+          "short": "NÖ Vergabe-PauschalgebührenVO",
+          "ris_number": "20001206",
+          "ris_title": "Vergabe-Pauschalgebühr*"
+        }
+      ]
+    },
+    "Oberösterreich": {
+      "places": [
+        "ober-?österr\\w*",
+        "o\\.?ö\\b",
+        "linz\\w*",
+        "wels\\b",
+        "steyr\\b",
+        "leonding",
+        "traun\\b"
+      ],
+      "laws": [
+        {
+          "kind": "law",
+          "short": "Oö. VergRSG 2006",
+          "ris_number": "20000435",
+          "ris_title": "Vergaberechtsschutz*"
+        },
+        {
+          "kind": "fees",
+          "short": "Oö. Vergabe-PauschalgebührenVO",
+          "ris_number": "20000763",
+          "ris_title": "Vergabe-Pauschalgebühr*"
+        }
+      ]
+    },
+    "Salzburg": {
+      "places": [
+        "salzburg\\w*",
+        "hallein",
+        "saalfelden"
+      ],
+      "laws": [
+        {
+          "kind": "law",
+          "short": "S.VKG 2018",
+          "ris_number": "20001173",
+          "ris_title": "Vergabekontroll*"
+        },
+        {
+          "kind": "fees",
+          "short": "Sbg. VergabekontrollgebührenVO",
+          "ris_number": "20001176",
+          "ris_title": "Vergabekontrollgebühr*"
+        }
+      ]
+    },
+    "Steiermark": {
+      "places": [
+        "steiermark",
+        "steir\\w*",
+        "graz\\w*",
+        "leoben",
+        "kapfenberg",
+        "bruck an der mur"
+      ],
+      "laws": [
+        {
+          "kind": "law",
+          "short": "StVergRG 2018",
+          "ris_number": "20001432",
+          "ris_title": "Vergaberechtsschutz*"
+        },
+        {
+          "kind": "fees",
+          "short": "Stmk. Vergabe-PauschalgebührenVO",
+          "ris_number": "20001438",
+          "ris_title": "Vergabe-Pauschalgebühr*"
+        }
+      ]
+    },
+    "Tirol": {
+      "places": [
+        "tirol\\w*",
+        "innsbruck\\w*",
+        "kufstein\\w*",
+        "telfs",
+        "schwaz"
+      ],
+      "laws": [
+        {
+          "kind": "law",
+          "short": "TVNG 2018",
+          "ris_number": "20000737",
+          "ris_title": "Vergabenachprüfung*"
+        },
+        {
+          "kind": "fees",
+          "short": "Tiroler VergabegebührenVO",
+          "ris_number": "20000749",
+          "ris_title": "Vergabegebühr*"
+        }
+      ]
+    },
+    "Vorarlberg": {
+      "places": [
+        "vorarlberg\\w*",
+        "vlbg\\b",
+        "bregenz\\w*",
+        "dornbirn\\w*",
+        "feldkirch\\w*",
+        "bludenz"
+      ],
+      "laws": [
+        {
+          "kind": "law",
+          "short": "Vlbg. VNG",
+          "ris_number": "20000369",
+          "ris_title": "Vergabenachprüfung*"
+        },
+        {
+          "kind": "fees",
+          "short": "Vlbg. VergabegebührenVO",
+          "ris_number": "20001466",
+          "ris_title": "Vergabegebühr*"
+        }
+      ]
+    },
+    "Wien": {
+      "places": [
+        "wien\\w*"
+      ],
+      "laws": [
+        {
+          "kind": "law",
+          "short": "WVRG 2020",
+          "ris_number": "20000606",
+          "ris_title": "Vergaberechtsschutz*"
+        },
+        {
+          "kind": "fees",
+          "short": "WVPVO 2020",
+          "ris_number": "20000605",
+          "ris_title": "Vergabe-Pauschalgebühr*"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,185 @@
+{
+ "description": "Fragen mit exakter Lösung; evidence steht wörtlich im Paragrafen (geprüft), nicht juristisch durchgesehen",
+ "questions": [
+  {
+   "id": 1,
+   "category": "betrag",
+   "question": "Das Justizministerium möchte Möbel für 145 000 Euro anschaffen. Ist das schon Oberschwellenbereich?",
+   "section": "§ 12",
+   "evidence": "ab 1.1.2026: 140 000 Euro",
+   "values": [],
+   "answer": "Ja, Ministerien stehen in Anhang III, die Schwelle ist 140 000 Euro."
+  },
+  {
+   "id": 2,
+   "category": "betrag",
+   "question": "Unsere Gemeinde will einen Spielplatz um 199 000 Euro bauen lassen und direkt vergeben. Erlaubt?",
+   "section": "§ 46",
+   "evidence": "bei Bauaufträgen der geschätzte Auftragswert 200 000 Euro",
+   "values": [],
+   "answer": "Ja, Bauaufträge unter 200 000 Euro dürfen direkt vergeben werden; über 50 000 Euro Bemühung um drei Angebote."
+  },
+  {
+   "id": 3,
+   "category": "betrag",
+   "question": "Kann ein Krankenhaus Medizintechnik um 139 500 Euro direkt vergeben?",
+   "section": "§ 46",
+   "evidence": "den in § 12 Abs. 1 Z 1 genannten Betrag nicht erreicht",
+   "values": [],
+   "answer": "Ja, unter 140 000 Euro."
+  },
+  {
+   "id": 4,
+   "category": "betrag",
+   "question": "Dürfen wir einen Auftrag für IT-Dienstleistungen über genau 140 000 Euro direkt vergeben?",
+   "section": "§ 46",
+   "evidence": "den in § 12 Abs. 1 Z 1 genannten Betrag nicht erreicht",
+   "values": [],
+   "answer": "Nein, der Wert muss unter 140 000 Euro liegen."
+  },
+  {
+   "id": 5,
+   "category": "betrag",
+   "question": "Eine Stadt lässt ein Amtshaus um 5,3 Millionen Euro errichten. EU-weite Ausschreibung wegen Oberschwellenbereich nötig?",
+   "section": "§ 12",
+   "evidence": "ab 1.1.2026: 5 404 000 Euro",
+   "values": [],
+   "answer": "Nein, der Bauauftrag liegt unter der Schwelle von 5 404 000 Euro (Unterschwellenbereich)."
+  },
+  {
+   "id": 6,
+   "category": "betrag",
+   "question": "Darf ein Sektorenauftraggeber einen Bauauftrag um 250 000 Euro ohne Bekanntmachung direkt vergeben?",
+   "section": "§ 213",
+   "evidence": "bei Bauaufträgen der geschätzte Auftragswert 200 000 Euro",
+   "values": [],
+   "answer": "Nein, ohne Bekanntmachung nur unter 200 000 Euro; mit vorheriger Bekanntmachung unter 2 000 000 Euro."
+  },
+  {
+   "id": 7,
+   "category": "betrag",
+   "question": "Ist ein Dienstleistungsauftrag eines Sektorenauftraggebers um 430 000 Euro im Oberschwellenbereich?",
+   "section": "§ 185",
+   "evidence": "ab 1.1.2026: 432 000 Euro",
+   "values": [],
+   "answer": "Nein, die Schwelle ist 432 000 Euro."
+  },
+  {
+   "id": 8,
+   "category": "betrag",
+   "question": "Lag ein Lieferauftrag einer Gemeinde um 218 000 Euro im Jahr 2025 im Oberschwellenbereich?",
+   "section": "§ 12",
+   "evidence": "ab 1.1.2024: 221 000 Euro",
+   "values": [],
+   "answer": "Nein, 2025 war die Schwelle 221 000 Euro."
+  },
+  {
+   "id": 9,
+   "category": "betrag",
+   "question": "Darf das Bundeskanzleramt Reinigung um 141 000 Euro direkt vergeben?",
+   "section": "§ 46",
+   "evidence": "den in § 12 Abs. 1 Z 1 genannten Betrag nicht erreicht",
+   "values": [],
+   "answer": "Nein, nur unter 140 000 Euro."
+  },
+  {
+   "id": 10,
+   "category": "betrag",
+   "question": "Kann eine Stadt soziale Dienstleistungen nach Anhang XVI um 280 000 Euro mit vorheriger Bekanntmachung direkt vergeben?",
+   "section": "§ 151",
+   "evidence": "bis zu einem geschätzten Auftragswert von 300 000 Euro",
+   "values": [],
+   "answer": "Ja, bis 300 000 Euro."
+  },
+  {
+   "id": 11,
+   "category": "betrag",
+   "question": "Darf eine Gemeinde die Sanierung ihrer Volksschule um 1,9 Millionen Euro per Direktvergabe mit vorheriger Bekanntmachung vergeben?",
+   "section": "§ 47",
+   "evidence": "bei Bauaufträgen 2 000 000 Euro nicht erreicht",
+   "values": [],
+   "answer": "Ja, unter 2 000 000 Euro."
+  },
+  {
+   "id": 12,
+   "category": "betrag",
+   "question": "Ein Bundesland beschafft Streusalz um 216 000 Euro. Ober- oder Unterschwellenbereich?",
+   "section": "§ 12",
+   "evidence": "ab 1.1.2026: 216 000 Euro",
+   "values": [],
+   "answer": "Oberschwellenbereich, weil die Schwelle von mindestens 216 000 Euro erreicht ist."
+  },
+  {
+   "id": 13,
+   "category": "betrag",
+   "question": "Darf das Bundesrechenzentrum Server um 130 000 Euro direkt vergeben?",
+   "section": "§ 46",
+   "evidence": "den in § 12 Abs. 1 Z 1 genannten Betrag nicht erreicht",
+   "values": [],
+   "answer": "Ja, unter 140 000 Euro."
+  },
+  {
+   "id": 14,
+   "category": "betrag",
+   "question": "Welche Verfahren ohne Ausschreibung sind bei einem Bauauftrag einer Gemeinde um 600 000 Euro möglich?",
+   "section": "§ 47",
+   "evidence": "bei Bauaufträgen 2 000 000 Euro nicht erreicht",
+   "values": [],
+   "answer": "Keine einfache Direktvergabe (Grenze 200 000 Euro), aber Direktvergabe mit vorheriger Bekanntmachung oder nicht offenes Verfahren ohne vorherige Bekanntmachung, jeweils unter 2 000 000 Euro."
+  },
+  {
+   "id": 15,
+   "category": "verweis",
+   "question": "Bis wann muss man einen Antrag auf einstweilige Verfügung stellen, wenn man eine per Post übermittelte Zuschlagsentscheidung bekämpfen will und noch keinen Nachprüfungsantrag gestellt hat?",
+   "section": "§ 343",
+   "evidence": "über den Postweg oder einen anderen geeigneten Weg binnen 15 Tagen",
+   "values": [],
+   "answer": "Innerhalb der Frist für den Nachprüfungsantrag nach § 343, also binnen 15 Tagen."
+  },
+  {
+   "id": 16,
+   "category": "verweis",
+   "question": "Wie viele Tage vor Ende der Angebotsfrist müssen Zusatzauskünfte spätestens kommen, wenn ein beschleunigtes Verfahren wegen Dringlichkeit läuft?",
+   "section": "§ 69",
+   "evidence": "vier Tage",
+   "values": [],
+   "answer": "Spätestens vier Tage vorher."
+  },
+  {
+   "id": 17,
+   "category": "verweis",
+   "question": "Ab welcher Erhöhung der Auftragssumme gilt eine Vertragsänderung bei Bauaufträgen nicht mehr als geringfügig?",
+   "section": "§ 365",
+   "evidence": "15% der ursprünglichen",
+   "values": [],
+   "answer": "Unwesentlich ist sie nur, wenn sie weder den Schwellenwert (§ 12 bzw. § 185) noch 15 % der ursprünglichen Auftragssumme übersteigt."
+  },
+  {
+   "id": 18,
+   "category": "verweis",
+   "question": "Kann ein Bieter eine verlangte Sicherstellung auch bar leisten und wer entscheidet das?",
+   "section": "§ 99",
+   "evidence": "nach Wahl des zur Sicherstellung Verpflichteten",
+   "values": [],
+   "answer": "Ja, der zur Sicherstellung Verpflichtete wählt zwischen Bankgarantie, Rücklassversicherung, Bargeld oder Bareinlagen."
+  },
+  {
+   "id": 19,
+   "category": "verweis",
+   "question": "Wie lange vor Ablauf der Angebotsfrist kann man die Ausschreibung noch bekämpfen?",
+   "section": "§ 343",
+   "evidence": "bis spätestens 7 Tage vor Ablauf der Angebotsfrist",
+   "values": [],
+   "answer": "Bis spätestens 7 Tage vor Ablauf der Angebotsfrist."
+  },
+  {
+   "id": 20,
+   "category": "verweis",
+   "question": "Wie lange dauert es höchstens bis zur Entscheidung über eine einstweilige Verfügung, wenn der Antrag verbessert werden musste?",
+   "section": "§ 352",
+   "evidence": "längstens binnen 15 Tagen zu entscheiden",
+   "values": [],
+   "answer": "Längstens 15 Tage."
+  }
+ ]
+}

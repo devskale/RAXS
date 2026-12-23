@@ -13,6 +13,9 @@ python3 corpus_builder/lean_import.py --list   # weitere Gesetze
 python3 corpus_builder/check_current.py       # Korpus gegen die heute geltende RIS-Fassung prüfen
 ```
 
+**Landesrecht:** `python3 corpus_builder/land_ingest.py` holt die neun Landesgesetze zum Vergaberechtsschutz und ihre Gebührenverordnungen
+(Liste in `config/bundeslaender.json`) nach `corpus/land`. `--check` vergleicht mit dem heutigen Stand im RIS.
+
 Quelle: Rechtsinformationssystem des Bundes (RIS), Bundeskanzleramt, CC BY 4.0; rechtlich nicht verbindlich.
 Der Datensatz enthält keine Ziffern-/Litera-Nummern. Wer sie braucht, nutzt den direkten RIS-Abruf:
 

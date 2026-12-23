@@ -1,0 +1,114 @@
+import datetime
+import unittest
+
+import rules
+
+from citations import find_citations
+from rules import amounts_in, contract_value, day_of, decide, limits, required_sections
+
+
+def result(question, sectors=None):
+    return [(r["condition"][:28], r["above_threshold"], r["direct_award"], r["announced_award"]) for r in decide(question, sectors)]
+
+
+class RulesTest(unittest.TestCase):
+    """2026 amounts, so every question names the year."""
+
+    def test_authority_decides_threshold_not_direct_award(self):
+        self.assertEqual(result("Ministerium, Dienstleistungsauftrag über 150 000 Euro ausschreiben, 2026"), [("Auftraggeber in Anhang III g", True, False, False)])
+        self.assertEqual(result("Eine Stadt vergibt 2026 Reinigung um 150.000 €"), [("Auftraggeber nicht in Anhang", False, False, False)])
+        self.assertEqual(len(result("Lieferauftrag über 150 000 Euro 2026 vergeben")), 2)
+
+    def test_limits_are_exclusive_except_annex_16(self):
+        self.assertFalse(decide("Bauauftrag um 200 000 Euro direkt vergeben, 2026")[0]["direct_award"])
+        self.assertTrue(decide("Bauauftrag um 199 999 Euro direkt vergeben, 2026")[0]["direct_award"])
+        self.assertTrue(decide("Besondere Dienstleistung um 200 000 Euro direkt vergeben, 2026")[0]["direct_award"])
+        self.assertTrue(decide("Bauauftrag um 5 404 000 Euro ausschreiben, 2026")[0]["above_threshold"])
+
+    def test_sectors_and_years(self):
+        self.assertEqual(result("Lieferungen um 190 000 Euro direkt vergeben, 2026", True), [("", False, False, True)])
+        self.assertEqual(limits(False, datetime.date(2024, 5, 1))["threshold"]["works"], 5_538_000)
+        self.assertEqual(limits(True, datetime.date(2026, 5, 1))["threshold"]["goods"], 432_000)
+
+    def test_open_or_unrelated_questions(self):
+        self.assertEqual(len(decide("Kinderbetreuung um 180 000 Euro einer Gemeinde direkt vergeben")), 2)  # maybe Anhang XVI
+        self.assertEqual(len(decide("Auftrag über 150 000 Euro direkt vergeben")), 3)  # kind and authority unknown
+        for question in ("Wie hoch ist die Gebühr bei einem Auftragswert von einer Million Euro?", "Gebühr für Vergabe um 500 000 Euro?",
+                         "Wie lange ist die Stillhaltefrist?", "Ist 100 000 Euro oder 200 000 Euro die Grenze der Direktvergabe?"):
+            self.assertEqual(decide(question), [])
+
+    def test_contract_value(self):
+        for question, services, expected in (
+                ("4 000 Euro im Monat, unbefristet", True, 192_000), ("2 500 Euro monatlich auf 36 Monate", False, 90_000),
+                ("3 000 Euro pro Monat für fünf Jahre", True, 144_000), ("30 000 Euro pro Jahr, Laufzeit 3 Jahre", True, 90_000),
+                ("160 000 Euro inklusive 20 Prozent Umsatzsteuer", False, 133_333), ("100 000 Euro mit Option auf weitere 60 000 Euro", True, 160_000),
+                ("240 000 Euro in zwei Aufträge zu je 120 000 Euro", False, 240_000), ("drei Aufträge zu je 50 000 Euro", False, 150_000),
+                ("20 Laptops zu je 1 500 Euro", False, 30_000), ("Möbel um 100 000 Euro netto (120 000 Euro brutto)", False, 100_000),
+                ("30 000 Euro jährlich auf 5 Jahre", True, 120_000), ("3 200 Euro im Monat ohne feste Vertragsdauer", False, 153_600)):
+            self.assertEqual(int(contract_value(question, services)[0]), expected, question)
+        for question in ("Laptops um 1 500 Euro pro Stück", "Beratung, 150 Euro pro Stunde", "4 000 Euro im Monat", "160 000 Euro inkl. USt", "gesamt 6 Millionen Euro, das Los 90 000 Euro", "Budget 300 000 Euro, geschätzt 130 000 Euro"):
+            self.assertIsNone(contract_value(question, True), question)
+
+    def test_contract_value_cites_the_right_part_of_the_law(self):
+        for sectors, services, expected in ((False, True, "§ 16 Abs. 2 Z 2"), (False, False, "§ 15 Abs. 1 Z 3"),
+                                            (True, True, "§ 189 Abs. 2 Z 2"), (True, False, "§ 188 Abs. 1 Z 3")):
+            self.assertIn(expected, contract_value("4 000 Euro im Monat, unbefristet", services, sectors)[1])
+
+    def test_year_in_a_law_name_is_not_a_date(self):
+        today = datetime.date.today()
+        for question in ("Direktvergabe nach § 46 BVergG 2018?", "Was sagt das Bundesvergabegesetz 2018?", "bvergg2018 direktvergabe", "BGBl. I Nr. 65/2018",
+                         "Gilt das BVergGKonz 2018?", "Welche Grenze galt 2017?", "Kosten 2020 Euro"):
+            self.assertEqual(day_of(question), today, question)
+        self.assertEqual(day_of("Welche Schwelle galt 2024 nach dem BVergG 2018?").year, 2024)
+
+    def test_vat_boundary_and_sale(self):
+        self.assertTrue(decide("Büromaterial um 160 000 Euro inklusive 20 Prozent Umsatzsteuer, Gemeinde, direkt vergeben?")[0]["direct_award"])
+        for value, expected in (("2 000 000", False), ("1 999 999", True)):
+            self.assertEqual(decide(f"Bauauftrag um {value} Euro im nicht offenen Verfahren ohne vorherige Bekanntmachung?")[0]["closed_award"], expected)
+        self.assertEqual(decide("Wir verkaufen ein Auto um 160 000 Euro, ausschreiben?"), [])
+
+    def test_required_sections(self):
+        for question, sectors, expected in (
+                ("Reinigung um 20 000 Euro pro Jahr auf sechs Jahre direkt vergeben?", False, ["§ 16"]), ("Bauvorhaben, Los Malerarbeiten direkt vergeben?", False, ["§ 14"]),
+                ("Bauvorhaben, Los Malerarbeiten direkt vergeben?", True, ["§ 187"]), ("Gebühr für einen Nachprüfungsantrag?", False, ["§ 327", "§ 343"]),
+                ("Wie lange ist die Stillhaltefrist?", False, [])):
+            self.assertEqual(required_sections(question, sectors), expected, question)
+
+    def test_ways_to_write_amounts(self):
+        for text in ("150k", "150 Tsd. Euro", "hundertfünfzigtausend Euro", "150.000 €", "0,15 Mio. Euro", "150 000 EUR", "einhundertfünfzigtausend Euro"):
+            self.assertEqual(amounts_in(text), [150_000], text)
+
+    def test_citation_keeps_item(self):
+        self.assertEqual(find_citations("§ 46 Abs. 2 Z 1")[0], {"text": "§ 46 Abs. 2 Z 1", "section": "§ 46", "absatz": "2", "ziffer": "1"})
+
+
+class DeadlineTest(unittest.TestCase):
+    HITS = [{"file": "WVRG 2020 § 19 Fristen für Nichtigerklärungsanträge", "body": "binnen 10 Tagen einzubringen, per Post binnen 15 Tagen. bis spätestens 7 Tage vor Ablauf der Angebotsfrist"}]
+
+    def late(self, question, hits=None):
+        result = rules.deadline_check(question, hits or self.HITS)
+        return result and result["late"]
+
+    def test_days_before_the_end(self):
+        self.assertIs(self.late("Kann man die Ausschreibung noch 5 Tage vor Ende der Angebotsfrist anfechten?"), True)
+        self.assertIs(self.late("Kann man die Ausschreibung noch zwei Wochen vor Ablauf der Angebotsfrist anfechten?"), False)
+        self.assertIs(self.late("7 Tage vor Ende der Angebotsfrist?"), False)
+
+    def test_time_since_knowledge(self):
+        self.assertIs(self.late("Vor drei Wochen habe ich von der Direktvergabe erfahren"), True)
+        self.assertIs(self.late("Vor 3 Tagen habe ich davon erfahren"), False)
+        self.assertIsNone(self.late("Vor 12 Tagen habe ich davon erfahren"))  # post or electronic decides
+        self.assertIsNone(self.late("Vor drei Wochen habe ich die Ausschreibung erhalten"))
+        self.assertIsNone(self.late("Vor drei Wochen erfahren", [{"file": self.HITS[0]["file"], "body": "binnen 10 Tagen; bis zur Zuschlagserteilung"}]))
+
+    def test_contradiction(self):
+        decided = rules.decide("Winterdienst um 20 000 Euro pro Jahr, Vertrag auf sechs Jahre. Geht das direkt?")
+        self.assertIn("80 000", rules.contradiction("48 × 20 000 Euro = **960 000 Euro**, also nein.", decided, None))
+        self.assertIsNone(rules.contradiction("Der Auftragswert beträgt **80 000 Euro**.", decided, None))
+        late = {"late": True, "text": "zu spät"}
+        self.assertEqual(rules.contradiction("**Ergebnis: Ja,** noch möglich", [], late), "zu spät")
+        self.assertIsNone(rules.contradiction("**Ergebnis: Nein**, zu spät", [], late))
+
+
+if __name__ == "__main__":
+    unittest.main()

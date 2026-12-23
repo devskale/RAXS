@@ -9,16 +9,14 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from glossary import expand
+from words import WORDS
 
 ROOT = Path(__file__).resolve().parent
 QMD_BIN = os.environ.get("QMD_BIN", str(ROOT / "node_modules" / ".bin" / "qmd"))
 
 
 # Generic German function/question words only, not tuned to the benchmark
-STOPWORDS = set("""aber alle allen aller als am an auch auf aus bei beim bis das dass dem den der des die dies diese dieser
-durch ein eine einem einen einer eines er es für gemäß gibt gilt hat hoch ich ihre im in ist kann können laut man mit muss müssen
-nach nicht oder ob ohne sich sie sind so sowie über um und uns unser unsere unseren unter vom von vor wann war was welche welchem
-welchen welcher welches wenn wer werden wie wird wo wofür zu zum zur zwischen""".split())
+STOPWORDS = set(WORDS["stopwords"])
 
 
 def keyword_search(question: str, collections: list[str], n: int = 10, full: bool = False) -> list[dict]:
@@ -38,7 +36,7 @@ def keyword_search(question: str, collections: list[str], n: int = 10, full: boo
     return [docs[f] | {"score": round(scores[f], 4)} for f in sorted(scores, key=scores.get, reverse=True)[:n]]
 
 
-def search(question: str, collections: list[str], mode: str = "search", n: int = 10, full: bool = False) -> list[dict]:
+def search(question: str, collections: list[str], mode: str = "search", n: int = 10, full: bool = False, index: str = "index") -> list[dict]:
     """Run `qmd search|vsearch|query`, or mode "keywords" / "vec". Raises RuntimeError if QMD fails."""
     if mode in ("keywords", "vec"):
         question = expand(question)
@@ -56,7 +54,12 @@ def search(question: str, collections: list[str], mode: str = "search", n: int =
     if full:
         cmd.append("--full")
     env = {"INDEX_PATH": str(ROOT / "index.sqlite"), "QMD_CONFIG_DIR": str(ROOT / ".qmd-config"), **os.environ}
-    r = subprocess.run(cmd, capture_output=True, text=True, timeout=120, cwd=ROOT, env=env)
+    if index != "index":  # state law has its own index, so it can never displace the BVergG
+        env |= {"INDEX_PATH": str(ROOT / f"{index}.sqlite"), "QMD_CONFIG_DIR": str(ROOT / f".qmd-{index}")}
+    try:
+        r = subprocess.run(cmd, capture_output=True, text=True, timeout=120, cwd=ROOT, env=env)
+    except subprocess.TimeoutExpired:  # its message would carry the question into the log
+        raise RuntimeError(f"qmd {mode} timed out") from None
     if r.returncode != 0:
         raise RuntimeError(f"qmd {mode} failed: {r.stderr.strip()[:500]}")
     out = r.stdout.strip()

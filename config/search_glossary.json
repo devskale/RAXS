@@ -106,6 +106,15 @@
         "Vorbefasstheit"
       ],
       "statute": "Beteiligung eines Bieters an den Vorarbeiten des Vergabeverfahrens"
+    },
+    {
+      "terms": [
+        "zugeschlagen",
+        "zuschlagen",
+        "Zuschlag geben",
+        "Vertrag unterschreiben"
+      ],
+      "statute": "Erteilung des Zuschlages nach Ablauf der Stillhaltefrist"
     }
   ]
 }

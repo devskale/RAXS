@@ -1,0 +1,110 @@
+{
+ "description": "Nachprüfung nach Landesrecht, zweiter Satz; evidence steht wörtlich im Paragrafen (geprüft), nicht juristisch durchgesehen",
+ "questions": [
+  {
+   "id": 1,
+   "category": "frist",
+   "question": "Der Magistrat Villach hat uns per Brief mitgeteilt, dass unser Angebot ausgeschieden wurde. Innerhalb welcher Frist können wir Nachprüfung beantragen?",
+   "section": "K-VergRG 2018 § 15",
+   "evidence": "über den Postweg oder einen anderen geeigneten Weg binnen 15 Tagen",
+   "values": [
+    "15|fünfzehn"
+   ],
+   "answer": "15 Tage bei Übermittlung per Post (§ 15 Abs. 1 K-VergRG 2018)."
+  },
+  {
+   "id": 2,
+   "category": "frist",
+   "question": "Vor vier Tagen habe ich erfahren, dass die Stadt Salzburg einen Auftrag direkt vergeben hat. Ist ein Nachprüfungsantrag noch rechtzeitig?",
+   "section": "S.VKG 2018 § 13",
+   "evidence": "Bei der Durchführung einer Direktvergabe beträgt die Frist zehn Tage",
+   "values": [],
+   "answer": "Ja, die Frist von zehn Tagen ab Kenntnis läuft noch (§ 13 Abs. 2 S.VKG 2018). Ein Hinweis, dass nach bereits erteiltem Zuschlag nur mehr die Feststellung in Betracht kommt, ist richtig."
+  },
+  {
+   "id": 3,
+   "category": "frist",
+   "question": "Kann man die Ausschreibung einer Grazer Schule der Stadt neun Tage vor Ablauf der 40-tägigen Angebotsfrist noch anfechten?",
+   "section": "StVergRG 2018 § 6",
+   "evidence": "bis spätestens sieben Tage vor Ablauf der Angebotsfrist",
+   "values": [
+    "7|sieben"
+   ],
+   "answer": "Ja: bis spätestens sieben Tage vor Ablauf der Angebotsfrist, wenn diese mehr als 17 Tage beträgt (§ 6 Abs. 2 StVergRG 2018). Neun Tage davor ist rechtzeitig."
+  },
+  {
+   "id": 4,
+   "category": "gebuehr",
+   "question": "Welche Gebühr zahlt man in Innsbruck für die Nachprüfung eines offenen Verfahrens der Stadt über Bauarbeiten im Unterschwellenbereich?",
+   "section": "Tiroler VergabegebührenVO § 1",
+   "evidence": "Sonstige Bauaufträge im Unterschwellenbereich: 3.000,- Euro",
+   "values": [
+    "3000"
+   ],
+   "answer": "3 000 Euro (§ 1 Abs. 1 Tiroler Vergabegebührenverordnung)."
+  },
+  {
+   "id": 5,
+   "category": "gebuehr",
+   "question": "Eine steirische Gemeinde vergibt Bauarbeiten in Direktvergabe mit vorheriger Bekanntmachung. Was kostet der Nachprüfungsantrag?",
+   "section": "Stmk. Vergabe-PauschalgebührenVO § 1",
+   "evidence": "Bauaufträge: € 1.080",
+   "values": [
+    "1080"
+   ],
+   "answer": "1 080 Euro (§ 1 der Steiermärkischen Vergabe-Pauschalgebührenverordnung 2018)."
+  },
+  {
+   "id": 6,
+   "category": "gebuehr",
+   "question": "Was kostet in Wien der Antrag, die Ausschreibung eines Bauauftrags der Stadt im Oberschwellenbereich für nichtig zu erklären?",
+   "section": "WVPVO 2020 § 3",
+   "evidence": "beträgt 25 % der gemäß § 1 festgesetzten",
+   "values": [
+    "2052|2051"
+   ],
+   "answer": "25 % von 8 206 Euro, gerundet rund 2 052 Euro (§ 3 Abs. 1 und 2 mit § 1 WVPVO 2020). 2 051 oder 2 052 (genau 2 051,50) sind beide richtig."
+  },
+  {
+   "id": 7,
+   "category": "vergleich",
+   "question": "Wo ist ein Nachprüfungsantrag gegen eine Direktvergabe günstiger, in Vorarlberg oder in Tirol?",
+   "section": "Vlbg. VergabegebührenVO § 2",
+   "evidence": "Direktvergaben: 180 Euro",
+   "values": [
+    "180",
+    "300"
+   ],
+   "answer": "In Vorarlberg: 180 Euro statt 300 Euro in Tirol."
+  },
+  {
+   "id": 8,
+   "category": "entscheidung",
+   "question": "Bis wann muss das Gericht im Burgenland über unseren Nachprüfungsantrag gegen eine Gemeinde entscheiden?",
+   "section": "Bgld. VergRSG § 20",
+   "evidence": "spätestens sechs Wochen nach Einlangen des Antrages",
+   "values": [
+    "6|sechs"
+   ],
+   "answer": "Unverzüglich, spätestens sechs Wochen nach Einlangen (§ 20 Abs. 1 Bgld. VergRSG)."
+  },
+  {
+   "id": 9,
+   "category": "abgrenzung",
+   "question": "Wir wollen in Linz eine Entscheidung der ÖBB anfechten. Ist das Landesverwaltungsgericht Oberösterreich zuständig?",
+   "section": "§ 327",
+   "evidence": "",
+   "values": [],
+   "answer": "Nein, zuständig ist das Bundesverwaltungsgericht: Die ÖBB gehören zum Vollziehungsbereich des Bundes (§ 327 BVergG 2018), auch wenn sie in Linz einkaufen."
+  },
+  {
+   "id": 10,
+   "category": "offen",
+   "question": "Was kostet es, eine Direktvergabe unserer Gemeinde nachprüfen zu lassen?",
+   "section": "",
+   "evidence": "",
+   "values": [],
+   "answer": "Das hängt vom Bundesland ab, zum Beispiel 410 Euro in Wien, 300 in Tirol und Oberösterreich, 200 in Niederösterreich, 180 in Vorarlberg, 219 im Burgenland, 324 in Kärnten, 208 in Salzburg, 320 in der Steiermark. Die Antwort muss sagen, dass das Bundesland fehlt oder den Ausschlag gibt; genannte Beträge müssen zum Land passen."
+  }
+ ]
+}

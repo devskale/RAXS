@@ -172,14 +172,7 @@ _REF_PATTERN = re.compile(
 
 # Common Austrian procurement German compound stems to surface in frontmatter
 # (helps SQLite FTS5 / lexical engines without a German decompounder)
-_COMPOUND_PARTS = [
-    "haftpflicht", "versicherung", "schwelle", "frist", "stillhalte",
-    "zuschlag", "eignung", "bieter", "angebot", "vergabe", "subunternehmer",
-    "rahmenvereinbarung", "direktvergabe", "ausscheiden", "nachweis",
-    "befugnis", "zuverlässigkeit", "leistungsfähigkeit", "kriterium",
-    "bekanntmachung", "los", "sektoren", "konzession", "preis",
-    "bestbieter", "billigstbieter", "prüfung", "begründung",
-]
+_COMPOUND_PARTS = json.loads((Path(__file__).resolve().parents[1] / "config/question_words.json").read_text(encoding="utf-8"))["compound_parts"]
 
 
 def extract_paragraph_references(text: str, self_section: str = "") -> list[str]:

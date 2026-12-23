@@ -11,13 +11,21 @@ RAXS/
 ├── VISION.md                   # Full architecture vision: Ö-Recht + Abteilungsbibliotheken + QMD/RAX/AustrianLegalLean
 ├── corpus_builder/             # Step 0: Engine-neutral RIS OGD v2.6 -> 1 Markdown/§ + §-reference graph
 │   ├── ris_ingest.py           # Zero-dependency Python script (fair-use compliant)
+│   ├── land_ingest.py          # Procurement review laws and fees of the nine states
 │   └── README.md
 ├── sample_libraries/           # Synthetic/anonymized department libraries for 2-layer testing
 │   └── abt_einkauf_muster/     # Fictional guidelines (Law vs. stricter internal house rules)
 ├── benchmarks/                 # Engine-neutral evaluation suites (QMD vs. RAX)
 │   ├── bvergg_30q.json         # 30Q suite: facts, German compounds, cross-refs, dept vs. law, negative
-│   └── eval_retrieval.py       # Recall@5, MRR@5, nDCG@10, latency, abstention
-├── config/search_glossary.json # Everyday procurement terms -> statute wording (used by search and prompt)
+│   ├── eval_retrieval.py       # Recall@5, MRR@5, nDCG@10, latency, abstention
+│   ├── check_findable.py       # Is every section indexed, and on which rank is it found? No language model
+│   ├── eval_answers.py         # Are the generated answers correct? Exact solutions from answers_*.json
+│   └── eval_broad.py           # Gap search: one answer per question, judged against the law text
+├── web/                        # Local website, JSON API and MCP server on the same core
+├── config/                     # Word lists, editable without programming
+│   ├── search_glossary.json    # Everyday procurement terms -> statute wording (used by search and prompt)
+│   ├── question_words.json     # Words by which the rules recognise contract type, authority and topic
+│   └── bundeslaender.json      # Place names and review laws per state
 ├── QMD/                        # Pinned upstream QMD (no fork) + thin Python layer
 └── RAX/                        # Python Hybrid RAG baseline + docs/review & SOTA reports
 ```
@@ -28,6 +36,9 @@ RAXS/
 # Default: published lean4austrianlaw dataset (RIS, CC BY 4.0), takes seconds
 python3 corpus_builder/lean_import.py
 python3 corpus_builder/lean_import.py --split --out corpus/bvergg_2018_abs   # one file per Absatz, used for search
+
+# State laws on procurement review (cities, municipalities, states), ~12 min the first time
+python3 corpus_builder/land_ingest.py && QMD/setup_land.sh     # --check compares with the RIS
 
 # Alternative: fetch directly from RIS (BKA fair-use: 2.1s/req, ~15 min)
 python3 corpus_builder/ris_ingest.py --law "BVergG 2018" --out corpus/bvergg_2018

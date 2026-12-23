@@ -1,0 +1,88 @@
+import unittest
+
+import core
+
+
+def cited(text):
+    return [c["section"] + (f"/{c['absatz']}" if c["absatz"] else "") for c in core.find_citations(text)]
+
+
+class CitationTest(unittest.TestCase):
+    def test_single_and_lists(self):
+        self.assertEqual(cited("§ 46 Abs. 2 Z 1 und Anhang XVI, § 144 BVergG 2018"), ["§ 46/2", "Anl. 16", "§ 144"])
+        self.assertEqual(cited("die §§ 4 Abs. 1, 5 bis 7, 20 Abs. 1 bis 4 und 9, 26 und 31 Abs. 11, 66"),
+                         ["§ 4/1", "§ 5", "§ 6", "§ 7", "§ 20/1", "§ 26", "§ 31/11", "§ 66"])
+        self.assertEqual(cited("§§ 342 Abs. 1, 350 Abs. 1 und 353 Abs. 1 und 2"), ["§ 342/1", "§ 350/1", "§ 353/1"])
+        self.assertEqual(cited("§ 243 Abs. 1, 2 und 4 festgesetzt"), ["§ 243/1"])
+
+    def test_other_laws_are_ignored(self):
+        self.assertEqual(cited("§ 7 AVG, § 879 ABGB, § 100 Absatz 2 UGB, § 3 BVergGKonz 2018, § 153 des Strafgesetzbuches"), [])
+
+    def test_keys(self):
+        for name, expected in {"144": "§ 144", "§144": "§ 144", "Anhang XVI": "Anl. 16", "anhang iv": "Anl. 4", "Anl. 9": "Anl. 9"}.items():
+            self.assertEqual(core.key(name), expected)
+        self.assertRaises(KeyError, core.key, "../../etc/passwd")
+
+
+class LawTest(unittest.TestCase):
+    def test_outline_holds_every_section_once(self):
+        def leaves(node):
+            return [node["section"]] if "section" in node else [s for c in node["children"] for s in leaves(c)]
+        self.assertEqual(leaves(core.outline()), list(core.law()["sections"]))
+
+    def test_section_has_current_amounts(self):
+        text = " ".join(p["text"] for p in core.get_section("46")["paragraphs"])
+        self.assertRegex(text, r"den in § 12 Abs\. 1 Z 1 genannten Betrag \[das sind \d{3} 000 Euro")
+
+    def test_check_marks_wrong_paragraph_and_quote(self):
+        hits = [{"file": "§ 144 Stillhaltefrist und Zuschlagserteilung", "body": ""}]
+        result = core.check("§ 144 Abs. 1, § 144 Abs. 9, § 999. „auf elektronischem Weg 10 Tage“, „auf elektronischem Weg 12 Tage“", hits)
+        self.assertEqual([c["status"] for c in result["citations"]], ["ok", "missing", "missing"])
+        self.assertEqual([q["status"] for q in result["quotes"]], ["ok", "missing"])
+
+    def test_wrong_item_is_found(self):
+        hits = [{"file": "§ 213 Direktvergabe", "body": ""}]
+        wrong = core.check("Lieferungen unter **150 000 Euro** (§ 213 Abs. 2 Z 1)", hits)["citations"][0]
+        self.assertEqual((wrong["status"], wrong["hint"]), ("wrong_item", "Z 2"))
+        for text in ("Lieferungen unter 150 000 Euro (§ 213 Abs. 2 Z 2)", "Bau 200 000 Euro (§ 213 Abs. 2 Z 1), sonst 150 000 Euro (§ 213 Abs. 2 Z 2)"):
+            self.assertEqual({c["status"] for c in core.check(text, hits)["citations"]}, {"ok"})
+        self.assertEqual(core.check("§ 213 Abs. 2 Z 7", hits)["citations"][0]["status"], "wrong_item")
+
+    def test_check_accepts_sections_named_in_the_context(self):
+        hits = [{"file": "§ 144 Stillhaltefrist und Zuschlagserteilung", "body": ""}]
+        self.assertEqual(core.check("§ 185 Abs. 1", hits)["citations"][0]["status"], "missing")
+        self.assertEqual(core.check("§ 185 Abs. 1", hits, "§ 185 Abs. 1 (Sektorenauftraggeber): ...")["citations"][0]["status"], "mentioned")
+
+    def test_every_section_is_readable_and_references_exist(self):
+        for name in core.law()["sections"]:
+            self.assertTrue(core.get_section(name)["paragraphs"])
+            core.get_references(name)
+        self.assertIn("§ 151", [r["section"] for r in core.get_references("46")["referred_to_by"]])
+
+
+@unittest.skipUnless(core.land.sections(), "corpus/land missing")
+class StateLawTest(unittest.TestCase):
+    def test_same_number_in_both_laws_is_kept_apart(self):
+        hits = [{"file": "§ 19 x", "body": ""}, {"file": "x", "state": "Wien", "law": "WVRG 2020", "section": "§ 19", "title": "x", "body": ""}]
+        text = "Die Frist beträgt 10 Tage (§ 19 Abs. 1 WVRG 2020, [2] § 19 Abs. 99). Schwellenwerte: § 19 Abs. 1 BVergG 2018. § 24 K-VergRG 2018."
+        got = [(c["section"], c["absatz"], c["status"]) for c in core.check(text, hits)["citations"]]
+        self.assertEqual(got, [("WVRG 2020 § 19", "1", "ok"), ("WVRG 2020 § 19", "99", "missing"), ("K-VergRG 2018 § 24", None, "missing"), ("§ 19", "1", "ok")])
+
+    def test_wrong_source_is_found(self):
+        hits = [{"file": "x", "state": "Vorarlberg", "law": "Vlbg. VNG", "section": s, "title": "x", "body": b} for s, b in (("§ 1", "Geltung"), ("§ 7", "Fristen, siehe § 4"))]
+        got = core.check("Zehn Tage [2] § 1 Abs. 1 Vlbg. VNG. Gilt für Gemeinden [1] § 1 Vlbg. VNG.", hits)["citations"]
+        self.assertEqual([(c["status"], c.get("hint")) for c in got], [("wrong_source", "§ 7"), ("ok", None)])
+
+    def test_states(self):
+        self.assertEqual(core.land.wanted("Frist für die Nachprüfung in Wiener Neustadt"), ["Niederösterreich"])
+        self.assertEqual(core.land.wanted("Nachprüfung gegen ein Bundesministerium in Wien"), [])
+        self.assertEqual(len(core.land.wanted("Kann man die Entscheidung unserer Gemeinde anfechten?")), 9)
+        self.assertEqual(core.land.wanted("Darf die Stadt Wien direkt vergeben?"), [])
+
+    def test_every_state_section_opens(self):
+        for name in core.land.sections():
+            self.assertTrue(core.get_section(name)["paragraphs"])
+
+
+if __name__ == "__main__":
+    unittest.main()

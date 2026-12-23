@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vergaberecht fragen</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<header>
+  <h1>Vergaberecht fragen</h1>
+  <nav aria-label="Ansicht"><a href="#" aria-current="page">Frage stellen</a> <a href="#gesetz">Gesetz ansehen</a></nav>
+  <p id="state" role="status"></p>
+</header>
+<main>
+  <section class="ask" aria-label="Frage und Antwort">
+    <form id="form">
+      <label for="question">Ihre Frage zum Vergaberecht</label>
+      <textarea id="question" rows="3" maxlength="1000" required></textarea>
+      <div class="row">
+        <fieldset>
+          <legend>Auftraggeber</legend>
+          <label><input type="radio" name="audience" value="auto" checked> Automatisch</label>
+          <label><input type="radio" name="audience" value="public"> Öffentliche</label>
+          <label><input type="radio" name="audience" value="sectors"> Sektoren</label>
+        </fieldset>
+        <label class="agent"><input type="checkbox" id="agent"> Gründlich suchen</label>
+        <button id="submit">Fragen</button>
+      </div>
+    </form>
+    <div id="examples">
+      <h2>Zum Beispiel</h2>
+      <button type="button">Bis zu welchem Betrag ist eine Direktvergabe erlaubt?</button>
+      <button type="button">Wie lange ist die Stillhaltefrist bei elektronischer Mitteilung?</button>
+      <button type="button">Wann muss ein Angebot ausgeschieden werden?</button>
+    </div>
+    <article id="result" hidden>
+      <h2 id="asked"></h2>
+      <ol id="steps" hidden></ol>
+      <div id="decision" hidden></div>
+      <p id="progress" role="status"></p>
+      <div id="answer"></div>
+      <p id="check" hidden></p>
+      <h3>Verwendete Bestimmungen</h3>
+      <ul id="sources"></ul>
+      <div id="feedback" hidden></div>
+    </article>
+  </section>
+  <section id="map" aria-label="Aufbau des Gesetzes" hidden>
+    <fieldset>
+      <legend>Gesetz</legend>
+      <label><input type="radio" name="law" value="bund" checked> BVergG 2018</label>
+      <label><input type="radio" name="law" value="land"> Landesgesetze zur Nachprüfung</label>
+    </fieldset>
+    <fieldset>
+      <legend>Ansicht</legend>
+      <label><input type="radio" name="view" value="bubbles" checked> Blasen</label>
+      <label><input type="radio" name="view" value="tree"> Baum</label>
+    </fieldset>
+    <div id="bubbleview">
+      <div id="bubbles"><svg aria-hidden="true"><g id="dots"></g></svg><div id="labels"></div></div>
+      <p id="hint"></p>
+      <ol id="path" aria-label="Sie sind hier"></ol>
+      <ul id="others"></ul>
+      <p class="note">Je größer die Blase, desto länger der Gesetzestext. Mit dem Mausrad oder zwei Fingern zoomen, mit der Maus ziehen.</p>
+    </div>
+    <div id="treeview" hidden>
+      <label for="find">Nach Paragraf oder Titel filtern</label>
+      <input id="find" type="search" placeholder="zum Beispiel 144 oder Stillhaltefrist" autocomplete="off">
+      <p id="found" role="status"></p>
+      <ul id="tree"></ul>
+    </div>
+  </section>
+  <aside id="reader" aria-label="Gesetzestext" hidden>
+    <button type="button" id="close">Schließen</button>
+    <div id="text" tabindex="-1"></div>
+  </aside>
+</main>
+<footer>Automatisch erstellt, keine Rechtsberatung. Maßgeblich ist der Text im RIS. Fragen werden nicht gespeichert. <span id="source"></span></footer>
+<script src="app.js"></script>
+<script src="map.js"></script>
+</body>
+</html>

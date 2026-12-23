@@ -1,0 +1,149 @@
+{
+ "description": "Fragen mit exakter Lösung; evidence steht wörtlich im Paragrafen (geprüft), nicht juristisch durchgesehen",
+ "questions": [
+  {
+   "id": 1,
+   "category": "betrag",
+   "question": "Dürfen wir als Stadt eine Straßensanierung um 195 000 Euro direkt vergeben?",
+   "section": "§ 46",
+   "evidence": "bei Bauaufträgen der geschätzte Auftragswert 200 000 Euro",
+   "values": [],
+   "answer": "Ja, bei Bauaufträgen ist die Direktvergabe unter 200 000 Euro zulässig."
+  },
+  {
+   "id": 2,
+   "category": "betrag",
+   "question": "Darf eine Gemeinde einen Kanalbau um 350 000 Euro direkt vergeben, ohne etwas bekannt zu machen?",
+   "section": "§ 46",
+   "evidence": "bei Bauaufträgen der geschätzte Auftragswert 200 000 Euro",
+   "values": [],
+   "answer": "Nein, ohne Bekanntmachung nur unter 200 000 Euro."
+  },
+  {
+   "id": 3,
+   "category": "betrag",
+   "question": "Dürfen wir einen Bauauftrag um 2,3 Millionen Euro mit Direktvergabe mit vorheriger Bekanntmachung vergeben?",
+   "section": "§ 47",
+   "evidence": "bei Bauaufträgen 2 000 000 Euro nicht erreicht",
+   "values": [],
+   "answer": "Nein, nur unter 2 000 000 Euro."
+  },
+  {
+   "id": 4,
+   "category": "betrag",
+   "question": "Ist bei einem Bauauftrag um 1,8 Millionen Euro ein nicht offenes Verfahren ohne vorherige Bekanntmachung möglich?",
+   "section": "§ 43",
+   "evidence": "2 000 000 Euro nicht erreicht",
+   "values": [],
+   "answer": "Ja, unter 2 000 000 Euro, wenn genügend geeignete Unternehmer bekannt sind."
+  },
+  {
+   "id": 5,
+   "category": "betrag",
+   "question": "Muss ich mich bei einer Direktvergabe um 45 000 Euro um drei Angebote bemühen?",
+   "section": "§ 46",
+   "evidence": "Übersteigt der geschätzte Auftragswert 50 000 Euro",
+   "values": [],
+   "answer": "Nein, diese Pflicht gilt erst, wenn der Wert 50 000 Euro übersteigt."
+  },
+  {
+   "id": 6,
+   "category": "betrag",
+   "question": "Darf ein Sektorenauftraggeber Dienstleistungen um 160 000 Euro direkt vergeben?",
+   "section": "§ 213",
+   "evidence": "der geschätzte Auftragswert 150 000 Euro nicht erreicht",
+   "values": [],
+   "answer": "Nein, nur unter 150 000 Euro (mit vorheriger Bekanntmachung unter 200 000 Euro)."
+  },
+  {
+   "id": 7,
+   "category": "frist",
+   "question": "Reicht im offenen Verfahren im Oberschwellenbereich eine Angebotsfrist von 25 Tagen, wenn nichts dringend ist und keine Vorinformation veröffentlicht wurde?",
+   "section": "§ 71",
+   "evidence": "(Angebotsfrist) mindestens 30 Tage",
+   "values": [],
+   "answer": "Nein, mindestens 30 Tage."
+  },
+  {
+   "id": 8,
+   "category": "frist",
+   "question": "Reicht im offenen Verfahren im Unterschwellenbereich eine Angebotsfrist von 22 Tagen?",
+   "section": "§ 76",
+   "evidence": "festzusetzende Angebotsfrist mindestens 20 Tage",
+   "values": [],
+   "answer": "Ja, mindestens 20 Tage sind nötig."
+  },
+  {
+   "id": 9,
+   "category": "frist",
+   "question": "Darf der Zuschlag acht Tage nach elektronischer Mitteilung der Zuschlagsentscheidung erteilt werden?",
+   "section": "§ 144",
+   "evidence": "auf elektronischem Weg 10 Tage",
+   "values": [],
+   "answer": "Nein, die Stillhaltefrist beträgt 10 Tage; vorher wäre der Zuschlag absolut nichtig."
+  },
+  {
+   "id": 10,
+   "category": "frist",
+   "question": "Darf eine Rahmenvereinbarung eines öffentlichen Auftraggebers ohne besonderen Grund sechs Jahre laufen?",
+   "section": "§ 154",
+   "evidence": "Die Laufzeit einer Rahmenvereinbarung darf vier Jahre nicht überschreiten",
+   "values": [],
+   "answer": "Nein, höchstens vier Jahre, länger nur bei sachlicher Rechtfertigung im Ausnahmefall."
+  },
+  {
+   "id": 11,
+   "category": "frist",
+   "question": "Darf ein Sektorenauftraggeber eine Rahmenvereinbarung über sieben Jahre abschließen?",
+   "section": "§ 315",
+   "evidence": "Die Laufzeit einer Rahmenvereinbarung darf acht Jahre nicht überschreiten",
+   "values": [],
+   "answer": "Ja, bis zu acht Jahre."
+  },
+  {
+   "id": 12,
+   "category": "frist",
+   "question": "Darf ohne zwingenden Grund eine Zuschlagsfrist von sechs Monaten festgelegt werden?",
+   "section": "§ 131",
+   "evidence": "Sie darf fünf Monate nicht überschreiten",
+   "values": [],
+   "answer": "Nein, höchstens fünf Monate; bis zu sieben Monate nur aus zwingenden Gründen im Einzelfall."
+  },
+  {
+   "id": 13,
+   "category": "frist",
+   "question": "Ist eine sieben Monate alte Auskunft aus der Verwaltungsstrafevidenz als Nachweis noch gültig?",
+   "section": "§ 82",
+   "evidence": "nicht älter als sechs Monate sein",
+   "values": [],
+   "answer": "Nein, sie darf nicht älter als sechs Monate sein."
+  },
+  {
+   "id": 14,
+   "category": "frist",
+   "question": "Darf im Vertrag ohne besonderen Grund eine Zahlungsfrist von 45 Tagen vereinbart werden?",
+   "section": "§ 100",
+   "evidence": "Die Zahlungsfrist darf 30 Tage nicht übersteigen",
+   "values": [],
+   "answer": "Nein, grundsätzlich höchstens 30 Tage; länger (bis 60 Tage) nur bei sachlicher Rechtfertigung."
+  },
+  {
+   "id": 15,
+   "category": "anzahl",
+   "question": "Dürfen für einen Bauauftrag Referenzen aus den letzten vier Jahren verlangt werden?",
+   "section": "Anl. 11",
+   "evidence": "in den letzten fünf Jahren erbrachten Bauleistungen",
+   "values": [],
+   "answer": "Ja, Bauleistungen der letzten fünf Jahre dürfen verlangt werden."
+  },
+  {
+   "id": 16,
+   "category": "anzahl",
+   "question": "Darf bei einem Auftragswert von einer Million Euro ein Mindestjahresumsatz von drei Millionen Euro verlangt werden, wenn keine besonderen Risiken bestehen?",
+   "section": "Anl. 10",
+   "evidence": "darf nicht das Zweifache des geschätzten Auftragswertes überschreiten",
+   "values": [],
+   "answer": "Nein, höchstens das Zweifache, also zwei Millionen Euro."
+  }
+ ]
+}

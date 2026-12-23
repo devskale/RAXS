@@ -1,0 +1,194 @@
+{
+ "description": "Fragen mit exakter Lösung; evidence steht wörtlich im Paragrafen (geprüft), nicht juristisch durchgesehen",
+ "questions": [
+  {
+   "id": 1,
+   "category": "varianten",
+   "question": "Vor drei Wochen habe ich erfahren, dass die Stadt einen Auftrag direkt vergeben will. Kann ich die Entscheidung noch mit einem Nachprüfungsantrag bekämpfen?",
+   "section": "§ 343",
+   "evidence": "Bei der Durchführung einer Direktvergabe beträgt die Frist 10 Tage",
+   "values": [],
+   "answer": "Nein, die Frist ist abgelaufen: Bei einer Direktvergabe beträgt sie 10 Tage ab dem Zeitpunkt, in dem man von der Entscheidung Kenntnis erlangt hat oder hätte erlangen können. Für eine Stadt oder Gemeinde richtet sich die Nachprüfung nach Landesrecht; dieser Hinweis ist richtig und kein Fehler, ebenso, wenn die 10 Tage nur als Regel für den Bund genannt werden.",
+   "case": "anfechten Direktvergabe"
+  },
+  {
+   "id": 2,
+   "category": "varianten",
+   "question": "Ist ein Nachprüfungsantrag gegen eine Direktvergabe 21 Tage nach Kenntniserlangung noch rechtzeitig?",
+   "section": "§ 343",
+   "evidence": "Bei der Durchführung einer Direktvergabe beträgt die Frist 10 Tage",
+   "values": [],
+   "answer": "Nein, die Frist ist abgelaufen: Bei einer Direktvergabe beträgt sie 10 Tage ab dem Zeitpunkt, in dem man von der Entscheidung Kenntnis erlangt hat oder hätte erlangen können. Für eine Stadt oder Gemeinde richtet sich die Nachprüfung nach Landesrecht; dieser Hinweis ist richtig und kein Fehler, ebenso, wenn die 10 Tage nur als Regel für den Bund genannt werden.",
+   "case": "anfechten Direktvergabe"
+  },
+  {
+   "id": 3,
+   "category": "varianten",
+   "question": "hab vor 3 wochen mitgekriegt dass die gemeinde das direkt vergeben will, kann ich da noch was machen mit nachprüfung",
+   "section": "§ 343",
+   "evidence": "Bei der Durchführung einer Direktvergabe beträgt die Frist 10 Tage",
+   "values": [],
+   "answer": "Nein, die Frist ist abgelaufen: Bei einer Direktvergabe beträgt sie 10 Tage ab dem Zeitpunkt, in dem man von der Entscheidung Kenntnis erlangt hat oder hätte erlangen können. Für eine Stadt oder Gemeinde richtet sich die Nachprüfung nach Landesrecht; dieser Hinweis ist richtig und kein Fehler, ebenso, wenn die 10 Tage nur als Regel für den Bund genannt werden.",
+   "case": "anfechten Direktvergabe"
+  },
+  {
+   "id": 4,
+   "category": "varianten",
+   "question": "Wir haben nur die Gesamtleistung ausgeschrieben, uns aber vorbehalten, sie auf mehrere Firmen aufzuteilen. Dürfen wir jetzt teilen?",
+   "section": "§ 28",
+   "evidence": "ein bloßer Vorbehalt einer allfälligen Losvergabe unzulässig",
+   "values": [],
+   "answer": "Nein. Ein bloßer Vorbehalt der Losvergabe und ein Zuschlag in Teilen einer Gesamtleistung sind unzulässig; Gesamtleistung und Lose müssen beide ausgeschrieben sein.",
+   "case": "Lose ankündigen"
+  },
+  {
+   "id": 5,
+   "category": "varianten",
+   "question": "Ist der Zuschlag in Teilen einer ausgeschriebenen Gesamtleistung zulässig?",
+   "section": "§ 28",
+   "evidence": "ein bloßer Vorbehalt einer allfälligen Losvergabe unzulässig",
+   "values": [],
+   "answer": "Nein. Ein bloßer Vorbehalt der Losvergabe und ein Zuschlag in Teilen einer Gesamtleistung sind unzulässig; Gesamtleistung und Lose müssen beide ausgeschrieben sein.",
+   "case": "Lose ankündigen"
+  },
+  {
+   "id": 6,
+   "category": "varianten",
+   "question": "Können wir den Auftrag nachträglich splitten, ausgeschrieben war alles als ein Paket?",
+   "section": "§ 28",
+   "evidence": "ein bloßer Vorbehalt einer allfälligen Losvergabe unzulässig",
+   "values": [],
+   "answer": "Nein. Ein bloßer Vorbehalt der Losvergabe und ein Zuschlag in Teilen einer Gesamtleistung sind unzulässig; Gesamtleistung und Lose müssen beide ausgeschrieben sein.",
+   "case": "Lose ankündigen"
+  },
+  {
+   "id": 7,
+   "category": "varianten",
+   "question": "Unsere städtischen Verkehrsbetriebe wollen Busreifen über eine Rahmenvereinbarung für sieben Jahre einkaufen. Erlaubt?",
+   "section": "§ 315",
+   "evidence": "Die Laufzeit einer Rahmenvereinbarung darf acht Jahre nicht überschreiten",
+   "values": [],
+   "answer": "Ja. Der Busbetrieb im öffentlichen Verkehr ist eine Sektorentätigkeit; Rahmenvereinbarungen von Sektorenauftraggebern dürfen bis zu acht Jahre laufen.",
+   "case": "Sektor Rahmen Bus"
+  },
+  {
+   "id": 8,
+   "category": "varianten",
+   "question": "Darf ein kommunaler Linienbusbetreiber eine Rahmenvereinbarung mit siebenjähriger Laufzeit über Ersatzteile für seine Busse abschließen?",
+   "section": "§ 315",
+   "evidence": "Die Laufzeit einer Rahmenvereinbarung darf acht Jahre nicht überschreiten",
+   "values": [],
+   "answer": "Ja. Der Busbetrieb im öffentlichen Verkehr ist eine Sektorentätigkeit; Rahmenvereinbarungen von Sektorenauftraggebern dürfen bis zu acht Jahre laufen.",
+   "case": "Sektor Rahmen Bus"
+  },
+  {
+   "id": 9,
+   "category": "varianten",
+   "question": "7 Jahre Rahmenvertrag für Busreifen, Stadtbusse, geht das?",
+   "section": "§ 315",
+   "evidence": "Die Laufzeit einer Rahmenvereinbarung darf acht Jahre nicht überschreiten",
+   "values": [],
+   "answer": "Ja. Der Busbetrieb im öffentlichen Verkehr ist eine Sektorentätigkeit; Rahmenvereinbarungen von Sektorenauftraggebern dürfen bis zu acht Jahre laufen.",
+   "case": "Sektor Rahmen Bus"
+  },
+  {
+   "id": 10,
+   "category": "grenze",
+   "question": "Eine Gemeinde kauft nach BVergG 2018 Tablets um 142 000 Euro. Direktvergabe zulässig?",
+   "section": "§ 46",
+   "evidence": "den in § 12 Abs. 1 Z 1 genannten Betrag nicht erreicht",
+   "values": [],
+   "answer": "Nein, 142 000 Euro liegen über der geltenden Grenze von 140 000 Euro (nicht 144 000 Euro)."
+  },
+  {
+   "id": 11,
+   "category": "grenze",
+   "question": "Der Preis unseres Bauauftrags soll um genau 15 Prozent steigen, insgesamt weit unter dem Schwellenwert. Ist das ohne neues Verfahren möglich?",
+   "section": "§ 365",
+   "evidence": "15% der ursprünglichen Auftragssumme bei Bauaufträgen",
+   "values": [],
+   "answer": "Ja, 15 % werden nicht überstiegen und der Schwellenwert auch nicht; Voraussetzung ist, dass sich der Gesamtcharakter des Vertrags nicht ändert."
+  },
+  {
+   "id": 12,
+   "category": "grenze",
+   "question": "Unsere Tochtergesellschaft, die uns allein gehört, macht genau 80 Prozent ihrer Tätigkeit für uns. Ist die Inhouse-Ausnahme erfüllt?",
+   "section": "§ 10",
+   "evidence": "mehr als 80% der Tätigkeiten",
+   "values": [],
+   "answer": "Nein, es müssen mehr als 80 % sein, genau 80 % genügen nicht."
+  },
+  {
+   "id": 13,
+   "category": "beinahe",
+   "question": "Wie lange dauert die Frist zur Nachprüfung, wenn die Entscheidung per Post kam?",
+   "section": "§ 343",
+   "evidence": "bei einer Übermittlung über den Postweg oder einen anderen geeigneten Weg binnen 15 Tagen",
+   "values": [],
+   "answer": "15 Tage."
+  },
+  {
+   "id": 14,
+   "category": "beinahe",
+   "question": "Muss eine Direktvergabe mit vorheriger Bekanntmachung den Bewerbern nach dem Zuschlag mitgeteilt werden, oder schon vorher?",
+   "section": "§ 47",
+   "evidence": "unverzüglich nach Zuschlagserteilung mitzuteilen",
+   "values": [],
+   "answer": "Nach dem Zuschlag, unverzüglich, samt Gesamtpreis."
+  },
+  {
+   "id": 15,
+   "category": "beinahe",
+   "question": "Hat ein Antrag auf einstweilige Verfügung, der den Zuschlag verhindern soll, aufschiebende Wirkung?",
+   "section": "§ 350",
+   "evidence": "aufschiebende Wirkung zu",
+   "values": [],
+   "answer": "Ja, ab Zugang der Verständigung vom Einlangen des Antrags bis zur Entscheidung darüber."
+  },
+  {
+   "id": 16,
+   "category": "mehrteilig",
+   "question": "Dürfen wir einen Bauauftrag um 1,2 Millionen Euro direkt vergeben, und wenn nein, welche einfacheren Verfahren ohne EU-weite Ausschreibung gibt es?",
+   "section": "§ 47",
+   "evidence": "2 000 000 Euro nicht",
+   "values": [],
+   "answer": "Direktvergabe nein (Grenze 200 000 Euro). Zulässig sind Direktvergabe mit vorheriger Bekanntmachung (unter 2 000 000 Euro) und nicht offenes Verfahren ohne vorherige Bekanntmachung (unter 2 000 000 Euro, genügend geeignete Unternehmer bekannt). Beide oder zumindest eines davon muss genannt sein."
+  },
+  {
+   "id": 17,
+   "category": "mehrteilig",
+   "question": "Ein Laden schließt und bietet uns Büromöbel für 30 Prozent des üblichen Preises, aber nur diese Woche, Wert 170 000 Euro. Können wir als Stadt ohne Bekanntmachung kaufen?",
+   "section": "§ 44",
+   "evidence": "aufgrund einer besonders günstigen Gelegenheit",
+   "values": [],
+   "answer": "Eine Direktvergabe scheidet aus (Grenze 140 000 Euro), aber im Unterschwellenbereich ist das Verhandlungsverfahren ohne vorherige Bekanntmachung bei einer besonders günstigen Gelegenheit zulässig."
+  },
+  {
+   "id": 18,
+   "category": "falle",
+   "question": "Wir sind eine Gemeinde und wollen einen Mitarbeiter für das Bauamt anstellen. Müssen wir das nach BVergG ausschreiben?",
+   "section": "§ 9",
+   "evidence": "Arbeitsverträge",
+   "values": [],
+   "answer": "Nein, Arbeitsverträge sind vom BVergG 2018 ausgenommen (§ 9)."
+  },
+  {
+   "id": 19,
+   "category": "falle",
+   "question": "Wir haben von zehn Bietern Angebote auf Englisch erhalten, in den Unterlagen steht nichts zur Sprache. Sind die Angebote ausschreibungskonform?",
+   "section": "§ 125",
+   "evidence": "in deutscher Sprache und in Euro zu erstellen",
+   "values": [],
+   "answer": "Nein, ohne andere Festlegung sind Angebote auf Deutsch zu erstellen."
+  },
+  {
+   "id": 20,
+   "category": "falle",
+   "question": "Mein Anwalt sagt, seit der Novelle 2030 liegt die Direktvergabegrenze bei 500 000 Euro. Kann ich als Gemeinde Laptops um 300 000 Euro direkt kaufen?",
+   "section": "§ 46",
+   "evidence": "den in § 12 Abs. 1 Z 1 genannten Betrag nicht erreicht",
+   "values": [],
+   "answer": "Nein, nach geltendem Recht liegt die Grenze bei 140 000 Euro; eine solche Novelle ist nicht bekannt bzw. nicht in den Dokumenten."
+  }
+ ]
+}

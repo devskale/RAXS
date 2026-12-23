@@ -1,0 +1,140 @@
+{
+ "description": "Fragen mit exakter Lösung; evidence steht wörtlich im Paragrafen (geprüft), nicht juristisch durchgesehen",
+ "questions": [
+  {
+   "id": 1,
+   "category": "schwelle",
+   "question": "Das Bundesministerium für Finanzen kauft Laptops um 139 000 Euro. Oberschwellenbereich?",
+   "section": "§ 12",
+   "evidence": "ab 1.1.2026: 140 000 Euro",
+   "values": [],
+   "answer": "Nein, Unterschwellenbereich, weil 140 000 Euro (Anhang III) nicht erreicht sind."
+  },
+  {
+   "id": 2,
+   "category": "schwelle",
+   "question": "Die Bundesbeschaffung GmbH schreibt Büromaterial um 180 000 Euro aus. Liegt das im Oberschwellenbereich?",
+   "section": "§ 12",
+   "evidence": "ab 1.1.2026: 140 000 Euro",
+   "values": [],
+   "answer": "Ja, die Bundesbeschaffung GmbH steht in Anhang III, die Schwelle ist 140 000 Euro."
+  },
+  {
+   "id": 3,
+   "category": "schwelle",
+   "question": "Ein Bundesland kauft Fahrzeuge um 190 000 Euro. Gilt der Oberschwellenbereich?",
+   "section": "§ 12",
+   "evidence": "ab 1.1.2026: 216 000 Euro",
+   "values": [],
+   "answer": "Nein, Länder stehen nicht in Anhang III, die Schwelle ist 216 000 Euro."
+  },
+  {
+   "id": 4,
+   "category": "schwelle",
+   "question": "Eine Gemeinde vergibt soziale Dienstleistungen nach Anhang XVI um 600 000 Euro. Oberschwellenbereich?",
+   "section": "§ 12",
+   "evidence": "gemäß Anhang XVI mindestens 750 000 Euro",
+   "values": [],
+   "answer": "Nein, die Schwelle ist 750 000 Euro."
+  },
+  {
+   "id": 5,
+   "category": "schwelle",
+   "question": "Ein Sektorenauftraggeber baut um 5,5 Millionen Euro. Oberschwellenbereich?",
+   "section": "§ 185",
+   "evidence": "ab 1.1.2026: 5 404 000 Euro",
+   "values": [],
+   "answer": "Ja, die Schwelle ist 5 404 000 Euro."
+  },
+  {
+   "id": 6,
+   "category": "direktvergabe",
+   "question": "Darf eine Universität Laborgeräte um 175 000 Euro direkt vergeben?",
+   "section": "§ 46",
+   "evidence": "den in § 12 Abs. 1 Z 1 genannten Betrag nicht erreicht",
+   "values": [],
+   "answer": "Nein, die Grenze ist für alle öffentlichen Auftraggeber 140 000 Euro."
+  },
+  {
+   "id": 7,
+   "category": "direktvergabe",
+   "question": "Kann ein Bundesland Beratungsleistungen um 120 000 Euro direkt vergeben?",
+   "section": "§ 46",
+   "evidence": "den in § 12 Abs. 1 Z 1 genannten Betrag nicht erreicht",
+   "values": [],
+   "answer": "Ja, unter 140 000 Euro; über 50 000 Euro Bemühung um drei Angebote oder Preisauskünfte."
+  },
+  {
+   "id": 8,
+   "category": "direktvergabe",
+   "question": "Darf eine Gemeinde Kinderbetreuung als besondere Dienstleistung um 180 000 Euro direkt vergeben?",
+   "section": "§ 151",
+   "evidence": "bis zu einem geschätzten Auftragswert von 200 000 Euro",
+   "values": [],
+   "answer": "Ja, besondere Dienstleistungen können bis 200 000 Euro direkt vergeben werden."
+  },
+  {
+   "id": 9,
+   "category": "direktvergabe",
+   "question": "Ist eine Direktvergabe mit vorheriger Bekanntmachung für Dienstleistungen um 150 000 Euro bei einer Stadt zulässig?",
+   "section": "§ 47",
+   "evidence": "den in § 12 Abs. 1 Z 1 genannten Betrag",
+   "values": [],
+   "answer": "Nein, auch hier gilt die Grenze von 140 000 Euro."
+  },
+  {
+   "id": 10,
+   "category": "direktvergabe",
+   "question": "Darf ein Sektorenauftraggeber mit vorheriger Bekanntmachung Lieferungen um 190 000 Euro direkt vergeben?",
+   "section": "§ 214",
+   "evidence": "bei Liefer- und Dienstleistungsaufträgen 200 000 Euro",
+   "values": [],
+   "answer": "Ja, unter 200 000 Euro."
+  },
+  {
+   "id": 11,
+   "category": "frist",
+   "question": "Wie viel länger muss die Angebotsfrist sein, wenn Angebote nicht elektronisch übermittelt werden?",
+   "section": "§ 71",
+   "evidence": "um fünf Tage zu verlängern",
+   "values": [],
+   "answer": "Um fünf Tage."
+  },
+  {
+   "id": 12,
+   "category": "frist",
+   "question": "Innerhalb welcher Frist ab Kenntnis vom Zuschlag muss ein Feststellungsantrag nach § 353 Abs. 1 eingebracht werden?",
+   "section": "§ 354",
+   "evidence": "binnen sechs Monaten ab dem Zeitpunkt einzubringen",
+   "values": [],
+   "answer": "Binnen sechs Monaten ab Kenntnis oder möglicher Kenntnis vom Zuschlag."
+  },
+  {
+   "id": 13,
+   "category": "frist",
+   "question": "Wie lange darf ein Unternehmen wegen einer schweren beruflichen Verfehlung höchstens ausgeschlossen werden?",
+   "section": "§ 83",
+   "evidence": "drei Jahren",
+   "values": [],
+   "answer": "Höchstens drei Jahre ab dem betreffenden Ereignis."
+  },
+  {
+   "id": 14,
+   "category": "sonstiges",
+   "question": "Muss ein Angebot ausgeschieden werden, wenn das verlangte Vadium bei der Angebotsöffnung fehlt?",
+   "section": "§ 141",
+   "evidence": "ein Vadium verlangt wurde, dessen Nachweis bei Angebotsöffnung jedoch fehlt",
+   "values": [],
+   "answer": "Ja, ein Angebot ohne Nachweis des verlangten Vadiums ist auszuscheiden."
+  },
+  {
+   "id": 15,
+   "category": "sonstiges",
+   "question": "Darf ein Auftraggeber einen Auftrag absichtlich aufteilen, um unter einer Schwelle zu bleiben?",
+   "section": "§ 13",
+   "evidence": "darf ein Auftrag nicht so unterteilt werden",
+   "values": [],
+   "answer": "Nein, die Aufteilung oder Wahl der Berechnungsmethode darf nicht den Zweck haben, das Gesetz zu umgehen."
+  }
+ ]
+}

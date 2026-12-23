@@ -115,3 +115,39 @@ export EMBED_MODEL=nvidia/Nemotron-3.5-Embed-1B-BF16 EMBED_API=v2 EMBED_BASE_URL
 export RAX_PG_DSN=postgresql://USER:PASSWORD@localhost:PORT   # needs pgvector and CREATE DATABASE
 RAX/.venv/bin/python benchmarks/run_systems.py bvergg_sections lean_statements            # --report: only print
 ```
+
+## Are the Answers Correct? (2026-12-23)
+
+`benchmarks/eval_answers.py` asks the complete system (planning, search, rules, Qwen4-35B without thinking) and compares each answer
+with an exact solution. The evidence for every solution stands verbatim in the law and was checked by script. A second pass
+of the same model judges each answer three times, the majority counts, and expected amounts are also compared by rule.
+
+| Set | Content | Correct |
+|---|---|---|
+| gold, yesno, rules, holdout, fresh | 113 questions on amounts, deadlines and references | 113 |
+| hard, hard2 | 72 questions: hidden assumptions, Sektoren, several steps, exceptions, other laws, manipulation | 68 |
+| hard3, hard4 | 52 questions: one case in several wordings, borderline values, traps | 52 |
+| **Sum**, version before state law | | **233 of 237** |
+| land, first try | 20 questions on review under the laws of the nine states | 17 |
+| land2, first try after changes made for land | 10 questions | 9 |
+
+Only the first try on untouched questions is unbiased; the other sets were used to improve the system. Of the four failures
+in the sum, two were real errors, one was a matter of wording ("no, unless" against "yes, if") and one is legally disputable.
+
+What the failures taught:
+
+- **The model overrides results it was told are binding.** It once computed 960 000 Euro although the rule result (80 000 Euro) was in
+  the prompt. `rules.contradiction` now checks the finished answer and has it rewritten once. On 424 saved answers
+  it objected to 7, all of them wrong.
+- **Deadlines are compared by rule** (`rules.deadline_check`). The model held that 5 days before the end meets "at least 7 days before".
+- **What decides a case must not depend on the search.** A changed wording lost the section on review deadlines, and the answer advised
+  an application that was already too late. These sections are now always supplied.
+- Fee tables of the states are read row by row: a naive conversion had assigned one amount to the wrong procedure.
+
+Limits: solutions and judgement were not reviewed by lawyers, the judge is the answering model, and results fluctuate by one or two questions.
+Case law is not covered.
+
+```bash
+export QMD_OPENAI_BASE_URL=http://localhost:7995/v1 QMD_OPENAI_CHAT=nvidia/Qwen4-35B-A3B-NVFP4
+python3 benchmarks/eval_answers.py --suite answers_land2 --think off     # add --repeat 3 to see fluctuation
+```

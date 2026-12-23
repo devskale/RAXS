@@ -27,6 +27,13 @@ Messen: `python3 benchmarks/eval_retrieval.py --engine qmd --mode ask`
 
 - `qmd_client.py`: dünner Wrapper um das QMD-CLI
 - `ask.py`: Retrieval + Antwort; Env `QMD_OPENAI_BASE_URL`, `QMD_OPENAI_CHAT`, optional `QMD_OPENAI_KEY`
+- `amounts.py`: geltende Schwellenwerte per Regel aus den RIS-Anmerkungen (im Gesetzestext stehen noch die Beträge von 2018)
+- `plan.py`: zerlegt einen Fall vor der Suche in Rechtsfragen und erkennt Sektorentätigkeiten (Sprachmodell, fällt sichtbar auf die einfache Suche zurück)
+- `rules.py`: Auftragswert aus Laufzeit, Optionen, Umsatzsteuer oder Stückpreis, dann Ober-/Unterschwellenbereich und Direktvergabe, ohne Sprachmodell
+- `land.py`: Landesgesetze zur Nachprüfung (Städte, Gemeinden, Länder). Das Bundesland erkennt eine Regel am Ortsnamen; ist keines genannt, werden alle neun verglichen.
+  Eigener Index `land.sqlite`, damit Landesrecht nie Treffer im BVergG verdrängt: `setup_land.sh`
+- `words.py`: lädt die Wortlisten aus `config/question_words.json` und `config/bundeslaender.json`
+- `citations.py`: liest Verweise wie „§§ 4 Abs. 1, 5 bis 10“
 - `CHUNKING.md`, `COMPARISON.md`, `OPTIONS.md`: historische Analysen zu einem gepatchten QMD v2.5.2
 
 `search` (BM25) läuft ohne Modelle, verlangt aber jedes Wort der Anfrage und findet bei ganzen Fragen meist nichts.
