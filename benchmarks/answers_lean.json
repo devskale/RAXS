@@ -1,0 +1,1571 @@
+{
+ "description": "Die 174 eindeutigen Prüffälle aus lean4austrianlaw (Stand 01df8f2; reports/eignungsregeln, nachweisregeln, signaturregeln), als eigenständige Fragen formuliert. Ja oder Nein stammt aus Lean (Feld lean), nicht juristisch durchgesehen. category sagt, worauf sich die Lösung stützt: gesetz, rechtsprechung (auch Erläuterungen), anderes gesetz, lesart (Auslegung in Lean), sachverhalt (folgt aus Ausschreibung und Sachverhalt)",
+ "questions": [
+  {
+   "id": 1,
+   "lean": "E-N-spät-ohne",
+   "category": "rechtsprechung",
+   "question": "Offenes Verfahren, eingeleitet im August 2025, Angebotsöffnung am 15.10.2025. Ein Bieter reicht fristgerecht eine Bankerklärung vom 21.10.2025 nach, die über den Tag der Angebotsöffnung nichts aussagt. Ist dieser Nachweis der Leistungsfähigkeit verwendbar?",
+   "section": "§ 79",
+   "values": [],
+   "answer": "Nein. Die Eignung muss nach der damaligen Fassung zum Zeitpunkt der Angebotsöffnung vorliegen; ein später ausgestellter Nachweis ohne Aussage über diesen Tag belegt das nicht."
+  },
+  {
+   "id": 2,
+   "lean": "E-N-spät-neu",
+   "category": "gesetz",
+   "question": "Offenes Verfahren, eingeleitet im August 2026, Angebotsöffnung am 15.10.2026. Der Auftraggeber setzt eine Frist zur Vorlage der Nachweise bis 28.10.2026, der Bieter legt eine Strafregisterbescheinigung vom 21.10.2026 vor. Ist sie nach ihrem Datum verwendbar?",
+   "section": "§ 79",
+   "values": [],
+   "answer": "Ja. Für ab 1.3.2026 eingeleitete Verfahren genügt es nach § 79 Abs. 2, dass die Zuverlässigkeit spätestens beim Ablauf der nach § 80 Abs. 3 gesetzten Frist vorliegt."
+  },
+  {
+   "id": 3,
+   "lean": "E-N-Signatur-nach-ohne",
+   "category": "rechtsprechung",
+   "question": "Offenes Verfahren aus 2025, Angebotsöffnung am 15.10.2025, Nachweise dürfen laut Ausschreibung höchstens drei Monate alt sein. Eine Bestätigung der Leistungsfähigkeit ist vom 5.8.2024, elektronisch signiert wurde sie erst am 20.10.2025, über den Tag der Öffnung sagt sie nichts. Ist sie verwendbar?",
+   "section": "§ 79",
+   "values": [],
+   "answer": "Nein. Nach dem Ausstellungsdatum ist sie zu alt, nach dem Signaturdatum zu spät und ohne Aussage über den Tag der Angebotsöffnung."
+  },
+  {
+   "id": 4,
+   "lean": "E-P-Geschäftsführung",
+   "category": "gesetz",
+   "question": "Die Ausschreibung verweist für den Nachweis der Zuverlässigkeit auf § 78 BVergG 2018. Braucht es für die Geschäftsführerin des Bieters einen Strafregisterauszug?",
+   "section": "§ 78",
+   "values": [],
+   "answer": "Ja. Sie ist Mitglied des Leitungsorgans (§ 78 Abs. 2 Z 1)."
+  },
+  {
+   "id": 5,
+   "lean": "E-P-Prokura",
+   "category": "rechtsprechung",
+   "question": "Die Ausschreibung verweist für den Nachweis der Zuverlässigkeit auf § 78 BVergG 2018. Braucht es auch für einen Prokuristen einen Strafregisterauszug?",
+   "section": "§ 78",
+   "values": [],
+   "answer": "Ja. Er hat Vertretungsbefugnis (§ 78 Abs. 2 Z 1)."
+  },
+  {
+   "id": 6,
+   "lean": "E-P-Prokura-tätig",
+   "category": "rechtsprechung",
+   "question": "Die Ausschreibung verlangt Strafregisterauszüge für alle „in der Geschäftsführung tätigen“ Personen. Muss der Bieter auch für seinen Prokuristen einen vorlegen?",
+   "section": "§ 78",
+   "values": [],
+   "answer": "Ja. Prokuristen gelten auch bei dieser Formulierung als erfasst (VwGH 12.9.2016, Ra 2015/04/0081)."
+  },
+  {
+   "id": 7,
+   "lean": "E-P-Prokura-nur",
+   "category": "lesart",
+   "question": "Die Ausschreibung verlangt Strafregisterauszüge ausdrücklich nur für die Geschäftsführung, nicht für andere Personen. Muss der Bieter auch für seinen Prokuristen einen vorlegen?",
+   "section": "§ 78",
+   "values": [],
+   "answer": "Nein. Beschränkt die Ausschreibung den Nachweis ausdrücklich auf die Geschäftsführung, gilt sie."
+  },
+  {
+   "id": 8,
+   "lean": "E-P-ausgeschieden",
+   "category": "gesetz",
+   "question": "Eine frühere Geschäftsführerin des Bieters ist seit Jahren im Firmenbuch gelöscht. Braucht es für sie noch einen Strafregisterauszug?",
+   "section": "§ 78",
+   "values": [],
+   "answer": "Nein. Erfasst sind nur Personen, die dem Organ angehören oder dort Befugnisse haben (§ 78 Abs. 2 Z 1); Ausgeschiedene nicht."
+  },
+  {
+   "id": 9,
+   "lean": "E-P-Aufsichtsrat",
+   "category": "gesetz",
+   "question": "Die Ausschreibung verweist für den Nachweis der Zuverlässigkeit auf § 78 BVergG 2018. Braucht es auch für ein Mitglied des Aufsichtsrats einen Strafregisterauszug?",
+   "section": "§ 78",
+   "values": [],
+   "answer": "Ja. Mitglieder des Aufsichtsorgans sind ausdrücklich erfasst (§ 78 Abs. 2 Z 1)."
+  },
+  {
+   "id": 10,
+   "lean": "E-R-null",
+   "category": "gesetz",
+   "question": "Das Abgabenkonto des Bieters ist ausgeglichen. Ist er wegen eines Abgabenrückstands auszuschließen?",
+   "section": "§ 78",
+   "values": [],
+   "answer": "Nein. Es gibt keinen Rückstand."
+  },
+  {
+   "id": 11,
+   "lean": "E-R-Cent",
+   "category": "gesetz",
+   "question": "Der Bieter hat beim Finanzamt einen Rückstand von zwei Cent, den der Auftraggeber als geringfügig beurteilt. Ist er deswegen auszuschließen?",
+   "section": "§ 78",
+   "values": [],
+   "answer": "Nein. Bei nur geringfügigem Rückstand ist vom Ausschluss Abstand zu nehmen (§ 78 Abs. 4 Z 2)."
+  },
+  {
+   "id": 12,
+   "lean": "E-R-Raten",
+   "category": "gesetz",
+   "question": "Ein Bieter schuldet dem Finanzamt 40.000 Euro, das Finanzamt hat verbindlich Ratenzahlung bewilligt. Ist er wegen des Rückstands auszuschließen?",
+   "section": "§ 78",
+   "values": [],
+   "answer": "Nein. Bei einer verbindlichen Vereinbarung über die Entrichtung ist vom Ausschluss Abstand zu nehmen (§ 78 Abs. 4 Z 1)."
+  },
+  {
+   "id": 13,
+   "lean": "E-R-hoch",
+   "category": "gesetz",
+   "question": "Ein Bieter schuldet dem Finanzamt 40.000 Euro, eine Ratenvereinbarung gibt es nicht. Für dieses Unternehmen ist der Betrag nicht geringfügig, und andere Gründe gegen den Ausschluss gibt es nicht. Ist er auszuschließen?",
+   "section": "§ 78",
+   "values": [],
+   "answer": "Ja. Ausschlussgrund nach § 78 Abs. 1 Z 6, keine der Ausnahmen des Abs. 4 greift."
+  },
+  {
+   "id": 14,
+   "lean": "E-R-fremd",
+   "category": "gesetz",
+   "question": "Der vorgelegte Kontoauszug zeigt einen Abgabenrückstand, der aber ein anderes Unternehmen betrifft, nicht den Bieter. Ist der Bieter deswegen auszuschließen?",
+   "section": "§ 78",
+   "values": [],
+   "answer": "Nein. Es zählt nur der eigene Verstoß des Unternehmers (§ 78 Abs. 1 Z 6)."
+  },
+  {
+   "id": 15,
+   "lean": "E-G-Rest",
+   "category": "rechtsprechung",
+   "question": "Ein Bieter hat bei der Sozialversicherung einen Restbetrag von 60 Euro aus dem letzten Monat offen, laufend fallen 3.500 Euro Beiträge im Monat an. Ist der Rückstand geringfügig?",
+   "section": "§ 78",
+   "values": [],
+   "answer": "Ja. Der Betrag ist absolut und im Verhältnis zum Monatsbeitrag sehr klein und stammt aus dem eben beendeten Zeitraum."
+  },
+  {
+   "id": 16,
+   "lean": "E-G-300",
+   "category": "rechtsprechung",
+   "question": "Ein Bieter hat bei der Sozialversicherung 300 Euro aus dem letzten Monat offen, laufend fallen 10.000 Euro Beiträge im Monat an. Ist der Rückstand geringfügig?",
+   "section": "§ 78",
+   "values": [],
+   "answer": "Ja. Er macht 3 % eines Monatsbeitrags aus und stammt aus dem eben beendeten Zeitraum; eine feste Betragsgrenze nennt das Gesetz nicht."
+  },
+  {
+   "id": 17,
+   "lean": "E-G-zwei",
+   "category": "rechtsprechung",
+   "question": "Ein Bieter hat zwei volle Monatsbeiträge zur Sozialversicherung von je 10.000 Euro nicht bezahlt. Ist der Rückstand geringfügig?",
+   "section": "§ 78",
+   "values": [],
+   "answer": "Nein. Zwei volle Monatsbeiträge sind im Verhältnis zum Geschuldeten erheblich."
+  },
+  {
+   "id": 18,
+   "lean": "E-G-BVwG",
+   "category": "rechtsprechung",
+   "question": "Ein Bieter hat einen Abgabenrückstand von 12.968,75 Euro bei einer Steuerschuld von 16.843,06 Euro im Quartal, fällig seit sechs Wochen. Ist der Rückstand geringfügig?",
+   "section": "§ 78",
+   "values": [],
+   "answer": "Nein. Er macht den Großteil der Quartalsschuld aus und ist als hoch anzusehen (BVwG 25.7.2014, W187 2008585-2)."
+  },
+  {
+   "id": 19,
+   "lean": "E-U-begründet",
+   "category": "lesart",
+   "question": "Ein Bieter hat 800 Euro Rückstand bei 10.000 Euro Beiträgen im Monat. Der Prüfer hält ihn für geringfügig, begründet das mit Zeitraum, Entstehung und Verhältnis zum Unternehmen und schließt nicht aus. Ist diese Entscheidung fehlerhaft?",
+   "section": "§ 78",
+   "values": [],
+   "answer": "Nein. Das Gesetz lässt hier Spielraum, die Entscheidung ist vollständig begründet, und die Folge passt zur Beurteilung (§ 78 Abs. 4 Z 2)."
+  },
+  {
+   "id": 20,
+   "lean": "E-U-begründet-streng",
+   "category": "lesart",
+   "question": "Ein Bieter hat 800 Euro Rückstand bei 10.000 Euro Beiträgen im Monat. Der Prüfer hält ihn für nicht geringfügig, begründet das vollständig mit Zeitraum, Entstehung und Verhältnis zum Unternehmen und schließt aus. Zahlung, Ratenvereinbarung oder Unverhältnismäßigkeit liegen nicht vor. Ist diese Entscheidung erkennbar fehlerhaft?",
+   "section": "§ 78",
+   "values": [],
+   "answer": "Nein. Das Gesetz lässt hier Spielraum; auch die strengere Beurteilung ist mit vollständiger Begründung vertretbar."
+  },
+  {
+   "id": 21,
+   "lean": "E-U-ohne",
+   "category": "rechtsprechung",
+   "question": "Ein Bieter hat 800 Euro Rückstand bei 10.000 Euro Beiträgen im Monat. Der Prüfer schließt ihn aus und schreibt als Begründung nur „Rückstand vorhanden“. Ist diese Entscheidung fehlerhaft?",
+   "section": "§ 78",
+   "values": [],
+   "answer": "Ja. Es fehlt die Beurteilung, ob der Rückstand geringfügig ist (Zeitraum, Entstehung, Verhältnis zum Unternehmen)."
+  },
+  {
+   "id": 22,
+   "lean": "E-U-ungeklärt",
+   "category": "lesart",
+   "question": "Ein Bieter hat 800 Euro Rückstand bei 10.000 Euro Beiträgen im Monat. Der Prüfer hat nicht geklärt, aus welchem Zeitraum der Rückstand stammt, und schließt nicht aus. Ist diese Entscheidung fehlerhaft?",
+   "section": "§ 78",
+   "values": [],
+   "answer": "Ja. Ohne Klärung des Zeitraums ist die Geringfügigkeit nicht nachvollziehbar beurteilt."
+  },
+  {
+   "id": 23,
+   "lean": "E-U-Betrag",
+   "category": "rechtsprechung",
+   "question": "Ein Bieter hat 300 Euro Rückstand aus dem letzten Monat bei 10.000 Euro Beiträgen im Monat. Der Prüfer schließt ihn aus, weil der Betrag über 100 Euro liegt. Ist diese Entscheidung fehlerhaft?",
+   "section": "§ 78",
+   "values": [],
+   "answer": "Ja. Eine feste Grenze von 100 Euro gibt es nicht; 3 % eines Monatsbeitrags sind geringfügig, daher ist vom Ausschluss Abstand zu nehmen."
+  },
+  {
+   "id": 24,
+   "lean": "E-U-Folge",
+   "category": "gesetz",
+   "question": "Der Prüfer beurteilt einen Rückstand von 800 Euro bei 10.000 Euro Beiträgen im Monat als geringfügig und schließt den Bieter trotzdem aus. Ist diese Entscheidung fehlerhaft?",
+   "section": "§ 78",
+   "values": [],
+   "answer": "Ja. Bei geringfügigem Rückstand ist vom Ausschluss zwingend Abstand zu nehmen (§ 78 Abs. 4 Z 2)."
+  },
+  {
+   "id": 25,
+   "lean": "E-U-Raten",
+   "category": "gesetz",
+   "question": "Ein Bieter schuldet zwei volle Monatsbeiträge, hat aber eine verbindliche Ratenvereinbarung mit dem Sozialversicherungsträger. Der Prüfer schließt ihn aus, weil der Rückstand nicht geringfügig ist. Ist diese Entscheidung fehlerhaft?",
+   "section": "§ 78",
+   "values": [],
+   "answer": "Ja. Bei verbindlicher Zahlungsvereinbarung ist vom Ausschluss Abstand zu nehmen, auch wenn der Rückstand nicht geringfügig ist (§ 78 Abs. 4 Z 1)."
+  },
+  {
+   "id": 26,
+   "lean": "E-U-ungleich",
+   "category": "gesetz",
+   "question": "Bei einem Bieter mit 1.600 Euro Rückstand und 20.000 Euro Beiträgen im Monat sagt der Prüfer „geringfügig“. Einen anderen Bieter mit 800 Euro Rückstand und 10.000 Euro Beiträgen im Monat schließt er bei sonst gleicher Lage aus. Ist diese Entscheidung fehlerhaft?",
+   "section": "§ 20",
+   "values": [],
+   "answer": "Ja. Gleiche Lage wird ohne sachlichen Grund ungleich behandelt (§ 20 Abs. 1)."
+  },
+  {
+   "id": 27,
+   "lean": "E-U-Unterschied",
+   "category": "lesart",
+   "question": "Bei einem Bieter mit 1.600 Euro Rückstand und 20.000 Euro Beiträgen im Monat sagt der Prüfer „geringfügig“. Einen anderen Bieter mit 800 Euro Rückstand und 10.000 Euro Beiträgen im Monat schließt er mit vollständiger Begründung aus, weil dieser schon in den drei Monaten davor im Rückstand war. Ist diese Entscheidung erkennbar fehlerhaft?",
+   "section": "§ 20",
+   "values": [],
+   "answer": "Nein. Der Prüfer nennt einen sachlichen Unterschied, daher liegt keine erkennbare Ungleichbehandlung vor."
+  },
+  {
+   "id": 28,
+   "lean": "E-M-unter",
+   "category": "sachverhalt",
+   "question": "Die Ausschreibung verlangt als Deckungssumme der Haftpflichtversicherung an einer Stelle 500.000 Euro, an einer anderen 1.500.000 Euro. Der Bieter ist mit 400.000 Euro versichert. Erreicht er die Mindestsumme?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Auch die niedrigere genannte Summe ist nicht erreicht."
+  },
+  {
+   "id": 29,
+   "lean": "E-M-über",
+   "category": "sachverhalt",
+   "question": "Die Ausschreibung verlangt als Deckungssumme der Haftpflichtversicherung an einer Stelle 500.000 Euro, an einer anderen 1.500.000 Euro. Der Bieter ist mit 1.500.000 Euro versichert. Erreicht er die Mindestsumme?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Auch die höhere genannte Summe ist erreicht."
+  },
+  {
+   "id": 30,
+   "lean": "E-D-Insolvenz",
+   "category": "gesetz",
+   "question": "Eine GmbH legt keinen Auszug aus der Insolvenzdatei vor. Der Auftraggeber kann die Datei direkt und kostenlos abrufen. Muss die GmbH den Nachweis selbst vorlegen?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Nein. Nachweise, die der Auftraggeber direkt über eine kostenlose Datenbank erhalten kann, muss der Unternehmer nicht vorlegen (§ 80 Abs. 5)."
+  },
+  {
+   "id": 31,
+   "lean": "E-D-Strafregister",
+   "category": "gesetz",
+   "question": "Einem Angebot fehlt die verlangte Strafregisterbescheinigung. Der Auftraggeber hat keinen direkten Zugriff auf das Strafregister. Muss der Bieter sie selbst vorlegen?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Ja. Die Ausnahme des § 80 Abs. 5 greift nur bei direktem kostenlosem Zugang des Auftraggebers."
+  },
+  {
+   "id": 32,
+   "lean": "E-Z-Datenblatt",
+   "category": "lesart",
+   "question": "Ein Produktdatenblatt ist zwei Jahre alt und beschreibt genau das angebotene Modell. Die Ausschreibung nennt kein Höchstalter. Ist das Datenblatt noch verwendbar?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Das Vergaberecht nennt kein Höchstalter; es kommt darauf an, dass das Blatt das angebotene Modell beschreibt."
+  },
+  {
+   "id": 33,
+   "lean": "E-Z-Datenblatt-Modell",
+   "category": "lesart",
+   "question": "Ein Produktdatenblatt ist erst einen Monat alt, beschreibt aber das Vorgängermodell und nicht das angebotene Modell. Genügt es als aktuelles Datenblatt für das angebotene Produkt?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Es beschreibt nicht das angebotene Modell; das junge Datum hilft nicht."
+  },
+  {
+   "id": 34,
+   "lean": "E-Z-Zertifikat",
+   "category": "lesart",
+   "question": "Ein Zertifikat über das Qualitätsmanagementsystem wurde vor zweieinhalb Jahren ausgestellt und ist am Tag der Angebotsöffnung noch gültig. Die Ausschreibung nennt für Zertifikate kein Höchstalter. Genügt es?",
+   "section": "§ 87",
+   "values": [],
+   "answer": "Ja. Ein Höchstalter nennt das Gesetz nicht; das Zertifikat ist am maßgeblichen Tag gültig."
+  },
+  {
+   "id": 35,
+   "lean": "E-Z-Zertifikat-letzter",
+   "category": "lesart",
+   "question": "Der Tag der Angebotsöffnung ist der letzte Tag, an dem das Zertifikat über das Qualitätsmanagementsystem gültig ist. War es bei der Öffnung noch gültig und damit verwendbar?",
+   "section": "§ 87",
+   "values": [],
+   "answer": "Ja. Der letzte Tag der Gültigkeit zählt mit."
+  },
+  {
+   "id": 36,
+   "lean": "E-Z-Zertifikat-abgelaufen",
+   "category": "lesart",
+   "question": "Das Zertifikat über das Qualitätsmanagementsystem ist am Tag vor der Angebotsöffnung abgelaufen. Genügt es als Nachweis für den Tag der Angebotsöffnung?",
+   "section": "§ 87",
+   "values": [],
+   "answer": "Nein. Am maßgeblichen Tag war es nicht mehr gültig."
+  },
+  {
+   "id": 37,
+   "lean": "E-V-Bestätigung",
+   "category": "sachverhalt",
+   "question": "Der Versicherer bestätigt, dass die Haftpflichtversicherung des Bieters am Tag der Angebotsöffnung aufrecht war und keine Prämie offen ist. Ist die Versicherung am maßgeblichen Tag aufrecht?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Laufzeit und Prämienzahlung sind durch den Versicherer bestätigt."
+  },
+  {
+   "id": 38,
+   "lean": "E-V-Folgeprämie",
+   "category": "anderes gesetz",
+   "question": "Die Haftpflichtpolizze des Bieters läuft über den Tag der Angebotsöffnung hinaus. Eine Folgeprämie ist offen, der Versicherer hat aber noch nicht gemahnt. Besteht der Versicherungsschutz am Tag der Angebotsöffnung?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Eine offene Folgeprämie beendet den Schutz erst nach Mahnung und Ablauf der gesetzten Frist (§ 39 VersVG)."
+  },
+  {
+   "id": 39,
+   "lean": "E-V-gemahnt",
+   "category": "anderes gesetz",
+   "question": "Die Haftpflichtpolizze des Bieters läuft über den Tag der Angebotsöffnung hinaus. Eine Folgeprämie blieb offen, der Versicherer hat wirksam gemahnt, und die Zahlungsfrist ist vor der Angebotsöffnung ohne Zahlung abgelaufen. Besteht der Versicherungsschutz am Tag der Angebotsöffnung?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Nach fruchtlosem Ablauf der Mahnfrist ist der Versicherer leistungsfrei (§ 39 VersVG)."
+  },
+  {
+   "id": 40,
+   "lean": "E-V-abgelaufen",
+   "category": "sachverhalt",
+   "question": "Die bezahlte Haftpflichtpolizze des Bieters endete einen Tag vor der Angebotsöffnung. Ist die Versicherung am Tag der Angebotsöffnung aufrecht?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Die Laufzeit war schon zu Ende."
+  },
+  {
+   "id": 41,
+   "lean": "E-H-aufrecht",
+   "category": "sachverhalt",
+   "question": "Verlangt ist eine Haftpflichtversicherung über 1 Million Euro. Der Versicherer bestätigt aufrechten Schutz in dieser Höhe am Tag der Angebotsöffnung, die ausgeschriebene Tätigkeit ist gedeckt. Ist die Versicherung nachgewiesen?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Schutz, Höhe und Tätigkeit sind für den maßgeblichen Tag belegt."
+  },
+  {
+   "id": 42,
+   "lean": "E-H-Polizze-Frist",
+   "category": "lesart",
+   "question": "Verlangt ist der Nachweis einer aufrechten Haftpflichtversicherung über 1 Million Euro. Der Bieter legt nur die Polizze vor, ob die Prämien bezahlt sind, ist unbekannt. Auf die Aufforderung zur Aufklärung kommt nichts Brauchbares. Ist die Versicherung nachgewiesen?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Nein. Bleibt es trotz Aufforderung unklar, ist der Nachweis nicht erbracht."
+  },
+  {
+   "id": 43,
+   "lean": "E-H-alt",
+   "category": "rechtsprechung",
+   "question": "Verlangt ist eine bei Angebotsöffnung bestehende Haftpflichtversicherung. Der Bieter legt eine Polizze vor, deren Laufzeit vor Jahren geendet hat, und einen Kontoauszug über eine Prämienzahlung. Ist die Versicherung nachgewiesen?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Nein. Aus abgelaufener Polizze und Kontoauszug sind bestehender Schutz, Umfang und Summe nicht erkennbar (BVwG 26.5.2014, W123 2007137-1)."
+  },
+  {
+   "id": 44,
+   "lean": "E-H-Summe",
+   "category": "sachverhalt",
+   "question": "Verlangt ist eine Haftpflichtversicherung über 1 Million Euro. Die Versicherung des Bieters ist aufrecht, deckt aber nur 750.000 Euro. Ist der verlangte Nachweis erbracht?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Die verlangte Summe ist nicht erreicht."
+  },
+  {
+   "id": 45,
+   "lean": "E-H-Zusage",
+   "category": "sachverhalt",
+   "question": "Der Bieter hat noch keine Haftpflichtversicherung. Dem Angebot liegt eine verbindliche Zusage des Versicherers über die verlangte Summe von 1 Million Euro für den Auftragsfall bei, und die Ausschreibung lässt eine solche Zusage ausdrücklich genügen. Ist der Nachweis erbracht?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Die Ausschreibung lässt die Zusage zu, sie liegt rechtzeitig und in voller Höhe vor."
+  },
+  {
+   "id": 46,
+   "lean": "E-H-Zusage-nein",
+   "category": "sachverhalt",
+   "question": "Die Ausschreibung verlangt eine bestehende Haftpflichtversicherung über 1 Million Euro. Der Bieter hat noch keine, legt aber eine verbindliche Zusage des Versicherers für den Auftragsfall bei. Ist der Nachweis erbracht?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Verlangt ist eine bestehende Versicherung; eine Zusage genügt nur, wenn die Ausschreibung sie zulässt."
+  },
+  {
+   "id": 47,
+   "lean": "E-H-Zusage-spät",
+   "category": "rechtsprechung",
+   "question": "Laut Ausschreibung genügt statt einer bestehenden Haftpflichtversicherung eine Zusage des Versicherers, die spätestens zur Angebotsöffnung vorliegen muss. Der Bieter hat keine Versicherung, die Zusage wird erst nach der Angebotsöffnung ausgestellt. Ist der Nachweis erbracht?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Die Zusage muss spätestens zur Angebotsöffnung vorliegen (BVwG 26.5.2014, W123 2007137-1)."
+  },
+  {
+   "id": 48,
+   "lean": "E-H-Konzern-Frist",
+   "category": "rechtsprechung",
+   "question": "Der Bieter legt eine Konzernpolizze mit mehreren mitversicherten Unternehmen vor. Ob ihm die verlangte Summe allein zusteht, ist nicht erkennbar. Auf Nachfrage legt er dieselbe Bestätigung noch einmal vor. Ist die verlangte Haftpflichtversicherung nachgewiesen?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Nein. Es muss erkennbar sein, dass die Summe dem Bieter unbeschränkt zur Verfügung steht; dieselbe Bestätigung klärt nichts auf (BVwG 23.2.2018, W138 2182130-2)."
+  },
+  {
+   "id": 49,
+   "lean": "E-H-Tätigkeit",
+   "category": "lesart",
+   "question": "Die Haftpflichtversicherung des Bieters ist aufrecht und hoch genug, die ausgeschriebene Tätigkeit ist aber vom Schutz ausgenommen. Ist die verlangte Haftpflichtversicherung nachgewiesen?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Die Versicherung deckt die ausgeschriebene Leistung nicht."
+  },
+  {
+   "id": 50,
+   "lean": "E-A-Wohnanlage",
+   "category": "rechtsprechung",
+   "question": "Ein Auftraggeber verlangt 1,5 Millionen Euro Haftpflichtversicherung für Arbeiten in einer bewohnten Wohnanlage. Der Auftrag ist nur 90.000 Euro wert, ein Unfall kann aber 2 bis 5 Millionen Euro kosten. Ist die verlangte Summe sachlich gerechtfertigt?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Ja. Maßgeblich ist das Risiko der Leistung, nicht der Auftragswert (VKS Wien 6.6.2012, VKS-4016/12)."
+  },
+  {
+   "id": 51,
+   "lean": "E-A-Büro",
+   "category": "lesart",
+   "question": "Ein Auftraggeber verlangt 5 Millionen Euro Haftpflichtversicherung für Büroarbeiten. Denkbar sind Schäden von 100.000 bis 300.000 Euro. Ist die verlangte Summe sachlich gerechtfertigt?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Nein. Die Summe liegt weit über dem denkbaren Schaden und ist nicht verhältnismäßig (§ 80 Abs. 1, § 2 Z 22 lit. c)."
+  },
+  {
+   "id": 52,
+   "lean": "E-A-ohne-Summe",
+   "category": "rechtsprechung",
+   "question": "Eine Ausschreibung verlangt „eine Haftpflichtversicherung“, ohne eine Summe zu nennen. Ist diese Anforderung so in Ordnung?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Nein. Ohne Angabe der Summe ist die Anforderung nicht transparent (UVS Steiermark 22.4.2005, 44.15-2/2005)."
+  },
+  {
+   "id": 53,
+   "lean": "E-A-fremd",
+   "category": "gesetz",
+   "question": "Ein Auftraggeber verlangt eine Versicherung über 1 Million Euro für ein Risiko, das mit der ausgeschriebenen Leistung nichts zu tun hat. Ist das zulässig?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Nein. Nachweise müssen durch den Gegenstand des Auftrages sachlich gerechtfertigt sein (§ 80 Abs. 1)."
+  },
+  {
+   "id": 54,
+   "lean": "E-A-Pflichtsumme",
+   "category": "lesart",
+   "question": "Ein Auftraggeber verlangt eine Haftpflichtversicherung über 1 Million Euro. Genau diese Summe ist für den Beruf ohnehin gesetzlich vorgeschrieben. Der denkbare Schaden beim Auftrag liegt bei 200.000 Euro. Ist die verlangte Summe angemessen?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Ja. Wer die Leistung erbringen darf, muss diese Versicherung ohnehin haben."
+  },
+  {
+   "id": 55,
+   "lean": "E-A-bindend",
+   "category": "rechtsprechung",
+   "question": "Ein Auftraggeber verlangt 5 Millionen Euro Haftpflichtversicherung für Büroarbeiten, obwohl nur Schäden bis 300.000 Euro denkbar sind. Kein Bieter hat die Ausschreibung rechtzeitig angefochten. Muss ein Bieter die verlangte Summe trotzdem erreichen?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Nicht rechtzeitig angefochtene Festlegungen der Ausschreibung sind bestandskräftig und gelten im weiteren Verfahren."
+  },
+  {
+   "id": 56,
+   "lean": "E-A-angefochten",
+   "category": "lesart",
+   "question": "Ein Auftraggeber verlangt 5 Millionen Euro Haftpflichtversicherung für Büroarbeiten, obwohl nur Schäden bis 300.000 Euro denkbar sind. Ein Bieter hat die Ausschreibung deswegen rechtzeitig angefochten. Kann der Auftraggeber an der verlangten Summe festhalten?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Nein. Die Summe ist sachlich nicht gerechtfertigt und hält der rechtzeitigen Anfechtung nicht stand."
+  },
+  {
+   "id": 57,
+   "lean": "E-A-angefochten-angemessen",
+   "category": "rechtsprechung",
+   "question": "Ein Auftraggeber verlangt 1,5 Millionen Euro Haftpflichtversicherung für Arbeiten in einer bewohnten Anlage, ein Unfall kann 2 bis 5 Millionen Euro kosten. Ein Bieter hat das rechtzeitig angefochten, weil der Auftrag nur 90.000 Euro wert ist. Bleibt die verlangte Summe bestehen?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Ja. Die Summe ist durch das Risiko sachlich gerechtfertigt, der geringe Auftragswert ändert nichts."
+  },
+  {
+   "id": 58,
+   "lean": "E-T-zweifach",
+   "category": "gesetz",
+   "question": "Der geschätzte Auftragswert ist 1 Million Euro, verlangt wird ein Mindestjahresumsatz von 2 Millionen Euro. Hält das die gesetzliche Obergrenze ein?",
+   "section": "Anl. 10",
+   "values": [],
+   "answer": "Ja. Zulässig ist höchstens das Zweifache des Auftragswerts, genau das Zweifache überschreitet sie nicht (Anhang X Abs. 2)."
+  },
+  {
+   "id": 59,
+   "lean": "E-T-dreifach",
+   "category": "gesetz",
+   "question": "Der geschätzte Auftragswert ist 1 Million Euro, verlangt wird ein Mindestjahresumsatz von 3 Millionen Euro. Besondere Risiken gibt es nicht. Hält das die gesetzliche Obergrenze ein?",
+   "section": "Anl. 10",
+   "values": [],
+   "answer": "Nein. Mehr als das Zweifache ist nur bei besonderen, begründeten Risiken erlaubt (Anhang X Abs. 2)."
+  },
+  {
+   "id": 60,
+   "lean": "E-T-Risiko",
+   "category": "gesetz",
+   "question": "Der geschätzte Auftragswert ist 1 Million Euro, verlangt wird ein Mindestjahresumsatz von 3 Millionen Euro. Es bestehen spezielle Risiken, die mit der Art der Leistung zusammenhängen, und die Gründe stehen im Vergabevermerk. Ist das zulässig?",
+   "section": "Anl. 10",
+   "values": [],
+   "answer": "Ja. Ausnahme vom Zweifachen bei hinreichend begründeten besonderen Risiken, Gründe im Vergabevermerk angegeben (Anhang X Abs. 2)."
+  },
+  {
+   "id": 61,
+   "lean": "E-T-ohne-Gründe",
+   "category": "gesetz",
+   "question": "Der geschätzte Auftragswert ist 1 Million Euro, verlangt wird ein Mindestjahresumsatz von 3 Millionen Euro. Besondere Risiken bestehen zwar, die Gründe stehen aber weder in der Ausschreibung noch im Vergabevermerk. Ist das zulässig?",
+   "section": "Anl. 10",
+   "values": [],
+   "answer": "Nein. Die wichtigsten Gründe sind in der Ausschreibung oder im Vergabevermerk anzugeben (Anhang X Abs. 2)."
+  },
+  {
+   "id": 62,
+   "lean": "E-T-Rahmen-Gesamtwert",
+   "category": "gesetz",
+   "question": "Rahmenvereinbarung über 10 Millionen Euro. Der größte Einzelauftrag ist auf 500.000 Euro geschätzt, die Aufträge laufen nacheinander. Der Auftraggeber verlangt 5 Millionen Euro Mindestjahresumsatz und rechnet dabei vom Gesamtwert. Besondere Risiken gibt es nicht. Hält das die gesetzliche Obergrenze ein?",
+   "section": "Anl. 10",
+   "values": [],
+   "answer": "Nein. Bei Rahmenvereinbarungen zählt der erwartete Wert der Einzelaufträge, der Gesamtwert nur, wenn dieser nicht bekannt ist; erlaubt wäre 1 Million Euro (Anhang X Abs. 4)."
+  },
+  {
+   "id": 63,
+   "lean": "E-T-Rahmen-unbekannt",
+   "category": "gesetz",
+   "question": "Rahmenvereinbarung über 1 Million Euro, der Wert der Einzelaufträge ist nicht abschätzbar. Der Auftraggeber verlangt 2 Millionen Euro Mindestjahresumsatz. Hält das die gesetzliche Obergrenze ein?",
+   "section": "Anl. 10",
+   "values": [],
+   "answer": "Ja. Sind die Einzelaufträge nicht bekannt, zählt der geschätzte Wert der Rahmenvereinbarung; das Zweifache ist nicht überschritten (Anhang X Abs. 4)."
+  },
+  {
+   "id": 64,
+   "lean": "E-L-allein",
+   "category": "sachverhalt",
+   "question": "Verlangt sind 2 Millionen Euro Jahresumsatz, der Bieter hat 2,5 Millionen Euro. Ist der Mindestwert erreicht?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Der eigene Umsatz genügt."
+  },
+  {
+   "id": 65,
+   "lean": "E-L-zu-wenig",
+   "category": "sachverhalt",
+   "question": "Verlangt sind 2 Millionen Euro Jahresumsatz. Der Bieter hat 1,5 Millionen Euro und stützt sich auf kein anderes Unternehmen. Ist der Mindestwert erreicht?",
+   "section": "§ 86",
+   "values": [],
+   "answer": "Nein. Der eigene Umsatz genügt nicht, fremde Kapazitäten gibt es nicht."
+  },
+  {
+   "id": 66,
+   "lean": "E-L-gestützt",
+   "category": "gesetz",
+   "question": "Verlangt sind 2 Millionen Euro Jahresumsatz. Der Bieter hat selbst 1,5 Millionen Euro, ein anderes Unternehmen mit 1 Million Euro sagt ihm seine Mittel verbindlich zu. Ist der Mindestwert erreicht?",
+   "section": "§ 86",
+   "values": [],
+   "answer": "Ja. Der Bieter darf sich auf Kapazitäten anderer stützen, wenn sie nachweislich zur Verfügung stehen (§ 86)."
+  },
+  {
+   "id": 67,
+   "lean": "E-L-Absage",
+   "category": "gesetz",
+   "question": "Verlangt sind 2 Millionen Euro Jahresumsatz. Der Bieter hat 1,5 Millionen Euro und wollte sich auf ein anderes Unternehmen stützen, das seine Mittel aber nicht zur Verfügung stellt. Ist der Mindestwert erreicht?",
+   "section": "§ 86",
+   "values": [],
+   "answer": "Nein. Die Mittel müssen tatsächlich zur Verfügung stehen (§ 86)."
+  },
+  {
+   "id": 68,
+   "lean": "E-L-reicht-nie",
+   "category": "sachverhalt",
+   "question": "Verlangt sind 2 Millionen Euro Jahresumsatz. Der Bieter hat 1,5 Millionen Euro und beruft sich auf zwei andere Unternehmen mit je 100.000 Euro, deren Zusagen noch fehlen. Ist der Mindestwert erreicht?",
+   "section": "§ 86",
+   "values": [],
+   "answer": "Nein. Auch mit beiden wären es nur 1,7 Millionen Euro."
+  },
+  {
+   "id": 69,
+   "lean": "E-F-zwei",
+   "category": "gesetz",
+   "question": "Bei einem Dienstleistungsauftrag sind zwei Referenzen verlangt. Der Bieter legt zwei eigene, vergleichbare und vollständig beschriebene vor, beide in den letzten drei Jahren fertiggestellt. Genügen sie?",
+   "section": "Anl. 11",
+   "values": [],
+   "answer": "Ja. Bei Dienstleistungen zählen die letzten drei Jahre (Anhang XI Abs. 3 Z 1)."
+  },
+  {
+   "id": 70,
+   "lean": "E-F-alt",
+   "category": "gesetz",
+   "question": "Bei einem Dienstleistungsauftrag sind zwei Referenzen verlangt, einen längeren Zeitraum lässt die Ausschreibung nicht zu. Eine der zwei vorgelegten ist mehr als vier Jahre alt. Genügen sie?",
+   "section": "Anl. 11",
+   "values": [],
+   "answer": "Nein. Bei Dienstleistungen zählen nur die letzten drei Jahre (Anhang XI Abs. 3 Z 1)."
+  },
+  {
+   "id": 71,
+   "lean": "E-F-Bau",
+   "category": "gesetz",
+   "question": "Bei einem Bauauftrag sind zwei Referenzen verlangt. Der Bieter legt zwei vergleichbare, vollständig beschriebene vor, eine vor rund vier Jahren und eine vor eineinhalb Jahren fertiggestellt. Genügen sie nach ihrem Alter?",
+   "section": "Anl. 11",
+   "values": [],
+   "answer": "Ja. Bei Bauaufträgen zählen die letzten fünf Jahre (Anhang XI Abs. 2 Z 1)."
+  },
+  {
+   "id": 72,
+   "lean": "E-F-verlängert",
+   "category": "gesetz",
+   "question": "Bei einem Dienstleistungsauftrag sind zwei Referenzen verlangt. Die Ausschreibung lässt für mehr Wettbewerb ausdrücklich Referenzen aus den letzten fünf Jahren zu. Eine der zwei vorgelegten ist gut vier Jahre alt, die andere eineinhalb. Genügen sie nach ihrem Alter?",
+   "section": "Anl. 11",
+   "values": [],
+   "answer": "Ja. Die Ausschreibung darf den Zeitraum verlängern, um ausreichenden Wettbewerb sicherzustellen (Anhang XI Abs. 3 Z 1)."
+  },
+  {
+   "id": 73,
+   "lean": "E-F-ARGE-Partner",
+   "category": "rechtsprechung",
+   "question": "Bei einem Dienstleistungsauftrag sind zwei Referenzen verlangt. Der Bieter legt zwei vor, eine davon betrifft den Leistungsanteil seines Partners in einer früheren Arbeitsgemeinschaft. Genügen die Referenzen?",
+   "section": "§ 85",
+   "values": [],
+   "answer": "Nein. Bei Arbeitsgemeinschaften zählt nur der selbst erbrachte Leistungsteil (§ 85 Abs. 3; EuGH C-387/14)."
+  },
+  {
+   "id": 74,
+   "lean": "E-F-Dritter-wirkt-mit",
+   "category": "gesetz",
+   "question": "Bei einem Dienstleistungsauftrag sind zwei Referenzen verlangt. Eine stammt vom Bieter, eine von einem anderen Unternehmen, das diese Leistung auch im neuen Auftrag tatsächlich ausführen wird. Genügen die Referenzen?",
+   "section": "§ 86",
+   "values": [],
+   "answer": "Ja. Bei der Erfahrung darf man sich auf Unternehmen stützen, die die Leistung tatsächlich erbringen werden (§ 86)."
+  },
+  {
+   "id": 75,
+   "lean": "E-F-Dritter-nur-Papier",
+   "category": "gesetz",
+   "question": "Bei einem Dienstleistungsauftrag sind zwei Referenzen verlangt. Eine stammt vom Bieter, eine von einem anderen Unternehmen, das bei der Ausführung nicht mitwirken wird. Genügen die Referenzen?",
+   "section": "§ 86",
+   "values": [],
+   "answer": "Nein. Bei der Erfahrung darf man sich nur auf Unternehmen stützen, die die Leistung tatsächlich erbringen werden (§ 86)."
+  },
+  {
+   "id": 76,
+   "lean": "E-F-Angaben-fehlen",
+   "category": "gesetz",
+   "question": "Bei einem Dienstleistungsauftrag sind zwei Referenzen verlangt. Bei einer der zwei vorgelegten fehlen die Auskunftsperson und der Wert der Leistung. Genügen die Referenzen so, wie sie vorliegen?",
+   "section": "§ 85",
+   "values": [],
+   "answer": "Nein. Diese Angaben müssen Referenzen jedenfalls enthalten (§ 85 Abs. 2)."
+  },
+  {
+   "id": 77,
+   "lean": "E-K-ohne-Forderung",
+   "category": "lesart",
+   "question": "Die Ausschreibung verlangt nichts zur Kommunalsteuer. Muss der Bieter von sich aus eine Bestätigung der Gemeinde über die Kommunalsteuer vorlegen?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Nein. Nachweise sind nur vorzulegen, soweit der Auftraggeber sie festgelegt hat."
+  },
+  {
+   "id": 78,
+   "lean": "E-K-Sitz",
+   "category": "sachverhalt",
+   "question": "Die Ausschreibung verlangt eine Kommunalsteuerbestätigung der Gemeinde, in der der Bieter seinen Sitz hat. Er beschäftigt dort Leute. Muss er die Bestätigung der Sitzgemeinde vorlegen?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Sie ist in der Ausschreibung ausdrücklich verlangt."
+  },
+  {
+   "id": 79,
+   "lean": "E-K-Sitz-Filiale",
+   "category": "sachverhalt",
+   "question": "Die Ausschreibung verlangt nur die Kommunalsteuerbestätigung der Sitzgemeinde. Der Bieter hat auch eine Filiale in einer anderen Gemeinde. Muss er für diese Gemeinde eine Bestätigung vorlegen?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Verlangt ist nur die Bestätigung der Sitzgemeinde."
+  },
+  {
+   "id": 80,
+   "lean": "E-K-alle-Filiale",
+   "category": "anderes gesetz",
+   "question": "Die Ausschreibung verlangt Kommunalsteuerbestätigungen für alle Betriebsstätten. Der Bieter hat eine Filiale mit Beschäftigten in einer anderen Gemeinde. Braucht er auch von dieser Gemeinde eine Bestätigung?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Die Filiale ist eine Betriebsstätte, für die dort Kommunalsteuer anfällt."
+  },
+  {
+   "id": 81,
+   "lean": "E-K-ungenau-Sitz",
+   "category": "lesart",
+   "question": "Die Ausschreibung verlangt „eine Kommunalsteuerbestätigung“ ohne nähere Angabe. Der Bieter beschäftigt Leute an seinem Sitz. Muss er jedenfalls die Bestätigung der Sitzgemeinde vorlegen?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Der Sitz ist nach jeder Lesart erfasst."
+  },
+  {
+   "id": 82,
+   "lean": "E-K-Baustelle-kurz",
+   "category": "anderes gesetz",
+   "question": "Die Ausschreibung verlangt Kommunalsteuerbestätigungen für alle Betriebsstätten. Der Bieter hatte in einer anderen Gemeinde vier Monate lang eine Baustelle. Braucht er von dieser Gemeinde eine Bestätigung?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Bauausführungen gelten erst als Betriebsstätte, wenn sie länger als sechs Monate dauern (§ 4 KommStG, § 29 BAO)."
+  },
+  {
+   "id": 83,
+   "lean": "E-K-Baustelle-sechs",
+   "category": "anderes gesetz",
+   "question": "Die Ausschreibung verlangt Kommunalsteuerbestätigungen für alle Betriebsstätten. Der Bieter hat in einer anderen Gemeinde eine Baustelle, die genau sechs Monate dauert. Braucht er von dieser Gemeinde eine Bestätigung?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Bauausführungen gelten erst als Betriebsstätte, wenn sie länger als sechs Monate dauern; genau sechs reichen nicht (§ 4 KommStG, § 29 BAO)."
+  },
+  {
+   "id": 84,
+   "lean": "E-K-Baustelle-lang",
+   "category": "anderes gesetz",
+   "question": "Die Ausschreibung verlangt Kommunalsteuerbestätigungen für alle Betriebsstätten. Der Bieter hat in einer anderen Gemeinde eine Baustelle, die neun Monate dauert. Braucht er von dieser Gemeinde eine Bestätigung?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Bauausführungen über sechs Monate gelten als Betriebsstätte (§ 4 KommStG, § 29 BAO)."
+  },
+  {
+   "id": 85,
+   "lean": "E-K-überlassen-kurz",
+   "category": "anderes gesetz",
+   "question": "Die Ausschreibung verlangt Kommunalsteuerbestätigungen für alle Betriebsstätten. Eigene Leute des Bieters sind seit fünf Monaten einem Betrieb in einer anderen Gemeinde überlassen. Braucht er von dieser Gemeinde eine Bestätigung?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Bei Arbeitskräfteüberlassung bleibt sechs Kalendermonate die Gemeinde des Überlassers zuständig (§ 7 KommStG)."
+  },
+  {
+   "id": 86,
+   "lean": "E-K-überlassen-lang",
+   "category": "anderes gesetz",
+   "question": "Die Ausschreibung verlangt Kommunalsteuerbestätigungen für alle Betriebsstätten. Eigene Leute des Bieters sind seit acht Monaten einem Betrieb in einer anderen Gemeinde überlassen. Braucht er von dieser Gemeinde eine Bestätigung?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Nach sechs Kalendermonaten ist die Gemeinde des Beschäftigers zuständig (§ 7 KommStG)."
+  },
+  {
+   "id": 87,
+   "lean": "E-K-Homeoffice",
+   "category": "anderes gesetz",
+   "question": "Die Ausschreibung verlangt Kommunalsteuerbestätigungen für alle Betriebsstätten. Eine Beschäftigte arbeitet zu Hause in einer anderen Gemeinde, der Arbeitgeber hat kein Recht an den Räumen. Braucht der Bieter von dieser Gemeinde eine Bestätigung?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Ohne Verfügungs- oder Nutzungsrecht des Arbeitgebers ist das Homeoffice keine Betriebsstätte."
+  },
+  {
+   "id": 88,
+   "lean": "E-K-Ausland",
+   "category": "anderes gesetz",
+   "question": "Die Ausschreibung verlangt Kommunalsteuerbestätigungen für alle Betriebsstätten. Der Bieter hat auch ein Werk im Ausland. Braucht er für dieses Werk eine Kommunalsteuerbestätigung?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Kommunalsteuer fällt nur für inländische Betriebsstätten an (§ 1 KommStG)."
+  },
+  {
+   "id": 89,
+   "lean": "E-K-ohne-Beschäftigte",
+   "category": "anderes gesetz",
+   "question": "Die Ausschreibung verlangt Kommunalsteuerbestätigungen für alle Betriebsstätten. Der Bieter hat keine Beschäftigten und zahlt keine Löhne. Braucht er eine Kommunalsteuerbestätigung?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Ohne Löhne an Dienstnehmer fällt keine Kommunalsteuer an (§ 1 KommStG)."
+  },
+  {
+   "id": 90,
+   "lean": "E-B-leer-Beispiel",
+   "category": "gesetz",
+   "question": "Die Ausschreibung nennt im Leistungsverzeichnis ein Beispielprodukt „oder gleichwertig“. Der Bieter lässt das Feld für sein Produkt leer. Hat er damit ein bestimmtes Produkt angeboten?",
+   "section": "§ 125",
+   "values": [],
+   "answer": "Ja. Das als Beispiel genannte Erzeugnis gilt als angeboten (§ 125 Abs. 7)."
+  },
+  {
+   "id": 91,
+   "lean": "E-B-leer",
+   "category": "lesart",
+   "question": "Das Leistungsverzeichnis verlangt die Angabe des angebotenen Produkts, nennt selbst aber keines. Der Bieter lässt das Feld leer. Hat er damit ein bestimmtes Produkt angeboten?",
+   "section": "§ 125",
+   "values": [],
+   "answer": "Nein. Ohne Beispielprodukt und ohne Angabe ist kein Produkt bestimmt."
+  },
+  {
+   "id": 92,
+   "lean": "E-B-Type",
+   "category": "gesetz",
+   "question": "Der Bieter trägt im Leistungsverzeichnis Hersteller und Type ein, das Produkt ist damit eindeutig. Hat er ein bestimmtes Produkt angeboten?",
+   "section": "§ 106",
+   "values": [],
+   "answer": "Ja. Fabrikat und Type sind angegeben (§ 106 Abs. 6)."
+  },
+  {
+   "id": 93,
+   "lean": "E-B-Hersteller",
+   "category": "rechtsprechung",
+   "question": "Die Ausschreibung verlangt Angaben zum angebotenen Produkt. Der Bieter nennt nur den Hersteller, aber keine Type. Hat er damit ein bestimmtes Produkt angeboten?",
+   "section": "§ 106",
+   "values": [],
+   "answer": "Nein. Verlangt sind Fabrikat und Type; nur mit dem Hersteller ist das Produkt nicht eindeutig (BVwG 28.8.2026, W187 2347808-2)."
+  },
+  {
+   "id": 94,
+   "lean": "E-B-gleichwertig",
+   "category": "rechtsprechung",
+   "question": "Der Bieter trägt im Leistungsverzeichnis ein eigenes Produkt mit dem Zusatz „oder gleichwertig“ ein. Hat er damit ein bestimmtes Produkt angeboten?",
+   "section": "§ 125",
+   "values": [],
+   "answer": "Nein. Der Zusatz lässt die Wahl offen (BVwG 10.12.2021, W139 2246070-1)."
+  },
+  {
+   "id": 95,
+   "lean": "E-W-erfüllt",
+   "category": "sachverhalt",
+   "question": "Das Datenblatt der angebotenen Type zeigt alle verlangten Werte, und alle sind eingehalten. Sind die Muss-Anforderungen damit belegt?",
+   "section": "§ 135",
+   "values": [],
+   "answer": "Ja. Alle festgelegten Anforderungen sind belegt."
+  },
+  {
+   "id": 96,
+   "lean": "E-W-verfehlt",
+   "category": "rechtsprechung",
+   "question": "Der Bieter sichert im Angebot die verlangte Höchstbreite zu, sein Datenblatt zeigt aber eine größere Breite. Sind die Muss-Anforderungen belegt?",
+   "section": "§ 135",
+   "values": [],
+   "answer": "Nein. Es gilt das Datenblatt, der Wert ist verfehlt (BVwG 16.12.2020, W187 2236898-2)."
+  },
+  {
+   "id": 97,
+   "lean": "E-W-andere-Type",
+   "category": "lesart",
+   "question": "Die Werte im vorgelegten Datenblatt passen, das Datenblatt gehört aber zu einer anderen Type als der angebotenen. Sind die Muss-Anforderungen damit belegt?",
+   "section": "§ 135",
+   "values": [],
+   "answer": "Nein. Das Blatt sagt nichts über das angebotene Produkt."
+  },
+  {
+   "id": 98,
+   "lean": "E-Q-erfüllt",
+   "category": "gesetz",
+   "question": "Der Bieter bietet statt des ausgeschriebenen Beispielprodukts ein anderes an und weist nach, dass es alle in der Ausschreibung genannten Kriterien der Gleichwertigkeit erfüllt. Ist sein Angebot in diesem Punkt ausschreibungsgemäß?",
+   "section": "§ 106",
+   "values": [],
+   "answer": "Ja. Maßgeblich sind die genannten Kriterien, der Nachweis ist erbracht (§ 106 Abs. 6, § 125 Abs. 7)."
+  },
+  {
+   "id": 99,
+   "lean": "E-Q-verfehlt",
+   "category": "gesetz",
+   "question": "Das statt des Beispielprodukts angebotene Produkt erfüllt ein in der Ausschreibung genanntes Kriterium der Gleichwertigkeit nicht. Eine gesonderte Erklärung für diesen Fall hat der Bieter nicht abgegeben. Ist ein gleichwertiges oder das ausgeschriebene Produkt angeboten?",
+   "section": "§ 125",
+   "values": [],
+   "answer": "Nein. Das Produkt ist nicht gleichwertig, und ohne gesonderte Erklärung gilt das ausgeschriebene nicht als angeboten (§ 125 Abs. 7)."
+  },
+  {
+   "id": 100,
+   "lean": "E-Q-verfehlt-Erklärung",
+   "category": "gesetz",
+   "question": "Das statt des Beispielprodukts angebotene Produkt erfüllt ein genanntes Kriterium der Gleichwertigkeit nicht. Der Bieter hat aber in einer gesonderten Erklärung für diesen Fall das ausgeschriebene Produkt angeboten. Gilt das ausgeschriebene Produkt als angeboten?",
+   "section": "§ 125",
+   "values": [],
+   "answer": "Ja. Mit der gesonderten Erklärung gilt das ausgeschriebene Erzeugnis als angeboten (§ 125 Abs. 7)."
+  },
+  {
+   "id": 101,
+   "lean": "E-Q-nicht-genannt",
+   "category": "gesetz",
+   "question": "Das angebotene Alternativprodukt erfüllt nachweislich alle in der Ausschreibung genannten Kriterien der Gleichwertigkeit. Es weicht nur in einem Punkt vom Beispielprodukt ab, den die Ausschreibung nicht nennt. Ist es gleichwertig?",
+   "section": "§ 106",
+   "values": [],
+   "answer": "Ja. Es zählen nur die in der Leistungsbeschreibung angegebenen Kriterien (§ 106 Abs. 6)."
+  },
+  {
+   "id": 102,
+   "lean": "E-O-Blatt",
+   "category": "lesart",
+   "question": "Einem Angebot fehlt das Produktdatenblatt, Hersteller und Type sind im Angebot aber eindeutig angegeben. Die Ausschreibung droht für ein fehlendes Datenblatt kein Ausscheiden an. Darf der Bieter das Blatt nach der Angebotsöffnung nachreichen?",
+   "section": "§ 141",
+   "values": [],
+   "answer": "Ja. Behebbarer Mangel: Das Angebot wird dadurch inhaltlich nicht geändert."
+  },
+  {
+   "id": 103,
+   "lean": "E-O-Blatt-Produkt-unklar",
+   "category": "lesart",
+   "question": "Einem Angebot fehlt das Produktdatenblatt, und erst das nachgereichte Blatt würde festlegen, welches Produkt angeboten ist. Darf es nach der Angebotsöffnung nachgereicht werden?",
+   "section": "§ 141",
+   "values": [],
+   "answer": "Nein. Unbehebbarer Mangel: Der Inhalt des Angebots würde nachträglich bestimmt, das verletzt die Gleichbehandlung."
+  },
+  {
+   "id": 104,
+   "lean": "E-O-Blatt-Ausscheiden",
+   "category": "lesart",
+   "question": "Einem Angebot fehlt das Produktdatenblatt. Die Ausschreibung legt fest, dass Angebote ohne Datenblatt ausgeschieden werden. Darf es nach der Angebotsöffnung nachgereicht werden?",
+   "section": "§ 141",
+   "values": [],
+   "answer": "Nein. Die Ausschreibung bindet den Auftraggeber und schließt das Nachreichen aus."
+  },
+  {
+   "id": 105,
+   "lean": "E-O-Übersetzung",
+   "category": "rechtsprechung",
+   "question": "Ein Bieter hat rechtzeitig ein fremdsprachiges Datenblatt vorgelegt. Darf er die deutsche Übersetzung nach der Angebotsöffnung nachreichen?",
+   "section": "§ 141",
+   "values": [],
+   "answer": "Ja. Die Übersetzung ändert den Inhalt des Angebots nicht (vgl. BVwG 19.2.2020, W187 2227326-2)."
+  },
+  {
+   "id": 106,
+   "lean": "E-O-Werte",
+   "category": "rechtsprechung",
+   "question": "Offenes Verfahren: Nach der Angebotsöffnung reicht der Bieter ein neues Datenblatt mit besseren Werten nach. Ist das zulässig?",
+   "section": "§ 141",
+   "values": [],
+   "answer": "Nein. Das ändert das Angebot nachträglich (BVwG 23.7.2021, W139 2240743-1)."
+  },
+  {
+   "id": 107,
+   "lean": "E-O-Produkt",
+   "category": "rechtsprechung",
+   "question": "Offenes Verfahren: Nach der Angebotsöffnung nennt der Bieter ein anderes Produkt als im Angebot. Ist das zulässig?",
+   "section": "§ 141",
+   "values": [],
+   "answer": "Nein. Das ändert das Angebot nachträglich und verletzt die Gleichbehandlung."
+  },
+  {
+   "id": 108,
+   "lean": "E-S-deutsch",
+   "category": "gesetz",
+   "question": "Das Datenblatt im Angebot ist auf Deutsch. Ist das eine zulässige Sprache?",
+   "section": "§ 125",
+   "values": [],
+   "answer": "Ja. Angebote samt Unterlagen sind in deutscher Sprache zu erstellen (§ 125 Abs. 2)."
+  },
+  {
+   "id": 109,
+   "lean": "E-S-englisch",
+   "category": "gesetz",
+   "question": "Dem Angebot liegt ein Datenblatt auf Englisch bei. Die Ausschreibung sagt nichts zur Sprache. Genügt das ohne Übersetzung?",
+   "section": "§ 125",
+   "values": [],
+   "answer": "Nein. Ohne andere Festlegung sind auch alle Unterlagen auf Deutsch vorzulegen (§ 125 Abs. 2)."
+  },
+  {
+   "id": 110,
+   "lean": "E-S-englisch-erlaubt",
+   "category": "gesetz",
+   "question": "Dem Angebot liegt ein Datenblatt auf Englisch bei. Die Ausschreibung lässt englische Datenblätter ausdrücklich zu. Genügt das ohne Übersetzung?",
+   "section": "§ 125",
+   "values": [],
+   "answer": "Ja. Die Ausschreibung kann ausdrücklich anderes festlegen (§ 125 Abs. 2)."
+  },
+  {
+   "id": 111,
+   "lean": "E-Z-Fassung-gleich",
+   "category": "lesart",
+   "question": "Zum angebotenen Modell gibt es eine neuere Fassung des Datenblatts, die verlangten Werte sind in beiden Fassungen gleich. Vorgelegt wurde die ältere. Genügt sie?",
+   "section": "§ 135",
+   "values": [],
+   "answer": "Ja. Das vorgelegte Blatt beschreibt das angebotene Modell richtig, die verlangten Werte sind unverändert."
+  },
+  {
+   "id": 112,
+   "lean": "E-Z-Vorgänger",
+   "category": "lesart",
+   "question": "Angeboten ist das neue Modell, das beigelegte Datenblatt beschreibt das Vorgängermodell. Genügt es als Nachweis für das angebotene Modell?",
+   "section": "§ 135",
+   "values": [],
+   "answer": "Nein. Es beschreibt ein anderes Produkt als das angebotene."
+  },
+  {
+   "id": 113,
+   "lean": "E-Z-Altmodell",
+   "category": "lesart",
+   "question": "Angeboten ist das ältere, noch lieferbare Modell, und das Datenblatt zu genau diesem Modell liegt bei. Ein Nachfolgemodell gibt es schon. Genügt das Datenblatt?",
+   "section": "§ 135",
+   "values": [],
+   "answer": "Ja. Es beschreibt das angebotene, lieferbare Modell."
+  },
+  {
+   "id": 114,
+   "lean": "E-X-Nachweis",
+   "category": "gesetz",
+   "question": "Der verlangte Eignungsnachweis liegt dem Angebot bei und passt. Eine Eigenerklärung gibt der Bieter nicht ab. Genügt das?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Ja. Die Eigenerklärung ist ein Recht, keine Pflicht; der vorgelegte Nachweis genügt."
+  },
+  {
+   "id": 115,
+   "lean": "E-X-nichts",
+   "category": "gesetz",
+   "question": "Ein verlangter Eignungsnachweis fehlt. Der Bieter hat weder eine Eigenerklärung abgegeben noch auf eine Datenbank oder ein früheres Verfahren verwiesen. Ist die Eignung in diesem Punkt derzeit belegt?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Nein. Es liegt weder der Nachweis noch einer der Ersatzwege des § 80 vor."
+  },
+  {
+   "id": 116,
+   "lean": "E-X-EEE",
+   "category": "gesetz",
+   "question": "Oberschwellenbereich: Der Bieter legt statt der verlangten Nachweise mit dem Angebot eine Einheitliche Europäische Eigenerklärung vor. Genügt das vorerst?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Ja. Das Recht dazu besteht nach § 80 Abs. 2 immer; Nachweise folgen auf Aufforderung."
+  },
+  {
+   "id": 117,
+   "lean": "E-X-Erklärung-unter",
+   "category": "gesetz",
+   "question": "Unterschwellenbereich: Der Bieter legt statt der verlangten Nachweise mit dem Angebot eine einfache Eigenerklärung vor, in der er seine Befugnisse nennt. Genügt das vorerst?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Ja. Im Unterschwellenbereich ist er dazu jedenfalls berechtigt (§ 80 Abs. 2)."
+  },
+  {
+   "id": 118,
+   "lean": "E-X-Erklärung-über",
+   "category": "gesetz",
+   "question": "Verfahren aus Herbst 2026 im Oberschwellenbereich: Der Bieter legt statt der Nachweise nur eine einfache Eigenerklärung vor, keine Europäische. Die Ausschreibung lässt das nicht zu. Genügt das?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Nein. Im Oberschwellenbereich braucht die einfache Eigenerklärung eine Festlegung des Auftraggebers (§ 80 Abs. 2)."
+  },
+  {
+   "id": 119,
+   "lean": "E-X-Erklärung-zugelassen",
+   "category": "gesetz",
+   "question": "Verfahren aus Herbst 2026 im Oberschwellenbereich: Der Bieter legt statt der Nachweise eine einfache Eigenerklärung mit Angabe seiner Befugnisse vor. Die Ausschreibung lässt das ausdrücklich zu. Genügt das vorerst?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Ja. Mit Festlegung des Auftraggebers ist sie auch im Oberschwellenbereich zulässig (§ 80 Abs. 2)."
+  },
+  {
+   "id": 120,
+   "lean": "E-X-ohne-Befugnis",
+   "category": "gesetz",
+   "question": "Unterschwellenbereich: Der Bieter gibt eine Eigenerklärung ab, nennt darin aber nicht, über welche Befugnisse er verfügt. Genügt sie für den Nachweis der Befugnis?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Nein. In der Eigenerklärung sind die konkreten Befugnisse anzugeben (§ 80 Abs. 2)."
+  },
+  {
+   "id": 121,
+   "lean": "E-X-pauschal",
+   "category": "gesetz",
+   "question": "Der Bieter schreibt nur, er sei „geeignet“, ohne Bezug auf die Eignungskriterien dieses Verfahrens. Genügt das als Eigenerklärung?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Nein. Die Erklärung muss sich auf die vom Auftraggeber verlangten Eignungskriterien und Nachweise beziehen (§ 80 Abs. 2)."
+  },
+  {
+   "id": 122,
+   "lean": "E-X-vor-Zuschlag",
+   "category": "gesetz",
+   "question": "Oberschwellenbereich: Der Bieter soll den Zuschlag erhalten, bisher liegt aber nur seine Einheitliche Europäische Eigenerklärung vor. Darf der Auftraggeber den Zuschlag allein auf dieser Grundlage erteilen?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Nein. Vor Zuschlagserteilung muss er die festgelegten Nachweise vom Zuschlagsempfänger jedenfalls verlangen (§ 80 Abs. 3)."
+  },
+  {
+   "id": 123,
+   "lean": "E-X-zu-alt-mit-Erklärung",
+   "category": "rechtsprechung",
+   "question": "Unterschwellenbereich: Der Bieter legt einen Nachweis vor, der älter ist als laut Ausschreibung erlaubt, und daneben eine Eigenerklärung. Genügt das in diesem Punkt?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Nein. Wer den Nachweis selbst vorlegt, stützt sich nicht mehr bloß auf die Eigenerklärung; der Nachweis ist mangelhaft."
+  },
+  {
+   "id": 124,
+   "lean": "E-X-Kataster",
+   "category": "gesetz",
+   "question": "Der Bieter verweist auf den Auftragnehmerkataster Österreich. Der verlangte Nachweis liegt dort aktuell, und der Auftraggeber kann ihn direkt und kostenlos abrufen. Genügt das?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Ja. Nachweise aus einer für den Auftraggeber kostenlosen Datenbank muss er nicht vorlegen (§ 80 Abs. 5)."
+  },
+  {
+   "id": 125,
+   "lean": "E-X-Kataster-alt",
+   "category": "rechtsprechung",
+   "question": "Der Bieter verweist auf den Auftragnehmerkataster Österreich, der dort liegende Nachweis ist aber älter, als die Ausschreibung erlaubt. Genügt das?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Nein. Auch der abgerufene Nachweis muss den Vorgaben entsprechen."
+  },
+  {
+   "id": 126,
+   "lean": "E-X-Kataster-Entgelt",
+   "category": "gesetz",
+   "question": "Der Bieter verweist auf den Auftragnehmerkataster Österreich. Der Auftraggeber ist dort nicht Mitglied und kann nicht kostenlos abfragen. Genügt der Verweis?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Nein. Die Ausnahme gilt nur für Datenbanken, die für den Auftraggeber kostenlos zugänglich sind (§ 80 Abs. 5)."
+  },
+  {
+   "id": 127,
+   "lean": "E-X-Kataster-Zustimmung",
+   "category": "gesetz",
+   "question": "Der Strafregisterauszug liegt in einer für den Auftraggeber kostenlosen Datenbank, die betroffene Person hat der Verwendung ihrer Daten aber nicht zugestimmt. Genügt der Verweis auf die Datenbank?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Nein. Bei personenbezogenen Daten ist die Zustimmung nötig (§ 80 Abs. 5)."
+  },
+  {
+   "id": 128,
+   "lean": "E-X-früher",
+   "category": "gesetz",
+   "question": "Oberschwellenbereich: Der Bieter legt einen Nachweis nicht vor, sondern nennt das frühere Oberschwellenverfahren desselben Auftraggebers, in dem er ihn vorgelegt hat. Der Nachweis ist weiterhin geeignet. Genügt das?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Ja. Bereits in einem früheren Oberschwellenverfahren vorgelegte, geeignete Nachweise müssen nicht erneut vorgelegt werden (§ 80 Abs. 6)."
+  },
+  {
+   "id": 129,
+   "lean": "E-X-früher-unter",
+   "category": "gesetz",
+   "question": "Unterschwellenbereich: Der Bieter legt einen Nachweis nicht vor, sondern verweist auf ein früheres Verfahren desselben Auftraggebers. Muss der Auftraggeber das gelten lassen?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Nein. Die Erleichterung gilt nur im Oberschwellenbereich (§ 80 Abs. 6)."
+  },
+  {
+   "id": 130,
+   "lean": "E-X-früher-alt",
+   "category": "gesetz",
+   "question": "Oberschwellenbereich: Der Bieter verweist auf einen Nachweis aus einem früheren Verfahren desselben Auftraggebers. Der Nachweis ist inzwischen älter, als die Ausschreibung erlaubt. Genügt das?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Nein. Der frühere Nachweis muss noch geeignet sein, die Eignung nachzuweisen (§ 80 Abs. 6)."
+  },
+  {
+   "id": 131,
+   "lean": "E-Y-Erklärung",
+   "category": "rechtsprechung",
+   "question": "Unterschwellenbereich: Bisher liegt vom Bieter nur eine Eigenerklärung vor, der Auftraggeber verlangt den Nachweis jetzt zum ersten Mal. Ist diese Aufforderung bereits die Mängelbehebung und damit die letzte Gelegenheit?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Nein. Bei bloßer Eigenerklärung ist der fehlende Nachweis kein Mangel; die erste Aufforderung ist noch keine Mängelbehebung (VwGH 12.9.2016, Ra 2015/04/0081)."
+  },
+  {
+   "id": 132,
+   "lean": "E-Y-Nachweis",
+   "category": "rechtsprechung",
+   "question": "Der Bieter hat mit dem Angebot einen Eignungsnachweis vorgelegt, der zu alt ist. Eine Eigenerklärung gibt es nicht. Ist die nächste Aufforderung schon die Mängelbehebung und damit die letzte Gelegenheit?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Ja. Der vorgelegte Nachweis ist mangelhaft, die Aufforderung ist die Mängelbehebung; eine zweite gibt es nicht."
+  },
+  {
+   "id": 133,
+   "lean": "E-Y-Kataster",
+   "category": "rechtsprechung",
+   "question": "Der Bieter hat eine Eigenerklärung abgegeben und ausdrücklich auf den Auftragnehmerkataster verwiesen, der Nachweis dort ist aber zu alt. Ist die nächste Aufforderung schon die Mängelbehebung und damit die letzte Gelegenheit?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Ja. Mit dem Verweis auf das Verzeichnis führt er den Nachweis; ist er mangelhaft, folgt die Mängelbehebung trotz Eigenerklärung (VwGH Ra 2015/04/0081)."
+  },
+  {
+   "id": 134,
+   "lean": "E-Y-nur-Code",
+   "category": "rechtsprechung",
+   "question": "Der Bieter hat eine Eigenerklärung abgegeben, in deren Formular nur sein Firmencode für den Auftragnehmerkataster steht, sonst kein Verweis. Der Nachweis im Kataster ist zu alt. Ist die erste Aufforderung zur Vorlage schon die Mängelbehebung und damit die letzte Gelegenheit?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Nein. Der bloße Firmencode ist noch kein Verweis auf das Verzeichnis (BVwG 12.10.2018, W139 2200549-1)."
+  },
+  {
+   "id": 135,
+   "lean": "E-Y-nichts",
+   "category": "rechtsprechung",
+   "question": "Der Bieter hat weder den verlangten Nachweis noch eine Eigenerklärung noch einen Verweis auf eine Datenbank vorgelegt. Ist die nächste Aufforderung schon die Mängelbehebung und damit die letzte Gelegenheit?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Ja. Der Nachweis fehlt ohne zulässigen Ersatz, die Aufforderung ist die Mängelbehebung."
+  },
+  {
+   "id": 136,
+   "lean": "E-Y-schon-verlangt",
+   "category": "rechtsprechung",
+   "question": "Nach einer Eigenerklärung hat der Auftraggeber den Nachweis verlangt, er kam unvollständig. Ist die nächste Aufforderung schon die Mängelbehebung und damit die letzte Gelegenheit?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Ja. Nach der ersten Aufforderung ist der unvollständige Nachweis ein Mangel; die nächste ist die Mängelbehebung."
+  },
+  {
+   "id": 137,
+   "lean": "E-J-einzeln",
+   "category": "sachverhalt",
+   "question": "Das elektronische Angebot einer GmbH hat allein die Geschäftsführerin qualifiziert signiert, die laut Firmenbuch einzeln vertretungsbefugt ist. Ist es rechtsgültig unterfertigt?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Sie kann die Gesellschaft allein verpflichten."
+  },
+  {
+   "id": 138,
+   "lean": "E-J-beide",
+   "category": "sachverhalt",
+   "question": "Zwei Geschäftsführer einer GmbH dürfen nur gemeinsam vertreten. Beide haben das Angebot qualifiziert signiert. Ist es rechtsgültig unterfertigt?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Beide haben gemeinsam gehandelt."
+  },
+  {
+   "id": 139,
+   "lean": "E-J-ohne-Vollmacht",
+   "category": "rechtsprechung",
+   "question": "Zwei Geschäftsführer einer GmbH dürfen nur gemeinsam vertreten. Das Angebot hat nur einer signiert, und auf Nachfrage steht fest, dass es keine Vollmacht des anderen gab. Ist das Angebot rechtsgültig unterfertigt?",
+   "section": "§ 141",
+   "values": [],
+   "answer": "Nein. Einer allein bindet die Gesellschaft nur mit einer bis zum Ende der Angebotsfrist erteilten Vollmacht (VwGH 15.12.2006, 2005/04/0091)."
+  },
+  {
+   "id": 140,
+   "lean": "E-J-rechtzeitig",
+   "category": "rechtsprechung",
+   "question": "Zwei Geschäftsführer einer GmbH dürfen nur gemeinsam vertreten. Das Angebot hat nur einer signiert, der andere hatte ihn aber nachweislich am Tag vor dem Ende der Angebotsfrist dazu bevollmächtigt. Die Vollmacht lag dem Angebot nicht bei. Ist das Angebot rechtsgültig unterfertigt?",
+   "section": "§ 141",
+   "values": [],
+   "answer": "Ja. Es reicht, dass die Vollmacht bis zum Ende der Angebotsfrist erteilt wurde; offengelegt werden muss sie nicht (VwGH 15.12.2006, 2005/04/0091)."
+  },
+  {
+   "id": 141,
+   "lean": "E-J-zu-spät",
+   "category": "rechtsprechung",
+   "question": "Zwei Geschäftsführer einer GmbH dürfen nur gemeinsam vertreten. Das Angebot hat nur einer signiert, der andere hat ihn erst eine Stunde nach dem Ende der Angebotsfrist bevollmächtigt. Ist das Angebot rechtsgültig unterfertigt?",
+   "section": "§ 141",
+   "values": [],
+   "answer": "Nein. Die Vollmacht muss bis zum Ende der Angebotsfrist erteilt sein (VwGH 15.12.2006, 2005/04/0091)."
+  },
+  {
+   "id": 142,
+   "lean": "E-J-selbst",
+   "category": "rechtsprechung",
+   "question": "Zwei Geschäftsführer einer GmbH dürfen nur gemeinsam vertreten. Das Angebot hat nur einer signiert. Er legt eine Vollmacht vor, die nur er selbst unterschrieben hat. Ist das Angebot rechtsgültig unterfertigt?",
+   "section": "§ 141",
+   "values": [],
+   "answer": "Nein. Er kann sich nicht selbst bevollmächtigen; die Vollmacht müsste vom anderen Geschäftsführer stammen."
+  },
+  {
+   "id": 143,
+   "lean": "E-J-Angestellte",
+   "category": "rechtsprechung",
+   "question": "Das Angebot hat eine Angestellte signiert, die nicht im Firmenbuch steht. Sie war vor dem Ende der Angebotsfrist wirksam bevollmächtigt. Ist das Angebot rechtsgültig unterfertigt?",
+   "section": "§ 141",
+   "values": [],
+   "answer": "Ja. Es genügt, dass die Erklärung den Bieter zivilrechtlich bindet; eine Eintragung im Firmenbuch ist nicht nötig (VwGH 23.5.2007, 2005/04/0214)."
+  },
+  {
+   "id": 144,
+   "lean": "E-J-klären",
+   "category": "rechtsprechung",
+   "question": "Das Angebot hat nur einer von zwei gemeinsam vertretungsbefugten Geschäftsführern signiert, eine Vollmacht liegt nicht bei. Muss der Auftraggeber den Bieter dazu um Aufklärung ersuchen, bevor er das Angebot ausscheidet?",
+   "section": "§ 138",
+   "values": [],
+   "answer": "Ja. Bei Unklarheiten über die Vertretungsmacht ist Aufklärung zu verlangen (§ 138 Abs. 1; VwGH 15.12.2006, 2005/04/0091)."
+  },
+  {
+   "id": 145,
+   "lean": "E-J-klären-Datum",
+   "category": "lesart",
+   "question": "Das Angebot hat nur einer von zwei gemeinsam vertretungsbefugten Geschäftsführern signiert. Die Angebotsfrist endete um 10 Uhr, die nachgereichte Vollmacht des anderen trägt nur das Datum dieses Tages ohne Uhrzeit. Muss der Auftraggeber noch aufklären, bevor er ausscheidet?",
+   "section": "§ 138",
+   "values": [],
+   "answer": "Ja. Ob die Vollmacht rechtzeitig erteilt wurde, ist unklar und für die Beurteilung wesentlich (§ 138 Abs. 1)."
+  },
+  {
+   "id": 146,
+   "lean": "E-J-klären-erledigt",
+   "category": "lesart",
+   "question": "Das Angebot hat nur einer von zwei gemeinsam vertretungsbefugten Geschäftsführern signiert. Der Bieter hat auf Nachfrage bestätigt, dass es keine Vollmacht gab. Muss der Auftraggeber die Vertretungsmacht noch weiter klären, bevor er das Angebot ausscheidet?",
+   "section": "§ 138",
+   "values": [],
+   "answer": "Nein. Der Sachverhalt ist geklärt; das Angebot ist nicht rechtsgültig unterfertigt."
+  },
+  {
+   "id": 147,
+   "lean": "E-J-Vorgabe-davor",
+   "category": "sachverhalt",
+   "question": "Laut Ausschreibung muss eine Vollmacht unterschrieben sein, bevor das Angebot unterfertigt wird. Die Vollmacht wurde eine Stunde vor der Unterfertigung unterschrieben. Entspricht das der Vorgabe?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Sie wurde vor der Unterfertigung erteilt."
+  },
+  {
+   "id": 148,
+   "lean": "E-J-Vorgabe-dazwischen",
+   "category": "sachverhalt",
+   "question": "Laut Ausschreibung muss eine Vollmacht unterschrieben sein, bevor das Angebot unterfertigt wird. Die Vollmacht wurde erst nach der Unterfertigung, aber noch vor dem Ende der Angebotsfrist unterschrieben. Entspricht das der Vorgabe?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Die Vorgabe der Ausschreibung ist strenger als das Fristende."
+  },
+  {
+   "id": 149,
+   "lean": "E-J-Vorgabe-gleich",
+   "category": "sachverhalt",
+   "question": "Laut Ausschreibung müssen Personen, die nicht als vertretungsbefugt im Firmenbuch stehen, eine vor der Unterfertigung unterschriebene Vollmacht haben. Signiert hat ein nur gemeinsam vertretungsbefugter Geschäftsführer, die Vollmacht des anderen wurde vor der Unterfertigung des Angebots unterschrieben. Entspricht das der zeitlichen Vorgabe?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Sie wurde vor der Unterfertigung erteilt; ob die Vorgabe für ihn überhaupt gilt, kann offen bleiben."
+  },
+  {
+   "id": 150,
+   "lean": "N-SR-alt",
+   "category": "lesart",
+   "question": "Offenes Verfahren, eingeleitet im September 2026. Ein Bieter legt eine zwei Jahre alte Strafregisterbescheinigung vor, die Ausschreibung nennt kein Höchstalter. Ist die Bescheinigung nach ihrem Datum verwendbar?",
+   "section": "§ 82",
+   "values": [],
+   "answer": "Ja. Für Nachweise, die der Bieter vorlegt, nennt das Gesetz kein Höchstalter; es müsste in der Ausschreibung stehen."
+  },
+  {
+   "id": 151,
+   "lean": "N-SR-3M",
+   "category": "sachverhalt",
+   "question": "Laut Ausschreibung darf die Strafregisterbescheinigung bei der Angebotsöffnung am 15.10.2026 nicht älter als drei Monate sein. Sie ist vom 15.7.2026. Ist sie nach ihrem Datum verwendbar?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Genau drei Monate alt ist nicht älter als drei Monate."
+  },
+  {
+   "id": 152,
+   "lean": "N-SR-3M+1",
+   "category": "sachverhalt",
+   "question": "Laut Ausschreibung darf die Strafregisterbescheinigung bei der Angebotsöffnung am 15.10.2026 nicht älter als drei Monate sein. Sie ist vom 14.7.2026. Ist sie nach ihrem Datum verwendbar?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Sie ist einen Tag zu alt."
+  },
+  {
+   "id": 153,
+   "lean": "N-SR-Schaltjahr",
+   "category": "sachverhalt",
+   "question": "Laut Ausschreibung darf die Strafregisterbescheinigung bei der Angebotsöffnung am 29.8.2024 nicht älter als sechs Monate sein. Sie ist vom 29.2.2024. Ist sie nach ihrem Datum verwendbar?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Genau sechs Monate alt ist nicht älter als sechs Monate."
+  },
+  {
+   "id": 154,
+   "lean": "N-SR-spät-neu",
+   "category": "gesetz",
+   "question": "Offenes Verfahren, eingeleitet am 1.3.2026, Angebotsöffnung am 15.4.2026. Der Auftraggeber setzt nach § 80 Abs. 3 eine Frist bis 4.5.2026, der Bieter legt eine Strafregisterbescheinigung vom 28.4.2026 vor. Ist sie nach ihrem Datum verwendbar?",
+   "section": "§ 79",
+   "values": [],
+   "answer": "Ja. Ab 1.3.2026 zählt für die Zuverlässigkeit spätestens der Ablauf der nach § 80 Abs. 3 gesetzten Frist (§ 79 Abs. 2 Z 1)."
+  },
+  {
+   "id": 155,
+   "lean": "N-SR-spät-Frist",
+   "category": "gesetz",
+   "question": "Offenes Verfahren, eingeleitet am 1.3.2026, Angebotsöffnung am 15.4.2026. Die nach § 80 Abs. 3 gesetzte Frist endet am 4.5.2026. Die Strafregisterbescheinigung ist vom 5.5.2026 und sagt nichts über den 4.5.2026. Ist sie verwendbar?",
+   "section": "§ 79",
+   "values": [],
+   "answer": "Nein. Sie ist nach dem spätesten maßgeblichen Tag ausgestellt und belegt diesen Tag nicht (§ 79 Abs. 2 Z 1)."
+  },
+  {
+   "id": 156,
+   "lean": "N-BF-spät",
+   "category": "gesetz",
+   "question": "Offenes Verfahren, eingeleitet am 1.3.2026, Angebotsöffnung am 15.4.2026. Innerhalb der nach § 80 Abs. 3 gesetzten Frist legt der Bieter einen Nachweis seiner Gewerbeberechtigung vom 28.4.2026 vor, der nichts über den Tag der Angebotsöffnung sagt. Genügt er als Nachweis der Befugnis?",
+   "section": "§ 79",
+   "values": [],
+   "answer": "Nein. Die Befugnis muss schon bei der Angebotsöffnung vorliegen; der spätere Zeitpunkt des § 79 Abs. 2 gilt nur für Zuverlässigkeit und Leistungsfähigkeit."
+  },
+  {
+   "id": 157,
+   "lean": "N-SV-neueste",
+   "category": "gesetz",
+   "question": "Ein Bieter legt die zuletzt ausgestellte Kontobestätigung der Sozialversicherung vor, vom 20.9.2026. Angebotsöffnung ist am 15.10.2026, erlaubt sind drei Monate, und der Inhalt trifft an diesem Tag noch zu. Ist sie nach ihrem Datum verwendbar?",
+   "section": "§ 82",
+   "values": [],
+   "answer": "Ja. Sie ist die letztgültige Kontobestätigung (§ 82 Abs. 2 Z 4) und nicht zu alt."
+  },
+  {
+   "id": 158,
+   "lean": "N-VS-frisch",
+   "category": "gesetz",
+   "question": "Der Auftraggeber holt bei der Prüfung der Angebote am 2.11.2026 selbst eine Auskunft aus der Verwaltungsstrafevidenz ein, Zuschlag ist am 1.12.2026. Ist die Auskunft nach ihrem Datum verwendbar?",
+   "section": "§ 82",
+   "values": [],
+   "answer": "Ja. Sie ist nicht älter als sechs Monate (§ 82 Abs. 3)."
+  },
+  {
+   "id": 159,
+   "lean": "N-VS-alt",
+   "category": "gesetz",
+   "question": "Der Auftraggeber stützt sich auf eine Auskunft nach § 35 LSD-BG vom 14.4.2026. Angebotsöffnung war am 15.10.2026, geprüft wird am 2.11.2026. Ist die Auskunft nach ihrem Datum noch verwendbar?",
+   "section": "§ 81",
+   "values": [],
+   "answer": "Nein. Sie darf nicht älter als sechs Monate sein (§ 81 Abs. 2) und ist schon bei der Angebotsöffnung älter."
+  },
+  {
+   "id": 160,
+   "lean": "N-DV-alt",
+   "category": "gesetz",
+   "question": "Bei einer Direktvergabe hat der Auftraggeber eine ein Jahr alte Auskunft aus der Verwaltungsstrafevidenz. Darf er sie trotz ihres Alters verwenden?",
+   "section": "§ 46",
+   "values": [],
+   "answer": "Ja. Bei Direktvergaben gelten die §§ 78 bis 87 nicht, daher auch nicht die sechs Monate des § 82 Abs. 3 (§ 46 Abs. 1)."
+  },
+  {
+   "id": 161,
+   "lean": "N-NO-Teilnahme",
+   "category": "rechtsprechung",
+   "question": "Nicht offenes Verfahren mit vorheriger Bekanntmachung aus 2025. Die Teilnahmeantragsfrist endete am 1.10.2025. Der Nachweis der Leistungsfähigkeit ist vom 2.10.2025 und sagt nichts über den 1.10.2025. Ist er verwendbar?",
+   "section": "§ 79",
+   "values": [],
+   "answer": "Nein. Maßgeblich ist der Ablauf der Teilnahmeantragsfrist; ein später ausgestellter Nachweis ohne Aussage dazu genügt nicht."
+  },
+  {
+   "id": 162,
+   "lean": "S-A-QES",
+   "category": "gesetz",
+   "question": "Oberschwellenbereich: Die einzeln vertretungsbefugte Geschäftsführerin hat das elektronische Angebot qualifiziert elektronisch signiert. Ist es ordnungsgemäß unterfertigt?",
+   "section": "§ 48",
+   "values": [],
+   "answer": "Ja. Verlangt ist eine qualifizierte Signatur, ein qualifiziertes Siegel, eine Amtssignatur oder gleichwertige Sicherung (§ 48 Abs. 12)."
+  },
+  {
+   "id": 163,
+   "lean": "S-A-Siegel",
+   "category": "gesetz",
+   "question": "Oberschwellenbereich: Das elektronische Angebot trägt statt einer Signatur ein qualifiziertes elektronisches Siegel des Unternehmens. Genügt das?",
+   "section": "§ 48",
+   "values": [],
+   "answer": "Ja. Das qualifizierte elektronische Siegel steht der Signatur gleich (§ 48 Abs. 12)."
+  },
+  {
+   "id": 164,
+   "lean": "S-A-Plattform",
+   "category": "gesetz",
+   "question": "Oberschwellenbereich: Ein elektronisches Angebot trägt keine Signatur. Die Vergabeplattform stellt aber nachweislich Vollständigkeit, Echtheit und Unverfälschtheit in vergleichbarer Qualität wie eine qualifizierte Signatur sicher. Genügt das?",
+   "section": "§ 48",
+   "values": [],
+   "answer": "Ja. § 48 Abs. 12 lässt die gleichwertig gesicherte Übermittlung zu."
+  },
+  {
+   "id": 165,
+   "lean": "S-A-Scan-unbefugt",
+   "category": "rechtsprechung",
+   "question": "Ein elektronisches Angebot trägt nur die eingescannte Unterschrift einer Person, die keinerlei Vollmacht hat. Ist dieser Mangel behebbar?",
+   "section": "§ 141",
+   "values": [],
+   "answer": "Nein. Das Angebot bindet den Bieter nicht, ein solcher Mangel ist unbehebbar (§ 141 Abs. 1 Z 7)."
+  },
+  {
+   "id": 166,
+   "lean": "S-A-Prokura",
+   "category": "rechtsprechung",
+   "question": "Ein Prokurist, der laut Firmenbuch nur gemeinsam vertreten darf, hat das elektronische Angebot allein qualifiziert signiert. Er war wirksam zur Alleinzeichnung bevollmächtigt, die Ausschreibung verlangt dafür keinen Nachweis. Ist das Angebot in Ordnung?",
+   "section": "§ 48",
+   "values": [],
+   "answer": "Ja. Es genügt, dass er das Unternehmen wirksam binden kann; die Vollmacht muss nicht von sich aus vorgelegt werden (VwGH 15.12.2006, 2005/04/0091)."
+  },
+  {
+   "id": 167,
+   "lean": "S-A-Prokura-Nachweis",
+   "category": "rechtsprechung",
+   "question": "Ein nur gemeinsam vertretungsbefugter Prokurist hat das Angebot allein signiert und war dazu wirksam bevollmächtigt. Die Ausschreibung verlangt die Vorlage der Vollmacht, sie liegt nicht bei; Ausscheiden ist dafür nicht angedroht. Ist dieser Mangel behebbar?",
+   "section": "§ 141",
+   "values": [],
+   "answer": "Ja. Das Angebot bindet den Bieter, es fehlt nur der verlangte Nachweis."
+  },
+  {
+   "id": 168,
+   "lean": "S-A-Prokura-Ausscheiden",
+   "category": "rechtsprechung",
+   "question": "Ein nur gemeinsam vertretungsbefugter Prokurist hat das Angebot allein signiert und war dazu wirksam bevollmächtigt. Laut Ausschreibung ist die Vollmacht bei sonstigem Ausscheiden mit dem Angebot vorzulegen, sie liegt nicht bei. Ist dieser Mangel behebbar?",
+   "section": "§ 141",
+   "values": [],
+   "answer": "Nein. Die Ausschreibung macht das Fehlen selbst zum Ausscheidensgrund (LVwG Vorarlberg 10.2.2025, LVwG-314-3/2024-S2)."
+  },
+  {
+   "id": 169,
+   "lean": "S-A-Papier",
+   "category": "gesetz",
+   "question": "Unterschwellenbereich: Die Ausschreibung lässt Papierangebote zu. Ein Papierangebot ist datiert und rechtsgültig unterschrieben. Ist es ordnungsgemäß unterfertigt?",
+   "section": "§ 127",
+   "values": [],
+   "answer": "Ja. Papierangebote brauchen Datum und rechtsgültige Unterfertigung (§ 127 Abs. 1 Z 9)."
+  },
+  {
+   "id": 170,
+   "lean": "S-A-Papier-ohne",
+   "category": "rechtsprechung",
+   "question": "Unterschwellenbereich: Ein Papierangebot ist nicht unterschrieben, und auch sonst bindet nichts den Bieter. Ist dieser Mangel behebbar?",
+   "section": "§ 141",
+   "values": [],
+   "answer": "Nein. Das Angebot bindet den Bieter nicht, das Fehlen der rechtsgültigen Unterfertigung ist unbehebbar (VwGH 22.4.2010, 2008/04/0077)."
+  },
+  {
+   "id": 171,
+   "lean": "S-N-ohne",
+   "category": "lesart",
+   "question": "Dem Angebot liegt ein Firmenbuchauszug ohne Unterschrift bei. Die Ausschreibung verlangt darauf keine. Ist der Auszug in diesem Punkt in Ordnung?",
+   "section": "§ 48",
+   "values": [],
+   "answer": "Ja. Für Eignungsnachweise verlangt das Gesetz keine Unterschrift; sie wäre nur nötig, wenn die Ausschreibung sie verlangt."
+  },
+  {
+   "id": 172,
+   "lean": "S-N-verlangt",
+   "category": "lesart",
+   "question": "Ein Formblatt zur Eignung ist nicht unterschrieben, obwohl die Ausschreibung die Unterschrift auf diesem Blatt verlangt. Das Angebot selbst ist gültig signiert. Ist dieser Mangel behebbar?",
+   "section": "§ 80",
+   "values": [],
+   "answer": "Ja. Nachweise können nach § 80 Abs. 3 vervollständigt werden."
+  },
+  {
+   "id": 173,
+   "lean": "S-W-unten",
+   "category": "gesetz",
+   "question": "Wettbewerb im Unterschwellenbereich: Ein Teilnahmeantrag wurde elektronisch ohne Signatur eingereicht. Ist das in Ordnung?",
+   "section": "§ 165",
+   "values": [],
+   "answer": "Ja. Im Unterschwellenbereich gelten bei Wettbewerben die Vorgaben zur Signatur nicht (§ 165 Abs. 8)."
+  },
+  {
+   "id": 174,
+   "lean": "S-D-Mail",
+   "category": "gesetz",
+   "question": "Bei einer Direktvergabe kommt das Angebot per E-Mail ohne Signatur. Der Absender kann das Unternehmen verpflichten. Ist das in Ordnung?",
+   "section": "§ 46",
+   "values": [],
+   "answer": "Ja. Für Direktvergaben gelten die Formvorschriften für elektronische Angebote nicht (§ 46 Abs. 1)."
+  }
+ ]
+}
