@@ -107,9 +107,10 @@ def main() -> int:
                 now = ids(in_force(law["ris_title"], law["ris_number"]))
                 if not now:
                     raise SystemExit(f"RIS returned nothing for {law['short']}")
-                if now != local[law["ris_number"]]:
+                have = local.get(law["ris_number"], [])  # none if the law was added to the list after the last import
+                if now != have:
                     changed = True
-                    print(f"{law['short']}: neu {sorted(set(now) - set(local[law['ris_number']]))}, weg {sorted(set(local[law['ris_number']]) - set(now))}")
+                    print(f"{law['short']}: neu {sorted(set(now) - set(have))}, weg {sorted(set(have) - set(now))}")
         print("NICHT AKTUELL" if changed else "AKTUELL")
         return int(changed)
 

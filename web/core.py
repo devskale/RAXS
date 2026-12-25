@@ -20,7 +20,7 @@ import land  # noqa: E402
 from amounts import current, resolve_references, thresholds_12  # noqa: E402
 from citations import find_citations, key  # noqa: E402
 from amounts import former, former_text  # noqa: E402
-from rules import as_text, amounts_in, day_of, decide  # noqa: E402
+from rules import as_text, amounts_in, day_of, decide, problem  # noqa: E402
 from ask import CLASSIC, CORPUS, LAW, SECTORS, TRIES, build_prompt, correction, open_chat, retrieve, retrieve_case  # noqa: E402
 
 RIS = "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/{0}/{0}.html"
@@ -75,7 +75,7 @@ def outline() -> dict:
 
 def text_in_force(name: str, day: datetime.date | None = None) -> str:
     text = former_text(name, day) if day else None
-    return resolve_references(current(text or law()["sections"][name]["raw"], day), thresholds_12(day))
+    return resolve_references(current(text or law()["sections"][name]["raw"], day), {} if problem() else thresholds_12(day))
 
 
 def audience_of(breadcrumb: str) -> str:

@@ -41,6 +41,7 @@ ALLOWED_HOSTS = ["127.0.0.1", "localhost", *filter(None, os.environ.get("RAXS_WE
 Audience = Literal["auto", "public", "sectors"]
 AUDIENCE_HELP = "auto: decided by the question; public: classic contracting authorities; sectors: Sektorenauftraggeber"
 log = logging.getLogger("raxs")
+MAX_FEEDBACK = 5_000_000  # bytes
 answering = threading.BoundedSemaphore(3)  # the model server is shared
 
 
@@ -48,27 +49,35 @@ def currency() -> dict:
     """Result of the last comparison with RIS."""
     try:
         return json.loads((DATA / "currency.json").read_text(encoding="utf-8"))
-    except FileNotFoundError:
+    except (FileNotFoundError, ValueError):  # not there yet or cut off while writing
         return {"checked": None, "current": None}
 
 
 def check_currency_daily(stop: threading.Event) -> None:
     while not stop.is_set():
-        today = datetime.date.today().isoformat()
-        if currency()["checked"] != today:
-            commands = [["check_current.py", "--corpus", str(core.CORPUS / core.LAW)]] + ([["land_ingest.py", "--check"]] if core.land.sections() else [])
-            verdicts = []
-            for name, *options in commands:  # one after the other, the RIS allows no parallel requests
-                r = subprocess.run([sys.executable, str(core.ROOT / "corpus_builder" / name), *options],
-                                   capture_output=True, text=True, check=False, env={"SSL_CERT_FILE": certifi.where(), **os.environ})
-                verdicts.append((r.stdout.strip().splitlines() or [""])[-1])
-            verdict = "NICHT AKTUELL" if "NICHT AKTUELL" in verdicts else "AKTUELL" if set(verdicts) == {"AKTUELL"} else ""
-            if verdict:  # otherwise RIS was unreachable: keep the old date
-                DATA.mkdir(exist_ok=True)
-                (DATA / "currency.json").write_text(json.dumps({"checked": today, "current": verdict == "AKTUELL"}), encoding="utf-8")
-            else:
-                log.warning("RIS check failed: %s", r.stderr.strip()[-300:])
+        try:
+            check_currency()
+        except Exception:
+            log.exception("RIS check failed")  # try again in an hour, never end the thread
         stop.wait(3600)
+
+
+def check_currency() -> None:
+    today = datetime.date.today().isoformat()
+    if currency()["checked"] == today:
+        return
+    commands = [["check_current.py", "--corpus", str(core.CORPUS / core.LAW)]] + ([["land_ingest.py", "--check"]] if core.land.sections() else [])
+    verdicts = []
+    for name, *options in commands:  # one after the other, the RIS allows no parallel requests
+        r = subprocess.run([sys.executable, str(core.ROOT / "corpus_builder" / name), *options],
+                           capture_output=True, text=True, check=False, env={"SSL_CERT_FILE": certifi.where(), **os.environ})
+        verdicts.append((r.stdout.strip().splitlines() or [""])[-1])
+        if verdicts[-1] not in ("AKTUELL", "NICHT AKTUELL"):
+            log.warning("%s failed: %s", name, r.stderr.strip()[-300:])
+    verdict = "NICHT AKTUELL" if "NICHT AKTUELL" in verdicts else "AKTUELL" if set(verdicts) == {"AKTUELL"} else ""
+    if verdict:  # otherwise RIS was unreachable: keep the old date
+        DATA.mkdir(exist_ok=True)
+        (DATA / "currency.json").write_text(json.dumps({"checked": today, "current": verdict == "AKTUELL"}), encoding="utf-8")
 
 
 mcp = MCPServer("raxs", title="Vergaberecht Österreich", instructions=(
@@ -217,7 +226,10 @@ def api_ask(body: AskRequest):
 def api_feedback(body: Feedback) -> None:
     DATA.mkdir(exist_ok=True)
     row = {"date": datetime.date.today().isoformat(), "question": body.question, "verdict": body.verdict}
-    with (DATA / "feedback.jsonl").open("a", encoding="utf-8") as f:
+    file = DATA / "feedback.jsonl"
+    if file.exists() and file.stat().st_size > MAX_FEEDBACK:
+        raise HTTPException(507, "Der Speicher für Rückmeldungen ist voll.")
+    with file.open("a", encoding="utf-8") as f:
         f.write(json.dumps(row, ensure_ascii=False) + "\n")
 
 
@@ -265,4 +277,6 @@ app.mount("/mcp", mcp_app)
 if __name__ == "__main__":
     if HOST not in ("127.0.0.1", "localhost") and not PASSWORD:
         raise SystemExit("RAXS_WEB_PASSWORD setzen: ohne Passwort läuft der Server nur auf diesem Rechner.")
+    if core.problem():
+        log.error("Beträge im Gesetz nicht lesbar, die Betragsprüfung ist aus: %s", core.problem())
     uvicorn.run(app, host=HOST, port=PORT)

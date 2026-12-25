@@ -9,7 +9,7 @@ import functools
 import itertools
 import re
 
-from amounts import current, former, regulation, regulations, resolve_references, section, thresholds_12, versions
+from amounts import UnreadableLaw, current, facts, first, former, regulation, regulations, resolve_references, section, thresholds_12, versions
 from period import IN_FORCE, period
 from words import WORDS, either
 
@@ -17,11 +17,22 @@ KINDS = {kind: "|".join(patterns) for kind, patterns in WORDS["contract_kinds"].
 LABELS = {"works": "Bauauftrag", "goods": "Liefer- oder Dienstleistungsauftrag", "annex16": "besondere Dienstleistung nach Anhang XVI"}
 CENTRAL, OTHER = either("central_authorities"), either("other_authorities", whole=True)
 MAYBE_ANNEX16, TOPIC, SMALL = either("maybe_annex16"), either("award_topic"), WORDS["numbers"]
-AMOUNT = re.compile(r"(\d{1,3}(?:[ .\u00a0]\d{3})+|\d+(?:,\d+)?)\s*(Mio\.?|Millionen|Million)?\s*(?:Euro|EUR|€)", re.I)
+GAP = r"[ .\u00a0\u202f’']"  # between thousands
+NUMBER = rf"(?<![\d.,])(?:\d{{1,3}}(?:{GAP}\d{{3}})+(?:,\d{{1,2}})?|\d+(?:,\d+)?)(?![\d’']|[.,]\d)"  # never starts or ends inside a number
+FACTORS = {"mrd": 1e9, "millia": 1e9, "mi": 1e6, "k": 1e3, "tsd": 1e3, "tau": 1e3, "t": 1e3}
+FACTOR = r"(?:Mrd\b\.?|Milliarden?\b|Mio\b\.?|Millionen\b|Million\b|Tsd\b\.?|Tausend\b|k\b|k(?=€)|T(?=€|EUR))"
+CURRENCY = r"(?:Euros?\b|EUR\b|€)"
+AMOUNT = re.compile(rf"(?P<n>{NUMBER})(?:,-{{1,2}}|\.-|,–|,—)?\s*(?P<f>{FACTOR})?\s*{CURRENCY}"
+                    rf"|{CURRENCY}\s*(?P<n2>{NUMBER})(?:,-{{1,2}}|\.-|,–|,—)?(?:\s*(?P<f2>{FACTOR}))?(?!\s*(?:{CURRENCY}|\d))"
+                    r"|(?P<n3>(?<![\d.,])\d+(?:,\d+)?)\s*(?P<f3>k\b|Tsd\b\.?|tausend\b)", re.I)
+RANGE = re.compile(rf"(?:zwischen\s+(?:{CURRENCY}\s*)?(?P<a>{NUMBER})\s*(?P<af>{FACTOR})?\s*(?P<ac>{CURRENCY})?\s+und"
+                   rf"|(?:{CURRENCY}\s*)?(?P<b>{NUMBER})\s*(?P<bf>{FACTOR})?\s*(?P<bc>{CURRENCY})?\s*(?:bis(?: zu)?\b|-|–))\s*(?P<high>{AMOUNT.pattern.replace("?P<", "?P<h_")})", re.I)
 
 
 def euro(number: float) -> str:
-    return f"{number:,.0f}".replace(",", " ") + " Euro"
+    """Cents only where there are any: 139 999,99 Euro must not be shown as 140 000 Euro."""
+    cents = round(number * 100) % 100
+    return (f"{number:,.2f}" if cents else f"{number:,.0f}").replace(",", " ").replace(".", ",") + " Euro"
 
 
 def number_word(word: str) -> int | None:
@@ -41,25 +52,60 @@ def number_word(word: str) -> int | None:
 
 
 def spelled_out(text: str) -> str:
-    """Write "150k", "150 Tsd." and number words in front of Euro as digits."""
-    text = re.sub(r"(\d+)\s*(?:k\b|Tsd\.?|tausend\b)(?:\s*(?:Euro|EUR|€))?", lambda m: f"{int(m[1]) * 1000} Euro", text, flags=re.I)
-    return re.sub(r"\b([a-zäöüß]+)(?=\s+(?:Euro|EUR|€))", lambda m: str(n) if (n := number_word(m[1].lower())) else m[0], text, flags=re.I)
+    """Write number words in front of Euro as digits."""
+    text = re.sub(rf"\bein(?:e[nrm]?)?(?=\s+(?:Million|Milliarde)\s+{CURRENCY})", "1", text, flags=re.I)
+    return re.sub(rf"\b([a-zäöüß]+)(?=\s+(?:{FACTOR}\s*)?{CURRENCY})", lambda m: str(n) if (n := number_word(m[1].lower())) else m[0], text, flags=re.I)
+
+
+def value_of(number: str, factor: str | None) -> float | None:
+    """ "150.000,00" -> 150000.0. None for "150,000", which may be meant as 150 or as 150 000."""
+    if not factor and re.search(r",\d{3,}$", number):
+        return None
+    scale = FACTORS[next(k for k in FACTORS if factor.lower().startswith(k))] if factor else 1
+    return round(float(re.sub(GAP, "", number).replace(",", ".")) * scale, 2)
+
+
+def written(value: float) -> str:
+    return f"{value:.2f}".removesuffix(".00").replace(".", ",") + " Euro"
+
+
+def normalised(text: str) -> str:
+    """Every amount in the same form, so that the rules below need to know only one: "€ 150.000,00", "150k" -> "150000 Euro"."""
+    def one(m: re.Match) -> str:
+        number, factor = m["n"] or m["n2"] or m["n3"], m["f"] or m["f2"] or m["f3"]
+        if m["n2"] and not factor and re.fullmatch(r"(?:19|20)\d\d", number):  # "in Euro 2026"
+            return m[0]
+        value = value_of(number, factor)
+        return m[0] if value is None else written(value)
+    return AMOUNT.sub(one, spelled_out(text))
 
 
 def amounts_in(text: str) -> list[float]:
-    found = []
-    text = spelled_out(text)
-    for number, million in AMOUNT.findall(text):
-        value = float(re.sub(r"[ .\u00a0]", "", number).replace(",", "."))
-        found.append(value * 1_000_000 if million else value)
-    return found
+    return [float(n.replace(",", ".")) for n in re.findall(r"(?<![\d.,’'])(\d+(?:,\d{1,2})?) Euro\b", normalised(text))]
+
+
+def ends_of_range(question: str) -> list[tuple[str, str]]:
+    """The question once with the lower and once with the upper end of "zwischen 135 000 und 145 000 Euro", else as it is."""
+    text = spelled_out(question)
+    for m in RANGE.finditer(text):
+        number, factor, currency = m["a"] or m["b"], m["af"] or m["bf"], m["ac"] or m["bc"]
+        found = amounts_in(m["high"])
+        if not found or not currency and not factor and re.fullmatch(r"(?:19|20)\d\d", number):
+            continue
+        low, high = value_of(number, factor or (None if currency else m["h_f"] or m["h_f2"] or m["h_f3"])), found[0]
+        if low and high / 10 <= low < high:  # otherwise "Los 2 - 150 000 Euro"
+            return [(text[:m.start()] + written(v) + text[m.end():], f"am {name} Ende der Spanne") for v, name in ((low, "unteren"), (high, "oberen"))]
+    return [(question, "")]
 
 
 def contract_value(question: str, services: bool | None, sectors: bool = False) -> tuple[float, str] | None:
     """Estimated contract value and how it was derived (§§ 13, 15, 16, for sectors §§ 186, 188, 189), or None if the question leaves it open."""
+    question = normalised(question)
     values = amounts_in(question)
-    if not values:
+    if not values or not all(values):  # "0 Euro" is no contract value, probably misread
         return None
+    if re.search(r"\b(?:unter|weniger als|mehr als)\s+\d[\d,]* Euro", question, re.I):
+        return None  # only a bound ("über 150 000 Euro" also means "worth", so it counts)
     general, goods, service = ("§ 186", "§ 188", "§ 189") if sectors else ("§ 13", "§ 15", "§ 16")
 
     def source(for_goods: str, for_services: str) -> str:
@@ -112,7 +158,7 @@ def contract_value(question: str, services: bool | None, sectors: bool = False) 
 
 def paragraph(name: str, absatz: str, day: datetime.date) -> str:
     text = resolve_references(current(section(name, day), day), thresholds_12(day))
-    return re.search(rf"^\({absatz}\) .*$", text, re.M)[0] if absatz else text  # some sections have no numbered Absätze
+    return first(rf"^\({absatz}\) .*$", text, f"{name} Abs. {absatz}") if absatz else text  # some sections have no numbered Absätze
 
 
 @functools.lru_cache(maxsize=32)
@@ -121,7 +167,10 @@ def limits(sectors: bool, day: datetime.date) -> dict:
     def item(name: str, absatz: str, marker: str) -> float:
         text = paragraph(name, absatz, day)
         found = re.search(marker, text)  # until 28.2.2026 one amount applied to every kind of contract
-        return amounts_in(text[found.start() if found else 0:])[0]
+        amounts = amounts_in(text[found.start() if found else 0:])
+        if not amounts or amounts[0] < 10_000:  # no limit was ever that low, so it is misread
+            raise UnreadableLaw(f"{name}{f' Abs. {absatz}' if absatz else ''}: Betrag „{marker}“ am {day} nicht lesbar")
+        return amounts[0]
     closed = {"works": item("§ 43", "", "geschätzte Auftragswert")}
     if former("§ 43", day):
         closed["goods"] = item("§ 43", "", "bei Liefer-")
@@ -133,6 +182,8 @@ def limits(sectors: bool, day: datetime.date) -> dict:
                 "announced": {"works": item("§ 214", "2", "bei Bauaufträgen"), "goods": item("§ 214", "2", "bei Liefer-"),
                               "annex16": item("§ 312", "6", "gemäß § 214")}}
     t = {k: float(v.replace(" ", "")) for k, v in thresholds_12(day).items()}
+    if set(t) != set("1234"):
+        raise UnreadableLaw(f"§ 12 Abs. 1: nicht alle vier Schwellenwerte am {day} lesbar")
     return {"threshold": {"annex16": t["2"], "central": t["1"], "goods": t["3"], "works": t["4"]},
             "direct": {"works": item("§ 46", "2", "bei Bauaufträgen"), "goods": item("§ 46", "2", "bei Liefer-"),
                        "annex16": item("§ 151", "6", "gemäß § 46")},
@@ -181,6 +232,21 @@ def history(sectors: bool) -> list[tuple[datetime.date, datetime.date | None, di
     return result
 
 
+@functools.cache
+def problem() -> str:
+    """Why the amounts cannot be read from the law, "" if they can. Tried for every period, so a new wording shows up at once.
+
+    Then no rule decides, and the answer has to say so: a limit guessed by the model would look just as certain.
+    """
+    try:
+        for sectors in (False, True):
+            history(sectors)
+        facts()
+    except UnreadableLaw as e:
+        return str(e)
+    return ""
+
+
 def in_period(first: datetime.date, last: datetime.date, sectors: bool) -> list[tuple[datetime.date, datetime.date | None, dict]]:
     return [h for h in history(sectors) if h[0] <= last and (h[1] is None or h[1] >= first)]
 
@@ -192,12 +258,12 @@ def period_name(first: datetime.date, last: datetime.date | None) -> str:
 
 def limits_text(question: str, sectors: bool | None = None) -> str:
     """Thresholds and direct award limits of every wording the question can mean, "" if it is only about today."""
-    first, last = period(question) or (None, None)
-    if not first or first == last == datetime.date.today():
+    start, end = period(question) or (None, None)
+    if not start or start == end == datetime.date.today() or problem():
         return ""
     sectors = bool(re.search(r"sektor", question, re.I)) if sectors is None else sectors
     lines = []
-    for start, end, limit in in_period(first, last, sectors):
+    for start, end, limit in in_period(start, end, sectors):
         source = sources(sectors, start)
         names = LABELS | {"central": "Liefer- oder Dienstleistungsauftrag der in Anhang III genannten Auftraggeber, etwa der Bundesministerien"}
         parts = ["Schwellenwerte (Oberschwellenbereich ab): " + ", ".join(f"{names[g]} {euro(v)} ({source['threshold'][g]})" for g, v in limit["threshold"].items())]
@@ -216,7 +282,14 @@ def day_of(question: str) -> datetime.date:
 
 
 def decide(question: str, sectors: bool | None = None) -> list[dict]:
-    """One result per case that fits the question, or [] if it is not about one contract value."""
+    """One result per case that fits the question, or [] if it is not about one contract value. A range is decided at both ends."""
+    if problem():
+        return []
+    ends = [(decide_value(text, sectors), end) for text, end in ends_of_range(question)]
+    return [r | {"condition": ", ".join(filter(None, (end, r["condition"])))} for results, end in ends for r in results]
+
+
+def decide_value(question: str, sectors: bool | None) -> list[dict]:
     if not re.search(TOPIC, question, re.I) or re.search(r"gebühr|umsatz(?!steuer)|strafe|\bverk(?:auf|äuf)\w*", question, re.I):
         return []
     sectors = bool(re.search(r"sektor", question, re.I)) if sectors is None else sectors
@@ -225,6 +298,7 @@ def decide(question: str, sectors: bool | None = None) -> list[dict]:
     if not estimate:
         return []
     (value, derivation), asked = estimate, period(question)
+    value = round(value, 2)
     if not asked:  # before this law
         return []
     if re.search(r"Anhang XVI\b|besondere\w* Dienstleistung|soziale\w* Dienstleistung", question, re.I):
@@ -293,8 +367,8 @@ def as_text(results: list[dict]) -> str:
             f"({up_to} {euro(r['announced_limit'])}, {r['announced_source']})."
             + (f" Nicht offenes Verfahren ohne vorherige Bekanntmachung {'zulässig' if r['closed_award'] else 'nicht zulässig'} "
                f"(unter {euro(r['closed_limit'])}, § 43)." if "closed_award" in r else ""))
-    if results and results[0]["derivation"]:
-        lines.insert(0, f"Geschätzter Auftragswert: {euro(results[0]['value'])}, nämlich {results[0]['derivation']}.")
+    derived = dict.fromkeys(f"Geschätzter Auftragswert: {euro(r['value'])}, nämlich {r['derivation']}." for r in results if r["derivation"])
+    lines = [*derived, *lines]
     return "\n".join(lines)
 
 
@@ -347,7 +421,7 @@ def one_kind(decided: list[dict]) -> str | None:
 def contradiction(text: str, decided: list[dict], deadline: dict | None) -> str | None:
     """The rule result that a finished answer ignores, None if it fits."""
     plain = text.replace("*", "")
-    if decided and decided[0]["derivation"] and not any(abs(a - decided[0]["value"]) < 1.5 for a in amounts_in(plain)):
+    if decided and decided[0]["derivation"] and not any(abs(a - r["value"]) < 1.5 for a in amounts_in(plain) for r in decided):
         return as_text(decided)
     if decided and not any(r["direct_award"] or r["announced_award"] for r in decided):
         result = re.split(r"Ergebnis:?", plain)[-1][:400]
@@ -362,3 +436,9 @@ def contradiction(text: str, decided: list[dict], deadline: dict | None) -> str 
         if deadline["late"] and (silent or verdicts[-1:] == ["Ja"] or in_time) or not deadline["late"] and re.search(r"Frist ist (?:bereits )?abgelaufen", plain):
             return deadline["text"]
     return None
+
+
+if __name__ == "__main__":  # lean_import.py runs this after every import
+    if found := problem():
+        raise SystemExit(f"Beträge nicht lesbar: {found}. Die Regeln in QMD/ passen nicht mehr zum Gesetzestext.")
+    print("Alle Schwellenwerte und Grenzen der Direktvergabe lesbar: " + ", ".join(period_name(a, b) for a, b, _ in history(False)))

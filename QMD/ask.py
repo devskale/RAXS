@@ -17,7 +17,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from amounts import current, facts, former, former_text, resolve_references, thresholds_12
+from amounts import current, documents as law_files, facts, former, former_text, resolve_references, thresholds_12
 import cases
 import land
 from citations import find_citations
@@ -25,7 +25,7 @@ from glossary import matches
 from plan import plan
 from qmd_client import search
 from period import period
-from rules import as_text, contradiction, day_of, deadline_check, decide, limits_text, one_kind, required_sections
+from rules import as_text, contradiction, day_of, deadline_check, decide, limits_text, one_kind, problem, required_sections
 
 PROMPT = """Beantworte die Frage nur anhand der Dokumente. Nenne die Quelle als [Nummer] mit § und Absatz.
 Die Nummer in eckigen Klammern zählt nur die Dokumente. Den Paragrafen nimm aus der Überschrift des Dokuments.
@@ -82,8 +82,7 @@ def retrieve(question: str, mode: str, n: int = 5, sectors: bool | None = None,
     `library` also searches the sample documents. Returns (documents, scope_assumed).
     """
     hits = search(question, [LAW_PARTS, LIBRARY] if library else [LAW_PARTS], mode, n=40)
-    manifest = json.loads((CORPUS / LAW / "manifest.json").read_text(encoding="utf-8"))["documents"]
-    parents = {d["file"].split("_", 1)[0]: d for d in manifest}
+    parents = {d["file"].split("_", 1)[0]: d for d in law_files()}
     docs: dict[str, dict] = {}
     for h in hits:
         name = h["file"].rsplit("/", 1)[-1]
@@ -108,8 +107,7 @@ def retrieve(question: str, mode: str, n: int = 5, sectors: bool | None = None,
 
 
 def law_document(section: str) -> dict:
-    manifest = json.loads((CORPUS / LAW / "manifest.json").read_text(encoding="utf-8"))["documents"]
-    entry = next(d for d in manifest if d["section"] == section)
+    entry = next(d for d in law_files() if d["section"] == section)
     text = (CORPUS / LAW / entry["file"]).read_text(encoding="utf-8")
     return {"file": f"{section} {entry['title']}".strip(), "sectors": SECTORS in text.split("\n---\n", 1)[0],
             "classic": CLASSIC in text.split("\n---\n", 1)[0], "body": re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)}
@@ -118,8 +116,8 @@ def law_document(section: str) -> dict:
 def contestable_decisions() -> dict:
     """§ 2 is too long to supply whole; for reviews only the list of decisions that can be contested matters."""
     entry = law_document("§ 2")
-    item = re.search(r"\b15\. Entscheidung .*?(?=\s16\. )", entry["body"], re.S)[0]
-    return {**entry, "body": f"Auszug, nur Z 15:\n{item}"}
+    item = re.search(r"\b15\. Entscheidung .*?(?=\s16\. )", entry["body"], re.S)
+    return {**entry, "body": f"Auszug, nur Z 15:\n{item[0]}"} if item else entry  # renumbered: better too long than missing
 
 
 def retrieve_case(question: str, n: int = 5, sectors: bool | None = None, extra: int = 4) -> tuple[list[dict], str, dict]:
@@ -190,9 +188,18 @@ Die Frage nennt eine Zeit vor dem 21.8.2018. Damals galt das BVergG 2006, das hi
 """
 
 
+UNREADABLE = """
+
+Die Betragsprüfung ist ausgefallen, weil sich der Aufbau des Gesetzestextes geändert hat. Sage das zuerst. Nenne Schwellenwerte und Grenzen nur mit dem
+Hinweis, dass sie nicht geprüft sind und im RIS nachgesehen werden müssen.
+"""
+
+
 def build_prompt(question: str, hits: list[dict], assumed: str | bool, *, amounts: bool = True, sectors: bool | None = None) -> str:
     """Question and retrieved documents. `amounts` adds the thresholds in force and, for a contract value, the result by rule."""
     texts = [(h.get("body") or h.get("snippet") or "")[:30000] for h in hits]
+    broken = amounts and problem()
+    amounts = amounts and not broken
     if amounts:
         needed = any(re.search(r"§ 12\b|§ 185\b|Anm\. 1:", f"{h['file']} {t}") for h, t in zip(hits, texts))
         day, asked = day_of(question), period(question)
@@ -205,6 +212,8 @@ def build_prompt(question: str, hits: list[dict], assumed: str | bool, *, amount
     if amounts and needed:
         context += (f"\n\nGeltende Schwellenwerte im Jahr {day.year}, auch dort maßgeblich, wo andere Paragrafen darauf verweisen:\n"
                     + facts(day))
+    if broken:
+        context += UNREADABLE
     if amounts and not asked:
         context += TOO_OLD
     elif amounts and asked != (datetime.date.today(),) * 2:

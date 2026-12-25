@@ -1,11 +1,14 @@
 import datetime
 import unittest
+from unittest import mock
 
+import amounts
 import ask
 import land
 import rules
 
 from citations import find_citations
+from frozen import TODAY, FrozenTestCase
 from rules import amounts_in, contract_value, day_of, decide, limits, required_sections
 
 
@@ -13,7 +16,7 @@ def result(question, sectors=None):
     return [(r["condition"][:28], r["above_threshold"], r["direct_award"], r["announced_award"]) for r in decide(question, sectors)]
 
 
-class RulesTest(unittest.TestCase):
+class RulesTest(FrozenTestCase):
     """2026 amounts, so every question names the year."""
 
     def test_authority_decides_threshold_not_direct_award(self):
@@ -57,7 +60,7 @@ class RulesTest(unittest.TestCase):
             self.assertIn(expected, contract_value("4 000 Euro im Monat, unbefristet", services, sectors)[1])
 
     def test_year_in_a_law_name_is_not_a_date(self):
-        today = datetime.date.today()
+        today = TODAY
         for question in ("Direktvergabe nach § 46 BVergG 2018?", "Was sagt das Bundesvergabegesetz 2018?", "bvergg2018 direktvergabe", "BGBl. I Nr. 65/2018",
                          "Gilt das BVergGKonz 2018?", "Welche Grenze galt 2017?", "Kosten 2020 Euro"):
             self.assertEqual(day_of(question), today, question)
@@ -79,12 +82,52 @@ class RulesTest(unittest.TestCase):
     def test_ways_to_write_amounts(self):
         for text in ("150k", "150 Tsd. Euro", "hundertfünfzigtausend Euro", "150.000 €", "0,15 Mio. Euro", "150 000 EUR", "einhundertfünfzigtausend Euro"):
             self.assertEqual(amounts_in(text), [150_000], text)
+        for text in ("150.000,00 Euro", "150 000,00 Euro", "150’000 Euro", "150\u202f000 Euro", "150.000,- Euro", "150.000,-- €", "150.000.- Euro", "150 000 Euros",
+                     "€ 150.000", "EUR 150.000,00", "€ 0,15 Mio.", "150 T€", "150 TEUR", "€ 150k"):
+            self.assertEqual(amounts_in(text), [150_000], text)
+        self.assertEqual(amounts_in("139.999,99 Euro, 1.500.000,50 € und zwei Millionen Euro"), [139_999.99, 1_500_000.5, 2_000_000])
+        self.assertEqual(amounts_in("200 000 Euro 3 Lose, ab 1.3.2026 140 000 Euro"), [200_000, 140_000])
+        for text in ("150,000 Euro", "Kosten in Euro 2026", "Euro 1.3.2026", "250,000.00 Euro"):  # unclear or no amount: never half a number
+            self.assertEqual(amounts_in(text), [], text)
+
+    def test_cents_decide(self):
+        for text, allowed in (("250.000,00 Euro", False), ("€ 250.000", False), ("199.999,99 Euro", True), ("200.000,00 Euro", False)):
+            self.assertEqual([r["direct_award"] for r in decide(f"Darf eine Gemeinde einen Bauauftrag um {text} direkt vergeben?")], [allowed], text)
+        self.assertIn("199 999,99 Euro ist", rules.as_text(decide("Bauauftrag um 199.999,99 Euro direkt vergeben?")))
+        for text in ("0 Euro", "0,00 Euro", "weniger als 200 000 Euro"):
+            self.assertEqual(decide(f"Bauauftrag um {text} direkt vergeben?"), [], text)
+        self.assertEqual(contract_value("EUR 100.000 netto (€ 120.000 brutto)", False)[0], 100_000)
+
+    def test_range_is_decided_at_both_ends(self):
+        for text in ("zwischen 135 000 und 145 000 Euro", "135.000 bis 145.000 Euro", "€ 135.000 – € 145.000"):
+            found = decide(f"Gemeinde, Lieferauftrag um {text}, Direktvergabe?")
+            self.assertEqual([(r["value"], r["direct_award"], "Ende der Spanne" in r["condition"]) for r in found], [(135_000, True, True), (145_000, False, True)], text)
+        self.assertEqual([r["value"] for r in decide("Bauauftrag 2 - 150 000 Euro, Direktvergabe?")], [150_000])
+
+    def test_changed_law_is_reported_not_guessed(self):
+        caches = (rules.problem, rules.limits, rules.history)
+        def forget():
+            for f in caches:
+                f.cache_clear()
+        self.addCleanup(forget)
+        original = amounts.section
+        def renumbered(name, day=None):
+            return original(name, day).replace("(2)", "(2neu)") if name == "§ 46" else original(name, day)
+        forget()
+        with mock.patch("rules.section", renumbered):
+            self.assertIn("§ 46 Abs. 2", rules.problem())
+            question = "Bauauftrag um 150 000 Euro direkt vergeben?"
+            self.assertEqual(decide(question), [])
+            self.assertIn("Betragsprüfung ist ausgefallen", ask.build_prompt(question, [], ""))
+            self.assertIsNone(ask.correction(question, [], "", "Ja."))
+        forget()
+        self.assertEqual(rules.problem(), "")
 
     def test_citation_keeps_item(self):
         self.assertEqual(find_citations("§ 46 Abs. 2 Z 1")[0], {"text": "§ 46 Abs. 2 Z 1", "section": "§ 46", "absatz": "2", "ziffer": "1"})
 
 
-class DeadlineTest(unittest.TestCase):
+class DeadlineTest(FrozenTestCase):
     HITS = [{"file": "WVRG 2020 § 19 Fristen für Nichtigerklärungsanträge", "body": "binnen 10 Tagen einzubringen, per Post binnen 15 Tagen. bis spätestens 7 Tage vor Ablauf der Angebotsfrist"}]
 
     def late(self, question, hits=None):
@@ -112,13 +155,13 @@ class DeadlineTest(unittest.TestCase):
         self.assertIsNone(rules.contradiction("**Ergebnis: Nein**, zu spät", [], late))
 
 
-class DayOfTest(unittest.TestCase):
+class DayOfTest(FrozenTestCase):
     def test_year_of_a_decision_is_not_the_year_of_the_contract(self):
         self.assertEqual(rules.day_of("Welche Schwellenwerte galten 2024?").year, 2024)
-        self.assertEqual(rules.day_of("Wie hat der Verwaltungsgerichtshof 2024 zur Aufteilung entschieden?"), rules.datetime.date.today())
+        self.assertEqual(rules.day_of("Wie hat der Verwaltungsgerichtshof 2024 zur Aufteilung entschieden?"), TODAY)
 
 
-class DirectAwardVerdictTest(unittest.TestCase):
+class DirectAwardVerdictTest(FrozenTestCase):
     def test_verdict_against_the_rule(self):
         decided = rules.decide("Darf eine Gemeinde die Architektenplanung für einen Schulbau um 180 000 Euro direkt vergeben?")
         self.assertTrue(rules.contradiction("**Ergebnis:** Ja, die Gemeinde darf die Planung um 180 000 Euro direkt vergeben.", decided, None))
@@ -126,7 +169,7 @@ class DirectAwardVerdictTest(unittest.TestCase):
             self.assertIsNone(rules.contradiction(text, decided, None))
 
 
-class CorrectionTest(unittest.TestCase):
+class CorrectionTest(FrozenTestCase):
     def test_sector_case_answered_with_classic_rules(self):
         self.assertTrue(ask.uses_classic_rules("Die Laufzeit beträgt vier Jahre (§ 154 Abs. 4).\n*Hinweis:* Für Sektoren gilt § 315."))
         self.assertFalse(ask.uses_classic_rules("Acht Jahre (§ 315 Abs. 3).\n*Hinweis:* Sonst gilt § 154 Abs. 4."))
@@ -138,7 +181,7 @@ class CorrectionTest(unittest.TestCase):
         self.assertIsNone(ask.correction("Frage", hits, "", "25 % nach § 3 Abs. 1 WVPVO 2020"))
 
 
-class SecondCorrectionTest(unittest.TestCase):
+class SecondCorrectionTest(FrozenTestCase):
     def test_source_number_is_not_the_section(self):
         import ask
         hits = [{"file": "x", "body": ""}, {"file": "Bgld. VergRSG § 20 Entscheidungsfristen", "state": "Burgenland", "law": "Bgld. VergRSG", "section": "§ 20", "body": "Anträge gemäß § 12 Abs. 1"}]

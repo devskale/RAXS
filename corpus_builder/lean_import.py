@@ -13,6 +13,7 @@ import argparse
 import hashlib
 import json
 import re
+import subprocess
 import sys
 import urllib.request
 from pathlib import Path
@@ -152,6 +153,9 @@ def main() -> int:
         ap.error("--out is required for other laws")
     m = write_corpus(load(args.kennung), args.out, args.split)
     print(f"{m['document_count']} documents ({m['law']}, Stand {m['as_of']}) -> {args.out}")
+    rules = Path(__file__).resolve().parents[1] / "QMD/rules.py"
+    if args.kennung == "bvergg2018" and not args.split and args.out.resolve() == rules.parents[1] / "corpus/bvergg_2018":
+        return subprocess.run([sys.executable, str(rules)], check=False).returncode  # can the rules still read every limit?
     return 0
 
 

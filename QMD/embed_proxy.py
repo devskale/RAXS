@@ -3,7 +3,7 @@
 
 QMD sends raw text without the "query: " / "passage: " prefixes that Nemotron needs. It always sends
 documents as "title\\nbody", while `vec:` queries are single-line by grammar. The newline therefore
-identifies the role, and vLLM applies the checkpoint's own prefix.
+identifies the role (formatDocForEmbedding in QMD, dist/llm.js: check it after every QMD update), and vLLM applies the checkpoint's own prefix.
 
   EMBED_UPSTREAM=http://localhost:7998 python3 QMD/embed_proxy.py     # listens on 127.0.0.1:7996
 """

@@ -13,7 +13,8 @@ python3 corpus_builder/lean_import.py --list   # weitere Gesetze
 python3 corpus_builder/check_current.py       # Korpus gegen die heute geltende RIS-Fassung prüfen
 ```
 
-`lean_import.py` schreibt auch `versions.json` mit allen früheren Fassungen. Ohne diese Datei beantwortet `QMD/` keine Fragen, der direkte RIS-Abruf unten erzeugt sie nicht.
+`lean_import.py` schreibt auch `versions.json` mit allen früheren Fassungen. Danach prüft es, ob die Regeln in `QMD/` noch alle Schwellenwerte und Grenzen im Gesetzestext finden, und bricht sonst mit einer Meldung ab. Ohne `versions.json` beantwortet `QMD/` keine Fragen, der direkte RIS-Abruf unten erzeugt sie nicht.
+Meldet Python auf dem Mac einen Zertifikatsfehler: `SSL_CERT_FILE=$(python3 -m certifi)` voranstellen.
 
 **Landesrecht:** `python3 corpus_builder/land_ingest.py` holt die neun Landesgesetze zum Vergaberechtsschutz und ihre Gebührenverordnungen
 (Liste in `config/bundeslaender.json`) nach `corpus/land`. `--check` vergleicht mit dem heutigen Stand im RIS.

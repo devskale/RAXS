@@ -3,15 +3,16 @@ import datetime
 import unittest
 
 from amounts import section
+from frozen import TODAY, FrozenTestCase
 from period import period
 from rules import decide, limits, limits_text
 
 D = datetime.date
 
 
-class PeriodTest(unittest.TestCase):
+class PeriodTest(FrozenTestCase):
     def test_dates_in_questions(self):
-        today = D.today()
+        today = TODAY
         for text, expected in (
             ("Bauauftrag 2019", (D(2019, 1, 1), D(2019, 12, 31))), ("im Februar 2026", (D(2026, 2, 1), D(2026, 2, 28))),
             ("eingeleitet am 28.2.2026", (D(2026, 2, 28),) * 2), ("am 1. März 2026", (D(2026, 3, 1),) * 2), ("2026-03-01", (D(2026, 3, 1),) * 2),
@@ -23,8 +24,26 @@ class PeriodTest(unittest.TestCase):
             ("BGBl. II Nr. 167/2025", (today, today)), ("VwGH 2024 zur Direktvergabe", (today, today)), ("Was gilt?", (today, today))):
             self.assertEqual(period(text), expected, text)
 
+    def test_relative_dates(self):
+        for text, expected in (  # today is 23.12.2026
+            ("im Vorjahr eingeleitet", (D(2025, 1, 1), D(2025, 12, 31))), ("letztes Jahr", (D(2025, 1, 1), D(2025, 12, 31))),
+            ("Ende letzten Jahres", (D(2025, 11, 1), D(2025, 12, 31))), ("vorletztes Jahr", (D(2024, 1, 1), D(2024, 12, 31))),
+            ("im vorletzten Jahr", (D(2024, 1, 1), D(2024, 12, 31))), ("letzten Februar", (D(2026, 2, 1), D(2026, 2, 28))),
+            ("im vergangenen Dezember", (D(2025, 12, 1), D(2025, 12, 31))), ("letzten Februar 2024", (D(2024, 2, 1), D(2024, 2, 29))),
+            ("vor zwei Jahren eingeleitet", (D(2024, 6, 23), D(2025, 6, 24))), ("vor 3 Monaten ausgeschrieben", (D(2026, 9, 8), D(2026, 10, 8))),
+            ("vor zehn Jahren vergeben", None), ("Vor drei Wochen habe ich erfahren, dass die Stadt direkt vergeben will", (TODAY, TODAY)),
+            ("5 Tage vor Ende der Angebotsfrist", (TODAY, TODAY)), ("Referenzen aus den letzten drei Jahren", (TODAY, TODAY))):
+            self.assertEqual(period(text), expected, text)
 
-class FormerWordingTest(unittest.TestCase):
+    def test_quarters(self):
+        first = (D(2026, 1, 1), D(2026, 3, 31))
+        for text in ("Q1 2026", "Q1/2026", "1. Quartal 2026", "im ersten Quartal 2026", "erstes Quartal des Jahres 2026"):
+            self.assertEqual(period(text), first, text)
+        self.assertEqual(period("Q1 und Q2 2026"), (D(2026, 1, 1), D(2026, 6, 30)))
+        self.assertEqual(period("zweites Halbjahr 2025"), (D(2025, 7, 1), D(2025, 12, 31)))
+
+
+class FormerWordingTest(FrozenTestCase):
     def test_limits_of_every_period(self):
         for day, direct, closed, announced_goods in (
             (D(2018, 8, 21), 100_000, 100_000, 130_000), (D(2022, 12, 31), 100_000, 100_000, 130_000), (D(2023, 1, 1), 50_000, 80_000, 130_000),
@@ -45,6 +64,7 @@ class FormerWordingTest(unittest.TestCase):
         def verdicts(q):
             return [r["direct_award"] for r in decide(q)]
         self.assertEqual(verdicts("Eine Gemeinde hat 2019 einen Bauauftrag um 150 000 Euro direkt vergeben, zulässig?"), [False])
+        self.assertEqual(verdicts("Eine Gemeinde hat vor zwei Jahren einen Bauauftrag um 150 000 Euro direkt vergeben, zulässig?"), [False])
         self.assertEqual(verdicts("Darf eine Gemeinde einen Bauauftrag um 150 000 Euro direkt vergeben?"), [True])
         for day, limit in (("28.2.2026", 143_000), ("1.3.2026", 140_000)):
             result = decide(f"Gemeinde, Lieferauftrag um 120 000 Euro, eingeleitet am {day}, Direktvergabe?")

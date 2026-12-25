@@ -10,7 +10,9 @@ Public RAG workbench for **fast search across Austrian legal texts** (RIS OGD AP
 RAXS/
 ├── VISION.md                   # Full architecture vision: Ö-Recht + Abteilungsbibliotheken + QMD/RAX/lean4austrianlaw
 ├── corpus_builder/             # Step 0: Engine-neutral RIS OGD v2.6 -> 1 Markdown/§ + §-reference graph
-│   ├── ris_ingest.py           # Zero-dependency Python script (fair-use compliant)
+│   ├── lean_import.py          # Default: BVergG 2018 with former wordings from lean4austrianlaw, then checks that all limits are readable
+│   ├── ris_ingest.py           # Alternative: straight from the RIS (no versions.json, so not enough for QMD/)
+│   ├── check_current.py        # Is the local law still the one in force?
 │   ├── land_ingest.py          # Procurement review laws and fees of the nine states
 │   ├── case_ingest.py          # Court holdings (Rechtssätze) on the BVergG 2018
 │   └── README.md
@@ -31,6 +33,8 @@ RAXS/
 ├── QMD/                        # Pinned upstream QMD (no fork) + thin Python layer
 └── RAX/                        # Python Hybrid RAG baseline + docs/review & SOTA reports
 ```
+
+Needs Python 3.10+ (`web/`: 3.12+, `RAX/` also Postgres). Tests: `python3 -m unittest discover` in `QMD/`, `corpus_builder/` and `web/` (there with `uv run`); GitHub Actions runs them on every push.
 
 ## Step 0 — Build the Shared Corpus (for both QMD and RAX)
 

@@ -113,7 +113,7 @@ def main() -> int:
         seconds = time.perf_counter() - t0
         prompt = JUDGE.format(question=q["question"], gold=q["answer"], facts=facts_for(q["question"]), answer=text)
         votes = [ask_json(prompt, "correct", 800, t) for t in (0, 0.6, 0.6)]  # one vote alone was wrong in about one of 25 verdicts
-        verdict = sorted(votes, key=lambda v: v["correct"] is True)[1]
+        verdict = sorted(votes, key=lambda v: v["correct"] is True)[1]  # right needs two clear votes, an unreadable one (None) does not count as one
         side = ask_json(SIDE.format(question=q["question"], facts=FACTS, answer=text, context="\n\n".join(f"{h['file']}\n{h.get('body') or ''}"[:9000] for h in hits)), "errors", 1500)["errors"] if args.side else []
         values = all(has_value(text, v) for v in q["values"])
         return {**{k: q[k] for k in ("id", "category", "question")}, "gold": q["answer"], "text": text, "seconds": round(seconds, 1), "steps": steps, "plan": planned,

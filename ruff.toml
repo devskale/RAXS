@@ -1,0 +1,6 @@
+# RAX/ is the older baseline and not checked
+extend-exclude = ["RAX", "corpus", "QMD/node_modules"]
+line-length = 180
+
+[lint]
+select = ["E4", "E7", "E9", "F"]

@@ -31,7 +31,8 @@ Messen: `python3 benchmarks/eval_retrieval.py --engine qmd --mode ask`
 - `period.py`: welche Tage eine Frage meint. Für ein Verfahren gilt das Recht am Tag seiner Einleitung; „2026“ ohne Monat ergibt zwei Fälle, vor dem 21.8.2018 galt das BVergG 2006
   Frühere Fassungen stehen in `versions.json` (aus `lean_import.py`), die Schwellenwerteverordnungen in `config/threshold_regulations.json`
 - `plan.py`: zerlegt einen Fall vor der Suche in Rechtsfragen und erkennt Sektorentätigkeiten (Sprachmodell, fällt sichtbar auf die einfache Suche zurück)
-- `rules.py`: Auftragswert aus Laufzeit, Optionen, Umsatzsteuer oder Stückpreis, dann Ober-/Unterschwellenbereich und Direktvergabe, ohne Sprachmodell
+- `rules.py`: Auftragswert aus Laufzeit, Optionen, Umsatzsteuer oder Stückpreis, dann Ober-/Unterschwellenbereich und Direktvergabe, ohne Sprachmodell.
+  Eine Spanne wird an beiden Enden entschieden. Ist ein Betrag im Gesetz nicht mehr lesbar, entscheidet keine Regel, und die Antwort sagt das
 - `land.py`: Landesgesetze zur Nachprüfung (Städte, Gemeinden, Länder). Das Bundesland erkennt eine Regel am Ortsnamen; ist keines genannt, werden alle neun verglichen.
   Eigener Index `land.sqlite`, damit Landesrecht nie Treffer im BVergG verdrängt: `setup_land.sh`
 - `cases.py`: Rechtssätze von VwGH, VfGH, OGH und Landesverwaltungsgerichten. Eigener Index `cases.sqlite` (`setup_cases.sh`). Rechtssätze zu bereits gefundenen

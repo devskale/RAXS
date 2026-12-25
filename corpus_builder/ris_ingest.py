@@ -355,7 +355,6 @@ def fetch_law(
             br_kons = br.get("BrKons", {}) if isinstance(br.get("BrKons"), dict) else {}
             kurztitel = str(br.get("Kurztitel") or law)
             paragraf = str(br_kons.get("ArtikelParagraphAnlage") or "").strip()
-            langtitel = str(br_kons.get("Langtitel") or "").strip()
             abschnitt = str(br_kons.get("Typ") or "").strip()
             inkraft = str(br_kons.get("Inkrafttretensdatum") or "")
             ausserkraft = str(br_kons.get("Ausserkrafttretensdatum") or "")

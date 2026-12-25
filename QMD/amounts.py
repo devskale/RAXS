@@ -16,6 +16,21 @@ REGULATIONS = Path(__file__).resolve().parents[1] / "config/threshold_regulation
 NOTES = re.compile(r"\(_+\s*(Anm\. 1:.*)\)", re.S)
 
 
+class UnreadableLaw(ValueError):
+    """The text of the law no longer has the form the rules expect."""
+
+
+def first(pattern: str, text: str, what: str) -> str:
+    if found := re.search(pattern, text, re.M):
+        return found[0]
+    raise UnreadableLaw(f"{what} nicht gefunden")
+
+
+@functools.cache
+def documents() -> list[dict]:
+    return json.loads((CORPUS / "manifest.json").read_text(encoding="utf-8"))["documents"]
+
+
 def in_force(notes: str, day: datetime.date) -> dict[str, tuple[str, str]]:
     """Note number -> (amount, valid from) for the latest date not after `day`."""
     result = {}
@@ -44,7 +59,7 @@ def resolve_references(text: str, thresholds: dict[str, str]) -> str:
 
 def thresholds_12(day: datetime.date | None = None) -> dict[str, str]:
     """Ziffer of § 12 Abs. 1 -> amount in force."""
-    absatz = re.search(r"^\(1\) .*$", current(section("§ 12", day), day), re.M)[0]
+    absatz = first(r"^\(1\) .*$", current(section("§ 12", day), day), "§ 12 Abs. 1")
     return dict(re.findall(r"(?:^| )([1-4])\. bei .*?mindestens ([\d ]*\d) Euro", absatz))
 
 
@@ -99,8 +114,9 @@ def former_text(name: str, day: datetime.date) -> str | None:
 def section(name: str, day: datetime.date | None = None) -> str:
     if day and (text := former_text(name, day)):
         return "\n" + text
-    documents = json.loads((CORPUS / "manifest.json").read_text(encoding="utf-8"))["documents"]
-    file = next(d["file"] for d in documents if d["section"] == name)
+    file = next((d["file"] for d in documents() if d["section"] == name), None)
+    if not file:
+        raise UnreadableLaw(f"{name} fehlt im Korpus")
     return (CORPUS / file).read_text(encoding="utf-8").split("\n---\n", 1)[1]
 
 
@@ -108,9 +124,11 @@ def facts(day: datetime.date | None = None) -> str:
     """Abs. 1 of §§ 12 and 185 with the amounts in force, and the authorities in Anhang III that § 12 refers to."""
     parts = []
     for name, who in (("§ 12", "öffentliche Auftraggeber"), ("§ 185", "Sektorenauftraggeber")):
-        absatz = re.search(r"^\(1\) .*$", current(section(name, day), day), re.M)[0]
+        absatz = first(r"^\(1\) .*$", current(section(name, day), day), f"{name} Abs. 1")
         parts.append(f"{name} Abs. 1 ({who}): {absatz[4:]}")
-    limit = thresholds_12(day)["1"]
+    limit = thresholds_12(day).get("1")
+    if not limit:
+        raise UnreadableLaw("§ 12 Abs. 1 Z 1 nicht lesbar")
     if not former("§ 46", day):
         parts.append(f"Davon zu unterscheiden ist die Grenze der Direktvergabe (§ 46 Abs. 2 Z 2, § 47 Abs. 2 Z 1) bei Liefer- und Dienstleistungen: "
                      f"unter {limit} Euro für jeden öffentlichen Auftraggeber, ob in Anhang III genannt oder nicht. "
