@@ -90,7 +90,7 @@ async function open(section, absatz = null, from = null) {
       el("p", { className: "path" }, s.breadcrumb.split(" > ").slice(/^(§|Anl)/.test(s.section) ? 1 : 0, -1).join(" › ")),
       el("h2", {}, `${s.section} ${s.title}`),
       el("p", { className: "meta" }, s.decided ? `Entschieden am ${date(s.decided)}. ` : s.in_force_until ? `Frühere Fassung, in Kraft von ${date(s.in_force_since)} bis ${date(s.in_force_until)}. ` : `In Kraft seit ${date(s.in_force_since)}, Stand ${date(s.as_of)}. `,
-        el("a", { href: s.ris_url, target: "_blank", rel: "noopener noreferrer" }, "Im RIS öffnen")),
+        el("a", { href: s.ris_url, target: "_blank", rel: "noopener noreferrer" }, s.ris_url?.includes("eur-lex") ? "In EUR-Lex öffnen" : "Im RIS öffnen")),
       ...(s.older_wording?.length ? [el("p", { className: "older" }, `Diese Entscheidung kann eine frühere Fassung betreffen: ${s.older_wording.map((o) => `${o.section} gilt in der heutigen Fassung seit ${date(o.in_force_since)}`).join(", ")}.`)] : []),
       ...rows,
       ...(s.also?.length ? [el("p", { className: "meta" }, `Wortgleich auch in ${s.also.join(", ")}.`)] : []),

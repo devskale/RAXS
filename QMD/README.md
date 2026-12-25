@@ -35,7 +35,7 @@ Messen: `python3 benchmarks/eval_retrieval.py --engine qmd --mode ask`
   Eine Spanne wird an beiden Enden entschieden. Ist ein Betrag im Gesetz nicht mehr lesbar, entscheidet keine Regel, und die Antwort sagt das
 - `land.py`: Landesgesetze zur Nachprüfung (Städte, Gemeinden, Länder). Das Bundesland erkennt eine Regel am Ortsnamen; ist keines genannt, werden alle neun verglichen.
   Eigener Index `land.sqlite`, damit Landesrecht nie Treffer im BVergG verdrängt: `setup_land.sh`
-- `cases.py`: Rechtssätze von VwGH, VfGH, OGH und Landesverwaltungsgerichten. Eigener Index `cases.sqlite` (`setup_cases.sh`). Rechtssätze zu bereits gefundenen
+- `cases.py`: Rechtssätze von VwGH, VfGH, OGH und Landesverwaltungsgerichten, dazu einzelne Entscheidungen des EuGH. Eigener Index `cases.sqlite` (`setup_cases.sh`). Rechtssätze zu bereits gefundenen
   Paragrafen und solche der Höchstgerichte stehen weiter vorne. Regeln melden erfundene Geschäftszahlen und Urteile, die älter sind als die heutige Fassung
   des angewendeten Paragrafen. Beträge und Fristen kommen nur aus dem Gesetz.
 - `words.py`: lädt die Wortlisten aus `config/question_words.json` und `config/bundeslaender.json`

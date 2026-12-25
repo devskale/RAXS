@@ -1,4 +1,5 @@
-"""Court decisions: holdings (Rechtssätze) of VwGH, VfGH, OGH and the state administrative courts on the BVergG 2018.
+"""Court decisions: holdings (Rechtssätze) of VwGH, VfGH, OGH and the state administrative courts on the BVergG 2018,
+and the few decisions of the ECJ in config/eugh_decisions.json.
 
 They have their own index, so they never displace the statute. A holding interprets the law; amounts and deadlines still come from the statute.
 """
@@ -14,6 +15,7 @@ from qmd_client import search
 
 CASES = Path(__file__).resolve().parents[1] / "corpus" / "cases"
 NUMBER = re.compile(r"\b(?:R[aso]|Fr|Fe|E|G|V|\d{1,2}\s?(?:ObA|Ob|Os|Nc))\s?\d{1,5}/\d{2,4}(?:/\d{4})?[a-z]?\b"
+                    r"|\bC-\d{1,4}/\d{2}\b"
                     r"|\b(?:LVwG|VGW|KLVwG|E)\s(?!\d\d\.\d\d\.\d{4})[A-Z]?\s?\d[\w.]*[-/][-\w./]*\d|\b(?:LVwG|VGW|KLVwG)[-/][-\w./]*\d")
 
 
@@ -60,7 +62,9 @@ def in_force_since() -> dict[str, str]:
 
 
 def changed_since(entry: dict) -> list[str]:
-    """Sections the holding applies whose present wording is younger than the decision."""
+    """Sections the holding applies whose present wording is younger than the decision. The ECJ interprets Union law, not the section."""
+    if entry.get("court") == "EuGH":
+        return []
     return [s for s in entry["sections"] if in_force_since().get(s, "") > entry["date"]]
 
 
@@ -122,7 +126,8 @@ def prompt_note(hits: list[dict], question: str) -> str:
         note += """
 Gerichtsentscheidungen: Einige Dokumente sind Rechtssätze von Gerichten. Sie legen das Gesetz aus. Beantwortet ein Rechtssatz die Frage, stütze die Antwort darauf und nenne
 Gericht, Datum und Geschäftszahl genau wie in der Überschrift. Passt keiner zur Frage, erwähne keinen. Beträge, Fristen und Gebühren entnimm immer dem Gesetz,
-nie einem Rechtssatz. Widersprechen sich Gesetz und Rechtssatz, gilt das Gesetz. VwGH, VfGH und OGH gehen einem Landesverwaltungsgericht (LVwG) vor.
+nie einem Rechtssatz. Widersprechen sich Gesetz und Rechtssatz, gilt das Gesetz, außer bei einer Entscheidung des EuGH: Sie legt das Unionsrecht aus und geht
+Gesetz und österreichischen Gerichten vor. VwGH, VfGH und OGH gehen einem Landesverwaltungsgericht (LVwG) vor.
 Steht bei verwendeten Entscheidungen „älter als die geltende Fassung“, schreibe das nicht in den Text, sondern einmal als Schlusssatz in eigenen Worten: Die Entscheidung
 (Geschäftszahl) ist älter als die heutige Fassung von § X und kann eine frühere betreffen.
 Betreffen mehrere Rechtssätze die Frage, folge dem, der sie am genauesten beantwortet, und bei Unterschieden dem höheren Gericht.

@@ -21,6 +21,8 @@ Meldet Python auf dem Mac einen Zertifikatsfehler: `SSL_CERT_FILE=$(python3 -m c
 
 **Gerichtsentscheidungen:** `python3 corpus_builder/case_ingest.py` holt die Rechtssätze zum BVergG 2018 nach `corpus/cases` (495 am 23.12.2026). Wortgleiche
 Wiederholungen werden zusammengefasst. Vom Bundesverwaltungsgericht gibt es nur Volltexte (rund 1.330), sie sind nicht enthalten. Erneut starten aktualisiert.
+Dazu kommen einzelne Entscheidungen des EuGH, die das RIS nicht führt: `config/eugh_decisions.json` nennt Entscheidung und Randnummern, `eu_cases.py` holt den Wortlaut
+vom Amt für Veröffentlichungen der EU. Danach `QMD/setup_cases.sh` starten.
 
 Quelle: Rechtsinformationssystem des Bundes (RIS), Bundeskanzleramt, CC BY 4.0; rechtlich nicht verbindlich.
 Der Datensatz enthält keine Ziffern-/Litera-Nummern. Wer sie braucht, nutzt den direkten RIS-Abruf:
