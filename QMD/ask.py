@@ -19,6 +19,7 @@ from pathlib import Path
 
 from amounts import current, documents as law_files, facts, former, former_text, resolve_references, thresholds_12
 import cases
+import functools
 import land
 import readings
 from citations import find_citations
@@ -78,13 +79,20 @@ Sektorentätigkeit die Bestimmungen für öffentliche Auftraggeber (2. Teil) gel
 """}
 
 
+@functools.cache
+def law_parts() -> dict[str, dict]:
+    """Which Absatz a file of the search index holds, by its two leading numbers ("0080_06")."""
+    manifest = json.loads((CORPUS / LAW_PARTS / "manifest.json").read_text(encoding="utf-8"))
+    return {"_".join(d["file"].split("_")[:2]): d for d in manifest["documents"]}
+
+
 def retrieve(question: str, mode: str, n: int = 5, sectors: bool | None = None,
              library: bool = True) -> tuple[list[dict], bool]:
     """Search single Absätze, return whole §§ (parent documents).
 
     `sectors` says whose rules are wanted: True ranks the rules for classic contracting authorities last, False those for
     Sektorenauftraggeber. None decides by the question: without the word "Sektor" the rules for Sektoren are ranked last.
-    `library` also searches the sample documents. Returns (documents, scope_assumed).
+    `library` also searches the sample documents. Returns (documents, scope_assumed); `absaetze` of a document are the ones that matched, best first.
     """
     hits = search(question, [LAW_PARTS, LIBRARY] if library else [LAW_PARTS], mode, n=40)
     parents = {d["file"].split("_", 1)[0]: d for d in law_files()}
@@ -98,9 +106,12 @@ def retrieve(question: str, mode: str, n: int = 5, sectors: bool | None = None,
             path, label = CORPUS.parent / "sample_libraries" / LIBRARY / name, name
         if label not in docs:
             text = path.read_text(encoding="utf-8")
-            docs[label] = {"file": label, "sectors": SECTORS in text.split("\n---\n", 1)[0],
+            docs[label] = {"file": label, "absaetze": [], "sectors": SECTORS in text.split("\n---\n", 1)[0],
                            "classic": CLASSIC in text.split("\n---\n", 1)[0],
                            "body": re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)}
+        absatz = law_parts().get("_".join(name.split("_")[:2]), {}).get("absatz") if f"//{LAW_PARTS}/" in h["file"] else None
+        if absatz and absatz not in docs[label]["absaetze"]:
+            docs[label]["absaetze"].append(absatz)
     ranked = list(docs.values())
     if sectors is not None:
         ranked.sort(key=lambda d: d["classic" if sectors else "sectors"])

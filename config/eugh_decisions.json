@@ -1,0 +1,21 @@
+{
+  "description": "Entscheidungen des EuGH, ohne die sich Fragen zum BVergG 2018 nicht richtig beantworten lassen und die das RIS nicht führt. Je Entscheidung die Randnummern, die das Gericht als Aussage trägt; der Wortlaut kommt aus EUR-Lex, hier steht keiner. sections: Paragrafen des BVergG 2018, zu denen die Entscheidung gehört.",
+  "decisions": [
+    {
+      "celex": "62022CJ0266",
+      "number": "C-266/22",
+      "date": "2025-03-13",
+      "norms": ["Richtlinie 2014/24/EU Art. 25", "AEUV Art. 3 Abs. 1 lit. e"],
+      "sections": ["§ 20", "§ 193"],
+      "paragraphs": [56, 57, 59, 63, 64, 66]
+    },
+    {
+      "celex": "62022CJ0652",
+      "number": "C-652/22",
+      "date": "2024-10-22",
+      "norms": ["Richtlinie 2014/25/EU Art. 43", "AEUV Art. 3 Abs. 1 lit. e"],
+      "sections": ["§ 20", "§ 193"],
+      "paragraphs": [41, 44, 45, 47, 63, 64, 66]
+    }
+  ]
+}

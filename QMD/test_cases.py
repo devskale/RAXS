@@ -6,8 +6,8 @@ import cases
 
 class CasesTest(unittest.TestCase):
     def test_case_numbers(self):
-        found = cases.NUMBER.findall("VwGH Ra 2023/04/0060, VfGH G328/2022, OGH 8Ob56/20y, LVwG-VG-22/002-2026, § 46 Abs. 2, 10/15 Tage, RL 2014/24/EU")
-        self.assertEqual(found, ["Ra 2023/04/0060", "G328/2022", "8Ob56/20y", "LVwG-VG-22/002-2026"])
+        found = cases.NUMBER.findall("VwGH Ra 2023/04/0060, VfGH G328/2022, OGH 8Ob56/20y, LVwG-VG-22/002-2026, § 46 Abs. 2, 10/15 Tage, RL 2014/24/EU, EuGH C-652/22")
+        self.assertEqual(found, ["Ra 2023/04/0060", "G328/2022", "8Ob56/20y", "LVwG-VG-22/002-2026", "C-652/22"])
 
     def test_invented_case_is_found(self):
         hits = [{"file": "VwGH 06.11.2026, Ra 2023/04/0060", "body": "vgl. VwGH Ro 2017/04/0024"}]
@@ -23,6 +23,7 @@ class CasesTest(unittest.TestCase):
     def test_older_wording_is_flagged(self):
         with mock.patch.object(cases, "in_force_since", lambda: {"§ 46": "2026-03-01", "§ 20": "2018-08-21"}):
             self.assertEqual(cases.changed_since({"date": "2024-03-06", "sections": ["§ 46", "§ 20"]}), ["§ 46"])
+            self.assertEqual(cases.changed_since({"court": "EuGH", "date": "2024-03-06", "sections": ["§ 46"]}), [])
 
 
 if __name__ == "__main__":

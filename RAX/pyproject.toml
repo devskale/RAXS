@@ -8,7 +8,7 @@ version = "0.4.0"
 description = "RAG system for Austrian legal texts and anonymized procurement documents — chunk, embed, search, synthesize"
 readme = "README.md"
 requires-python = ">=3.12"
-license = {text = "MIT"}
+license = {text = "Apache-2.0"}
 authors = [{name = "devskale"}]
 keywords = ["rag", "pgvector", "legal", "austria", "procurement", "hybrid-search"]
 dependencies = [

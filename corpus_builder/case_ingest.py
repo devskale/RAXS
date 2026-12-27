@@ -17,6 +17,7 @@ import urllib.parse
 from datetime import date
 from pathlib import Path
 
+import eu_cases
 from ris_ingest import DEFAULT_DELAY_S, _extract_doc_records, _first_content_url, _http_get, _slugify, parse_ris_html
 
 API = "https://data.bka.gv.at/ris/api/v2.6/Judikatur"
@@ -111,6 +112,10 @@ def main() -> int:
             documents.append(entry)
             written += 1
         print(f"{court}: {len(refs)} found, {written} written", flush=True)
+    european, failed = eu_cases.write(out, cache)  # not in the RIS
+    documents += european
+    problems += failed
+    print(f"EuGH: {len(european)} written", flush=True)
     current = {d["file"] for d in documents}
     for old in out.glob("*/*.md"):  # holdings from an earlier run that the RIS no longer lists
         if old.relative_to(out).as_posix() not in current:

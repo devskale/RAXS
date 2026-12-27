@@ -87,9 +87,12 @@ READ_ONLY = ToolAnnotations(read_only_hint=True, destructive_hint=False, idempot
 
 
 @mcp.tool(annotations=READ_ONLY)
-def search_law(question: str, audience: Audience = "auto", limit: int = 5) -> dict:
-    """Find the sections of the BVergG 2018 that answer a German question. Returns full texts with date and RIS link."""
-    return core.search_law(question[:1000], audience, max(1, min(limit, 10)))
+def search_law(question: str, audience: Audience = "auto", limit: int = 5, on: datetime.date | None = None) -> dict:
+    """Find the sections of the BVergG 2018 that answer a German question. Returns full texts with date and RIS link, the Absätze that matched
+    (best first) and the sections each one refers to.
+
+    `on` (YYYY-MM-DD) returns the wording of that day: procedures keep the law of the day they were started."""
+    return core.search_law(question[:1000], audience, max(1, min(limit, 10)), on)
 
 
 @mcp.tool(annotations=READ_ONLY)
@@ -169,6 +172,7 @@ class SearchRequest(BaseModel):
     question: str = Field(min_length=2, max_length=1000)
     audience: Audience = Field("auto", description=AUDIENCE_HELP)
     limit: int = Field(5, ge=1, le=10)
+    on: datetime.date | None = Field(None, description="Wording of this day (YYYY-MM-DD); default: the day the question names, else today")
 
 
 class AskRequest(BaseModel):
@@ -186,7 +190,7 @@ class Feedback(BaseModel):
 
 @app.post("/api/search")
 def api_search(body: SearchRequest) -> dict:
-    return core.search_law(body.question, body.audience, body.limit)
+    return core.search_law(body.question, body.audience, body.limit, body.on)
 
 
 @app.get("/api/section/{section}")
@@ -253,7 +257,7 @@ def llms_txt() -> str:
 
 - MCP (streamable HTTP, read-only): /mcp/ with search_law, get_section, get_references, ask_law
 - OpenAPI: /openapi.json
-- POST /api/search {{"question": "...", "audience": "auto|public|sectors"}}: matching sections with text, date and RIS link
+- POST /api/search {{"question": "...", "audience": "auto|public|sectors", "on": "YYYY-MM-DD"}}: matching sections with text, date and RIS link, matching Absätze and references
 - GET /api/section/144 or /api/section/Anhang XVI, state law /api/section/WVRG 2020 § 19, a court decision or interpretation (`L30`, not reviewed by a lawyer) by the `section` of a search result: one section, split into Absätze, with references; `?on=2025-06-30` returns the wording of that day
 - POST /api/ask {{"question": "..."}}: generated answer; `citations[].status` is ok, mentioned, wrong_item, wrong_source or missing; `decision` is computed by rule
 

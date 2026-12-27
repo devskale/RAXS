@@ -159,9 +159,8 @@ def get_references(name: str) -> dict:
     sections = law()["sections"]
     if name not in sections:
         raise KeyError(name)
-    label = lambda s: {"section": s, "title": sections[s]["title"]}  # noqa: E731
-    out = dict.fromkeys(c["section"] for c in find_citations(sections[name]["raw"]) if c["section"] in sections and c["section"] != name)
-    return {"section": name, "refers_to": [label(s) for s in out], "referred_to_by": [label(s) for s in backlinks().get(name, [])]}
+    return {"section": name, "refers_to": refers_to(name, sections[name]["raw"]),
+            "referred_to_by": [{"section": s, "title": sections[s]["title"]} for s in backlinks().get(name, [])]}
 
 
 @functools.cache
@@ -203,17 +202,36 @@ def describe(hits: list[dict], day: datetime.date | None = None) -> list[dict]:
     return result
 
 
-def search_law(question: str, audience: str = "auto", limit: int = 5) -> dict:
+def refers_to(name: str, text: str) -> list[dict]:
+    """The other sections of the law that this wording names, in its order."""
+    sections = law()["sections"]
+    named = dict.fromkeys(c["section"] for c in find_citations(text) if c["section"] in sections and c["section"] != name)
+    return [{"section": s, "title": sections[s]["title"]} for s in named]
+
+
+def search_law(question: str, audience: str = "auto", limit: int = 5, day: datetime.date | None = None) -> dict:
+    """Texts are in the wording of `day`; without it of the day the question names, else today's.
+
+    Each section says which Absätze matched, best first, and which sections it refers to. The index holds today's wording: an Absatz
+    that did not exist on `day` is left out.
+    """
+    day = day or day_of(question)
     hits, assumed = retrieve(question, "vec", limit, AUDIENCES[audience], library=False)
     state_hits = land.documents(question, land.wanted(question))
     case_hits = cases.documents(question, sections=[s for h in hits if (s := section_of(h))])
-    results = describe(hits + state_hits + case_hits)
+    results = describe(hits + state_hits + case_hits, day)
+    matched = {section_of(h): h["absaetze"] for h in hits}
     for r in results:
         if r["section"] in cases.by_id():
             r["text"] = cases.text_of(cases.by_id()[r["section"]])
         elif r["section"]:
-            r["text"] = land.text_of(r["section"]) if r["section"] in land.sections() else text_in_force(r["section"])
-    return {"question": question, "assumed_public_authority": assumed, "results": results}
+            if r["section"] in land.sections():
+                r["text"] = land.text_of(r["section"])
+                continue
+            r["text"] = text_in_force(r["section"], day)
+            existing = {p["absatz"] for p in get_section(r["section"], day)["paragraphs"]}
+            r |= {"absaetze": [a for a in matched.get(r["section"], []) if a in existing], "refers_to": refers_to(r["section"], r["text"])}
+    return {"question": question, "on": day.isoformat(), "assumed_public_authority": assumed, "results": results}
 
 
 def check_item(citation: dict, answer: str, day: datetime.date | None = None) -> tuple[str, str | None]:

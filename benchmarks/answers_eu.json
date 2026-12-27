@@ -1,0 +1,32 @@
+{
+ "description": "Fragen zu Bietern aus Drittländern, die erst mit den Entscheidungen des EuGH (config/eugh_decisions.json) richtig zu beantworten sind; evidence steht wörtlich in der Entscheidung, nicht juristisch durchgesehen",
+ "questions": [
+  {
+   "id": 1,
+   "category": "drittland",
+   "question": "Dürfen an meiner Ausschreibung nur Firmen aus der EU teilnehmen oder auch Firmen aus anderen Ländern?",
+   "section": "C-266/22",
+   "evidence": "In Ermangelung von Rechtsakten der Union ist es Sache des öffentlichen Auftraggebers, zu beurteilen",
+   "values": [],
+   "answer": "Firmen aus der EU, dem EWR und der Schweiz dürfen teilnehmen, ebenso Firmen aus Drittländern, mit denen die EU ein Abkommen über den Zugang zu öffentlichen Aufträgen hat (z. B. GPA). Bei Firmen aus Drittländern ohne solches Abkommen entscheidet der Auftraggeber, ob er sie zulässt; einen Anspruch auf Gleichbehandlung haben sie nicht."
+  },
+  {
+   "id": 2,
+   "category": "drittland",
+   "question": "Ein Unternehmen aus China hat bei uns ein Angebot abgegeben. Müssen wir es gleich behandeln wie die Angebote aus Österreich?",
+   "section": "C-266/22",
+   "evidence": "nicht eine Gleichbehandlung ihres Angebots mit den Angeboten fordern können",
+   "values": [],
+   "answer": "Nein. China hat mit der EU kein Abkommen über den Zugang zu öffentlichen Aufträgen. Der Auftraggeber darf das Unternehmen ausschließen oder zulassen; lässt er es zu, kann es keine Gleichbehandlung nach der Richtlinie verlangen."
+  },
+  {
+   "id": 3,
+   "category": "drittland",
+   "question": "Darf ein Bieter aus einem anderen EU-Staat allein wegen seines Sitzes ausgeschlossen werden?",
+   "section": null,
+   "evidence": null,
+   "values": [],
+   "answer": "Nein. Eine gebietsmäßige Beschränkung des Teilnehmerkreises ist unzulässig (§ 20 Abs. 3 BVergG 2018), und es gilt die Gleichbehandlung aller Bieter (§ 20 Abs. 1)."
+  }
+ ]
+}

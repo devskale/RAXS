@@ -70,3 +70,7 @@ This creates `corpus/bvergg_2018/*.md` (1 structured Markdown file with YAML fro
 - [RAX/docs/review_2026-12.md](RAX/docs/review_2026-12.md) — Full code & architecture review of `RAX` (11 bugs + modernization plan)
 - [RAX/docs/sota_comparison_2026.md](RAX/docs/sota_comparison_2026.md) — Head-to-head comparison of `RAX` vs. late-2026 SOTA (embeddings, rerankers, RIS, DGX experiment matrix `E0`–`E3`)
 - [RAX/docs/README.md](RAX/docs/README.md) — `RAX` documentation index
+
+## License
+
+Code and documentation are licensed under the [Apache License 2.0](LICENSE). Exceptions are the legal texts and court decisions (RIS data: CC BY 4.0, source: Rechtsinformationssystem des Bundes). Details and third-party sources: [NOTICE](NOTICE).

@@ -1,0 +1,14 @@
+[Unit]
+Description=RAXS web page, JSON API and MCP
+After=network-online.target raxs-embed.service
+Wants=raxs-embed.service
+
+[Service]
+WorkingDirectory=__ROOT__/web
+EnvironmentFile=%h/.config/raxs/service.env
+ExecStart=__ROOT__/web/.venv/bin/python server.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=default.target
