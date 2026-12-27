@@ -1,6 +1,9 @@
+import datetime
 import unittest
+from unittest import mock
 
 import core
+from amounts import versions
 
 
 def cited(text):
@@ -22,6 +25,29 @@ class CitationTest(unittest.TestCase):
         for name, expected in {"144": "§ 144", "§144": "§ 144", "Anhang XVI": "Anl. 16", "anhang iv": "Anl. 4", "Anl. 9": "Anl. 9"}.items():
             self.assertEqual(core.key(name), expected)
         self.assertRaises(KeyError, core.key, "../../etc/passwd")
+
+
+class SearchTest(unittest.TestCase):
+    """The index is not part of the repository, so the hits are given; texts, versions and references are real."""
+
+    def search(self, section, absaetze, question="Frage", **options):
+        hit = {"file": f"{section} {core.law()['sections'][section]['title']}", "absaetze": absaetze, "body": ""}
+        with mock.patch.object(core, "retrieve", return_value=([hit], False)), mock.patch.object(core.cases, "documents", return_value=[]):
+            result = core.search_law(question, **options)
+        return result, result["results"][0]
+
+    def test_wording_absaetze_and_references(self):
+        _, r = self.search("§ 84", ["1", "99"])
+        self.assertEqual(r["absaetze"], ["1"])
+        self.assertIn("Anl. 10", [x["section"] for x in r["refers_to"]])
+
+    def test_wording_of_the_day(self):
+        name, old = next((n, v[-1]) for n, v in versions().items() if n in core.law()["sections"] and v)
+        day = datetime.date.fromisoformat(old["to"])
+        for result, r in (self.search(name, [], day=day), self.search(name, [], f"Einleitung am {day.day}.{day.month}.{day.year}")):
+            self.assertEqual((result["on"], r["in_force_until"]), (old["to"], old["to"]))
+            self.assertEqual(r["text"], core.text_in_force(name, day))
+        self.assertNotIn("in_force_until", self.search(name, [])[1])
 
 
 class LawTest(unittest.TestCase):
