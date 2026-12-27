@@ -33,4 +33,20 @@ Claude Code verbinden: `claude mcp add --transport http raxs http://127.0.0.1:80
 - **Datenschutz:** Fragen werden weder gespeichert noch protokolliert. Rückmeldungen landen nur nach Zustimmung in `web/data/` (gitignored).
 - **Anderer Rechner:** `RAXS_WEB_HOST` funktioniert nur mit `RAXS_WEB_PASSWORD`; erlaubte Hostnamen in `RAXS_WEB_HOSTNAMES`.
 
+## Als Dienst
+
+`service/install.sh` richtet Webdienst und Embedding-Vorsatz als systemd-Dienste des Benutzers ein und wartet, bis die Seite antwortet. Nach jeder
+Aktualisierung noch einmal aufrufen. Damit sie ohne Anmeldung laufen: `loginctl enable-linger`. Einstellungen in `~/.config/raxs/service.env`:
+
+```sh
+QMD_OPENAI_BASE_URL=http://localhost:8000/v1
+QMD_OPENAI_CHAT=nvidia/Qwen4-35B-A3B-NVFP4
+QMD_EMBED_URI=http://localhost:7996/v1#nvidia/Nemotron-3.5-Embed-1B-BF16
+# für andere Rechner im internen Netz
+RAXS_WEB_HOST=<Adresse>
+RAXS_WEB_PORT=8090
+RAXS_WEB_HOSTNAMES=<Name, unter dem sie zugreifen>
+RAXS_WEB_PASSWORD=<Passwort>
+```
+
 Tests: `uv run python -m unittest test_core`
