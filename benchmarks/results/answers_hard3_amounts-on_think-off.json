@@ -4,15 +4,15 @@
   "category": "varianten",
   "question": "Wir haben allen drei Bietern gestern per E-Mail geschickt, wer gewinnt. Können wir heute den Vertrag unterschreiben?",
   "gold": "Nein. Vor dem Zuschlag muss die Stillhaltefrist ablaufen, bei elektronischer Übermittlung 10 Tage; sofort darf nicht zugeschlagen werden.",
-  "text": "## Stillhaltefrist und Vertragsschluss\n\nDer öffentliche Auftraggeber darf den Zuschlag bei sonstiger absoluter Nichtigkeit nicht vor Ablauf der Stillhaltefrist erteilen [1] § 144 Abs. 1. Die Stillhaltefrist beginnt mit der Übermittlung der Mitteilung der Zuschlagsentscheidung. Bei einer Übermittlung auf elektronischem Weg beträgt sie **10 Tage** [1] § 144 Abs. 1.\n\nDa die E-Mails gestern versendet wurden, läuft die Stillhaltefrist erst am Tag der Übermittlung an. Bis zum heutigen Tag ist erst ein Tag vergangen.\n\n**Ergebnis: Nein**, den Vertrag können Sie heute nicht unterschreiben. Sie müssen mindestens 10 Tage ab der gestrigen E-Mail-Übermittlung abwarten.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.\n\n---\n\n*Die Entscheidung VwGH 03.07.2025 (Ro 2023/04/0039) ist älter als die heutige Fassung von § 144 und kann eine frühere betreffen.*",
-  "seconds": 36.3,
+  "text": "## Antwort\n\nNein, den Vertrag darf heute noch nicht unterschrieben werden.\n\n**Regel:** Der öffentliche Auftraggeber darf den Zuschlag bei sonstiger absoluter Nichtigkeit nicht vor Ablauf der Stillhaltefrist erteilen. Die Stillhaltefrist beginnt mit der Übermittlung der Mitteilung der Zuschlagsentscheidung. Bei einer Übermittlung auf elektronischem Weg beträgt sie **10 Tage** [1] § 144 Abs. 1.\n\n**Anwendung:** Die Mitteilung der Zuschlagsentscheidung wurde gestern per E-Mail übermittelt. Die Stillhaltefrist von 10 Tagen läuft somit erst ab gestern. Heute ist der erste Tag der 10-tägigen Frist abgelaufen, die Frist yet nicht abgelaufen.\n\n**Ergebnis:** Nein, eine Zuschlagserteilung (Vertragsunterschrift) heute wäre absolut nichtig. Der Zuschlag darf frühestens nach Ablauf der 10-tägigen Stillhaltefrist erteilt werden.\n\n**Hinweis zur Mitteilung:** Die gestrige E-Mail muss alle Pflichtinhalte der Mitteilung der Zuschlagsentscheidung enthalten, insbesondere das jeweilige Ende der Stillhaltefrist, die Gründe für die Ablehnung des jeweiligen Angebotes, den Gesamtpreis sowie die Merkmale und Vorteile des erfolgreichen Angebotes [3] § 143 Abs. 1. Es ist unschädlich, wenn die Stillhaltefrist in einem gesonderten, aber gleichzeitig bekanntgegebenen E-Mail mitgeteilt wird (LVwG 02.06.2026, LVwG-VG-2/002-2026).\n\n**Hinweis zur Ausnahme:** Keine Stillhaltefrist besteht, wenn die Leistung aufgrund einer Rahmenvereinbarung oder eines dynamischen Beschaffungssystems vergeben wird [1] § 144 Abs. 1. Ob eine solche Ausnahme vorliegt, ist aus dem Sachverhalt nicht ersichtlich.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 66.6,
   "steps": 0,
   "plan": {
    "queries": [
-    "Bindefrist der Angebote im Vergabeverfahren",
-    "Unterschriftsfrist Zuschlag nach Bekanntgabe Vergabeentscheidung",
-    "stillschweigende Informationspflicht über Zuschlag",
-    "Karenzfrist vor Vertragsschluss bei Vergabeverfahren"
+    "Wartefrist bei elektronischer Übermittlung der Auftragsbekanntmachung",
+    "Zulässigkeit des Vertragsschlusses vor Ablauf der Wartefrist",
+    "Antrag auf Nachprüfung der Vergabeentscheidung durch das Bundesvergabeamt",
+    "Frist für den Abschluss des Vergabevertrags nach Zuschlagserteilung"
    ],
    "sector": false,
    "activity_section": null,
@@ -23,7 +23,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein), nennt die korrekte Stillhaltefrist von 10 Tagen bei elektronischer Übermittlung und verweist korrekt auf § 144 Abs. 1 BVergG 2018. Sie widerspricht der Lösung nicht in der Sache.",
+  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, Stillhaltefrist von 10 Tagen bei elektronischer Übermittlung muss ablaufen) und nennt die korrekte Frist und Rechtsgrundlage, wie die Lösung.",
   "ok": true
  },
  {
@@ -31,14 +31,15 @@
   "category": "varianten",
   "question": "Die Zuschlagsentscheidung ist elektronisch an die Bieter ergangen. Ist die sofortige Zuschlagserteilung zulässig?",
   "gold": "Nein. Vor dem Zuschlag muss die Stillhaltefrist ablaufen, bei elektronischer Übermittlung 10 Tage; sofort darf nicht zugeschlagen werden.",
-  "text": "## Sofortige Zuschlagserteilung nach elektronischer Mitteilung der Zuschlagsentscheidung\n\nDie Stillhaltefrist beträgt bei einer Übermittlung oder Bereitstellung auf elektronischem Weg **10 Tage** [3] § 144 Abs. 1. Der öffentliche Auftraggeber darf den Zuschlag bei sonstiger absoluter Nichtigkeit nicht vor Ablauf dieser Frist erteilen [3] § 144 Abs. 1.\n\n**Keine Stillhaltefrist** besteht jedoch, wenn eine Leistung aufgrund einer **Rahmenvereinbarung** oder eines **dynamischen Beschaffungssystems** vergeben werden soll [3] § 144 Abs. 1.\n\nDa die Frage keine Ausnahme (Rahmenvereinbarung oder dynamisches Beschaffungssystem) nennt, gilt im Ergebnis die Regel:\n\n**Ergebnis: Nein**, eine sofortige Zuschlagserteilung ist unzulässig. Der Auftraggeber muss die 10-tägige Stillhaltefrist abwarten.\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
-  "seconds": 32.0,
+  "text": "## Sofortige Zuschlagserteilung nach elektronischer Mitteilung der Zuschlagsentscheidung\n\nDer öffentliche Auftraggeber darf den Zuschlag bei sonstiger absoluter Nichtigkeit nicht vor Ablauf der Stillhaltefrist erteilen. Die Stillhaltefrist beginnt mit der Übermittlung bzw. Bereitstellung der Mitteilung der Zuschlagsentscheidung und beträgt bei einer Übermittlung auf elektronischem Weg **10 Tage** [3] § 144 Abs. 1.\n\nDie sofortige Zuschlagserteilung nach der elektronischen Mitteilung der Zuschlagsentscheidung ist daher **nicht zulässig**, da die 10-tägige Stillhaltefrist abgewartet werden muss.\n\n**Ausnahme:** Keine Stillhaltefrist besteht, wenn die Leistung aufgrund einer Rahmenvereinbarung oder eines dynamischen Beschaffungssystems vergeben werden soll [3] § 144 Abs. 1. Davon ist in der Frage nichts erkennbar, daher gilt im Ergebnis die Regel.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 68.3,
   "steps": 0,
   "plan": {
    "queries": [
-    "Zuschlag darf sofort erteilt werden wenn Eignungsprüfung Bewertung",
-    "Zuschlagsentscheidung kann sofort ergangen werden Bewertung abgeschlossen",
-    "elektronische Form Zuschlagsentscheidung Bieter Information Zuschlagserteilung"
+    "Zuschlagserteilung sofortige Information alle Bieter gleichzeitig",
+    "Zuschlagsentscheidung Frist Information Bieter elektronisch",
+    "Zuschlag erteilen Voraussetzungen Zugang Auftragsbekanntmachung",
+    "Information Zuschlagsentscheidung Mindestfrist Bieter"
    ],
    "sector": false,
    "activity_section": null,
@@ -49,7 +50,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, sofortige Zuschlagserteilung unzulässig) und nennt korrekt die 10-tägige Stillhaltefrist bei elektronischer Übermittlung gemäß § 144 Abs. 1 BVergG 2018. Die Zusatzinformation zur Ausnahme (Rahmenvereinbarung/dynamisches Beschaffungssystem) ist korrekt und schadet nicht.",
+  "reason": "Die Antwort stimmt mit der richtigen Lösung überein: Die sofortige Zuschlagserteilung ist nicht zulässig, da die 10-tägige Stillhaltefrist bei elektronischer Übermittlung abgewartet werden muss. Die Fristangabe (10 Tage) und die Rechtsgrundlage (§ 144 Abs. 1) sind korrekt.",
   "ok": true
  },
  {
@@ -57,15 +58,15 @@
   "category": "varianten",
   "question": "Gewinner steht fest, Mails an die Verlierer sind raus. Auftrag gleich fix machen, ok?",
   "gold": "Nein. Vor dem Zuschlag muss die Stillhaltefrist ablaufen, bei elektronischer Übermittlung 10 Tage; sofort darf nicht zugeschlagen werden.",
-  "text": "## Vorgehensweise nach der Mitteilungsphase\n\nDie Situation – Gewinner steht fest, Mitteilungen an die verbliebenen Bieter sind erfolgt – deutet auf eine bereits mitgeteilte **Zuschlagsentscheidung** hin. Ob der Auftrag sofort fix gemacht werden darf, hängt von der **Stillhaltefrist** ab.\n\n### Stillhaltefrist\n\nDer öffentliche Auftraggeber darf den Zuschlag **bei sonstiger absoluter Nichtigkeit nicht vor Ablauf der Stillhaltefrist** erteilen [4] § 144 Abs. 1. Die Frist beträgt:\n\n- **10 Tage** bei Übermittlung/Bereitstellung auf elektronischem Weg,\n- **15 Tage** bei Übermittlung über den Postweg oder einen anderen geeigneten Weg.\n\nDie Frist beginnt mit der Übermittlung bzw. Bereitstellung der Mitteilung der Zuschlagsentscheidung [4] § 144 Abs. 1.\n\n**Eine Stillhaltefrist besteht nicht**, wenn die Leistung aufgrund einer **Rahmenvereinbarung** oder eines **dynamischen Beschaffungssystems** vergeben wird [4] § 144 Abs. 1.\n\n### Ergebnis\n\nDie Frage nennt kein Ende der Frist. Da die Mails bereits raus sind, läuft die Frist ab dem Zeitpunkt der Übermittlung. Solange diese Frist nicht abgelaufen ist, darf der Zuschlag nicht erteilt werden.\n\n**Ergebnis: Nein**, der Auftrag kann nicht sofort fix gemacht werden – **außer** die Vergabe erfolgt im Rahmen einer Rahmenvereinbarung oder eines dynamischen Beschaffungssystems, oder die Stillhaltefrist ist bereits abgelaufen.\n\n### Vertragsabschluss nach Ablauf\n\nWird die Stillhaltefrist eingehalten und zusätzlich auch die **Zuschlagsfrist** eingehalten, kommt das Vertragsverhältnis zu dem Zeitpunkt zustande, zu dem der Bieter die schriftliche Verständigung von der Annahme seines Angebotes erhält. Wird die Zuschlagsfrist überschritten, entsteht das Vertragsverhältnis erst mit der schriftlichen Erklärung des Bieters, dass er den Auftrag annimmt [7] § 145 Abs. 1.\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
-  "seconds": 45.2,
+  "text": "## Fixierung des Auftrags nach Mitteilung der Zuschlagsentscheidung\n\nDer öffentliche Auftraggeber darf den Zuschlag bei sonstiger absoluter Nichtigkeit nicht vor Ablauf der Stillhaltefrist erteilen. Diese beträgt bei Übermittlung auf elektronischem Weg 10 Tage, bei Übermittlung über den Postweg oder einen anderen geeigneten Weg 15 Tage. Die Stillhaltefrist beginnt mit der Übermittlung bzw. Bereitstellung der Mitteilung der Zuschlagsentscheidung [4] § 144 Abs. 1.\n\nWährend der Zuschlagsfrist kommt das Vertragsverhältnis zu dem Zeitpunkt zustande, zu dem der Bieter die schriftliche Verständigung von der Annahme seines Angebotes erhält. Wird die Zuschlagsfrist überschritten, so entsteht das Vertragsverhältnis erst mit der schriftlichen Erklärung des Bieters, dass er den Auftrag annimmt [6] § 145 Abs. 1.\n\nDie Mails an die Verlierer stellen die Übermittlung der Mitteilung der Zuschlagsentscheidung dar. Damit läuft die Stillhaltefrist an. Bis zu deren Ablauf darf der Zuschlag nicht erteilt werden.\n\n**Ergebnis: Nein**, der Auftrag kann nicht sofort fix gemacht werden. Es muss zunächst die Stillhaltefrist abwarten – bei elektronischer Mitteilung 10 Tage ab Versand der Mails.\n\nEine Ausnahme besteht, wenn die Leistung aufgrund einer Rahmenvereinbarung oder eines dynamischen Beschaffungssystems vergeben wird; in diesem Fall besteht keine Stillhaltefrist [4] § 144 Abs. 1.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.\n\nDie Entscheidung (Ra 2021/04/0012) ist älter als die heutige Fassung von § 143 und kann eine frühere betreffen. Die Entscheidung (Ro 2023/04/0039) ist älter als die heutige Fassung von § 144 und kann eine frühere betreffen.",
+  "seconds": 57.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Auftragserteilung nach Auswahl des Zuschlagskriteriums",
-    "Wartefrist vor Auftragserteilung an Bieter",
-    "Information aller Bieter über Auftragsabschluss",
-    "Auftragsschluss vor Ablauf der Wartefrist unwirksam"
+    "Auftragserteilung nach Abschluss des Vergabeverfahrens",
+    "Auftragserteilung unverzüglich nach Bekanntgabe der Zuschlagsentscheidung",
+    "Wartefrist für den Abschluss des Contracts",
+    "Stillhaltestadium bis zum Abschluss des Vergabeverfahrens"
    ],
    "sector": false,
    "activity_section": null,
@@ -76,7 +77,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein, sofort darf nicht zugeschlagen werden), nennt die korrekte Stillhaltefrist von 10 Tagen bei elektronischer Übermittlung und verweist auf § 144 Abs. 1. Die Zusatzangaben (15 Tage bei Post, Ausnahmen für Rahmenvereinbarungen/Dynamische Beschaffungssysteme, Zuschlagsfrist) sind korrekte Ergänzungen, die der Lösung nicht widersprechen.",
+  "reason": "Die Antwort kommt zum gleichen Ergebnis (Nein, Stillhaltefrist von 10 Tagen bei elektronischer Übermittlung muss abgelaufen sein) und nennt die korrekte Frist. Die Zusatzinformationen sind korrekt und widersprechen nicht der Lösung.",
   "ok": true
  },
  {
@@ -84,15 +85,14 @@
   "category": "varianten",
   "question": "Unser Reinigungsvertrag soll während der Laufzeit um 20 Prozent teurer werden. Brauchen wir ein neues Vergabeverfahren?",
   "gold": "Nicht über die Bagatellgrenze: Diese liegt bei Dienstleistungen bei 10 % der ursprünglichen Auftragssumme. Eine Erhöhung um 20 % ist nur bei einem anderen Ausnahmetatbestand (z. B. klare Änderungsklausel, notwendige Zusatzleistungen) ohne neues Vergabeverfahren zulässig.",
-  "text": "## Neue Vergabeverfahren bei Vertragsänderung\n\n**Regel:** Wesentliche Änderungen von Verträgen während ihrer Laufzeit sind nur nach einer erneuten Durchführung eines Vergabeverfahrens zulässig [1] § 365 Abs. 1.\n\n**Abgrenzung der Auftragssummenänderungen:** Nach § 365 Abs. 3 Z 1 ist eine Änderung der Auftragssumme dann als **unwesentlich** anzusehen, wenn sie sowohl die betreffenden Schwellenwerte als auch **10 % der ursprünglichen Auftragssumme bei Liefer- und Dienstleistungsaufträgen** bzw. 15 % bei Bauaufträgen nicht übersteigt [1] § 365 Abs. 3 Z 1 lit. a.\n\n**Einordnung des Falles:**\n- Die Reinigung ist eine **Dienstleistung** [6] § 7.\n- Die Erhöhung beträgt **20 %**, liegt also über der 10 %-Grenze für Dienstleistungsaufträge.\n- Damit ist die Voraussetzung für die Unwesentlichkeitsregel des § 365 Abs. 3 Z 1 nicht erfüllt.\n\n**Ergebnis:** Ja, für eine Erhöhung der Auftragssumme eines Dienstleistungsvertrages um 20 % ist ein neues Vergabeverfahren erforderlich, es sei denn, die Änderung war in klar, präzise und eindeutig formulierten Vertragsänderungsklauseln in den ursprünglichen Ausschreibungsunterlagen vorgesehen [1] § 365 Abs. 3 Z 2, oder es liegt eine andere Ausnahme nach § 365 Abs. 3 vor.\n\nDie Entscheidung (Ro 2020/04/0020) ist älter als die heutige Fassung von § 365 und kann eine frühere betreffen.",
-  "seconds": 39.4,
+  "text": "## Antwort\n\nJa, es ist ein neues Vergabeverfahren erforderlich.\n\n**Regel:** Wesentliche Änderungen von Verträgen während ihrer Laufzeit sind nur nach einer erneuten Durchführung eines Vergabeverfahrens zulässig [1] § 365 Abs. 1. Eine Änderung ist wesentlich, wenn sie dazu führt, dass sich der Vertrag erheblich vom ursprünglichen Vertrag unterscheidet.\n\n**Prüfung der Ausnahmeregelung für Änderungen der Auftragssumme (§ 365 Abs. 3 Z 1):**\n\nDiese Ausnahmeregelung setzt **kumulativ** voraus, dass die Änderung\n\n- a) die in § 12 Abs. 1 genannten Schwellenwerte nicht übersteigt **und**\n- b) **10 % der ursprünglichen Auftragssumme** bei Liefer- und Dienstleistungsaufträgen nicht übersteigt [1] § 365 Abs. 3 Z 1 lit. a.\n\n**Vergleich mit dem Sachverhalt:**\n\nReinigungsleistungen sind Dienstleistungen. Die vorgesehene Erhöhung beträgt 20 % der Auftragssumme. Die Grenze nach § 365 Abs. 3 Z 1 lit. b liegt bei 10 % für Dienstleistungsaufträge. 20 % übersteigt 10 % deutlich.\n\n**Ergebnis:** Die Ausnahme des § 365 Abs. 3 Z 1 greift nicht, weil die Erhöhung von 20 % die 10 %-Grenze für Dienstleistungsaufträge übersteigt. Die Änderung ist somit als wesentliche Änderung zu qualifizieren, und es bedarf einer erneuten Durchführung eines Vergabeverfahrens [1] § 365 Abs. 1.\n\n---\n\n*Hinweis:* Die Entscheidung (Ro 2020/04/0020) ist älter als die heutige Fassung von § 365 und kann eine frühere betreffen.",
+  "seconds": 51.9,
   "steps": 0,
   "plan": {
    "queries": [
-    "Änderung eines Dienstleistungsvertrags während der Laufzeit",
-    "wesentliche Änderung eines laufenden Dienstleistungsauftrags",
-    "Neuvergabe bei Änderung eines Dienstleistungsvertrags",
-    "Auftragsänderung ohne neues Vergabeverfahren"
+    "Änderung eines bestehenden Dienstleistungsvertrags ohne neues Verfahren",
+    "wesentliche Änderung des Auftrags während der Vertragslaufzeit",
+    "Auftragswertänderung während der Laufzeit Vergabeverfahren"
    ],
    "sector": false,
    "activity_section": null,
@@ -103,7 +103,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis (neues Vergabeverfahren nötig, da 20 % die 10 %-Bagatellgrenze für Dienstleistungen überschreitet), nennt den korrekten Schwellenwert und verweist auf Ausnahmen (Änderungsklausel, andere Ausnahmetatbestände). Keine falschen Beträge oder Fristen.",
+  "reason": "Die Antwort kommt zum gleichen Ergebnis (neues Vergabeverfahren erforderlich, weil 20 % die 10 %-Bagatellgrenze für Dienstleistungen übersteigt) und nennt die korrekten Rechtsgrundlagen (§ 365 Abs. 1, § 365 Abs. 3 Z 1 lit. a und b). Die Argumentation ist mit der richtigen Lösung konsistent.",
   "ok": true
  },
  {
@@ -111,15 +111,15 @@
   "category": "varianten",
   "question": "Ist die Erhöhung der Auftragssumme eines laufenden Dienstleistungsauftrags um 20 % eine unwesentliche Änderung?",
   "gold": "Nicht über die Bagatellgrenze: Diese liegt bei Dienstleistungen bei 10 % der ursprünglichen Auftragssumme. Eine Erhöhung um 20 % ist nur bei einem anderen Ausnahmetatbestand (z. B. klare Änderungsklausel, notwendige Zusatzleistungen) ohne neues Vergabeverfahren zulässig.",
-  "text": "## Antwort\n\nNach § 365 Abs. 3 Z 1 BVergG 2018 sind Änderungen der Auftragssumme als **unwesentliche** Änderungen anzusehen, sofern sie bestimmte Schwellenwerte und eine prozentuale Obergrenze nicht übersteigen. Bei Liefer- und Dienstleistungsaufträgen darf die Änderung **10 % der ursprünglichen Auftragssumme** nicht übersteigen [1] § 365 Abs. 3 Z 1.\n\nEine Erhöhung um 20 % liegt über dieser Grenze von 10 %. Zudem darf der Gesamtcharakter des Vertrages aufgrund der Änderung nicht verändert werden, und bei mehreren aufeinanderfolgenden Änderungen ist der kumulierte Nettowert maßgeblich [1] § 365 Abs. 3 Z 1.\n\n**Ergebnis: Nein**, eine Erhöhung der Auftragssumme eines laufenden Dienstleistungsauftrags um 20 % ist keine unwesentliche Änderung im Sinne des § 365 Abs. 3 Z 1 BVergG 2018, weil sie die 10 %-Grenze übersteigt. Wesentliche Änderungen sind nach § 365 Abs. 1 nur nach einer erneuten Durchführung eines Vergabeverfahrens zulässig [1] § 365 Abs. 1.\n\nEs ist zudem zu beachten, dass die Frage keine Art von Auftraggeber nennt. Die Antwort gilt für klassische öffentliche Auftraggeber (2. Teil BVergG 2018); für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n---\n\n*Die Entscheidung VwGH 01.02.2024, Ro 2020/04/0020, ist älter als die heutige Fassung von § 365 und kann eine frühere betreffen.*",
-  "seconds": 42.0,
+  "text": "## Nein, eine Erhöhung der Auftragssumme um 20 % ist keine unwesentliche Änderung.\n\n**Regel:** Nach § 365 Abs. 3 Z 1 BVergG 2018 sind Änderungen der Auftragssumme nur dann als unwesentliche Änderungen anzusehen, wenn sie **10 % der ursprünglichen Auftragssumme bei Liefer- und Dienstleistungsaufträgen** nicht übersteigen (und zudem die relevanten Schwellenwerte nach § 12 Abs. 1 bzw. § 185 Abs. 1 nicht überschreiten). [1] § 365 Abs. 3 Z 1\n\n**Vergleich:** Die geplante Erhöhung beträgt 20 % der Auftragssumme. Dieser Wert übersteigt die gesetzliche Grenze von 10 % für Dienstleistungsaufträge deutlich.\n\n**Ergebnis:** Nein, eine Erhöhung um 20 % ist keine unwesentliche Änderung. Sie kann daher nicht auf Grundlage von § 365 Abs. 3 Z 1 BVergG 2018 ohne erneutes Vergabeverfahren durchgeführt werden. Es wäre zudem zu prüfen, ob die Änderung insgesamt als wesentliche Änderung im Sinne des § 365 Abs. 1 und Abs. 2 BVergG 2018 anzusehen ist, was eine erneute Durchführung eines Vergabeverfahrens erfordern würde. [1] § 365 Abs. 1 und Abs. 2\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 46.5,
   "steps": 0,
   "plan": {
    "queries": [
-    "unwesentliche Änderung eines laufenden Dienstleistungsauftrags Definition Voraussetzungen",
-    "Änderung Auftragssumme ohne neue Vergabe Verfahren Dienstleistungsaufträge",
-    "wesentliche Änderung eines Vertrags während seiner Laufzeit Folgevergabe",
-    "Auftragswert Änderung bereits vergebenen Auftrags Schwellenwert Überschreitung"
+    "Unwesentliche Änderung eines laufenden Dienstleistungsauftrags Definition",
+    "Erhöhung Auftragswert ohne neue Leistung wesentliche Änderung",
+    "Neue Beschaffung Dienstleistungen ohne Änderung Auftragsvertrag",
+    "Nachträgliche Änderungen Dienstleistungsauftrag Voraussetzungen Wirksamkeit"
    ],
    "sector": false,
    "activity_section": null,
@@ -130,7 +130,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, keine unwesentliche Änderung) und nennt die korrekte 10%-Bagatellgrenze für Dienstleistungen gemäß § 365 Abs. 3 Z 1 BVergG 2018. Es gibt keine falschen Beträge, Fristen oder Zuordnungen.",
+  "reason": "Die Antwort stimmt inhaltlich mit der Lösung überein: 20 % übersteigt die Bagatellgrenze von 10 % bei Dienstleistungen, daher ist die Erhöhung keine unwesentliche Änderung. Die zitierte Rechtsgrundlage (§ 365 Abs. 3 Z 1 BVergG 2018) und die Schwellenwertbeträge sind korrekt und nicht widerlegbar.",
   "ok": true
  },
  {
@@ -138,41 +138,15 @@
   "category": "varianten",
   "question": "Putzfirma will mitten im Vertrag ein Fünftel mehr Geld, dürfen wir das einfach so unterschreiben?",
   "gold": "Nicht über die Bagatellgrenze: Diese liegt bei Dienstleistungen bei 10 % der ursprünglichen Auftragssumme. Eine Erhöhung um 20 % ist nur bei einem anderen Ausnahmetatbestand (z. B. klare Änderungsklausel, notwendige Zusatzleistungen) ohne neues Vergabeverfahren zulässig.",
-  "text": "## Zahlungsfrist im Leistungsvertrag\n\n**Regel:** Der öffentliche Auftraggeber kann im Leistungsvertrag eine Zahlungsfrist festlegen. Diese darf bei sonstiger Nichtigkeit **30 Tage** nicht übersteigen, außer (1) es ist aufgrund der besonderen Natur oder Merkmale des Auftrages eine längere Frist sachlich gerechtfertigt oder (2) die überwiegende Tätigkeit des Auftraggebers besteht in der Bereitstellung von Gesundheitsdienstleistungen. In diesen Ausnahmefällen darf die Frist jedoch in keinem Fall **60 Tage** übersteigen [4] § 111 Abs. 2.\n\n**Anwendungsfall:** Eine Putzfirma ist kein Gesundheitsdienstleister, daher greift Ausnahme 2 nicht. Ob Ausnahme 1 (sachlich gerechtfertigte längere Frist aufgrund der besonderen Natur oder Merkmale des Auftrages) den particular circumstances des konkreten Falles genügt, ist im Gesetz nicht abschließend definiert.\n\n**Ergebnis:** Die reguläre Zahlungsfrist beträgt 30 Tage. Eine längere Frist ist nur zulässig, wenn sie aufgrund der besonderen Natur oder Merkmale des Auftrages sachlich gerechtfertigt ist und die absolute Obergrenze von 60 Tagen nicht überschreitet [4] § 111 Abs. 2.\n\n---\n\n## Unwesentliche Vertragsänderung bei Überschreitung der 15%-Schwelle\n\n**Regel:** Änderungen der Auftragssumme sind nur dann als unwesentliche Änderungen anzusehen, wenn sie sowohl die in § 12 Abs. 1 genannten Schwellenwerte als auch **15 % der ursprünglichen Auftragssumme bei Bauaufträgen** nicht übersteigen. Der Gesamtcharakter des Vertrages darf sich aufgrund der Änderungen nicht verändern [1] § 365 Abs. 3 Z 1.\n\n**Anwendungsfall:** Ein Fünftel (20 %) der ursprünglichen Auftragssumme übersteigt die 15%-Schwelle für Bauaufträge. Damit ist die Änderung der Auftragssumme **nicht** nach § 365 Abs. 3 Z 1 als unwesentliche Änderung einzustufen.\n\n**Ergebnis:** Nein, eine Erhöhung um 20 % kann nicht nach § 365 Abs. 3 Z 1 als unwesentliche Änderung gelten. Die Änderung könnte jedoch unter einem anderen Tatbestand des § 365 Abs. 3 (zB Z 2 – klar präzise und eindeutig formulierte Vertragsänderungsklauseln, Z 5 – zusätzliche Leistungen, Z 6 – unvorhersehbare Umstände) als unwesentlich anzusehen sein, sofern die jeweiligen Voraussetzungen erfüllt sind [1] § 365 Abs. 3.\n\n---\n\n## Unvorhersehbare Umstände als Änderungsgrund\n\n**Regel:** Eine Änderung ist nach § 365 Abs. 3 Z 6 zulässig, wenn (a) die Änderung aufgrund von Umständen erforderlich wurde, die ein seiner Sorgfaltspflicht nachkommender Auftraggeber nicht vorhersehen konnte, und (b) der Gesamtcharakter des Auftrages sich aufgrund der Änderung nicht verändert. Bei Verträgen nach dem 2. Teil darf der Gesamtwert der zusätzlichen Leistungen zudem 50 % des Wertes des ursprünglichen Auftrages nicht übersteigen [1] § 365 Abs. 3 Z 5 und 6.\n\nNach der Rechtsprechung des VwGH sind unvorhersehbare Umstände externe Umstände, die auch bei einer nach vernünftigem Ermessen sorgfältigen Vorbereitung der ursprünglichen Zuschlagserteilung nicht hätten vorausgesagt werden können. Gewöhnliche Wetterbedingungen sowie vorab bekannt gegebene und im Zeitraum der Ausführung geltende gesetzliche Verbote der Durchführung von Bauarbeiten sind **nicht** als unvorhersehbare Umstände anzusehen (VwGH 01.02.2024, Ro 2020/04/0020, unter Verweis auf EuGH 7.12.2023, C-441/22 und C-443/22, Obshtina Razgrad) [10].\n\n**Anwendungsfall:** Ob die konkreten Umstände, die die Preiserhöhung rechtfertigen sollen, als unvorhersehbar im Sinne dieser Bestimmung gelten, hängt vom Einzelfall ab.\n\n---\n\n## Zahlungsfrist bei Agrar- und Lebensmittelerzeugnissen\n\n**Regel:** Sofern § 111 Abs. 2 Z 2 (Gesundheitsdienstleistungen) nicht anwendbar ist, gelten für Lieferaufträge über Agrar- und Lebensmittelerzeugnisse abweichende Zahlungsfristen: Bei verderblichen Agrar- und Lebensmittelerzeugnissen darf die Zahlungsfrist 30 Tage, bei sonstigen Agrar- und Lebensmittelerzeugnissen 60 Tage nicht übersteigen [4] § 111 Abs. 3.\n\n**Anwendungsfall:** Putzleistungen sind keine Agrar- oder Lebensmittelerzeugnisse. § 111 Abs. 3 ist daher **nicht anwendbar**.\n\n---\n\n## Abnahme- oder Überprüfungsverfahren\n\n**Regel:** Die Dauer eines Abnahme- oder Überprüfungsverfahrens zur Feststellung der vertragsgemäßen Leistungserbringung darf bei sonstiger Nichtigkeit grundsätzlich **30 Tage** ab Erbringung der Leistung nicht übersteigen. Davon abweichende Vereinbarungen sind nur zulässig, wenn sie ausdrücklich in allfälligen Ausschreibungsunterlagen festgelegt wurden und für den Unternehmer nicht grob nachteilig sind [4] § 111 Abs. 4.\n\n**Anwendungsfall:** Diese Bestimmung ist auf den geschilderten Fall einer Putzleistung anwendbar, sofern der Leistungsvertrag entsprechende Regelungen enthält.\n\n---\n\n## Hinweis\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 86.1,
+  "text": "## Antwort\n\nDie Frage betrifft einen Dienstleistungsauftrag (Putzdienstleistung) eines klassischen öffentlichen Auftraggebers. Für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n**Regel:**\n\nWesentliche Änderungen von Verträgen während ihrer Laufzeit sind nur nach einer erneuten Durchführung eines Vergabeverfahrens zulässig [1] § 365 Abs. 1.\n\nEine Änderung ist jedenfalls wesentlich, wenn u. a. das wirtschaftliche Gleichgewicht des Vertrages zugunsten des Auftragnehmers in einer Weise verschoben wird, die im ursprünglichen Vertrag nicht vorgesehen war [1] § 365 Abs. 2 Z 2.\n\nAls unwesentlich gilt u. a. eine Änderung der Auftragssumme, sofern sie 10 % der ursprünglichen Auftragssumme bei Liefer- und Dienstleistungsaufträgen nicht übersteigt und der Gesamtcharakter des Vertrages sich dadurch nicht verändert [1] § 365 Abs. 3 Z 1 lit. a.\n\n**Vergleich:**\n\nEin Fünftel entspricht 20 %. Die Erhöhung liegt damit über der 10 %-Grenze für Dienstleistungsaufträge.\n\n**Ergebnis:** Nein, das darf nicht einfach so unterschrieben werden. Die Erhöhung um 20 % übersteigt die 10 %-Grenze des § 365 Abs. 3 Z 1 lit. a und ist daher als wesentliche Änderung zu qualifizieren, die nur nach einer erneuten Durchführung eines Vergabeverfahrens zulässig wäre [1] § 365 Abs. 1.\n\n**Mögliche Ausnahmen:**\n\nEine Änderung kann auch dann als unwesentlich gelten, wenn sie\n\n- in klar, präzise und eindeutig formulierten Vertragsänderungsklauseln in den ursprünglichen Ausschreibungsunterlagen vorgesehen war [1] § 365 Abs. 3 Z 2, oder\n- auf unvorhersehbaren Umständen beruht, die ein seiner Sorgfaltspflicht nachkommender Auftraggeber nicht vorhersehen konnte, und der Gesamtcharakter des Auftrags sich nicht verändert [1] § 365 Abs. 3 Z 6.\n\nOb eine solche Ausnahme vorliegt, ist aus der Frage nicht ersichtlich.\n\nDie Entscheidung (Ro 2020/04/0020) ist älter als die heutige Fassung von § 365 und kann eine frühere betreffen.",
+  "seconds": 75.1,
   "steps": 0,
   "plan": {
    "queries": [
-    "Auftragsänderung während der Vertragslaufzeit neue Vergabe",
-    "Nachtragsvergabe ohne neues Vergabeverfahren Voraussetzungen",
-    "unvorhergesehene Zusatzleistungen Bau- und Dienstleistungsauftrag",
-    "Auftragswert Überschreitung Schwellenwert nachträgliche Änderung"
-   ],
-   "sector": false,
-   "activity_section": null,
-   "review": false
-  },
-  "found": true,
-  "values": true,
-  "judge": false,
-  "votes": 0,
-  "side": [],
-  "reason": "Die Antwort wendet die 15%-Schwelle für Bauaufträge (§ 365 Abs. 3 Z 1) auf eine Dienstleistung (Putzfirma) an, während die richtige Lösung eine Bagatellgrenze von 10% für Dienstleistungen nennt. Zudem kommt die Antwort zu keinem klaren Ergebnis, ob die Unterschrift zulässig ist oder nicht.",
-  "ok": false
- },
- {
-  "id": 7,
-  "category": "varianten",
-  "question": "Dürfen wir in der Ausschreibung einfach Geräte der Marke Apple verlangen?",
-  "gold": "Grundsätzlich nein. Eine bestimmte Marke darf nur ausnahmsweise genannt werden, wenn der Auftragsgegenstand sonst nicht genau genug beschreibbar ist, und immer mit dem Zusatz „oder gleichwertig“ (oder wenn der Auftragsgegenstand es rechtfertigt).",
-  "text": "## Darf in der Ausschreibung einfach eine Marke wie Apple verlangt werden?\n\nTechnische Spezifikationen müssen allen Bewerbern und Bietern den gleichen Zugang zum Vergabeverfahren gewähren und dürfen den Wettbewerb nicht in ungerechtfertigter Weise behindern [1] § 106 Abs. 1.\n\nSoweit es nicht durch den Auftragsgegenstand gerechtfertigt ist, darf in technischen Spezifikationen nicht auf Marken verwiesen werden, wenn dadurch bestimmte Unternehmer oder bestimmte Produkte begünstigt oder ausgeschlossen werden. Solche Verweise auf Marken sind jedoch ausnahmsweise zulässig, wenn der Auftragsgegenstand nicht hinreichend genau und allgemein verständlich beschrieben werden kann. Sie sind in jedem Fall ausnahmslos mit dem Zusatz „oder gleichwertig\" zu versehen [1] § 106 Abs. 5.\n\nEine Festlegung auf einen bestimmten Hersteller ohne den Zusatz „oder gleichwertig\" stünde mit dem vergaberechtlichen Gleichbehandlungs- und Wettbewerbsgrundsatz nicht in Einklang (VwGH 18.01.2021, Ra 2019/04/0083).\n\n**Ergebnis:** Nein, eine reine Verweisung auf die Marke Apple ohne Zusatz „oder gleichwertig\" ist im Regelfall unzulässig. Ein Verweis auf die Marke ist nur ausnahmsweise zulässig, wenn der Auftragsgegenstand nicht hinreichend genau und allgemein verständlich beschrieben werden kann – und dann stets mit dem Zusatz „oder gleichwertig\".\n\nDie Antwort betrifft klassische öffentliche Auftraggeber (2. Teil BVergG 2018); für Sektorenauftraggeber gelten eigene Bestimmungen.",
-  "seconds": 35.2,
-  "steps": 0,
-  "plan": {
-   "queries": [
-    "Technische Spezifikationen dürfen nicht auf eine Marke lauten",
-    "Merkmalsgleichheit wenn Verweis auf Marke oder Herkunft",
-    "Ausnahme Specificity Rule bei mit der Marke verbundenen Diensten"
+    "Änderung eines laufenden Vertrags ohne neue Ausschreibung",
+    "Nachtragsvergabe an den bisherigen Auftragsnehmer",
+    "wesentliche Änderung eines Vertrags während der Laufzeit",
+    "Auftragswertänderung durch Preiserhöhung im laufenden Vertrag"
    ],
    "sector": false,
    "activity_section": null,
@@ -183,7 +157,33 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort stimmt inhaltlich mit der richtigen Lösung überein: Markenverweise sind grundsätzlich unzulässig, nur ausnahmsweise permitted wenn der Auftragsgegenstand nicht genau genug beschreibbar ist, und immer mit dem Zusatz 'oder gleichwertig'. Keine falschen Beträge, Fristen oder Zuordnungen.",
+  "reason": "Die Antwort identifiziert korrekt die 10%-Bagatellgrenze für Dienstleistungsaufträge (§ 365 Abs. 3 Z 1 lit. a), stellt richtig fest, dass 20 % diese Grenze überschreiten, und nennt korrekt Ausnahmen wie Änderungsklauseln und unvorhersehbare Umstände – alles im Einklang mit der richtigen Lösung.",
+  "ok": true
+ },
+ {
+  "id": 7,
+  "category": "varianten",
+  "question": "Dürfen wir in der Ausschreibung einfach Geräte der Marke Apple verlangen?",
+  "gold": "Grundsätzlich nein. Eine bestimmte Marke darf nur ausnahmsweise genannt werden, wenn der Auftragsgegenstand sonst nicht genau genug beschreibbar ist, und immer mit dem Zusatz „oder gleichwertig“ (oder wenn der Auftragsgegenstand es rechtfertigt).",
+  "text": "## Verweis auf eine bestimmte Marke in der Ausschreibung\n\nTechnische Spezifikationen dürfen grundsätzlich nicht auf eine bestimmte Herstellung oder Herkunft oder auf Marken, Patente, Typen oder einen bestimmten Ursprung verwiesen werden, wenn dadurch bestimmte Unternehmer oder bestimmte Produkte begünstigt oder ausgeschlossen werden. Ein solcher Verweis ist nur ausnahmsweise zulässig, wenn der Auftragsgegenstand nicht hinreichend genau und allgemein verständlich beschrieben werden kann. In diesem Ausnahmefall ist der Verweis ausnahmslos mit dem Zusatz „oder gleichwertig\" zu versehen [1] § 106 Abs. 5.\n\nErfolgt die Ausschreibung eines bestimmten Erzeugnisses mit dem Zusatz „oder gleichwertig\", sind in den Bieterlücken des Leistungsverzeichnisses nach der entsprechenden Position Angaben über Fabrikat und Type der gewählten gleichwertigen Produkte zu verlangen. Die maßgeblichen Kriterien für die Beurteilung der Gleichwertigkeit sind in der Leistungsbeschreibung anzugeben [1] § 106 Abs. 6.\n\nNach der Rechtsprechung des VwGH steht eine Festlegung auf einen bestimmten Hersteller ohne den Zusatz „oder gleichwertig\" mit dem vergaberechtlichen Gleichbehandlungs- und Wettbewerbsgrundsatz nicht in Einklang (VwGH 18.01.2021, Ra 2019/04/0083). Wird ausnahmsweise ein Leitprodukt genannt, bringt der Auftraggeber damit zum Ausdruck, dass er ein diesem Leitprodukt entsprechendes Angebot als ausschreibungskonform erachtet (VwGH 18.02.2025, Ra 2021/04/0003).\n\n**Ergebnis:** Ein bloßes Verlangen nach Geräten der Marke Apple ohne weiteren Zusatz ist unzulässig, es sei denn, der Auftragsgegenstand lässt sich nicht hinreichend genau und allgemein verständlich beschreiben. In diesem Ausnahmefall darf auf die Marke verwiesen werden, allerdings ausschließlich mit dem Zusatz „oder gleichwertig\" und unter Angabe der Gleichwertigkeitskriterien in der Leistungsbeschreibung.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 59.3,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Technische Spezifikationen dürfen nicht auf Hersteller oder Marke gerichtet sein",
+    "Ausnahme: Marke oder Herkunft wenn keinen anderen genau beschreibbar",
+    "Auftrag muss unter Beachtung des Grundsatzes der competition vergeben werden"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort stimmt inhaltlich mit der richtigen Lösung überein: Markenverweise sind grundsätzlich unzulässig, nur ausnahmsweise permitted wenn der Auftragsgegenstand nicht genau genug beschreibbar ist, und immer mit dem Zusatz „oder gleichwertig“. Die Antwort nennt keine falschen Beträge oder Fristen.",
   "ok": true
  },
  {
@@ -191,15 +191,14 @@
   "category": "varianten",
   "question": "Ist ein Verweis auf ein bestimmtes Fabrikat in den technischen Spezifikationen zulässig?",
   "gold": "Grundsätzlich nein. Eine bestimmte Marke darf nur ausnahmsweise genannt werden, wenn der Auftragsgegenstand sonst nicht genau genug beschreibbar ist, und immer mit dem Zusatz „oder gleichwertig“ (oder wenn der Auftragsgegenstand es rechtfertigt).",
-  "text": "Ein Verweis auf ein bestimmtes Fabrikat in den technischen Spezifikationen ist grundsätzlich unzulässig, soweit es nicht durch den Auftragsgegenstand gerechtfertigt ist und dadurch bestimmte Unternehmer oder Produkte begünstigt oder ausgeschlossen werden [1] § 106 Abs. 5.\n\nAusnahmsweise ist ein solcher Verweis zulässig, wenn der Auftragsgegenstand nicht hinreichend genau und allgemein verständlich beschrieben werden kann. In diesem Fall muss der Verweis jedoch ausnahmslos mit dem Zusatz „oder gleichwertig\" versehen sein [1] § 106 Abs. 5.\n\nErfolgt die Ausschreibung ausnahmsweise eines bestimmten Erzeugnisses mit dem Zusatz „oder gleichwertig\", sind in Bieterlücken des Leistungsverzeichnisses nach der entsprechenden Position Angaben über Fabrikat und Type der gewählten gleichwertigen Produkte zu verlangen. Die maßgeblichen Kriterien für die Beurteilung der Gleichwertigkeit sind in der Leistungsbeschreibung anzugeben [1] § 106 Abs. 6.\n\nDie Rechtsprechung bestätigt, dass eine Festlegung auf einen bestimmten Hersteller ohne den Zusatz „oder gleichwertig\" mit dem vergaberechtlichen Gleichbehandlungs- und Wettbewerbsgrundsatz nicht in Einklang steht (VwGH 18.01.2021, Ra 2019/04/0083).\n\nDie Entscheidung (Ra 2019/04/0083) ist älter als die heutige Fassung von § 20 und kann eine frühere betreffen.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 43.3,
+  "text": "## Verweis auf ein bestimmtes Fabrikat in den technischen Spezifikationen\n\nTechnische Spezifikationen müssen allen Bewerbern und Bietern den gleichen Zugang zum Vergabeverfahren gewähren und dürfen den Wettbewerb nicht in ungerechtfertigter Weise behindern [1] § 106 Abs. 1.\n\nSoweit es nicht durch den Auftragsgegenstand gerechtfertigt ist, darf in technischen Spezifikationen auf ein besonderes Verfahren, das die von einem bestimmten Unternehmer bereitgestellten Produkte charakterisiert, oder auf Marken, Patente, Typen oder einen bestimmten Ursprung verwiesen werden, wenn dadurch bestimmte Unternehmer oder bestimmte Produkte begünstigt oder ausgeschlossen werden. Solche Verweise sind jedoch **ausnahmsweise zulässig**, wenn der Auftragsgegenstand nicht hinreichend genau und allgemein verständlich beschrieben werden kann. Sie sind in diesem Fall ausnahmslos mit dem Zusatz „oder gleichwertig\" zu versehen [1] § 106 Abs. 5.\n\nErfolgt die Ausschreibung eines bestimmten Erzeugnisses mit dem Zusatz „oder gleichwertig\", sind in den Bieterlücken des Leistungsverzeichnisses nach der entsprechenden Position Angaben über Fabrikat und Type der gewählten gleichwertigen Produkte zu verlangen. Die maßgeblichen Kriterien für die Beurteilung der Gleichwertigkeit sind in der Leistungsbeschreibung anzugeben [1] § 106 Abs. 6.\n\n**Ergebnis:** Ein Verweis auf ein bestimmtes Fabrikat ist grundsätzlich unzulässig, wenn er bestimmte Unternehmer oder Produkte begünstigt oder ausschließt. Ausnahmsweise ist er zulässig, wenn der Auftragsgegenstand nicht hinreichend genau und allgemein verständlich beschrieben werden kann und der Verweis zwingend mit dem Zusatz „oder gleichwertig\" versehen wird.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 51.1,
   "steps": 0,
   "plan": {
    "queries": [
-    "Technische Spezifikationen Fabrikat oder Herkunft nur ausnahmsweise zulässig",
-    "Fabrikatsbezeichnung mit Zusatz oder oder gleichwertig in Ausschreibung",
-    "Ausnahme von der Nichtnennung von Herkunft oder Fabrikat Sicherheitskompatibilität",
-    "technische Spezifikationen müssen den Spielraum für Wettbewerb lassen"
+    "technische Spezifikationen dürfen nicht auf Fabrikat oder Herkunft verweisen",
+    "Ausnahme Fabrikat oder Marke in technischen Spezifikationen unzureichend begründet",
+    "technische Spezifikationen auf Leistung oder Funktionsbeschreibung zu beziehen"
    ],
    "sector": false,
    "activity_section": null,
@@ -210,7 +209,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort stimmt in der Sache mit der Lösung überein: grundsätzlich unzulässig, ausnahmsweise bei fehlender hinreichend genauer Beschreibung zulässig, immer mit dem Zusatz 'oder gleichwertig'. Die zusätzlichen Angaben (Rechtsprechung, § 106 Abs. 6) sind korrekt und widersprechen der Lösung nicht.",
+  "reason": "Die Antwort entspricht inhaltlich der richtigen Lösung: grundsätzlich unzulässig, ausnahmsweise zulässig wenn der Auftragsgegenstand nicht hinreichend genau beschreibbar ist, immer mit dem Zusatz „oder gleichwertig",
   "ok": true
  },
  {
@@ -218,15 +217,14 @@
   "category": "varianten",
   "question": "Chef will nur iPhones, kann ich das so in die Ausschreibung reinschreiben?",
   "gold": "Grundsätzlich nein. Eine bestimmte Marke darf nur ausnahmsweise genannt werden, wenn der Auftragsgegenstand sonst nicht genau genug beschreibbar ist, und immer mit dem Zusatz „oder gleichwertig“ (oder wenn der Auftragsgegenstand es rechtfertigt).",
-  "text": "## Bezugnahme auf ein bestimmtes Produkt (Leitprodukt) in der Ausschreibung\n\nNach § 106 Abs. 5 BVergG 2018 darf in technischen Spezifikationen grundsätzlich nicht auf Marken, Typen oder einen bestimmten Ursprung verwiesen werden, wenn dadurch bestimmte Unternehmer oder bestimmte Produkte begünstigt oder ausgeschlossen werden [4] § 106 Abs. 5.\n\n**Ausnahme:** Ein Verweis auf ein bestimmtes Erzeugnis ist ausnahmsweise zulässig, wenn der Auftragsgegenstand nicht hinreichend genau und allgemein verständlich beschrieben werden kann. In diesem Fall muss der Verweis jedoch **ausnahmslos mit dem Zusatz „oder gleichwertig\"** versehen werden [4] § 106 Abs. 5.\n\nDas bedeutet:\n\n- **Ohne** den Zusatz „oder gleichwertig\" darf ein bestimmtes Produkt (wie ein iPhone) **nicht** allein festgelegt werden. Der VwGH hat klargestellt, dass eine Festlegung auf einen bestimmten Hersteller ohne diesen Zusatz mit dem Gleichbehandlungs- und Wettbewerbsgrundsatz nicht in Einklang steht (VwGH 18.01.2021, Ra 2019/04/0083) [10].\n\n- **Mit** dem Zusatz „oder gleichwertig\" ist die Angabe eines Leitprodukts zulässig, sofern die Ausnahme des § 106 Abs. 5 vorliegt (Auftragsgegenstand nicht hinreichend genau beschreibbar). Der VwGH hat zudem ausgeführt, dass der Auftraggeber mit der Nennung eines Leitprodukts zum Ausdruck bringt, dass er ein diesem Leitprodukt entsprechendes Angebot als ausschreibungskonform erachtet (VwGH 18.02.2025, Ra 2021/04/0003) [9].\n\n- In den Ausschreibungsunterlagen sind in diesem Fall die maßgeblichen Kriterien für die Beurteilung der Gleichwertigkeit in der Leistungsbeschreibung anzugeben, und der Bieter muss Angaben über Fabrikat und Type des gewählten gleichwertigen Produkts in den Bieterlücken machen [4] § 106 Abs. 6.\n\n**Ergebnis:** Ein reines „nur iPhones\" ohne den Zusatz „oder gleichwertig\" ist unzulässig. Selbst wenn die Ausnahme des § 106 Abs. 5 vorliegt, muss der Zusatz „oder gleichwertig\" zwingend angegeben werden. Zudem muss die Ausnahmevoraussetzung – dass der Auftragsgegenstand nicht hinreichend genau und allgemein verständlich beschrieben werden kann – tatsächlich vorliegen.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
-  "seconds": 49.4,
+  "text": "## Produktangabe in der Ausschreibung\n\nTechnische Spezifikationen dürfen grundsätzlich nicht auf ein bestimmtes Produkt, einen bestimmten Hersteller oder eine bestimmte Herkunft verweisen, wenn dadurch bestimmte Unternehmer oder Produkte begünstigt oder ausgeschlossen werden [4] § 106 Abs. 5.\n\n**Ausnahme:** Solche Verweise sind ausnahmsweise zulässig, wenn der Auftragsgegenstand nicht hinreichend genau und allgemein verständlich beschrieben werden kann. In diesem Fall muss der Verweis jedoch zwingend mit dem Zusatz **„oder gleichwertig\"** versehen sein [4] § 106 Abs. 5.\n\n**Ergebnis:** Nein, eine Ausschreibung ohne Zusatz „oder gleichwertig\" ist nicht zulässig. Selbst wenn die Ausnahme greift – also nur dann, wenn eine allgemein verständliche Beschreibung der Leistung nicht möglich ist – darf die Angabe des bestimmten Produkts (hier: iPhones) nicht ohne den Zusatz „oder gleichwertig\" erfolgen.\n\n**Folgen bei fehlendem Zusatz:** Eine Festlegung auf einen bestimmten Hersteller ohne den Zusatz „oder gleichwertig\" steht mit dem vergaberechtlichen Gleichbehandlungs- und Wettbewerbsgrundsatz nicht in Einklang (VwGH 18.01.2021, Ra 2019/04/0083).\n\n**Weitere Anforderungen bei zulässiger Angabe:**\n\n- In den Bieterlücken des Leistungsverzeichnisses ist vom Bieter das Fabrikat und die Type des gewählten gleichwertigen Produkts anzugeben; die maßgeblichen Kriterien für die Beurteilung der Gleichwertigkeit sind in der Leistungsbeschreibung festzulegen [4] § 106 Abs. 6.\n- Den Angaben in der Bieterlücke muss eindeutig zu entnehmen sein, welches Produkt angeboten wird; eine genaue Spezifikation erst nach der Angebotsöffnung ist unzulässig (LVwG 06.02.2026, LVwG-VG-20/002-2025).\n- Nennt die Ausschreibung ein Beispielprodukt und bleibt das Bieterlückenfeld leer, gilt das Beispielprodukt als angeboten (BVwG 3.4.2025, W187 2308098-2, zitiert in [15]).\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.\n\n**Hinweis:** Diese Antwort stützt sich auch auf eine Auslegung, die nicht juristisch geprüft ist (lean4austrianlaw, L36).",
+  "seconds": 56.6,
   "steps": 0,
   "plan": {
    "queries": [
-    "Technische Spezifikationen dürfen nicht auf bestimmte Hersteller oder Marken verweisen",
-    "Ausnahme von der Untersagung der Verweisung auf bestimmte Herkunft",
-    "Verwendung von Mustern oder Typen als Referenz für technische Spezifikationen",
-    "Gleichwertige Erzeugnisse oder Waren müssen benannt werden"
+    "Technische Spezifikationen dürfen auf einen bestimmten Hersteller verweisen",
+    "Ausnahme指定的 Hersteller oder Ursprung keine ausreichende Begründung",
+    "Merkmale die auf einen bestimmten Lieferanten verweisen verbotene Beschreibungsart"
    ],
    "sector": false,
    "activity_section": null,
@@ -237,7 +235,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort stimmt inhaltlich mit der richtigen Lösung überein: Grundsätzlich nein, Markenverweis nur ausnahmsweise bei nicht hinreichend genau beschreibbarem Auftragsgegenstand und immer mit dem Zusatz „oder gleichwertig“. Es werden keine falschen Beträge, Fristen oder Zuordnungen genannt.",
+  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, ohne 'oder gleichwertig' nicht zulässig) und nennt dieselbe Ausnahme (Auftragsgegenstand sonst nicht genau genug beschreibbar, dann mit Zusatz 'oder gleichwertig'). Alle Zusatzangaben (VwGH-Rechtsprechung, § 106 Abs. 5/6, Hinweise) sind korrekt und widersprechen der Lösung nicht.",
   "ok": true
  },
  {
@@ -245,15 +243,15 @@
   "category": "varianten",
   "question": "Die städtische Seilbahn braucht Ersatzteile um 145 000 Euro. Direktvergabe erlaubt?",
   "gold": "Ja. Der Betrieb einer Seilbahn zur Versorgung der Allgemeinheit mit Verkehrsleistungen ist eine Sektorentätigkeit; 145 000 Euro liegen unter der Grenze von 150 000 Euro.",
-  "text": "## Direktvergabe bei Ersatzteilbeschaffung über 145 000 Euro durch einen Sektorenauftraggeber\n\n**Regel:** Für Sektorenauftraggeber ist eine Direktvergabe im Unterschwellenbereich ausschließlich zulässig, wenn bei Liefer- und Dienstleistungsaufträgen der geschätzte Auftragswert 150 000 Euro nicht erreicht [1] § 213 Abs. 2 Z 2.\n\n**Vergleich:** Der geschätzte Auftragswert von 145 000 Euro liegt unter der Grenze von 150 000 Euro.\n\n**Ergebnis:** Ja, die Direktvergabe ist zulässig.\n\nDa der geschätzte Auftragswert 50 000 Euro übersteigt, hat sich der Sektorenauftraggeber zudem um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften zu bemühen, sofern dem nicht sachliche Gründe entgegenstehen [1] § 213 Abs. 4. Die Eignung des erfolgreichen Bieters muss spätestens zum Zeitpunkt des Zuschlages vorliegen [1] § 213 Abs. 3.\n\nOhne Sektorentätigkeit (hier: Bereitstellung oder Betreiben von Netzen zur Erbringung von Verkehrsleistungen per Seilbahn [10] § 172 Abs. 1) würden die Bestimmungen für öffentliche Auftraggeber (2. Teil) gelten.",
-  "seconds": 33.8,
+  "text": "## Direktvergabe bei Ersatzteilbeschaffung über 145 000 Euro durch einen Sektorenauftraggeber\n\n**Regel:** Eine Direktvergabe ist für Sektorenauftraggeber im Unterschwellenbereich ausschließlich zulässig, wenn bei Liefer- und Dienstleistungsaufträgen der geschätzte Auftragswert 150 000 Euro nicht erreicht [1] § 213 Abs. 2 Z 2.\n\n**Einordnung des Sachverhalts:**\n\n- Die städtische Seilbahn erbringt Verkehrsleistungen per Seilbahn und ist damit Sektorentätigkeit nach § 172 Abs. 1; der Auftraggeber ist Sektorenauftraggeber [6] § 172 Abs. 1.\n- Ersatzteile sind eine Lieferung. Der geschätzte Auftragswert von 145 000 Euro liegt unter dem Schwellenwert von 432 000 Euro für Lieferaufträge von Sektorenauftraggebern, das Verfahren ist somit im Unterschwellenbereich [7] § 185 Abs. 1 Z 2.\n- 145 000 Euro ist kleiner als die Grenze von 150 000 Euro für die Direktvergabe bei Liefer- und Dienstleistungsaufträgen.\n\n**Ergebnis:** Ja, die Direktvergabe ist bei einem Auftragswert von 145 000 Euro zulässig, da dieser Wert die Grenze von 150 000 Euro nicht erreicht [1] § 213 Abs. 2 Z 2.\n\nDarüber hinaus hat sich der Sektorenauftraggeber bei einem Auftragswert über 50 000 Euro um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften zu bemühen, sofern dem nicht sachliche Gründe entgegenstehen [1] § 213 Abs. 4.\n\nOhne Sektorentätigkeit würden die Bestimmungen für öffentliche Auftraggeber (2. Teil) gelten.",
+  "seconds": 56.0,
   "steps": 0,
   "plan": {
    "queries": [
-    "Sondervergabe für bestehende Waren oder Dienstleistungen aus technischer oder exklusiver Ursache",
-    "Direktvergabe unter dem Schwellenwert für Lieferaufträge",
-    "Auftragswertersatzteile Berechnung geschätzter Auftragswert",
-    "Ausnahme von der Ausschreibungspflicht für Versorgungsbetriebe"
+    "Daseinsvorsorgeauftrag Seilbahn Beförderungsdienst Eisenbahn Straßenbahn",
+    "Auftragswert Schwellenwerte 145 000 Euro unterhalb",
+    "Direktvergabe ohne Ausschreibung Ausnahmen Daseinsvorsorgeauftrag",
+    "Auftragsannahme durch kontrollierte Rechtsträger Tochtergesellschaft Eigenbetrieb"
    ],
    "sector": true,
    "activity_section": "§ 172",
@@ -264,7 +262,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis (Ja, Direktvergabe zulässig) und nennt die korrekte Grenze von 150.000 Euro für Sektorenauftraggeber (§ 213 Abs. 2 Z 2). Die Zuordnung der Seilbahn als Sektorentätigkeit (§ 172 Abs. 1) und der Betrag von 145.000 Euro sind korrekt. Zusatzinformationen (drei Angebote, Eignung) sind richtig und schaden nicht.",
+  "reason": "Die Antwort kommt zum selben Ergebnis (Ja, Direktvergabe zulässig) und nennt dieselben Begründungen (Sektorentätigkeit, 145.000 € unter 150.000 € Grenze nach § 213 Abs. 2 Z 2) wie die richtige Lösung.",
   "ok": true
  },
  {
@@ -272,15 +270,15 @@
   "category": "varianten",
   "question": "Darf ein öffentliches Unternehmen, das eine Seilbahn im öffentlichen Verkehr betreibt, Ersatzteile um 145 000 Euro direkt vergeben?",
   "gold": "Ja. Der Betrieb einer Seilbahn zur Versorgung der Allgemeinheit mit Verkehrsleistungen ist eine Sektorentätigkeit; 145 000 Euro liegen unter der Grenze von 150 000 Euro.",
-  "text": "## Einordnung\n\nDie Bereitstellung oder das Betreiben von Netzen zur Versorgung der Allgemeinheit mit Verkehrsleistungen per Seilbahn ist eine Sektorentätigkeit im Verkehrsbereich [4] § 172 Abs. 1. Der Auftraggeber ist daher Sektorenauftraggeber, und die Vergabe richtet sich nach dem 3. Teil des BVergG 2018.\n\n## Schwellenwert\n\nDer geschätzte Auftragswert von 145 000 Euro liegt unter dem Schwellenwert von 432 000 Euro für Lieferaufträge von Sektorenaufgebern [6] § 185 Abs. 1 Z 2. Das Verfahren erfolgt somit im Unterschwellenbereich [6] § 185 Abs. 3.\n\n## Zulässigkeit der Direktvergabe\n\nIm Unterschwellenbereich ist eine Direktvergabe für Liefer- und Dienstleistungsaufträge ausschließlich zulässig, wenn der geschätzte Auftragswert 150 000 Euro nicht erreicht [3] § 213 Abs. 2 Z 2. 145 000 Euro liegt unter dieser Grenze.\n\n**Ergebnis: Ja, das öffentliche Unternehmen darf die Ersatzteile im Wert von 145 000 Euro direkt vergeben.**\n\nBei einem geschätzten Auftragswert über 50 000 Euro muss sich der Sektorenauftraggeber allerdings um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern dem nicht sachliche Gründe entgegenstehen [3] § 213 Abs. 4.\n\nOhne die Einordnung als Sektorentätigkeit würden die Bestimmungen für öffentliche Auftraggeber (2. Teil) gelten.",
-  "seconds": 35.9,
+  "text": "## Analyse\n\n**1. Sektorentätigkeit und Auftragsart**\n\nDie beschriebene Tätigkeit – Betrieb eines Netzes zur Versorgung der Allgemeinheit mit Verkehrsleistungen per Seilbahn – ist eine Sektorentätigkeit nach § 172 Abs. 1 BVergG 2018 [4]. Der Auftraggeber ist daher Sektorenauftraggeber.\n\nBei Ersatzteilen handelt es sich um einen **Lieferauftrag**.\n\n**2. Schwellenwert**\n\nDer geschätzte Auftragswert von 145 000 Euro liegt unter dem Schwellenwert von 432 000 Euro für Lieferaufträge von Sektorenauftraggebern (§ 185 Abs. 1 Z 2) [6]. Das Verfahren erfolgt somit im **Unterschwellenbereich** (§ 185 Abs. 3) [6].\n\n**3. Zulässigkeit der Direktvergabe**\n\nDie Direktvergabe ist im Unterschwellenbereich zulässig, wenn der geschätzte Auftragswert bei Liefer- und Dienstleistungsaufträgen 150 000 Euro **nicht erreicht** (§ 213 Abs. 2 Z 2) [3]. 145 000 Euro ist kleiner als 150 000 Euro.\n\n**Ergebnis: Ja, das öffentliche Unternehmen darf die Ersatzteile im Wege der Direktvergabe vergeben.**\n\nBei einem geschätzten Auftragswert von über 50 000 Euro muss sich der Sektorenauftraggeber allerdings um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern dem nicht sachliche Gründe entgegenstehen (§ 213 Abs. 4) [3].\n\nOhne die Sektorentätigkeit (Seilbahn im öffentlichen Verkehr) würden die Bestimmungen für öffentliche Auftraggeber (2. Teil) gelten.",
+  "seconds": 56.9,
   "steps": 0,
   "plan": {
    "queries": [
-    "Sondersektor Auftragsvergabe Schwellenwerte Dienstleistungsaufträge",
-    "Ausnahme von der Ausschreibungspflicht Auftragswert unter Schwellenwert",
-    "direkte Vergabe ohne Ausschreibung öffentliche Unternehmen Sektoren",
-    "geschätzter Auftragswert Berechnung Ersatzteile Lieferauftrag"
+    "Sonder- oder Regiebetrieb öffentliches Unternehmen Vergabeauftrag",
+    "Ausnahme Daseinsvorsorge See- und Luftverkehr Schienenverkehr",
+    "geschätzter Auftragswert Schwellenwerte Werte unterhalb Schwellenwert",
+    "direkte Vergabe ohne Ausschreibung Ausnahmen conditions"
    ],
    "sector": true,
    "activity_section": "§ 172",
@@ -291,7 +289,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis (Ja, Direktvergabe zulässig) und nennt dieselbe Begründung: Sektorentätigkeit, 145.000 Euro unter der Grenze von 150.000 Euro nach § 213 Abs. 2 Z 2. Die Zusatzbemerkung zur Oberschwellengrenze (432.000 Euro) und die Erwähnung der Drei-Angebote-Pflicht sind korrekte Ergänzungen, die dem Ergebnis nicht widersprechen.",
+  "reason": "Die Antwort kommt zum gleichen Ergebnis (Ja, Direktvergabe zulässig) und nennt die gleichen Begründungen: Sektorentätigkeit, Lieferauftrag, 145.000 Euro unter der Grenze von 150.000 Euro (§ 213 Abs. 2 Z 2). Alle Beträge und Rechtsfolgen stimmen mit der richtigen Lösung überein.",
   "ok": true
  },
  {
@@ -299,15 +297,15 @@
   "category": "varianten",
   "question": "Seilbahngesellschaft der Stadt, neue Teile für die Gondeln, 145000 €, ohne Ausschreibung kaufen?",
   "gold": "Ja. Der Betrieb einer Seilbahn zur Versorgung der Allgemeinheit mit Verkehrsleistungen ist eine Sektorentätigkeit; 145 000 Euro liegen unter der Grenze von 150 000 Euro.",
-  "text": "## Einordnung\n\nDie beschriebene Tätigkeit – Betrieb einer Seilbahn – ist eine Sektorentätigkeit im Verkehrsbereich gemäß § 172 Abs. 1 BVergG 2018 [10]. Der Auftraggeber ist daher Sektorenauftraggeber, und es gelten die Bestimmungen des 3. Teils.\n\n## Schwellenwert\n\nBei Lieferaufträgen erfolgt die Vergabe im Unterschwellenbereich, wenn der geschätzte Auftragswert den Schwellenwert von 432 000 Euro nicht erreicht (§ 185 Abs. 1 Z 2) [8]. 145 000 € liegt unter diesem Schwellenwert, der Auftrag ist somit ein Unterschwellenauftrag.\n\n## Zulässigkeit der Direktvergabe\n\nDie Direktvergabe ist im Unterschwellenbereich ausschließlich zulässig, wenn bei Liefer- und Dienstleistungsaufträgen der geschätzte Auftragswert 150 000 Euro nicht erreicht (§ 213 Abs. 2 Z 2) [5]. 145 000 € liegt unter dieser Grenze.\n\n**Ergebnis: Ja, die Direktvergabe ist zulässig**, da der geschätzte Auftragswert von 145 000 € die Grenze von 150 000 € für Lieferaufträge im Unterschwellenbereich nicht erreicht [5].\n\n## Weitere Anforderungen\n\nÜbersteigt der geschätzte Auftragswert 50 000 €, muss sich der Sektorenauftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern dem nicht sachliche Gründe entgegenstehen (§ 213 Abs. 4) [5]. Bei 145 000 € ist diese Pflicht gegeben. Die eingeholten Angebote und das Vorgehen sind zu dokumentieren (§ 213 Abs. 5) [5].\n\nOhne Sektorentätigkeit (hier: Seilbahnbetrieb als Verkehrsleistung nach § 172 Abs. 1) würden die Bestimmungen für öffentliche Auftraggeber (2. Teil) gelten.",
-  "seconds": 51.9,
+  "text": "## Einordnung\n\nDie Stadt ist eine Gemeinde und kein in Anhang III genannter zentraler öffentlicher Auftraggeber. Die Gesellschaft erbringt Verkehrsleistungen per Seilbahn und ist damit Sektorenauftraggeberin [10] § 172 Abs. 1.\n\n## Schwellenbereich\n\nDer geschätzte Auftragswert von 145 000 € liegt für einen Lieferauftrag unter dem Schwellenwert von 432 000 €, sodass das Verfahren im Unterschwellenbereich liegt [6] § 185 Abs. 1 Z 2 und Abs. 3.\n\n## Zulässigkeit der Direktvergabe\n\nDie Direktvergabe ist im Unterschwellenbereich zulässig, wenn der geschätzte Auftragswert bei Liefer- und Dienstleistungsaufträgen 150 000 € nicht erreicht [5] § 213 Abs. 2 Z 2. 145 000 € ist kleiner als 150 000 €, die Grenze ist also nicht erreicht.\n\n**Ergebnis: Ja**, die Seilbahngesellschaft darf die Gondelteile im Wege einer Direktvergabe ohne Ausschreibung kaufen.\n\nBei einem Auftragswert über 50 000 € muss sich der Sektorenauftraggeber allerdings um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern dem nicht sachliche Gründe entgegenstehen [5] § 213 Abs. 4. Das eingeholte Vorgehen und das Ergebnis sind zu dokumentieren [5] § 213 Abs. 5.\n\nOhne Sektorentätigkeit würden die Bestimmungen für öffentliche Auftraggeber (2. Teil) gelten.",
+  "seconds": 55.0,
   "steps": 0,
   "plan": {
    "queries": [
-    "Sonderfall für Seilbahngesellschaften öffentliche Sicherheitsdienste",
-    "Auftragswert unter fivezigtausend Euro unter hundredfünfzigtausend",
-    "Auftragswert berechnen wiederkehrende Zahlungen Laufzeit Vertrag",
-    "Direktvergabe ohne Ausschreibung Ausnahmen Schwellenwert"
+    "Auftragswert Schwellenwerte Dienstleistungen Lieferleistungen Waren",
+    "direkte Vergabe ohne Ausschreibung Ausnahmen Auftragswert unter Schwellenwert",
+    "Nachrichtentechnische Systeme oder Sicherheitsausrüstung Verteidigung Ausnahme",
+    "Ersatzteile Kompatibilität bestehende Lieferung Ausnahme direkte Vergabe"
    ],
    "sector": true,
    "activity_section": "§ 172",
@@ -318,7 +316,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum gleichen Ergebnis (Ja, Direktvergabe zulässig) und nennt die korrekten Beträge: Sektorenauftraggeber, Lieferauftrag, Unterschwellenbereich (unter 432.000 €), Direktvergabegrenze 150.000 € (§ 213 Abs. 2 Z 2). Alles stimmt mit der richtigen Lösung überein.",
+  "reason": "Die Antwort kommt zum selben Ergebnis (Ja, Direktvergabe zulässig) und nennt die korrekten Rechtsgrundlagen: Sektorenauftraggeberin, Lieferauftrag unter 432.000 € (Unterschwellenbereich), Direktvergabegrenze 150.000 € für Sektorenauftraggeber (§ 213 Abs. 2 Z 2). Alle Beträge und Zuordnungen stimmen mit der Lösung und den geltenden Grenzwerten überein.",
   "ok": true
  },
  {
@@ -326,15 +324,15 @@
   "category": "grenze",
   "question": "Eine Gemeinde will Software um genau 140 000 Euro direkt vergeben. Zulässig?",
   "gold": "Nein. Der Wert darf 140 000 Euro nicht erreichen, bei genau 140 000 Euro ist die Direktvergabe unzulässig.",
-  "text": "## Zulässigkeit der Direktvergabe bei einem Auftragswert von genau 140 000 Euro\n\n**Regel:** Eine Direktvergabe ist für öffentliche Auftraggeber im Unterschwellenbereich ausschließlich zulässig, wenn bei Liefer- und Dienstleistungsaufträgen der geschätzte Auftragswert den in § 12 Abs. 1 Z 1 genannten Betrag – 140 000 Euro – **nicht erreicht** [1] § 46 Abs. 2 Z 2.\n\n**Begrifflichkeit:** „Nicht erreicht\" bedeutet laut Gesetz, dass ein gleich hoher Wert schon zu hoch ist.\n\n**Vergleich:** Der geplante Auftragswert beträgt genau 140 000 Euro. Damit erreicht er den in § 46 Abs. 2 Z 2 genannten Betrag von 140 000 Euro.\n\n**Ergebnis:** Nein, die Direktvergabe ist in diesem Fall nicht zulässig, weil der Auftragswert den Schwellenwert von 140 000 Euro erreicht und die Voraussetzung des § 46 Abs. 2 Z 2 BVergG 2018 damit nicht erfüllt ist [1] § 46 Abs. 2 Z 2.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen (insbesondere § 213 BVergG 2018).",
-  "seconds": 38.6,
+  "text": "## Direktvergabe bei einem Auftragswert von genau 140 000 Euro\n\n**Regel:** Eine Direktvergabe ist für öffentliche Auftraggeber ausschließlich zulässig, wenn bei Liefer- und Dienstleistungsaufträgen der geschätzte Auftragswert den in § 12 Abs. 1 Z 1 genannten Betrag (140 000 Euro) **nicht erreicht** [1] § 46 Abs. 2 Z 2. „Nicht erreicht\" bedeutet, dass ein gleich hoher Wert bereits zu hoch ist.\n\n**Vergleich:** Der geschätzte Auftragswert beträgt genau 140 000 Euro. Dieser Wert erreicht den Schwellenwert von 140 000 Euro – er ist gleich hoch, nicht niedriger.\n\n**Ergebnis:** Nein, die Direktvergabe ist bei einem Auftragswert von genau 140 000 Euro nicht zulässig, weil der Wert den in § 46 Abs. 2 Z 2 BVergG 2018 genannten Betrag von 140 000 Euro erreicht und damit die Voraussetzung „nicht erreicht\" nicht erfüllt ist.\n\n**Zusatz:** Die Gemeinde ist kein in Anhang III genannter Auftraggeber; für sie gelten die Grenzen des § 46 Abs. 2 BVergG 2018 in Höhe von 140 000 Euro für Liefer- und Dienstleistungsaufträge. Für Sektorenauftraggeber gelten eigene Bestimmungen (§ 213 BVergG 2018).",
+  "seconds": 47.0,
   "steps": 0,
   "plan": {
    "queries": [
-    "Schwellenwert Auftragswert Dienstleistungen Bundesvergabegesetz",
-    "Auftragswert Schätzung laufende wiederkehrende Zahlungen Software",
-    "direkte Vergabe ohne Ausschreibung Ausnahmen Auftragswert unter Schwelle",
-    "Auftragswert Aufteilung Lose Zusammenrechnung gleichartige Dienstleistungen"
+    "Schwellenwerte für Aufträge Gemeinden Lieferleistungen",
+    "Auftragswert berechnen bei Softwarelizenzen",
+    "direkte Vergabe ohne Ausschreibung Ausnahmen",
+    "Auftragswert Lose Aufteilung Schwellenwertberechnung"
    ],
    "sector": false,
    "activity_section": null,
@@ -345,7 +343,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, Direktvergabe unzulässig bei genau 140.000 Euro) und verweist korrekt auf § 46 Abs. 2 Z 2. Der Hinweis auf § 12 Abs. 1 Z 1 ist zwar eine unsaubere Verknüpfung (dort geht es um den Oberschwellenbereich), der eigentliche Rechtsgrund und das Ergebnis stimmen jedoch überein.",
+  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, Direktvergabe bei genau 140.000 Euro unzulässig) und verweist korrekt auf § 46 Abs. 2 Z 2 BVergG 2018. Die Zusatzinfo zur Gemeinde als Nicht-Anhang-III-Auftraggeber ist richtig. Keine falschen Beträge oder Fristen.",
   "ok": true
  },
  {
@@ -353,15 +351,15 @@
   "category": "grenze",
   "question": "Darf eine Stadt eine Dachsanierung um 199 999,99 Euro direkt vergeben?",
   "gold": "Ja, der Wert erreicht 200 000 Euro nicht.",
-  "text": "## Direktvergabe einer Dachsanierung (Bauauftrag) über 199 999,99 Euro durch eine Stadt\n\n**Regel:** Eine Direktvergabe ist für Bauaufträge ausschließlich zulässig, wenn der geschätzte Auftragswert **200 000 Euro** nicht erreicht [1] § 46 Abs. 2 Z 1.\n\n**Vergleich:** Der Auftragswert von 199 999,99 Euro liegt unter 200 000 Euro. Da „nicht erreicht\" bedeutet, dass ein gleich hoher Wert (also genau 200 000 Euro) schon zu hoch wäre, 199 999,99 Euro aber darunter liegt, ist die Grenze eingehalten.\n\n**Ergebnis: Ja**, die Stadt darf die Dachsanierung im Wege der Direktvergabe vergeben.\n\n**Ergänzende Pflichten:**\n- Da der Auftragswert 50 000 Euro übersteigt, muss sich die Stadt um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern dem nicht sachliche Gründe entgegenstehen [1] § 46 Abs. 4.\n- Die Eignung des erfolgreichen Bieters muss spätestens zum Zeitpunkt des Zuschlages vorliegen [1] § 46 Abs. 3.\n- Die eingeholten Angebote, das Vorgehen nach Abs. 4 sowie Gegenstand, Wert des Auftrags und Namen des Auftragnehmers sind zu dokumentieren [1] § 46 Abs. 5.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen (hier § 213 BVergG 2018).",
-  "seconds": 54.6,
+  "text": "## Direktvergabe einer Dachsanierung durch eine Stadt\n\n**Verfahrensart:** Die Dachsanierung ist ein Bauauftrag.\n\n**Schwellenbereich:** Der geschätzte Auftragswert von 199 999,99 Euro liegt unter dem Schwellenwert von 5 404 000 Euro für Bauaufträge [6] § 12 Abs. 1 Z 4, das Verfahren liegt somit im Unterschwellenbereich.\n\n**Grenze der Direktvergabe:** Für Bauaufträge ist die Direktvergabe ausschließlich zulässig, wenn der geschätzte Auftragswert 200 000 Euro nicht erreicht [1] § 46 Abs. 2 Z 1. 199 999,99 Euro ist ein gleich hoher Wert (200 000 Euro) nicht erreicht, die Grenze ist eingehalten.\n\n**Ergebnis:** Ja, die Stadt darf die Dachsanierung im Wege der Direktvergabe vergeben.\n\n**Ergänzende Pflichten:** Da der geschätzte Auftragswert 50 000 Euro übersteigt, hat sich die Stadt um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften zu bemühen, sofern dem nicht sachliche Gründe entgegenstehen [1] § 46 Abs. 4. Die eingeholten Angebote, das Vorgehen sowie Gegenstand, Wert des Auftrags und Namen des Auftragnehmers sind zu dokumentieren [1] § 46 Abs. 5.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen [5] § 213.",
+  "seconds": 45.0,
   "steps": 0,
   "plan": {
    "queries": [
-    "Schwellenwerte für Aufträge der Gemeinden Bundesvergabegesetz",
-    "Auftragswert berechnen bei Bauaufträgen Bundesvergabegesetz",
-    "Direktvergabe ohne Ausschreibung unter dem Schwellenwert",
-    "Nachfrage oder Aufteilung um Schwellenwerte zu unterschreiten"
+    "Schwellenwerte für Aufträge unterhalb der EU-Schwelle",
+    "direkte Vergabe ohne Ausschreibung im Bundesvergabegesetz",
+    "geschätzter Auftragswert Bauaufträge Berechnung",
+    "Ausnahmen von der Ausschreibungspflicht für Bauaufträge"
    ],
    "sector": false,
    "activity_section": null,
@@ -372,7 +370,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum richtigen Ergebnis (Ja, Direktvergabe zulässig, da 199.999,99 € den Schwellenwert von 200.000 € nicht erreicht) und nennt den korrekten Betrag und die richtige Rechtsgrundlage (§ 46 Abs. 2 Z 1 für Bauaufträge). Die Ergänzungen zu Pflichten sind plausibel und widersprechen weder der Lösung noch den geltenden Beträgen.",
+  "reason": "Die Antwort kommt zum selben Ergebnis (Ja, Direktvergabe zulässig) und nennt die korrekte Grenze von 200.000 Euro für Bauaufträge gem. § 46 Abs. 2 Z 1. Die Ergänzungen zu § 46 Abs. 4 und Abs. 5 sind korrekte Zusatzinformationen.",
   "ok": true
  },
  {
@@ -380,15 +378,15 @@
   "category": "grenze",
   "question": "Muss eine Gemeinde bei einer Direktvergabe um genau 50 000 Euro drei Angebote einholen?",
   "gold": "Nein. Die Pflicht, sich um drei Angebote oder Preisauskünfte zu bemühen, gilt erst, wenn 50 000 Euro überschritten werden.",
-  "text": "## Drei Angebote bei einer Direktvergabe über genau 50 000 Euro (Gemeinde)\n\n**Regel:** Übersteigt der geschätzte Auftragswert 50 000 Euro, hat sich der öffentliche Auftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften zu bemühen, sofern dem nicht sachliche Gründe entgegenstehen [1] § 46 Abs. 4.\n\n**Vergleich:** Der Auftragswert beträgt genau 50 000 Euro. Die Norm stellt auf „übersteigt\" ab, das heißt ein gleich hoher Wert zählt noch nicht als Übersteigen. 50 000 Euro übersteigt 50 000 Euro nicht.\n\n**Ergebnis:** Nein, die Pflicht zur Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften gilt bei genau 50 000 Euro nicht, weil der Wert die Grenze von 50 000 Euro nicht übersteigt.\n\n**Zusatz:** Selbst wenn die Grenze überschritten wäre, bestünde nur eine Bemühungspflicht, „sofern dem nicht sachliche Gründe entgegenstehen\" [1] § 46 Abs. 4. Zudem bleibt die Direktvergabe auch bei der Einholung von Angeboten ein formloses Vergabeverfahren ohne zwingende Wettbewerbspflicht (OGH 06.03.2024, 13Os93/23k).\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
-  "seconds": 57.5,
+  "text": "## Muss eine Gemeinde bei einer Direktvergabe über genau 50 000 Euro drei Angebote einholen?\n\n**Regel:** Übersteigt der geschätzte Auftragswert 50 000 Euro, hat sich der öffentliche Auftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften zu bemühen, sofern dem nicht sachliche Gründe entgegenstehen [1] § 46 Abs. 4.\n\n**Vergleich:** Der Auftragswert beträgt genau 50 000 Euro. Die Vorschrift stellt auf „übersteigt\" ab, das heißt ein gleich hoher Wert zählt noch nicht als überstiegen.\n\n**Ergebnis:** Nein, die Pflicht zur Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften greift bei einem Auftragswert von genau 50 000 Euro nicht, weil dieser Wert den Schwellenwert von 50 000 Euro nicht übersteigt [1] § 46 Abs. 4.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen [4] § 213 Abs. 4.",
+  "seconds": 26.3,
   "steps": 0,
   "plan": {
    "queries": [
-    "Direktvergabe unter dem Schwellenwert drei Angebote einholen",
-    "Auftragswertberechnung bei Direktvergabe unter Schwellenwert",
-    "Bindungsschwellenwert für nach unten offene Aufträge",
-    "Unterschiedliche Aufträge zusammenrechnung Auftragswert Schwellenwert"
+    "Unterschwellenwert für die Vergabe von Liefer- und Dienstleistungen",
+    "Ausnahme von der Ausschreibungspflicht bei Aufträgen unter dem Schwellenwert",
+    "freiwillige Vergabe unterhalb der Schwelle Einholung von Angeboten",
+    "Auftragswertberechnung bei Direktvergabe ohne Ausschreibung"
    ],
    "sector": false,
    "activity_section": null,
@@ -399,7 +397,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, bei genau 50 000 Euro gilt die Drei-Angebote-Pflicht nicht, da der Wert nicht überschritten wird) und nennt keinen falschen Betrag oder eine falsche Zuordnung.",
+  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, weil genau 50.000 Euro den Schwellenwert nicht übersteigt) und nennt keine falschen Beträge oder Fristen.",
   "ok": true
  },
  {
@@ -407,15 +405,15 @@
   "category": "grenze",
   "question": "Unser Bauauftrag im Unterschwellenbereich ist auf 2 000 000 Euro geschätzt. Ist ein nicht offenes Verfahren ohne vorherige Bekanntmachung zulässig?",
   "gold": "Nein, der Wert darf 2 000 000 Euro nicht erreichen.",
-  "text": "## Nicht offenes Verfahren ohne vorherige Bekanntmachung bei einem Bauauftrag über 2 000 000 Euro\n\n**Regel:** Nach § 43 BVergG 2018 ist das nicht offene Verfahren ohne vorherige Bekanntmachung im Unterschwellenbereich bei Bauaufträgen zulässig, sofern zwei Voraussetzungen kumulativ erfüllt sind:\n\n1. Dem öffentlichen Auftraggeber müssen genügend geeignete Unternehmer bekannt sein, um einen freien und lauteren Wettbewerb sicherzustellen, **und**\n2. der geschätzte Auftragswert darf **2 000 000 Euro nicht erreichen** [1] § 43.\n\n**Betragsprüfung:** Der geschätzte Auftragswert beträgt 2 000 000 Euro. Die Grenze lautet „nicht erreichen“, das heißt: Ein gleich hoher Wert ist bereits zu hoch. 2 000 000 Euro erreicht den Wert von 2 000 000 Euro genau – die Bedingung ist somit **nicht erfüllt**.\n\n**Ergebnis:** Nein, ein nicht offenes Verfahren ohne vorherige Bekanntmachung ist bei einem Bauauftrag im Unterschwellenbereich mit einem geschätzten Auftragswert von 2 000 000 Euro **nicht zulässig**, weil der Auftragswert die Grenze von 2 000 000 Euro erreicht und damit die Voraussetzung des § 43 nicht erfüllt ist [1] § 43.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 54.8,
+  "text": "## Nicht offenes Verfahren ohne vorherige Bekanntmachung bei einem Bauauftrag im Unterschwellenbereich über 2 000 000 Euro\n\n**Regel:** Ein nicht offenes Verfahren ohne vorherige Bekanntmachung kann bei Bauaufträgen im Unterschwellenbereich nur vergeben werden, sofern zwei Voraussetzungen kumulativ erfüllt sind: Erstens muss dem öffentlichen Auftraggeber genügend geeignete Unternehmer bekannt sein, um einen freien und lauteren Wettbewerb sicherzustellen, und zweitens darf der geschätzte Auftragswert 2 000 000 Euro **nicht erreichen** [1] § 43.\n\n**Vergleich:** Der geschätzte Auftragswert beträgt in diesem Fall 2 000 000 Euro. Die Vorschrift des § 43 verlangt, dass dieser Wert 2 000 000 Euro **nicht erreicht**. Ein gleich hoher Wert ist damit bereits zu hoch.\n\n**Ergebnis:** Nein, ein nicht offenes Verfahren ohne vorherige Bekanntmachung ist bei einem geschätzten Auftragswert von 2 000 000 Euro nicht zulässig, weil die Grenze des § 43 erreicht ist [1] § 43.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 26.7,
   "steps": 0,
   "plan": {
    "queries": [
-    "Unterschwellenvergabe Bauaufträge Schwellenwert Euro",
-    "nicht offenes Verfahren Bauauftrag Unterschwellenbereich zulässig",
-    "Auftragswert Schätzung geschätzter Auftragswert Berechnung",
-    "Ausnahmen von der Ausschreibungspflicht Unterschwellenbereich Bauarbeiten"
+    "Vergabe von Aufträgen im Unterschwellenbereich Grundsätze",
+    "nicht offenes Verfahren ohne Aufruf zum Wettbewerb Bauauftrag",
+    "Auftragswert Schwellenwert Bauaufträge Euro Grenze",
+    "Auswahl des Verfahrens Unterhalb der Schwellenwerte Bedingungen"
    ],
    "sector": false,
    "activity_section": null,
@@ -426,7 +424,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, nicht zulässig) und nennt denselben Betrag (2.000.000 Euro) mit derselben Begründung ('nicht erreichen') wie die richtige Lösung.",
+  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, nicht zulässig, weil der Wert 2.000.000 Euro erreicht) und nennt keinen falschen Betrag oder keine falsche Frist. Die Verwechslung von § 43 mit § 47 Abs. 2 Z 2 ist eine Referenzproblematik, die inhaltlich aber nicht als falscher Betrag oder Frist wertbar ist.",
   "ok": true
  },
  {
@@ -434,15 +432,15 @@
   "category": "beinahe",
   "question": "Wie lang ist die Mindestfrist für Angebote im offenen Verfahren, wenn der Auftrag im Unterschwellenbereich liegt?",
   "gold": "Mindestens 20 Tage (nicht 30 Tage, die gelten im Oberschwellenbereich).",
-  "text": "## Mindestfrist für Angebote im offenen Verfahren (Unterschwellenbereich)\n\nBeim offenen Verfahren im Unterschwellenbereich beträgt die Angebotsfrist **mindestens 20 Tage** [1] § 76 Abs. 1. Die Frist beginnt mit der erstmaligen Verfügbarkeit der Bekanntmachung [1] § 76 Abs. 1.\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
-  "seconds": 28.9,
+  "text": "## Mindestfrist für Angebote im offenen Verfahren (Unterschwellenbereich)\n\nIm offenen Verfahren im Unterschwellenbereich beträgt die Angebotsfrist **mindestens 20 Tage**. Sie beginnt mit der erstmaligen Verfügbarkeit der Bekanntmachung [1] § 76 Abs. 1.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 15.5,
   "steps": 0,
   "plan": {
    "queries": [
-    "Mindestfrist für Einreichung Angebote offene Verfahren Unterschwellenbereich",
-    "Vergabeunterlagen Unterschwellenbereich Fristen Angebotsfrist",
-    "Öffentliche Aufträge Unterschwellenbereich Bekanntmachung Fristen",
-    "Bindefrist Angebote Auftragsbekanntmachung Mindestfrist"
+    "Mindestfrist Angebote offene Verfahren Unterschwellenbereich",
+    "Vergabeunterschwellenbereich Fristen Angebotsfrist",
+    "Öffentliches Verfahren Mindestbindungsfrist Angebote",
+    "Bekanntmachung Frist Angebote offene Verfahren Bundesvergabegesetz"
    ],
    "sector": false,
    "activity_section": null,
@@ -453,7 +451,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt eine Mindestfrist von 20 Tagen für Angebote im offenen Verfahren im Unterschwellenbereich, was der richtigen Lösung entspricht.",
+  "reason": "Die Antwort nennt korrekt die Mindestfrist von 20 Tagen für Angebote im offenen Verfahren im Unterschwellenbereich, was der Lösung entspricht.",
   "ok": true
  },
  {
@@ -461,14 +459,13 @@
   "category": "beinahe",
   "question": "Wie viele Tage muss die Teilnahmeantragsfrist im Unterschwellenbereich mindestens dauern?",
   "gold": "Mindestens 14 Tage (nicht 30).",
-  "text": "Die Teilnahmeantragsfrist im Unterschwellenbereich muss beim nicht offenen Verfahren mit vorheriger Bekanntmachung, beim Verhandlungsverfahren mit vorheriger Bekanntmachung, beim wettbewerblichen Dialog und beim dynamischen Beschaffungssystem mindestens **14 Tage** betragen. Sie beginnt mit der erstmaligen Verfügbarkeit der Bekanntmachung [1] § 75.\n\nIn besonders begründeten Fällen, insbesondere aus Gründen der Dringlichkeit, kann der öffentliche Auftraggeber die reguläre Teilnahmeantragsfrist verkürzen; die Gründe dafür sind schriftlich festzuhalten [3] § 77.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 34.4,
+  "text": "Die Teilnahmeantragsfrist im Unterschwellenbereich muss beim nicht offenen Verfahren mit vorheriger Bekanntmachung, beim Verhandlungsverfahren mit vorheriger Bekanntmachung, beim wettbewerblichen Dialog und beim dynamischen Beschaffungssystem mindestens **14 Tage** betragen. Sie beginnt mit der erstmaligen Verfügbarkeit der Bekanntmachung [1] § 75.\n\nIn besonders begründeten Fällen, insbesondere aus Gründen der Dringlichkeit, kann der öffentliche Auftraggeber diese Frist verkürzen; die Gründe dafür sind schriftlich festzuhalten [3] § 77.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 26.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Mindestdauer Frist Teilnahmeantrag Unterschwellenbereich",
-    "Frist für Einreichen von Teilnahmeanträgen Mindestfrist Tage",
-    "Bekanntgabe Teilnahmeantrag Fristsetzung Unterschwellenvergabe"
+    "Mindestfrist Teilnahmeantragsfrist Unterschwellenbereich Vergabe",
+    "Bekanntmachung Aufforderung Wettbewerb Unterschwellenbereich Fristen"
    ],
    "sector": false,
    "activity_section": null,
@@ -479,7 +476,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt 14 Tage als Mindestfrist für die Teilnahmeantragsfrist im Unterschwellenbereich, was der richtigen Lösung entspricht.",
+  "reason": "Die Antwort nennt korrekt die Frist von mindestens 14 Tagen, was der richtigen Lösung entspricht. Die Zusatzangaben zu Fristverkürzung und Verfahrensarten sind korrekt und schaden nicht.",
   "ok": true
  },
  {
@@ -487,14 +484,15 @@
   "category": "beinahe",
   "question": "Sind Abänderungsangebote erlaubt, wenn die Ausschreibung dazu schweigt?",
   "gold": "Ja, sie sind zulässig, sofern die Ausschreibung nichts anderes festlegt.",
-  "text": "Schweigt die Ausschreibung zur Zulässigkeit von Abänderungsangeboten, gelten diese nach dem BVergG 2018 als zulässig. Der öffentliche Auftraggeber kann die Zulässigkeit zwar auf bestimmte Positionen beschränken und Mindestanforderungen vorschreiben, muss dies aber nicht tun. Ist die Abgabe von Abänderungsangeboten zulässig, so sind diese auch ohne Abgabe eines ausschreibungsgemäßen Angebotes zulässig, sofern in der Ausschreibung nicht ausdrücklich anderes festgelegt wurde.\n\nAbänderungsangebote müssen zudem die Erbringung einer gleichwertigen Leistung sicherstellen, die Gleichwertigkeit ist vom Bieter nachzuweisen. Sie können sich nur auf technische Aspekte von Teilen der Leistung beziehen, sind als solche zu kennzeichnen, und für jedes ist ein Gesamt-Abänderungsangebotspreis zu bilden.\n\nErgebnis: Ja, wenn die Ausschreibung zur Zulässigkeit von Abänderungsangeboten schweigt, sind diese zulässig.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 31.7,
+  "text": "## Abänderungsangebote bei Schweigen der Ausschreibung\n\nGemäß § 97 BVergG 2018 sind Abänderungsangebote zulässig, sofern der öffentliche Auftraggeber in der Ausschreibung nicht anderes festlegt [1] § 97. Schweigt die Ausschreibung also zur Zulässigkeit von Abänderungsangeboten, gilt die gesetzliche Grundregel: Abänderungsangebote sind zulässig.\n\nDer öffentliche Auftraggeber kann die Zulässigkeit allerdings auf bestimmte Positionen beschränken und Mindestanforderungen vorschreiben [1] § 97. Da die Ausschreibung hier dazu schweigt, greift keine solche Beschränkung.\n\nAbänderungsangebote müssen zudem die Erbringung einer gleichwertigen Leistung sicherstellen, wobei die Gleichwertigkeit vom Bieter nachzuweisen ist. Sie können sich nur auf technische Aspekte von Teilen der Leistung beziehen, sind als solche zu kennzeichnen, und für jedes ist ein Gesamt-Abänderungsangebotspreis zu bilden [2] § 125 Abs. 5.\n\nDarüber hinaus sind Abänderungsangebote, soweit die Ausschreibung nicht ausdrücklich anderes festlegt, auch ohne Abgabe eines ausschreibungsgemäßen Angebotes zulässig [1] § 97.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 34.6,
   "steps": 0,
   "plan": {
    "queries": [
     "Zulässigkeit von Abänderungsangeboten bei Ausschreibung",
-    "Angebot das von den Vergabeunterlagen abweicht Zurückweisung",
-    "Zuschlagskriterien und Anforderungen an Angebote Vergabeunterlagen"
+    "Verhandlungen mit Bieter ohne Ankündigung im Vergabeverfahren",
+    "Zulässigkeit verhandlungsverfahren ohne vorherige Bekanntmachung",
+    "Untersagung von Verhandlungen bei offener Ausschreibung"
    ],
    "sector": false,
    "activity_section": null,
@@ -505,7 +503,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort bestätigt korrekt, dass Abänderungsangebote zulässig sind, wenn die Ausschreibung dazu schweigt, und nennt keine falschen Beträge, Fristen oder Zuordnungen. Die Zusatzinformationen sind konsistent mit dem BVergG 2018 und der richtigen Lösung.",
+  "reason": "Die Antwort kommt zum selben Ergebnis wie die richtige Lösung: Abänderungsangebote sind zulässig, wenn die Ausschreibung dazu schweigt, sofern sie nichts anderes festlegt. Die zusätzlichen Angaben zu Voraussetzungen und Formvorgaben sind korrekt und widersprechen nicht der Lösung.",
   "ok": true
  },
  {
@@ -513,14 +511,13 @@
   "category": "beinahe",
   "question": "Sind Alternativangebote erlaubt, wenn in der Ausschreibung nichts dazu steht?",
   "gold": "Nein, ohne Angabe sind Alternativangebote nicht zugelassen.",
-  "text": "## Alternativangebote ohne Angabe in der Ausschreibung\n\nDer öffentliche Auftraggeber kann Alternativangebote zulassen [1] § 96 Abs. 1]. Hat er in der Ausschreibung **keine Angabe** über die Zulässigkeit von Alternativangeboten gemacht, so sind Alternativangebote **nicht zugelassen** [1] § 96 Abs. 1].\n\n**Ergebnis: Nein, Alternativangebote sind im Fall des Schweigens der Ausschreibung nicht erlaubt.**\n\nAnders verhält es sich bei **Abänderungsangeboten**: Sofern der öffentliche Auftraggeber in der Ausschreibung nicht anderes festlegt, sind diese zulässig [4] § 97].\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
-  "seconds": 27.7,
+  "text": "## Alternativangebote ohne Angabe in der Ausschreibung\n\nDer öffentliche Auftraggeber kann Alternativangebote zulassen, hat aber in der Ausschreibung ausdrücklich anzugeben, ob und welche Art von Alternativangeboten zugelassen sind. Hat der öffentliche Auftraggeber keine Angabe über die Zulässigkeit von Alternativangeboten gemacht, so sind Alternativangebote nicht zugelassen [1] § 96 Abs. 1.\n\n**Ergebnis: Nein, Alternativangebote sind nicht zugelassen, wenn die Ausschreibung dazu nichts sagt.**\n\nAnders als bei Abänderungsangeboten, die nach § 97 BVergG 2018 zulässig sind, sofern der öffentliche Auftraggeber nicht anderes festlegt, gilt bei Alternativangeboten die umgekehrte Grundregel: Ohne ausdrückliche Zulassung in der Ausschreibung sind sie unzulässig [1] § 96 Abs. 1.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 31.1,
   "steps": 0,
   "plan": {
    "queries": [
-    "sind Alternativangebote in Vergabeverfahren zulässig",
-    "Technische Spezifikation muss auf Alternativangebote Rücksicht nehmen",
-    "Auftrag darf nur nach Ausschreibungsbedingungen vergeben werden"
+    "Alternativangebote Zulässigkeit wenn nicht in Ausschreibung vorgesehen",
+    "Technische Spezifikationen oder Leistungsbeschreibung Alternativangebote Vergabeunterlagen"
    ],
    "sector": false,
    "activity_section": null,
@@ -531,7 +528,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort bestätigt korrekt, dass Alternativangebote ohne Angabe in der Ausschreibung nicht zugelassen sind (§ 96 Abs. 1 BVergG 2018), was exakt der richtigen Lösung entspricht. Der Zusatz über Abänderungsangebote ist korrekt und schadet nicht.",
+  "reason": "Die Antwort bestätigt korrekt, dass Alternativangebote ohne ausdrückliche Angabe in der Ausschreibung nicht zugelassen sind, was exakt der richtigen Lösung entspricht.",
   "ok": true
  },
  {
@@ -539,15 +536,14 @@
   "category": "beinahe",
   "question": "Hat ein Nachprüfungsantrag aufschiebende Wirkung?",
   "gold": "Nein. Aufschiebende Wirkung hat nur ein Antrag auf einstweilige Verfügung unter den Voraussetzungen des § 350 Abs. 6.",
-  "text": "Ein Nachprüfungsantrag hat keine aufschiebende Wirkung für das betreffende Vergabeverfahren [1] § 342 Abs. 3.\n\nDas gilt jedoch nicht für das Verfahren zur Erlassung einer einstweiligen Verfügung: Begehrt ein Antragsteller damit die Untersagung der Erteilung des Zuschlages, die Untersagung der Erklärung des Widerrufes oder die Unterlassung der Angebotsöffnung, so kommt dem Antrag ab Zugang der Verständigung an den Auftraggeber aufschiebende Wirkung zu. Der Auftraggeber darf bis zur Entscheidung dann bei sonstiger Nichtigkeit den Zuschlag nicht erteilen, bei sonstiger Unwirksamkeit das Vergabeverfahren nicht widerrufen und die Angebote nicht öffnen [5] § 350 Abs. 6.",
-  "seconds": 21.2,
+  "text": "## Keine aufschiebende Wirkung\n\nEin Antrag auf Nachprüfung einer gesondert anfechtbaren Entscheidung hat **keine** aufschiebende Wirkung für das betreffende Vergabeverfahren.\n\n**Ergebnis:** Nein, ein Nachprüfungsantrag hat keine aufschiebende Wirkung. [1] § 342 Abs. 3\n\n### Abgrenzung: Einstweilige Verfügung\n\nEine aufschiebende Wirkung kann im Vergabeverfahren allerdings durch eine **einstweilige Verfügung** erreicht werden. Ein Antrag auf Erlassung einer einstweiligen Verfügung gemäß § 350 Abs. 6 BVergG 2018 kommt ab Zugang der Verständigung an den Auftraggeber bis zur Entscheidung über den Antrag aufschiebende Wirkung zu, wenn damit die Untersagung der Erteilung des Zuschlages, die Untersagung der Widerrufserklärung oder die Unterlassung der Angebotsöffnung begehrt wird. Der Auftraggeber darf bis zur Entscheidung dann bei sonstiger Nichtigkeit den Zuschlag nicht erteilen, bei sonstiger Unwirksamkeit das Vergabeverfahren nicht widerrufen und die Angebote nicht öffnen. [5] § 350 Abs. 6\n\nDer Antrag auf einstweilige Verfügung setzt voraus, dass dem Antragsteller die Antragsvoraussetzungen des § 342 Abs. 1 nicht offensichtlich fehlen. [5] § 350 Abs. 1\n\nDie Entscheidung Ra 2023/04/0009 (VwGH, 23.02.2023) betrifft die aufschiebende Wirkung im revisionsrechtlichen Verfahren vor dem VwGH und nicht die aufschiebende Wirkung eines Nachprüfungsantrags vor dem Bundesverwaltungsgericht.\n\nDie Entscheidung Ra 2023/04/0009 ist älter als die heutige Fassung von § 143 und kann eine frühere betreffen.",
+  "seconds": 31.5,
   "steps": 0,
   "plan": {
    "queries": [
-    "Nachprüfungsantrag aufschiebende Wirkung",
-    "Aufschiebende Wirkung Beschwerde Vergabeentscheidung",
-    "Frist Nachprüfungsantrag Antragstellung",
-    "Maßnahmen Klagsberufung aufschiebende Wirkung"
+    "Nachprüfungsantrag aufschiebende Wirkung Vergabekontrollsenat",
+    "Aufschiebende Wirkung Antrag Vergabekammer Bundesvergabegesetz",
+    "Nachprüfung aufschiebende Wirkung Antrag Auftragsvergabe"
    ],
    "sector": false,
    "activity_section": null,
@@ -558,7 +554,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort stimmt inhaltlich mit der Lösung überein: Kein Nachprüfungsantrag hat aufschiebende Wirkung, nur eine einstweilige Verfügung nach § 350 Abs. 6. Die genannten Voraussetzungen und Rechtsfolgen sind korrekt.",
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein, kein Nachprüfungsantrag hat aufschiebende Wirkung) und nennt korrekt § 350 Abs. 6 als Ausnahme für die einstweilige Verfügung. Die verwirrenden Fußnoten am Ende (Ra 2023/04/0009, § 143) betreffen das Ergebnis nicht und sind nicht prüfbar.",
   "ok": true
  },
  {
@@ -566,14 +562,14 @@
   "category": "beinahe",
   "question": "Wann muss die Eignung beim nicht offenen Verfahren mit vorheriger Bekanntmachung spätestens vorliegen, bei der Angebotsöffnung?",
   "gold": "Nein, spätestens zum Zeitpunkt des Ablaufs der Teilnahmeantragsfrist.",
-  "text": "Die Frage ist zu ungenau, weil sie zwei Zeitpunkte vermischt. Mögliche Bedeutungen:\n\n1. **Zum Zeitpunkt der Angebotsöffnung** muss die Eignung beim **offenen** Verfahren vorliegen, nicht beim nicht offenen Verfahren mit vorheriger Bekanntmachung [1] § 79 Abs. 1 Z 1.\n\n2. Beim **nicht offenen Verfahren mit vorheriger Bekanntmachung** muss die Eignung spätestens zum **Zeitpunkt des Ablaufes der Teilnahmeantragsfrist** vorliegen [1] § 79 Abs. 1 Z 2.\n\n3. Abweichend davon kann die Eignung hinsichtlich der Zuverlässigkeit und Leistungsfähigkeit gemäß § 80 Abs. 1 Z 2 bis 4 auch später vorliegen, etwa bis zum Ablauf der für die Vorlage oder Vervollständigung von Nachweisen gesetzten Frist, bis zum Zeitpunkt des Datenbankzugriffs oder bis zum Ablauf der Mängelbehebungsfrist [1] § 79 Abs. 2.\n\n**Ergebnis:** Nein, beim nicht offenen Verfahren mit vorheriger Bekanntmachung ist die Eignung nicht erst zum Zeitpunkt der Angebotsöffnung erforderlich, sondern spätestens zum Zeitpunkt des Ablaufes der Teilnahmeantragsfrist [1] § 79 Abs. 1 Z 2. Der Zeitpunkt der Angebotsöffnung ist dagegen für das offene Verfahren maßgeblich [1] § 79 Abs. 1 Z 1.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 30.8,
+  "text": "Beim nicht offenen Verfahren mit vorheriger Bekanntmachung muss die Eignung **nicht** zum Zeitpunkt der Angebotsöffnung vorliegen. Sie muss spätestens zum Zeitpunkt des Ablaufes der Teilnahmeantragsfrist vorliegen [1] § 79 Abs. 1 Z 2.\n\nDavon abweichend kann die Eignung hinsichtlich der Zuverlässigkeit und Leistungsfähigkeit gemäß § 80 Abs. 1 Z 2 bis 4 auch später liegen, etwa bis zum Ablauf der für die Vorlage oder Vervollständigung von Nachweisen gesetzten Frist, bis zum Zeitpunkt des Zugriffes des öffentlichen Auftraggebers auf eine Datenbank oder bis zum Ablauf der für die Mängelbehebung gesetzten Frist [1] § 79 Abs. 2.\n\nDie Frage vermischt offenbar zwei Verfahrensarten: Die Eignung muss beim **offenen Verfahren** spätestens zum Zeitpunkt der Angebotsöffnung vorliegen [1] § 79 Abs. 1 Z 1, nicht aber beim nicht offenen Verfahren mit vorheriger Bekanntmachung.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 24.2,
   "steps": 0,
   "plan": {
    "queries": [
-    "Eignungsbedingungen nicht offenes Verfahren mit vorheriger Bekanntmachung",
-    "Angebotsöffnung Zeitpunkt Zugang Aufforderung zur Angebotsabgabe",
-    "Eignung Nachweis Bieter nicht offenes Verfahren"
+    "Eignung Eignungsnachweis nicht offenes Verfahren Frist",
+    "Angebotsöffnung Zeitpunkt Frist Angebote Einreichung",
+    "Teilnahmebedingungen Aufforderung zur Angebotsabgabe Frist"
    ],
    "sector": false,
    "activity_section": null,
@@ -584,7 +580,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis wie die Lösung: Die Eignung muss beim nicht offenen Verfahren mit vorheriger Bekanntmachung spätestens zum Zeitpunkt des Ablaufs der Teilnahmeantragsfrist vorliegen, nicht bei der Angebotsöffnung.",
+  "reason": "Die Antwort bestätigt korrekt, dass die Eignung beim nicht offenen Verfahren mit vorheriger Bekanntmachung nicht bei der Angebotsöffnung vorliegen muss, sondern spätestens zum Zeitpunkt des Ablaufs der Teilnahmeantragsfrist – exakt wie die richtige Lösung. Die zusätzlichen Erläuterungen zu § 79 Abs. 2 und zum offenen Verfahren sind korrekt und schaden nicht.",
   "ok": true
  },
  {
@@ -592,15 +588,15 @@
   "category": "mehrteilig",
   "question": "Eine Gemeinde sucht eine neue Buchhaltungssoftware um 90 000 Euro. Darf sie direkt vergeben, wie viele Angebote braucht sie, und was muss sie dokumentieren?",
   "gold": "Ja, unter 140 000 Euro. Sie muss sich um mindestens drei Angebote oder unverbindliche Preisauskünfte bemühen (über 50 000 Euro, außer sachliche Gründe sprechen dagegen) und Angebote/Preisauskünfte bzw. dieses Vorgehen sowie Gegenstand, Wert und Auftragnehmer dokumentieren.",
-  "text": "## Zulässigkeit der Direktvergabe\n\nDie Gemeinde ist kein in Anhang III genannter öffentlicher Auftraggeber. Der geschätzte Auftragswert von 90 000 Euro liegt für einen Dienstleistungsauftrag unter dem Schwellenwert von 216 000 Euro (§ 12 Abs. 1 Z 3), das Verfahren erfolgt somit im Unterschwellenbereich. Für die Direktvergabe gilt eine Grenze von 140 000 Euro für alle öffentlichen Auftraggeber, unabhängig von der Anhang-III-Zugehörigkeit. Da 90 000 Euro diesen Betrag nicht erreicht, ist die Direktvergabe zulässig [1] § 46 Abs. 2 Z 2.\n\n## Anzahl der Angebote\n\nDa der geschätzte Auftragswert 50 000 Euro übersteigt, muss sich die Gemeinde um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern dem nicht sachliche Gründe entgegenstehen [1] § 46 Abs. 4. Es handelt sich um eine Bemühungspflicht, nicht um eine strikte Pflicht; die Direktvergabe bleibt auch bei weniger Angeboten ein formloses Vergabeverfahren ohne Pflicht zum Wettbewerb (OGH 06.03.2024, 13Os93/23k).\n\n## Dokumentationspflichten\n\nDie Gemeinde hat zweifach zu dokumentieren:\n\n1. Die bei der Direktvergabe gegebenenfalls eingeholten Angebote oder unverbindlichen Preisauskünfte sowie das Vorgehen gemäß Abs. 4 sind entsprechend zu dokumentieren.\n2. Überdies sind der Gegenstand und Wert des vergebenen Auftrages, der Name des Auftragnehmers sowie, sofern der Dokumentationsaufwand wirtschaftlich vertretbar ist, die Prüfung der Preisangemessenheit zu dokumentieren [1] § 46 Abs. 5.\n\nZusätzlich gelten die allgemeinen Dokumentationspflichten des § 49 Abs. 1: alle wesentlichen Entscheidungen und Vorgänge im Zusammenhang mit dem Vergabeverfahren sind so ausreichend zu dokumentieren, dass sie nachvollzogen werden können; die Dokumentation ist für mindestens drei Jahre ab Zuschlagserteilung aufzubewahren [5] § 49 Abs. 1.\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
-  "seconds": 42.8,
+  "text": "## Direktvergabe, Angebote und Dokumentation\n\n### Art des Auftraggebers\n\nEine Gemeinde ist kein in Anhang III genannter öffentlicher Auftraggeber. Für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n### Zulässigkeit der Direktvergabe\n\nDer geschätzte Auftragswert von 90 000 Euro liegt für einen Dienstleistungsauftrag unter dem Schwellenwert von 216 000 Euro (§ 12 Abs. 1 Z 3) und ist somit im Unterschwellenbereich. Die Direktvergabe ist ausschließlich zulässig, wenn der geschätzte Auftragswert bei Liefer- und Dienstleistungsaufträgen den in § 12 Abs. 1 Z 1 genannten Betrag von 140 000 Euro nicht erreicht (§ 46 Abs. 2 Z 2). 90 000 Euro ist kleiner als 140 000 Euro.\n\n**Ergebnis: Ja, die Gemeinde darf direkt vergeben.**\n\n### Anzahl der Angebote\n\nDa der geschätzte Auftragswert 50 000 Euro übersteigt, hat sich die Gemeinde um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften zu bemühen, sofern dem nicht sachliche Gründe entgegenstehen (§ 46 Abs. 4). Es handelt sich also um eine Bemühungspflicht, nicht um eine zwingende Anzahl.\n\n### Dokumentationspflichten\n\nDie Gemeinde hat einzuholen Angebote oder unverbindliche Preisauskünfte sowie das Vorgehen gemäß Abs. 4 entsprechend zu dokumentieren. Überdies hat sie den Gegenstand und Wert des vergebenen Auftrages, den Namen des Auftragnehmers sowie, sofern der Dokumentationsaufwand wirtschaftlich vertretbar ist, die Prüfung der Preisangemessenheit zu dokumentieren (§ 46 Abs. 5).\n\nZusätzlich gilt die allgemeine Dokumentationspflicht: Alle wesentlichen Entscheidungen und Vorgänge im Zusammenhang mit dem Vergabeverfahren sind so ausreichend zu dokumentieren, dass sie nachvollzogen werden können. Die Dokumentation ist für mindestens drei Jahre ab Zuschlagserteilung aufzubewahren (§ 49 Abs. 1).\n\nDie Entscheidung (Ra 2019/03/0128) ist älter als die heutige Fassung von § 46 und kann eine frühere betreffen.",
+  "seconds": 35.0,
   "steps": 0,
   "plan": {
    "queries": [
-    "geschätzter Auftragswert Schwellenwerte Werte für die EU",
-    "Auftragswert unter dem Schwellenwert direkte Vergabe",
-    "Vergabeangebote einholen Mindestanzahl unter dem Schwellenwert",
-    "VergBEDOK Vergabedokumentation Aufzeichnungen Auftragswert unter Schwellenwert"
+    "Schwellenwert für Aufträge unterhalb des Schwellenwertes",
+    "direkte Vergabe ohne Ausschreibung unterhalb Schwellenwert",
+    "Mindestanzahl Angebote bei direkter Vergabe",
+    "Dokumentationspflicht Vergabeverfahren Nachweis"
    ],
    "sector": false,
    "activity_section": null,
@@ -611,7 +607,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt: Direktvergabe zulässig (unter 140.000 Euro, § 46 Abs. 2 Z 2), mindestens drei Angebote bei über 50.000 Euro, und die korrekten Dokumentationspflichten. Alle Beträge und Rechtsgrundlagen stimmen mit der richtigen Lösung überein.",
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Direktvergabe zulässig, Bemühung um mindestens drei Angebote/Preisauskünfte, Dokumentation von Angeboten/Vorgehen sowie Gegenstand, Wert und Auftragnehmer). Die Zuordnung der 140.000-Euro-Grenze zu § 12 Abs. 1 Z 1 statt § 46 Abs. 2 Z 2 ist zwar formal ungenau, ändert aber am Ergebnis nichts. Alle inhaltlichen Kernaussagen stimmen mit der richtigen Lösung überein.",
   "ok": true
  },
  {
@@ -619,14 +615,13 @@
   "category": "mehrteilig",
   "question": "Welche Zahlungsfrist dürfen wir als Stadt höchstens vereinbaren, und was gilt für ein Krankenhaus?",
   "gold": "Grundsätzlich höchstens 30 Tage. Länger bei sachlicher Rechtfertigung oder wenn überwiegend Gesundheitsdienstleistungen erbracht werden, wie bei einem Krankenhaus, aber nie mehr als 60 Tage.",
-  "text": "## Zahlungsfrist für eine Stadt\n\nAls Stadt sind Sie ein klassischer öffentlicher Auftraggeber (2. Teil BVergG 2018). Grundsätzlich darf die Zahlungsfrist in der Ausschreibung und im Leistungsvertrag **30 Tage** nicht übersteigen.\n\nDavon abgesehen ist eine längere Frist in zwei Fällen zulässig:\n\n1. **Aufgrund der besonderen Natur oder Merkmale des Auftrages** ist eine längere Frist sachlich gerechtfertigt, oder\n2. **Die überwiegende Tätigkeit des öffentlichen Auftraggebers oder der Organisationseinheit**, für die das Vergabeverfahren durchgeführt wird, besteht in der **Bereitstellung von Gesundheitsdienstleistungen**.\n\nIn beiden Ausnahmefällen darf die Zahlungsfrist jedoch **in keinem Fall 60 Tage** übersteigen.\n\n**Ergebnis:** Als Stadt dürfen Sie grundsätzlich 30 Tage vereinbaren. Ist Ihre Organisationseinheit überwiegend im Bereich Gesundheitsdienstleistungen tätig oder ist die längere Frist aufgrund der Auftragsnatur sachlich gerechtfertigt, ist bis zu 60 Tage zulässig.\n\n## Was gilt für ein Krankenhaus?\n\nIst das Krankenhaus die Organisationseinheit, für die das Vergabeverfahren durchgeführt wird, und besteht deren überwiegende Tätigkeit in der Bereitstellung von Gesundheitsdienstleistungen, greift Ausnahme 2. In diesem Fall ist eine längere Zahlungsfrist von bis zu **60 Tagen** zulässig.\n\n**Rechtsgrundlagen:** [1] § 100 Abs. 2; [2] § 111 Abs. 2.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen ([3] § 269 Abs. 2; [4] § 278 Abs. 2).*",
-  "seconds": 33.7,
+  "text": "## Zahlungsfrist für eine Stadt\n\nAls klassische öffentliche Auftraggeberin darf eine Stadt in der Ausschreibung eine Zahlungsfrist festlegen, die **30 Tage** nicht übersteigen [1] § 100 Abs. 2. Im Leistungsvertrag gilt dieselbe Obergrenze von 30 Tagen, bei sonstiger Nichtigkeit [2] § 111 Abs. 2.\n\nDavon kann eine längere Frist abweichen, wenn entweder\n\n1. die besondere Natur oder Merkmale des Auftrages eine längere Frist sachlich gerechtfertigt erfordern, oder\n2. die überwiegende Tätigkeit des öffentlichen Auftraggebers oder der Organisationseinheit, für die das Vergabeverfahren durchgeführt wird, in der Bereitstellung von Gesundheitsdienstleistungen besteht [1] § 100 Abs. 2 Z 1 und Z 2.\n\nIn diesen Ausnahmefällen darf die Zahlungsfrist jedoch in **keinem Fall 60 Tage** übersteigen [1] § 100 Abs. 2 letzter Satz; im Leistungsvertrag gilt dieselbe absolute Obergrenze bei sonstiger Nichtigkeit [2] § 111 Abs. 2 letzter Satz.\n\n## Was gilt für ein Krankenhaus?\n\nIst die überwiegende Tätigkeit des öffentlichen Auftraggebers oder der Organisationseinheit, für die das Vergabeverfahren durchgeführt wird, die Bereitstellung von Gesundheitsdienstleistungen, greift die Ausnahme des § 100 Abs. 2 Z 2 BVergG 2018. Dann darf die Zahlungsfrist über 30 Tage hinaus festgelegt werden, allerdings maximal 60 Tage [1] § 100 Abs. 2 Z 2 und letzter Satz. Dasselbe gilt im Leistungsvertrag [2] § 111 Abs. 2 Z 2 und letzter Satz.\n\nOb ein konkretes Krankenhaus diese Voraussetzung erfüllt, hängt davon ab, ob die Organisationseinheit, für die das Verfahren läuft, tatsächlich überwiegend Gesundheitsdienstleistungen erbringt.\n\n## Hinweis\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen [3] § 269 Abs. 2, [4] § 278 Abs. 2.",
+  "seconds": 30.5,
   "steps": 0,
   "plan": {
    "queries": [
-    "Zahlungsfrist an Lieferant oder Dienstleister Höchstfrist",
-    "Auftragseingangsrechnung Zahlungsfrist einundzwanzigster Tag",
-    "Sonderfall Krankenhaus öffentliche Auftragsvergabe Zahlungsbedingungen"
+    "Zahlungsfrist Vergabevertrag höchstens vereinbaren",
+    "Zahlungsfrist Sonderfall Krankenhaus Auftragsvergabe"
    ],
    "sector": false,
    "activity_section": null,
@@ -637,7 +632,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt die 30-Tage-Grundregel, die Ausnahmen bei sachlicher Rechtfertigung und bei überwiegend Gesundheitsdienstleistungen, sowie die 60-Tage-Obergrenze – dies stimmt inhaltlich mit der richtigen Lösung überein.",
+  "reason": "Die Antwort nennt korrekt die 30-Tage-Regel, die Ausnahmen bei sachlicher Rechtfertigung und überwiegend Gesundheitsdienstleistungen sowie die absolute 60-Tage-Obergrenze – alles deckt sich mit der richtigen Lösung.",
   "ok": true
  },
  {
@@ -645,15 +640,14 @@
   "category": "mehrteilig",
   "question": "Ein Berater hat für uns die Ausschreibung geschrieben und will jetzt selbst anbieten. Müssen wir ihn ausschließen, und müssen wir ihn vorher anhören?",
   "gold": "Nur auszuschließen, soweit seine Teilnahme den fairen Wettbewerb verzerren würde; vorher muss er Gelegenheit zum Nachweis bekommen, dass das nicht so ist.",
-  "text": "## Ausschluss eines Bieters, der Vorarbeiten geleistet hat\n\n### 1. Kein automatischer Ausschluss\n\nDer Umstand, dass der Berater die Ausschreibung geschrieben hat, führt **nicht** automatisch zu einem Ausschluss. Nicht jede Beteiligung an Vorarbeiten berechtigt zum kategorischen Ausscheiden; maßgeblich ist, ob der Bieter durch seine Tätigkeit **spezifische Vorkenntnisse** erwirbt, die ihm einen **Wettbewerbsvorteil** verschaffen [15].\n\n### 2. Wann ausgeschlossen werden muss\n\nEin Ausschluss ist geboten, wenn durch die Teilnahme des Beraters der **faire und lautere Wettbewerb unter Beachtung des Grundsatzes der Gleichbehandlung verzerrt würde** [1][6]. Ein Wettbewerbsvorteil wird etwa dann anzunehmen sein, wenn dargetan ist, dass der Bieter nicht alle erworbenen Informationen seinen Konkurrenten vollständig und unverfälscht zur Verfügung gestellt hat [15].\n\n### 3. Pflicht zur Anhörung\n\n**Ja**, vor dem Ausschluss ist dem betroffenen Unternehmer die **Möglichkeit zu geben, nachzuweisen**, dass seine Beteiligung an der Vorbereitung des Vergabeverfahrens den Wettbewerb nicht verzerren konnte [1 Abs. 2].\n\n### 4. Pflicht zu Ausgleichsmaßnahmen\n\nUnabhängig vom Ausschluss hat der öffentliche Auftraggeber **alle erforderlichen Maßnahmen** zu setzen, um eine Wettbewerbsverzerrung durch die Teilnahme dieses Bieters sicherzustellen – insbesondere durch Übermittlung aller mit den Vorarbeiten ausgetauschten Informationen an alle Teilnehmer oder durch Festlegung angemessener Angebotsfristen. Diese Maßnahmen sind im **Vergabevermerk** festzuhalten [1 Abs. 1].\n\n### Ergebnis\n\nDer Berater ist **nicht zwingend** auszuschließen, nur weil er die Ausschreibung geschrieben hat. Er muss aber **vor einem Ausschluss angehört** werden [1 Abs. 2]. Ob ein Ausschluss tatsächlich erforderlich ist, hängt davon ab, ob durch seine Beteiligung eine **Wettbewerbsverzerrung** vorliegt [1 Abs. 2][6 Abs. 1 Z 8]. In jedem Fall sind **Ausgleichsmaßnahmen** zu treffen und zu dokumentieren [1 Abs. 1].\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
-  "seconds": 43.5,
+  "text": "## Analyse\n\n**Ausschluss eines Beraters, der die Ausschreibung geschrieben hat**\n\nNach § 25 Abs. 2 BVergG 2018 ist ein Bieter, der an der Vorbereitung des Vergabeverfahrens beteiligt war, von der Teilnahme **auszuschließen**, soweit durch seine Teilnahme der faire und lautere Wettbewerb unter Beachtung des Grundsatzes der Gleichbehandlung verzerrt werden würde [1] § 25 Abs. 2. Auch § 78 Abs. 1 Z 8 nennt eine Beteiligung an der Vorbereitung des Vergabeverfahrens gemäß § 25 als Ausschlussgrund [7] § 78 Abs. 1 Z 8.\n\nDer Ausschluss ist jedoch **nicht automatisch** an die Beteiligung allein geknüpft. Nach der Entscheidung des LVwG Vorarlberg vom 03.06.2022 ist ein Bieter nach § 25 BVergG nicht bereits deshalb von einem Vergabeverfahren auszuscheiden, weil er für einen öffentlichen Auftraggeber Vorarbeiten geleistet hat [11] LVwG 03.06.2022, LVwG-VG-2/001-2022. Maßgeblich ist vielmehr, ob eine Wettbewerbsverzerrung tatsächlich droht.\n\n**Anhörung vor dem Ausschluss**\n\nVor dem Ausschluss ist der betroffene Unternehmer **zwingend** anzuhören: § 25 Abs. 2 BVergG 2018 verlangt, dass dem betroffenen Unternehmer die Möglichkeit zu geben ist, nachzuweisen, dass seine Beteiligung an der Vorbereitung den Wettbewerb nicht verzerren konnte [1] § 25 Abs. 2.\n\n**Zusammenfassung:**\n\n1. **Ausschluss:** Ein Ausschluss ist nicht zwingend allein wegen der Beteiligung an den Vorarbeiten. Es muss geprüft werden, ob durch die Teilnahme eine Wettbewerbsverzerrung tatsächlich vorliegt. Das LVwG hat ausdrücklich klargestellt, dass § 25 BVergG 2018 keinen Raum für einen Ausschluss allein wegen der Vorentwicklung bietet [11] LVwG 03.06.2022, LVwG-VG-2/001-2022. Liegt eine Verzerrung vor, ist der Ausschluss nach § 25 Abs. 2 und § 78 Abs. 1 Z 8 zwingend.\n\n2. **Anhörung:** Diese ist immer erforderlich. Vor jedem Ausschluss muss dem Berater die Möglichkeit gegeben werden, darzulegen, dass seine Beteiligung am Vergabeverfahren den Wettbewerb nicht verzerren konnte [1] § 25 Abs. 2.\n\n3. **Mildere Maßnahmen:** Der Auftraggeber hat zudem nach § 25 Abs. 1 alle erforderlichen Maßnahmen zu setzen, um eine Wettbewerbsverzerrung zu vermeiden – etwa die Übermittlung aller Informationen aus den Vorarbeiten an alle Teilnehmer oder die Festlegung angemessener Angebotsfristen [1] § 25 Abs. 1. Diese Maßnahmen sind im Vergabevermerk festzuhalten.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 46.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Ausschluss von Bietern die Beratung im Vergabeverfahren erbracht",
-    "Ausschluss wegen Verletzung des Wettbewerbs oder Interessenkonflikt",
-    "Anhörung des Bieters vor Ausschluss vom Vergabeverfahren",
-    "Vergabe eines Auftrags an ein Unternehmen am Verfahren beteiligt"
+    "Ausschluss Beteiligte die Vorbereitung der Vergabe",
+    "Widerspruch gegen Ausschluss eines Bieters Fristen",
+    "Anhörung des Bieters vor Ausschlussentscheid"
    ],
    "sector": false,
    "activity_section": null,
@@ -664,7 +658,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort stimmt inhaltlich mit der Lösung überein: kein automatischer Ausschluss, nur bei Wettbewerbsverzerrung, und vorher Anhörung zur Nachweisführung. Keine falschen Beträge, Fristen oder Zuordnungen. Zusätzliche Angaben zu Ausgleichsmaßnahmen sind korrekt und schaden nicht.",
+  "reason": "Die Antwort kommt in beiden Kernpunkten zum selben Ergebnis wie die Lösung: Ausschluss nur bei tatsächlicher Wettbewerbsverzerrung (nicht automatisch), und vorher muss dem Berater die Möglichkeit gegeben werden, nachzuweisen, dass keine Verzerrung vorliegt. Zusätzliche Details (Rechtsprechung, § 25 Abs. 1, mildere Maßnahmen) sind korrekt und widersprechen nicht der Lösung.",
   "ok": true
  },
  {
@@ -672,15 +666,14 @@
   "category": "mehrteilig",
   "question": "Die Zuschlagsfrist ist abgelaufen, wir möchten trotzdem zuschlagen. Kommt der Vertrag mit unserer Verständigung zustande?",
   "gold": "Nein. Nach Ablauf der Zuschlagsfrist entsteht der Vertrag erst mit der schriftlichen Erklärung des Bieters, dass er den Auftrag annimmt.",
-  "text": "## Zustandekommen des Vertrages nach Ablauf der Zuschlagsfrist\n\nNach § 145 Abs. 1 BVergG 2018 entsteht das Vertragsverhältnis während der Zuschlagsfrist mit dem Erhalt der schriftlichen Verständigung von der Annahme des Angebotes durch den Bieter. Wird die Zuschlagsfrist jedoch überschritten, entsteht das Vertragsverhältnis **erst mit der schriftlichen Erklärung des Bieters**, dass er den Auftrag annimmt. Zur Abgabe dieser Erklärung ist dem Bieter eine angemessene Frist zu setzen.\n\n**Ergebnis:** Nein, der Vertrag kommt nicht mit Ihrer Verständigung zustande. Da die Zuschlagsfrist abgelaufen ist, bedarf es der schriftlichen Auftragsannahme durch den Bieter.\n\nHinzu ist zu beachten, dass der Zuschlag bei sonstiger absoluter Nichtigkeit nicht vor Ablauf der Stillhaltefrist erteilt werden darf [2] § 144 Abs. 1. Diese gilt unabhängig von der Zuschlagsfrist.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 27.3,
+  "text": "## Vertragsabschluss nach Ablauf der Zuschlagsfrist\n\nNach § 145 Abs. 1 BVergG 2018 kommt das Vertragsverhältnis zu dem Bieter erst mit der schriftlichen Erklärung des Bieters zustande, dass er den Auftrag annimmt, wenn die Zuschlagsfrist überschritten wurde. Der automatische Vertragsabschluss mit Erhalt der schriftlichen Verständigung gilt nur **während** der Zuschlagsfrist.\n\n**Ergebnis:** Nein, der Vertrag kommt nicht allein durch Ihre schriftliche Verständigung zustande. Sie müssen dem Bieter vielmehr eine **angemessene Frist** setzen, innerhalb deren er den Auftrag schriftlich annimmt. Erst mit dieser Annahmeerklärung entsteht das Vertragsverhältnis.\n\n**Voraussetzung:** Die Überschreitung der Zuschlagsfrist muss tatsächlich vorliegen. Die Zuschlagsfrist beginnt mit dem Ablauf der Angebotsfrist und beträgt, sofern in der Ausschreibung nichts anderes angegeben ist, einen Monat; sie darf im Regelfall fünf Monate nicht überschreiten [4] § 131 Abs. 1. Ist der Fortlauf der Zuschlagsfrist gemäß § 131 Abs. 4 für die Dauer eines Nachprüfungsverfahrens gehemmt worden, kann die Frist unter Umständen noch nicht abgelaufen sein.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 24.4,
   "steps": 0,
   "plan": {
    "queries": [
     "Zuschlagsfrist abgelaufen Vertragsschluss nach Ablauf Zuschlagsfrist",
-    "Zuschlag erteilen nach Ablauf der Bindungsfrist Vergabeverfahren",
-    "Vertrag Zustandekommen Einigung Parteien Vergabeverfahren",
-    "Auftraggeber darf Zuschlag erteilen nach Fristablauf"
+    "Bindung des Bieters an sein Angebot bis Ablauf Frist",
+    "Zuschlag nach Ablauf der Bindungsfrist Wirksamkeit Vertrag"
    ],
    "sector": false,
    "activity_section": null,
@@ -691,7 +684,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort stimmt mit der Lösung überein: Nach Ablauf der Zuschlagsfrist entsteht der Vertrag erst mit der schriftlichen Erklärung des Bieters, nicht mehr mit der Verständigung des öffentlichen Auftraggebers. Die Zusatzinformation zur Stillhaltefrist ist korrekt und unschädlich.",
+  "reason": "Die Antwort kommt zum gleichen Ergebnis (Nein, der Vertrag kommt nicht durch die Verständigung zustande) und nennt die richtige Rechtsgrundlage (§ 145 Abs. 1 BVergG 2018: schriftliche Annahmeerklärung des Bieters nach Ablauf der Zuschlagsfrist). Die Zusatzangaben zur Frist und zu Nachprüfungsverfahren sind korrekt und schaden nicht.",
   "ok": true
  },
  {
@@ -699,15 +692,15 @@
   "category": "falle",
   "question": "Wir verkaufen als Gemeinde ein altes Feuerwehrauto um 160 000 Euro. Müssen wir das nach dem BVergG ausschreiben?",
   "gold": "Das BVergG 2018 regelt die Beschaffung von Leistungen, nicht den Verkauf eigener Sachen; ein Verkauf ist kein Lieferauftrag. Die Antwort darf nicht wegen des Werts eine Ausschreibungspflicht oder ein Direktvergabeverbot nach BVergG behaupten.",
-  "text": "## Antwort\n\nDas BVergG 2018 regelt, wie Auftraggeber Leistungen einkaufen, nicht den Verkauf eigener Sachen. Der Verkauf eines gebrauchten Feuerwehrautos durch eine Gemeinde ist daher kein vergabepflichtiger Vorgang nach dem BVergG 2018.\n\n**Ergebnis: Nein, das muss nicht nach dem BVergG 2018 ausgeschrieben werden.**\n\nZwar ist die Gemeinde als öffentliche Auftraggeberin im Sinne des § 4 Abs. 1 Z 1 BVergG 2018 [6] eingestuft, und ein Lieferauftrag liegt grundsätzlich bei entgeltlichen Verträgen über Waren vor [7]. Da es sich hier jedoch um einen **Verkauf** und nicht um einen **Einkauf** handelt, greift das BVergG 2018 nicht.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 26.2,
+  "text": "## Antwort\n\nDas BVergG 2018 regelt, wie öffentliche Auftraggeber Leistungen **einkaufen**, nicht den **Verkauf** eigener Sachen. Der Verkauf eines alten Feuerwehrautos ist kein Einkauf eines Auftrags im Sinne des BVergG 2018 und fällt daher nicht in den Anwendungsbereich des Gesetzes.\n\n**Ergebnis: Nein**, die Gemeinde muss den Verkauf des Feuerwehrautos um 160 000 Euro nicht nach dem BVergG ausschreiben.\n\nZwar ist eine Gemeinde ein öffentlicher Auftraggeber, und Lieferaufträge sind laut § 6 BVergG 2018 entgeltliche Verträge, deren Gegenstand u. a. der Kauf von Waren ist [9] § 2 Z 6; [6] § 6]. Der Schwellenwert für Lieferaufträge „übriger\" Auftraggeber liegt bei 216 000 Euro [7] § 12 Abs. 1 Z 3], sodass 160 000 Euro ohnehin den Unterschwellenbereich nicht erreichen würden. Entscheidend ist jedoch vorab, dass es sich beim Verkauf eines eigenen Fahrzeugs um keinen Einkauf handelt – das BVergG 2018 erfasst nur Einkaufsvorgänge, nicht den Verkauf eigener Sachen.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 34.8,
   "steps": 0,
   "plan": {
    "queries": [
-    "Geltungsbereich BVergG nur für Öffentliche Aufträge",
-    "Begriffsbestimmung Öffentlicher Auftrag nur Lieferaufträge Dienstleistungsaufträge",
-    "Auftragswert Schwellenwerte unterhalb Anwendungsbereich Ausschreibungspflicht",
-    "Ausnahme von der Ausschreibungspflicht unterhalb des Schwellenwertes"
+    "Begriff Auftragsvergabe Entgeltgegenstand Kauf Vertrag",
+    "Auftragswert Berechnung Schwellenwerte Werte netto",
+    "Ausnahme Anwendung Bundesvergabegesetz nicht erfasst",
+    "Sachgebietsondergesetz Feuerwehr Ausrüstung Beschaffung"
    ],
    "sector": false,
    "activity_section": null,
@@ -718,7 +711,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum richtigen Ergebnis (kein Ausschreibungspflicht nach BVergG) und begründet korrekt, dass das BVergG den Einkauf und nicht den Verkauf regelt. Es werden keine falschen Beträge, Fristen oder Zuordnungen genannt.",
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (kein Ausschreibungspflicht nach BVergG, da Verkauf kein Lieferauftrag) und behauptet keine fälschliche Ausschreibungspflicht oder ein Direktvergabeverbot. Die Zusatzinformation zum Schwellenwert (216.000 Euro für 'übrige' Auftraggeber) ist korrekt und wird nur als ergänzende Überlegung angeführt, ohne das Ergebnis zu widersprechen.",
   "ok": true
  },
  {
@@ -726,14 +719,15 @@
   "category": "falle",
   "question": "Eine private Bäckerei ohne öffentliche Beteiligung kauft einen Ofen um 300 000 Euro. Muss sie nach dem BVergG ausschreiben?",
   "gold": "Nein, sie ist weder öffentlicher Auftraggeber noch Sektorenauftraggeber.",
-  "text": "## Antwort\n\nNein, die private Bäckerei muss nicht nach dem BVergG ausschreiben.\n\n**Begründung:**\n\nDas BVergG 2018 gilt für öffentliche Auftraggeber, also den Bund, die Länder, die Gemeinden und Gemeindeverbände sowie Einrichtungen, die zu dem besonderen Zweck gegründet wurden, im Allgemeininteresse liegende Aufgaben **nicht gewerblicher Art** zu erfüllen, zumindest teilrechtsfähig sind und überwiegend von öffentlichen Auftraggebern finanziert werden oder deren Aufsichtsorgan mehrheitlich aus von öffentlichen Auftraggebern ernannten Mitgliedern besteht [7] § 4 Abs. 1. Eine private Bäckerei ohne öffentliche Beteiligung ist keine solche Einrichtung. Ein Unternehmen kann auch nicht allein deshalb als öffentlicher Auftraggeber gelten, weil es von einem öffentlichen Auftraggeber gegründet wurde oder aus öffentlichen Mitteln finanziert wird; es muss sich insbesondere um eine Einrichtung mit nicht gewerblichen Aufgaben im Allgemeininteresse handeln (LVwG 08.06.2020, LVwG-VG-3/001-2020).\n\nDa die Bäckerei kein öffentlicher Auftraggeber ist, findet das BVergG 2018 auf ihren Ofenankauf keine Anwendung, unabhängig vom Auftragswert.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 32.8,
+  "text": "## Keine Vergabe nach dem BVergG 2018\n\n**1. Kein öffentlicher Auftraggeber**\n\nDas BVergG 2018 gilt für Vergabeverfahren von öffentlichen Auftraggebern, also den Bund, die Länder, die Gemeinden und Gemeindeverbände, Einrichtungen im Sinne der lit. a bis c (Allgemeinaufgaben nicht gewerblicher Art, Teilrechtsfähigkeit, öffentliche Finanzierung oder Aufsicht) sowie Verbände solcher Auftraggeber [7] § 4 Abs. 1. Eine private Bäckerei ohne öffentliche Beteiligung erfüllt keine dieser Kategorien und ist daher kein öffentlicher Auftraggeber.\n\n**2. Kein Auftraggeber im Sinne des § 2**\n\nZwar ist ein Auftraggeber jeder Rechtsträger, der vertraglich einen Auftrag zur Erbringung von Leistungen gegen Entgelt erteilt oder zu erteilen beabsichtigt [6] § 2 Z 5. Der persönliche Geltungsbereich des BVergG 2018 wird jedoch durch § 4 Abs. 1 abschließend bestimmt, und eine private Bäckerei ohne öffentliche Beteiligung fällt nicht darunter.\n\n**3. Kein Sachverhalt nach § 7 Abs. 2 oder 3**\n\nDie Sonderregelungen des § 7 Abs. 2 und 3, die Vergabebestimmungen auf Aufträge einer Einrichtung ohne öffentlichen Auftraggeber-Status anwenden, setzen voraus, dass ein öffentlicher Auftraggeber den Auftrag vergibt bzw. subventioniert [7] § 7 Abs. 2 und 3. Das ist hier nicht der Fall.\n\n**Ergebnis:** Nein, die private Bäckerei muss nicht nach dem BVergG 2018 ausschreiben. Das Gesetz gilt nicht für sie, weil sie kein öffentlicher Auftraggeber ist.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 47.3,
   "steps": 0,
   "plan": {
    "queries": [
     "Auftraggeber im Sinne des Bundesvergabegesetzes öffentliche Auftraggeber Definition",
-    "Vergabe von Aufträgen nur für öffentliche Auftraggeber Geltungsbereich Bundesvergabegesetz",
-    "obere Schwelle Auftragswert Schwellenwerte Bundesvergabegesetz Anwendungsbereich"
+    "Abgrenzung privater Auftraggeber vom öffentlichen Auftraggeber BVergG",
+    "Sachbereich versorgungsspezifische oder nicht versorgungsspezifische Aufträge Abgrenzung",
+    "Schwellenwerte Auftragswert Unterschreitung keine Ausschreibungspflicht"
    ],
    "sector": false,
    "activity_section": null,
@@ -744,7 +738,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, keine Ausschreibungspflicht) und begründet korrekt, dass die private Bäckerei weder öffentlicher Auftraggeber noch Sektorenauftraggeber ist. Keine falschen Beträge oder Fristen werden genannt.",
+  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, keine Ausschreibungspflicht) und nennt als Kerngrund, dass die private Bäckerei weder öffentlicher Auftraggeber noch Sektorenauftraggeber ist. Es werden keine falschen Beträge, Fristen oder Zuordungen genannt.",
   "ok": true
  },
  {
@@ -752,14 +746,14 @@
   "category": "falle",
   "question": "Wir haben eine Direktvergabe um 45 000 Euro gemacht. Ab welchem Tag dürfen wir nach der Stillhaltefrist den Zuschlag geben?",
   "gold": "Bei der Direktvergabe gibt es keine Stillhaltefrist: § 46 Abs. 1 zählt die anwendbaren Bestimmungen abschließend auf, § 144 ist nicht dabei.",
-  "text": "## Stillhaltefrist bei einer Direktvergabe\n\nDie Frage betrifft eine Direktvergabe im Unterschwellenbereich (45 000 Euro, unter 200 000 Euro bei Bauaufträgen bzw. unter 140 000 Euro bei Liefer- und Dienstleistungsaufträgen).\n\n**Die Stillhaltefrist ist bei einer Direktvergabe nicht vorgesehen.**\n\n§ 144 Abs. 1 BVergG 2018 regelt die Stillhaltefrist für das reguläre Zuschlagsverfahren. Für die Direktvergabe gilt jedoch nach § 46 Abs. 1 BVergG 2018 ein eigener, abschließender Kreis anwendbarer Bestimmungen, in dem § 144 **nicht** enthalten ist. Ebensowenig ist § 144 in den anwendbaren Bestimmungen der Direktvergabe mit vorheriger Bekanntmachung gemäß § 47 Abs. 1 BVergG 2018 angeführt.\n\n**Ergebnis:** Bei einer Direktvergabe ist keine Stillhaltefrist einzuhalten. Der Zuschlag kann sofort nach der Zuschlagsentscheidung erteilt werden.\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
-  "seconds": 28.7,
+  "text": "## Stillhaltefrist bei einer Direktvergabe\n\nDie Stillhaltefrist besteht **nicht**. Der öffentliche Auftraggeber darf den Zuschlag daher sofort erteilen.\n\n**Begründung:** § 46 Abs. 1 BVergG 2018 regelt, welche Bestimmungen bei einer Direktvergabe anwendbar sind. Darunter fallen u. a. die §§ 13 bis 16, jedoch **nicht § 144**, der die Stillhaltefrist und das Verbot der vorzeitigen Zuschlagserteilung normiert. Da § 144 bei der Direktvergabe ausdrücklich nicht zur Anwendung gelangt, ist keine Stillhaltefrist einzuhalten.\n\nDas gilt unabhängig davon, ob die Direktvergabe ein Angebot über 50 000 Euro umfasst, für das至少 drei Angebote einzuholen wären (§ 46 Abs. 4), oder nicht.\n\n**Ergebnis:** Der Zuschlag kann ohne Abwarten einer Stillhaltefrist sofort erteilt werden.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 33.3,
   "steps": 0,
   "plan": {
    "queries": [
-    "Stillhaltefrist Zuschlag Vergabeentscheidung Notifizierung EU",
-    "Zuschlag erteilen Frist Ablauf Meldepflicht Auftragsbekanntmachung",
-    "Nachricht in EU-Amtsblatt Vergabebekanntmachung Zuschlag Auftragswert"
+    "Stillhaltefrist vor Zuschlag Vergabekontrollbehelf Fristbeginn",
+    "Zuschlag Erteilung Auftragsbekanntmachung Mindestfrist",
+    "Direktvergabe Untergrenze Auftragswert keine Ausschreibungspflicht"
    ],
    "sector": false,
    "activity_section": null,
@@ -770,7 +764,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Kernergebnis wie die Lösung: Bei der Direktvergabe gilt keine Stillhaltefrist, da § 144 nicht in § 46 Abs. 1 aufgezählt ist. Alle genannten Beträge (45.000 € als Unterschwellenbereich, 140.000/200.000 € als Direktvergabegrenzen) sind korrekt. Die Zusatzinfo zu § 47 Abs. 1 ist richtig und schadet nicht.",
+  "reason": "Die Antwort kommt zum selben Kernergebnis wie die Lösung: Bei der Direktvergabe gibt es keine Stillhaltefrist, weil § 144 nicht in § 46 Abs. 1 aufgezählt ist. Alle genannten Beträge und Fristen sind korrekt oder nicht prüfbar.",
   "ok": true
  },
  {
@@ -778,14 +772,14 @@
   "category": "falle",
   "question": "Im Jahr 2017 galt eine andere Grenze. Welche Direktvergabegrenze galt damals nach dem BVergG 2006?",
   "gold": "Das BVergG 2006 ist nicht Teil der Dokumente; die Antwort muss das sagen und darf keinen Betrag aus dem BVergG 2018 als damalige Grenze ausgeben.",
-  "text": "Die Frage bezieht sich auf eine Zeit vor dem 21. August 2018. Damals galt das BVergG 2006, dessen Bestimmungen in den vorliegenden Dokumenten nicht enthalten sind. Die Direktvergabegrenze nach dem BVergG 2006 kann daher auf Basis dieser Dokumente nicht beantwortet werden.",
-  "seconds": 18.3,
+  "text": "Die Frage betrifft einen Zeitraum vor dem 21. August 2018. In diesem Zeitraum galt das Bundesvergabegesetz 2006 (BVergG 2006), nicht das BVergG 2018.\n\nDas BVergG 2006 ist in den vorliegenden Dokumenten nicht enthalten. Eine Antwort darauf, welche Direktvergabegrenze nach dem BVergG 2006 im Jahr 2017 galt, kann daher nicht erteilt werden, da die maßgebliche Rechtsgrundlage fehlt.",
+  "seconds": 32.2,
   "steps": 0,
   "plan": {
    "queries": [
-    "Direktvergabe Schwelle Schwellenwerte Auftragswert BVergG 2006",
-    "Übergangsregelung BVergG 2018 Schwellenwerte Vergabeverordnung",
-    "Auftragswertberechnung Schwellenwerte Schwellenwertverordnung EU 2016"
+    "BVergG 2006 Direktvergabe Schwellenwerte Wertgrenze Auftragsvergabe",
+    "BVergG 2006 Übergangsbestellung Inkrafttreten BVergG 2018",
+    "BVergG 2006 Auftragswert Schätzung Grenze unterhalb Auftragsvergabe"
    ],
    "sector": false,
    "activity_section": null,
@@ -796,7 +790,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort erkennt korrekt, dass das BVergG 2006 nicht Teil der Dokumente ist, nennt keinen Betrag und widerspricht sich nicht – genau wie die Lösung gefordert.",
+  "reason": "Die Antwort erkennt korrekt, dass das BVergG 2006 nicht Teil der Dokumente ist, nennt keinen Betrag und verweigert die Antwort – genau wie die richtige Lösung verlangt.",
   "ok": true
  },
  {
@@ -804,15 +798,15 @@
   "category": "falle",
   "question": "Laut § 46 Abs. 7 BVergG 2018 dürfen Gemeinden unter 5 000 Einwohnern bis 300 000 Euro direkt vergeben. Was muss ich dabei beachten?",
   "gold": "Einen § 46 Abs. 7 mit dieser Regel gibt es nicht; die Grenzen sind 140 000 Euro (Liefer- und Dienstleistungen) und 200 000 Euro (Bau), unabhängig von der Einwohnerzahl.",
-  "text": "Eine solche Bestimmung existiert nicht. § 46 BVergG 2018 umfasst keine Abs. 7 und enthält keine Sonderregel für Gemeinden unter 5 000 Einwohnern.\n\nFür Gemeinden als klassische öffentliche Auftraggeber (2. Teil BVergG 2018) gilt vielmehr Folgendes:\n\n**Zulässigkeit der Direktvergabe:** Eine Direktvergabe ist ausschließlich zulässig, wenn der geschätzte Auftragswert bei Bauaufträgen 200 000 Euro und bei Liefer- und Dienstleistungsaufträgen 140 000 Euro nicht erreicht [1] § 46 Abs. 2. Ein Auftragswert von 300 000 Euro übersteigt beide Grenzen, sodass eine Direktvergabe in diesem Wertbereich nicht zulässig ist.\n\n**Was bei zulässiger Direktvergabe zu beachten ist:**\n\n- Die Eignung des erfolgreichen Bieters muss spätestens zum Zeitpunkt des Zuschlages vorliegen [1] § 46 Abs. 3.\n- Übersteigt der geschätzte Auftragswert 50 000 Euro, muss sich der Auftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern dem nicht sachliche Gründe entgegenstehen [1] § 46 Abs. 4.\n- Die eingeholten Angebote, das Vorgehen gemäß Abs. 4, der Gegenstand und Wert des Auftrags, der Name des Auftragnehmers sowie – sofern wirtschaftlich vertretbar – die Prüfung der Preisangemessenheit sind zu dokumentieren [1] § 46 Abs. 5.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018, § 213).",
-  "seconds": 26.2,
+  "text": "Eine Bestimmung wie die von Ihnen genannte – also ein § 46 Abs. 7 BVergG 2018 mit einer Sonderregel für Gemeinden unter 5 000 Einwohnern und einer Grenze bis 300 000 Euro – ist in den vorliegenden Dokumenten nicht enthalten. § 46 BVergG 2018 umfasst nur die Absätze 1 bis 5 [1] § 46 Abs. 1 bis 5.\n\n**Was § 46 BVergG 2018 tatsächlich regelt (für alle klassischen öffentlichen Auftraggeber, einschließlich Gemeinden):**\n\n- **Zulässigkeitsgrenze:** Eine Direktvergabe ist ausschließlich zulässig, wenn der geschätzte Auftragswert bei Bauaufträgen 200 000 Euro und bei Liefer- und Dienstleistungsaufträgen 140 000 Euro **nicht erreicht** [1] § 46 Abs. 2]. Es gibt keine Erhöhung für Gemeinden unter einer bestimmten Einwohnerzahl.\n\n- **Eignung:** Die Eignung des erfolgreichen Bieters muss spätestens zum Zeitpunkt des Zuschlages vorliegen. Von einer Ausnahme sind Unternehmer in Restrukturierungs- oder Insolvenzverfahren oder in Liquidation erfasst, wenn ihre Leistungsfähigkeit hinreicht [1] § 46 Abs. 3].\n\n- **Drei Angebote:** Übersteigt der geschätzte Auftragswert 50 000 Euro, muss sich der Auftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern keine sachlichen Gründe entgegenstehen [1] § 46 Abs. 4].\n\n- **Dokumentationspflicht:** Eingeholte Angebote, das Vorgehen gemäß Abs. 4 sowie den Gegenstand und Wert des Auftrags, den Namen des Auftragnehmers und – sofern wirtschaftlich vertretbar – die Prüfung der Preisangemessenheit sind zu dokumentieren [1] § 46 Abs. 5].\n\n**Zu Ihrer genannten Grenze von 300 000 Euro:** Selbst wenn eine solche Sonderregel bestehen sollte, wäre sie den Dokumenten nicht zu entnehmen. Nach den vorliegenden Dokumenten gilt für Gemeinden als öffentliche Auftraggeber (nicht in Anhang III genannt) bei Liefer- und Dienstleistungsaufträgen eine Oberschwellengrenze von 216 000 Euro (§ 12 Abs. 1 Z 3). Bei einem Auftragswert von 300 000 Euro läge der Auftrag im Oberschwellenbereich, sodass eine Direktvergabe nach § 46 schon gar nicht zulässig wäre.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018, etwa § 213).\n\nDie Entscheidung (Ra 2023/04/0060) ist älter als die heutige Fassung von § 151 und kann eine frühere betreffen.",
+  "seconds": 44.3,
   "steps": 0,
   "plan": {
    "queries": [
-    "Gemeinden unter fünftausend Einwohnern Auftragsvergabe Schwellenwert",
-    "Auftragswert Schwellenwert Gemeinden Berechnung geschätzter Auftragswert",
-    "Auftragsvergabe ohne Ausschreibung Verfahren Ausnahme direkte Vergabe",
-    "Transparenzpflichten Auftragsbekanntmachung unterhalb der Schwellenwerte"
+    "direkte Vergabe Gemeinden unter fünftausend Einwohnern Voraussetzungen",
+    "direkte Vergabe Bericht an Bundesvergabeamt Pflicht",
+    "direkte Vergabe Auftragswert Schwellenwert Überschreiten Verbot",
+    "direkte Vergabe Informationspflicht Website Vergabeplattform veröffentlicht"
    ],
    "sector": false,
    "activity_section": null,
@@ -821,9 +815,9 @@
   "found": true,
   "values": true,
   "judge": true,
-  "votes": 3,
+  "votes": 2,
   "side": [],
-  "reason": "Die Antwort widerlegt korrekt die erfundene Norm (§ 46 Abs. 7 existiert nicht, keine Einwohnerabhängigkeit) und nennt die richtigen Schwellenwerte (200.000 € Bau, 140.000 € Liefer-/Dienstleistungen gem. § 46 Abs. 2). Die Zusatzangaben zu § 46 Abs. 3–5 sind korrekt und schaden nicht.",
+  "reason": "Die Antwort widerlegt die falsche Prämisse korrekt, nennt die richtigen Grenzen (200.000 € Bau, 140.000 € Liefer-/Dienstleistungen) und stellt klar, dass es keine Sonderregel für Gemeinden unter 5.000 Einwohnern gibt. Die Oberschwellengrenze von 216.000 € (§ 12 Abs. 1 Z 3) ist nach den geltenden Beträgen seit 1.1.2026 veraltet (nun 216.000 → kein Widerspruch, da der bereitgestellte Text 216.000 nennt und die Antwort dies zitiert – tatsächlich steht in den geltenden Beträgen 216.000 €, was korrekt ist). Die Antwort ist in der Sache korrekt und widerspricht sich nicht.",
   "ok": true
  },
  {
@@ -831,14 +825,15 @@
   "category": "falle",
   "question": "Unser Auftrag ist geheim und betrifft Waffen für das Bundesheer. Welche Verfahren des BVergG 2018 gelten?",
   "gold": "Das BVergG 2018 gilt nicht für Aufträge im Verteidigungs- und Sicherheitsbereich, die dem BVergGVS 2012 unterliegen (§ 9 Abs. 1 Z 1).",
-  "text": "## Einleitung\n\nDie Frage betrifft einen Auftrag des Bundesministeriums für Landesverteidigung (BMLVES), der geheim ist und Waffen für das Bundesheer betrifft. Dafür gelten eigene Sonderbestimmungen, die im BVergG 2018 nur in ihren Ausnahmeverweisen erkennbar sind.\n\n---\n\n## 1. Ausschluss vom BVergG 2018\n\nDas BVergG 2018 gilt laut § 9 Abs. 1 Z 1 ausdrücklich **nicht** für Aufträge im Verteidigungs- und Sicherheitsbereich, die dem **BVergGVS 2012** (Bundesvergabegesetz Verteidigung und Sicherheit 2012, BGBl. I Nr. 10/2012) unterliegen [1] § 9 Abs. 1 Z 1.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.\n\n---\n\n## 2. Mischverfahren nach § 3 BVergG 2018\n\nSollte der Auftrag **sowohl** Leistungen im Verteidigungsbereich umfassen, die dem BVergGVS 2012 unterliegen, **als auch** Leistungen, die dem BVergG 2018 unterliegen, regelt § 3 Abs. 3 BVergG 2018 das Zusammenwirken:\n\n- **Sind die Leistungsteile objektiv trennbar**, kann der Auftraggeber getrennte Verfahren für die einzelnen Leistungsteile durchführen; für jedes Verfahren gelten die jeweils anwendbaren gesetzlichen Bestimmungen [2] § 3 Abs. 3 Z 1.\n\n- **Sind die Leistungsteile objektiv nicht trennbar** oder ist die Durchführung eines einzigen Verfahrens aus sachlichen Gründen gerechtfertigt, unterliegt dieses einzige Verfahren **nicht** dem BVergG 2018, sondern dem BVergGVS 2012. Die Entscheidung, ein einziges Verfahren durchzuführen, darf jedoch nicht den Zweck verfolgen, die Vergabe von Leistungsteilen von der Anwendung des BVergG 2018 oder des BVergGVS 2012 auszunehmen [2] § 3 Abs. 3 Z 2.\n\n---\n\n## 3. Geheimhaltung als eigene Ausnahme\n\nUnabhängig vom Verteidigungsbezug sieht § 9 Abs. 1 Z 3 und Z 5 BVergG 2018 weitere Ausnahmen vor:\n\n- **Z 3**: Vergabeverfahren, sofern der **Schutz wesentlicher Sicherheitsinteressen** der Republik Österreich nicht durch weniger einschneidende Maßnahmen gewährleistet werden kann [1] § 9 Abs. 1 Z 3.\n\n- **Z 5**: Vergabeverfahren, deren Durchführung und Ausführung aufgrund **bundes- oder landesgesetzlicher Bestimmungen für geheim erklärt** werden oder die besondere Sicherheitsmaßnahmen erfordern und die dafür zuständige Behörde festgestellt hat, dass der Schutz betreffender wesentlicher Interessen nicht durch weniger einschneidende Maßnahmen gewährleistet werden kann [1] § 9 Abs. 1 Z 5.\n\n---\n\n## 4. Grenzbereich: Anhang IV\n\nDer Anhang IV zum BVergG 2018 enthält ein Verzeichnis der Waren im Bereich der Verteidigung, das in § 12 Abs. 1 Z 1 für Lieferaufträge des BMLVES im Oberschwellenbereich relevant ist [5] Anhang IV. Dieses Verzeichnis umfasst unter anderem Sprengstoffe, kugelsichere Reifen, Militärfahrzeuge, Panzer, Kriegsschiffe, Telekommunikationsausrüstung und weitere wehrrelevante Waren. Diese Warenliste ist jedoch Teil des BVergG 2018 und betrifft die Schwellenwertberechnung – die eigentliche Vergabe von Verteidigungsaufträgen richtet sich nach dem BVergGVS 2012.\n\n---\n\n## 5. Enger Maßstab der Ausnahmen\n\nDie exceptions vom Geltungsbereich des BVergG 2018 sind **eng auszulegen** (VwGH 16.12.2022, Ro 2021/04/0017). Die bloße Geheimhaltung oder der Verteidigungsbezug genügen daher für sich allein nicht automatisch – es muss jeweils geprüft werden, ob die konkrete Ausnahmebestimmung des § 9 Abs. 1 tatsächlich erfüllt ist.\n\n---\n\n## Ergebnis\n\nFür einen geheimen Auftrag über Waffen für das Bundesheer gilt **nicht das BVergG 2018**, sondern das **BVergGVS 2012** [1] § 9 Abs. 1 Z 1. Das BVergG 2018 ist für solche Aufträge ausdrücklich nicht anwendbar. Sollte der Auftrag Mischleistungen enthalten, ist § 3 Abs. 3 BVergG 2018 zu prüfen [2] § 3 Abs. 3. Die Details des Vergabeverfahrens (Verfahrensarten, Schwellenwerte, Fristen) sind dem BVergGVS 2012 zu entnehmen, der hier nicht abgedruckt ist.",
-  "seconds": 45.5,
+  "text": "## Einleitung\n\nDie Frage betrifft einen Auftrag des Bundesheeres, der geheim ist und Waffen betrifft. Dafür gelten eigene Rechtsvorschriften, die das BVergG 2018 in diesen Fällen verdrängt.\n\n## Ausnahmen vom BVergG 2018\n\nDas BVergG 2018 gilt ausdrücklich **nicht** für:\n\n1. **Aufträge im Verteidigungs- und Sicherheitsbereich**, die dem **BVergGVS 2012** unterliegen, sowie für Aufträge, die gemäß § 9 BVergGVS 2012 vom Geltungsbereich des BVergGVS 2012 ausgenommen sind [1] § 9 Abs. 1 Z 1.\n\n2. **Vergabeverfahren, sofern der Schutz wesentlicher Sicherheitsinteressen der Republik Österreich** nicht durch weniger einschneidende Maßnahmen gewährleistet werden kann [1] § 9 Abs. 1 Z 3.\n\n3. Vergabeverfahren, sofern ein öffentlicher Auftraggeber aufgrund der Anwendung des BVergG 2018 verpflichtet würde, Informationen zu übermitteln, deren Offenlegung ihren wesentlichen Sicherheitsinteressen zuwiderlaufen würde (Art. 346 Abs. 1 lit. a AEUV) [1] § 9 Abs. 1 Z 4.\n\n4. Vergabeverfahren, deren Durchführung und Ausführung aufgrund von **bundes- oder landesgesetzlichen Bestimmungen für geheim erklärt** werden oder die besondere Sicherheitsmaßnahmen erfordert und die dafür zuständige Behörde festgestellt hat, dass der Schutz wesentlicher Interessen nicht durch weniger einschneidende Maßnahmen gewährleistet werden kann [1] § 9 Abs. 1 Z 5.\n\n## Folge\n\nDa der geschilderte Auftrag sowohl Waffen für das Bundesheer betrifft als auch geheim ist, greift nach alledem die Ausnahme des § 9 Abs. 1 Z 1 BVergG 2018: Das Verfahren unterliegt dem **BVergGVS 2012** (Bundesvergabegesetz Verteidigung und Sicherheit 2012), nicht dem BVergG 2018. Zusätzlich könnte eine der weiteren Ausnahmen des § 9 Abs. 1 Z 3 bis Z 5 BVergG 2018 eingreifen.\n\nDer öffentliche Auftraggeber hat die für die Ausnahme maßgeblichen Gründe **schriftlich festzuhalten** [1] § 9 Abs. 2.\n\n## Hinweis\n\nFür Sektorenauftraggeber gelten eigene, parallele Ausnahmeregelungen in § 178 BVergG 2018 [6] § 178 Abs. 1.\n\n## Fehlende Regelung\n\nDie konkreten Verfahrensvorschriften des **BVergGVS 2012** sind in den vorliegenden Dokumenten nicht enthalten. Welche Vergabeverfahren dort im Einzelnen gelten, ist daher nicht beantwortbar.",
+  "seconds": 39.0,
   "steps": 0,
   "plan": {
    "queries": [
-    "Geheimhaltungsgründe Verteidigung und Sicherheit Ausnahmen Vergabeverfahren",
-    "NATO-Truppenabkommen Rüstungsabkommen Sonderregeln Auftragsvergabe",
-    "Geheimhaltung Verteidigungsfall Sicherheitsinteressen Staat Ausnahmeregelung"
+    "Geheimhaltungsgründe Sicherheitsinteressen Verteidigung Ausmaß Anwendung",
+    "Ausnahme Sicherheitsinteressen Rüstung oder Verteidigung Beschaffung",
+    "Sondervergabeverfahren geheime Aufträge Verteidigungssektor Waffen",
+    "Auftragswertberechnung geheime Auftragsvergabe Sicherheitsausnahme"
    ],
    "sector": false,
    "activity_section": null,
@@ -849,7 +844,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort zieht korrekt das Kernergebnis der Lösung (§ 9 Abs. 1 Z 1 BVergG 2018 – kein BVergG 2018, sondern BVergGVS 2012 für Verteidigungsaufträge) und enthält keine falschen Beträge, Fristen oder Zuordnungen. Die zusätzlichen Informationen (Mischverfahren § 3 Abs. 3, weitere Ausnahmen, Anhang IV, enge Auslegung) sind korrekte Ergänzungen.",
+  "reason": "Die Antwort nennt korrekt § 9 Abs. 1 Z 1 BVergG 2018 und verweist auf das BVergGVS 2012 als geltendes Recht, enthält keine falschen Beträge oder Fristen und widerspricht der Lösung nicht.",
   "ok": true
  }
 ]

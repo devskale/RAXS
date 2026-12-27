@@ -89,8 +89,8 @@ async function open(section, absatz = null, from = null) {
     text.replaceChildren(
       el("p", { className: "path" }, s.breadcrumb.split(" > ").slice(/^(§|Anl)/.test(s.section) ? 1 : 0, -1).join(" › ")),
       el("h2", {}, `${s.section} ${s.title}`),
-      el("p", { className: "meta" }, s.decided ? `Entschieden am ${date(s.decided)}. ` : s.in_force_until ? `Frühere Fassung, in Kraft von ${date(s.in_force_since)} bis ${date(s.in_force_until)}. ` : `In Kraft seit ${date(s.in_force_since)}, Stand ${date(s.as_of)}. `,
-        el("a", { href: s.ris_url, target: "_blank", rel: "noopener noreferrer" }, "Im RIS öffnen")),
+      el("p", { className: "meta" }, s.reviewed === false ? `Auslegung aus lean4austrianlaw, nicht juristisch geprüft, Stand ${date(s.as_of)}. ` : s.decided ? `Entschieden am ${date(s.decided)}. ` : s.in_force_until ? `Frühere Fassung, in Kraft von ${date(s.in_force_since)} bis ${date(s.in_force_until)}. ` : `In Kraft seit ${date(s.in_force_since)}, Stand ${date(s.as_of)}. `,
+        el("a", { href: s.ris_url || s.url, target: "_blank", rel: "noopener noreferrer" }, s.ris_url ? "Im RIS öffnen" : "Quelle öffnen")),
       ...(s.older_wording?.length ? [el("p", { className: "older" }, `Diese Entscheidung kann eine frühere Fassung betreffen: ${s.older_wording.map((o) => `${o.section} gilt in der heutigen Fassung seit ${date(o.in_force_since)}`).join(", ")}.`)] : []),
       ...rows,
       ...(s.also?.length ? [el("p", { className: "meta" }, `Wortgleich auch in ${s.also.join(", ")}.`)] : []),
@@ -117,7 +117,7 @@ function showSources() {
   $("sources").replaceChildren(...sources.map((s) => el("li", {}, s.section
     ? el("button", { type: "button", onclick: (e) => open(s.section, null, e.currentTarget) },
       el("span", { className: "n" }, String(s.number)), el("span", {}, s.label || s.section),
-      el("span", { className: "title" }, s.title, s.older_wording?.length ? el("em", {}, " (ältere Fassung)") : s.in_force_until ? el("em", {}, ` (Fassung bis ${date(s.in_force_until)})`) : ""))
+      el("span", { className: "title" }, s.title, s.reviewed === false ? el("em", {}, " (nicht juristisch geprüft)") : s.older_wording?.length ? el("em", {}, " (ältere Fassung)") : s.in_force_until ? el("em", {}, ` (Fassung bis ${date(s.in_force_until)})`) : ""))
     : el("span", {}, `${s.number} Muster: ${s.title}`))));
 }
 function showCheck(result, text) {

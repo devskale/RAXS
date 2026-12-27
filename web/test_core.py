@@ -60,6 +60,19 @@ class LawTest(unittest.TestCase):
         self.assertIn("§ 151", [r["section"] for r in core.get_references("46")["referred_to_by"]])
 
 
+@unittest.skipUnless(core.readings.by_id(), "corpus/readings missing")
+class ReadingTest(unittest.TestCase):
+    def test_every_reading_opens_and_says_it_is_not_reviewed(self):
+        for name, d in core.readings.by_id().items():
+            page = core.get_section(name)
+            self.assertIs(page["reviewed"], False)
+            self.assertFalse([p for p in page["paragraphs"] if "**" in p["text"] or p["text"].startswith("|")])
+            core.get_references(name)
+            core.section_citations(name)
+            hit = {"file": "Auslegung", "reading": name, "title": d["title"], "url": d["url"], "body": core.readings.text_of(d)}
+            self.assertIs(core.describe([hit])[0]["reviewed"], False)
+
+
 @unittest.skipUnless(core.land.sections(), "corpus/land missing")
 class StateLawTest(unittest.TestCase):
     def test_same_number_in_both_laws_is_kept_apart(self):

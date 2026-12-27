@@ -14,6 +14,7 @@ from qmd_client import search
 
 CASES = Path(__file__).resolve().parents[1] / "corpus" / "cases"
 NUMBER = re.compile(r"\b(?:R[aso]|Fr|Fe|E|G|V|\d{1,2}\s?(?:ObA|Ob|Os|Nc))\s?\d{1,5}/\d{2,4}(?:/\d{4})?[a-z]?\b"
+                    r"|\bW\d{2,3}\s\d{7}-\d+|\b\d{4}/\d{2}/\d{4}\b"  # BVwG; VwGH until 2013
                     r"|\b(?:LVwG|VGW|KLVwG|E)\s(?!\d\d\.\d\d\.\d{4})[A-Z]?\s?\d[\w.]*[-/][-\w./]*\d|\b(?:LVwG|VGW|KLVwG)[-/][-\w./]*\d")
 
 
@@ -116,7 +117,7 @@ def heading_note(hit: dict) -> str:
 def prompt_note(hits: list[dict], question: str) -> str:
     """How the answer must treat the decisions among the documents."""
     asked = sorted({m[0] for m in NUMBER.finditer(question)})
-    missing = [n for n in asked if not any(re.sub(r"\s", "", n) in re.sub(r"\s", "", h["file"]) for h in hits if h.get("case"))]
+    missing = [n for n in asked if not any(re.sub(r"\s", "", n) in re.sub(r"\s", "", h["file"] if h.get("case") else h["body"]) for h in hits if h.get("case") or h.get("reading"))]
     note = f"\nDie Entscheidung {', '.join(missing)} liegt nicht vor. Sage das und schreibe ihr keinen Inhalt zu.\n" if missing else ""
     if any(h.get("case") for h in hits):
         note += """

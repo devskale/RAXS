@@ -20,6 +20,7 @@ from pathlib import Path
 from amounts import current, documents as law_files, facts, former, former_text, resolve_references, thresholds_12
 import cases
 import land
+import readings
 from citations import find_citations
 from glossary import matches
 from plan import plan
@@ -34,6 +35,10 @@ aber keine Inhalte daraus.
 Aufbau des BVergG 2018: 2. Teil öffentliche Auftraggeber, 3. Teil Sektorenauftraggeber, 4. Teil Rechtsschutz. Nicht darin geregelt sind
 Konzessionen (eigenes Gesetz: BVergGKonz 2018) und Aufträge im Verteidigungs- und Sicherheitsbereich (eigenes Gesetz: BVergGVS 2012).
 Fehlt in den Dokumenten eine Bestimmung, folgt daraus nicht, dass etwas erlaubt, verboten oder sofort möglich ist. Sage dann, dass sie fehlt.
+Vieles entscheidet sich schon am Sachverhalt: Was die Ausschreibung laut Frage verlangt, gilt für Auftraggeber und Bieter, solange nicht gefragt ist, ob sie es
+verlangen darf. Folgt die Antwort aus dem Vergleich dieser Vorgabe mit den Angaben der Frage, etwa einem Datum, einer Summe oder einem vorgelegten Nachweis,
+lass das Ergebnis am Ende nicht offen und begründe es mit der Vorgabe. Schreibe dann nicht, dass eine Bestimmung fehlt. Braucht die Antwort dagegen eine Rechtsregel,
+die in den Dokumenten fehlt, sage das.
 Beantworte jeden Teil der Frage für genau den geschilderten Fall. Trifft eine Ausnahme auf ihn zu, gilt im Ergebnis die Ausnahme.
 Lass Zusätze weg, nach denen nicht gefragt ist, besonders Regeln für andere Auftragsarten.
 Rechtsschutz: Der 4. Teil gilt nur für Auftraggeber im Vollziehungsbereich des Bundes (§ 327). Geht es um eine Nachprüfung bei einem Land, einer Stadt
@@ -146,7 +151,11 @@ def retrieve_case(question: str, n: int = 5, sectors: bool | None = None, extra:
     if states := land.wanted(question, steps["review"]):
         # the review rules for the federation would contradict those of the state; § 327 explains the split
         docs = [d for d in docs if d["file"].startswith("§ 327 ") or FEDERAL_REVIEW not in d["body"][:600]] + land.documents(question, states)
-    docs += cases.documents(question, steps["queries"], [d["file"].split(" ")[0] + " " + d["file"].split(" ")[1] for d in docs if d["file"].startswith("§ ") and not d.get("state")])
+    sections = [" ".join(d["file"].split(" ")[:2]) for d in docs if d["file"].startswith(("§ ", "Anl. ")) and not d.get("state")]
+    with ThreadPoolExecutor(2) as pool:
+        interpretations = pool.submit(readings.documents, question, sections)
+        docs += cases.documents(question, steps["queries"], sections)
+        docs += interpretations.result()
     return docs, "sectors" if by_activity else "public" if assumed else "", steps
 
 
@@ -229,7 +238,7 @@ def build_prompt(question: str, hits: list[dict], assumed: str | bool, *, amount
     states = list(dict.fromkeys(h["state"] for h in hits if h.get("state")))
     federal = "Der Auftraggeber dieser Frage gehört zum Bund oder steht in seinem Eigentum (per Regel am Namen erkannt): Zuständig ist das Bundesverwaltungsgericht nach dem 4. Teil. "
     note = land.prompt_note(states) if states else federal if land.is_federal(question) else "Fragt jemand danach, sage, dass dieses hier fehlt, und nenne Fristen und Gebühren des 4. Teils nur als Regel für den Bund. "
-    return PROMPT.format(scope=SCOPE_NOTES.get("public" if assumed is True else assumed or "", ""), land=note + cases.prompt_note(hits, question), context=context, terms=terms, question=question)
+    return PROMPT.format(scope=SCOPE_NOTES.get("public" if assumed is True else assumed or "", ""), land=note + cases.prompt_note(hits, question) + readings.prompt_note(hits), context=context, terms=terms, question=question)
 
 
 def uses_classic_rules(text: str) -> bool:
@@ -254,6 +263,7 @@ def wrong_numbers(text: str, hits: list[dict]) -> list[str]:
 
 
 TRIES = 3  # the first answer and at most two corrections
+MAX_TOKENS = 3000  # stops an answer that repeats itself; thinking needs more
 
 
 def correction(question: str, hits: list[dict], assumed: str | bool, text: str, sectors: bool | None = None) -> str | None:
@@ -295,13 +305,13 @@ def open_chat(messages: list[dict], *, think: bool | None = None, **options):
 def answer(question: str, hits: list[dict], assumed: str | bool, *, amounts: bool = True, think: bool | None = None) -> str:
     messages = [{"role": "user", "content": build_prompt(question, hits, assumed, amounts=amounts)}]
     for _ in range(TRIES):
-        with open_chat(messages, think=think) as resp:
+        with open_chat(messages, think=think, **({} if think else {"max_tokens": MAX_TOKENS})) as resp:
             text = json.load(resp)["choices"][0]["message"]["content"] or ""
         follow_up = correction(question, hits, assumed, text) if amounts else None
         if not follow_up:
             break
         messages += [{"role": "assistant", "content": text}, {"role": "user", "content": follow_up}]
-    return text
+    return text + readings.note(text, hits)
 
 
 def main() -> int:

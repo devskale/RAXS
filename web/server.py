@@ -254,7 +254,7 @@ def llms_txt() -> str:
 - MCP (streamable HTTP, read-only): /mcp/ with search_law, get_section, get_references, ask_law
 - OpenAPI: /openapi.json
 - POST /api/search {{"question": "...", "audience": "auto|public|sectors"}}: matching sections with text, date and RIS link
-- GET /api/section/144 or /api/section/Anhang XVI, state law /api/section/WVRG 2020 § 19, a court decision by the `section` of a search result: one section, split into Absätze, with references; `?on=2025-06-30` returns the wording of that day
+- GET /api/section/144 or /api/section/Anhang XVI, state law /api/section/WVRG 2020 § 19, a court decision or interpretation (`L30`, not reviewed by a lawyer) by the `section` of a search result: one section, split into Absätze, with references; `?on=2025-06-30` returns the wording of that day
 - POST /api/ask {{"question": "..."}}: generated answer; `citations[].status` is ok, mentioned, wrong_item, wrong_source or missing; `decision` is computed by rule
 
 Prefer search and section, and cite section, Absatz and ris_url. Generated answers are not legal advice.

@@ -128,7 +128,10 @@ def main() -> int:
     partial.write_text("", encoding="utf-8")
 
     def saved(q: dict) -> dict:
-        row = one(q)
+        try:
+            row = one(q)
+        except OSError:  # one request that timed out must not cost the whole run
+            row = one(q)
         with lock, partial.open("a", encoding="utf-8") as f:
             f.write(json.dumps(row, ensure_ascii=False) + "\n")
         return row

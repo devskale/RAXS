@@ -17,11 +17,12 @@ sys.path.insert(0, str(ROOT / "QMD"))
 
 import cases  # noqa: E402
 import land  # noqa: E402
+import readings  # noqa: E402
 from amounts import current, resolve_references, thresholds_12  # noqa: E402
 from citations import find_citations, key  # noqa: E402
 from amounts import former, former_text  # noqa: E402
 from rules import as_text, amounts_in, day_of, decide, problem  # noqa: E402
-from ask import CLASSIC, CORPUS, LAW, SECTORS, TRIES, build_prompt, correction, open_chat, retrieve, retrieve_case  # noqa: E402
+from ask import CLASSIC, CORPUS, LAW, MAX_TOKENS, SECTORS, TRIES, build_prompt, correction, open_chat, retrieve, retrieve_case  # noqa: E402
 
 RIS = "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/{0}/{0}.html"
 MAX_STEPS, MAX_DOCS, EXTRA = 5, 12, 4
@@ -104,11 +105,22 @@ def case_page(ident: str) -> dict:
             "also": [f"{a['number']} vom {'.'.join(reversed(a['date'].split('-')))}" for a in d["also"]]}
 
 
+def reading_page(ident: str) -> dict:
+    """One interpretation in the shape of a section, without the Markdown marks."""
+    d = readings.by_id()[ident]
+    rows = [r for r in readings.text_of(d).split("\n") if r.strip() and not re.match(r"\|[-|]+\|$", r)]
+    texts = [re.sub(r"^\s*[-|]\s*|\s*\|$|\*\*", "", r).replace(" | ", " – ") for r in rows]
+    return {"section": ident, "title": d["title"], "breadcrumb": f"Auslegung > lean4austrianlaw > {ident}", "in_force_since": None, "as_of": readings.manifest()["as_of"],
+            "ris_url": None, "url": d["url"], "reviewed": False, "applies_to": "all", "paragraphs": [{"absatz": None, "text": t} for t in texts]}
+
+
 def section_citations(name: str) -> list[dict]:
     """Citations in the text of a section that can be opened. In state law a bare § means the same law."""
     text = "\n".join(p["text"] for p in get_section(name)["paragraphs"])
     if name in cases.by_id():  # decisions name many laws; only the sections the RIS lists for this one are safe to open
         return [c for c in find_citations(text, every_wording=True) if c["section"] in cases.by_id()[name]["sections"] and c["section"] in law()["sections"]]
+    if name in readings.by_id():  # they name other laws too
+        return [c for c in find_citations(text, every_wording=True) if c["section"] in readings.by_id()[name]["sections"]]
     if name not in land.sections():
         return [c for c in find_citations(text, every_wording=True) if c["section"] in law()["sections"]]
     text = re.sub(r"§§?[^§;()\n]{0,80}?(?:BVergG|Bundesvergabegesetz)\w*", " ", text)
@@ -122,6 +134,8 @@ def get_section(name: str, day: datetime.date | None = None) -> dict:
         return state_section(name)
     if name in cases.by_id():
         return case_page(name)
+    if name in readings.by_id():
+        return reading_page(name)
     entry = law()["sections"][key(name)]
     paragraphs = []
     for part in re.split(r"\n\n+", text_in_force(entry["section"], day)):
@@ -136,6 +150,8 @@ def get_references(name: str) -> dict:
     """Sections this one refers to, and sections that refer to it."""
     if name in cases.by_id():
         return {"section": name, "refers_to": [{"section": s, "title": law()["sections"][s]["title"]} for s in cases.by_id()[name]["sections"] if s in law()["sections"]], "referred_to_by": []}
+    if name in readings.by_id():
+        return {"section": name, "refers_to": [{"section": s, "title": law()["sections"][s]["title"]} for s in readings.by_id()[name]["sections"]], "referred_to_by": []}
     if name in land.sections():
         out = [s for s in dict.fromkeys(c["section"] for c in section_citations(name)) if s != name]
         return {"section": name, "refers_to": [{"section": s, "title": land.sections()[s]["title"]} for s in out], "referred_to_by": []}
@@ -173,6 +189,10 @@ def describe(hits: list[dict], day: datetime.date | None = None) -> list[dict]:
         if h.get("case"):
             result.append({"number": i, "section": h["case"], "label": h["file"], "title": " ".join(h["body"].split())[:90] + " …", "applies_to": "all", "as_of": h["date"],
                            "ris_url": h["ris_url"], "older_wording": h["changed"]})
+            continue
+        if h.get("reading"):
+            result.append({"number": i, "section": h["reading"], "label": f"Auslegung {h['reading']}", "title": h["title"], "applies_to": "all",
+                           "as_of": readings.manifest()["as_of"], "ris_url": None, "url": h["url"], "reviewed": False})
             continue
         name = section_of(h)
         entry = law()["sections"].get(name, {})
@@ -244,13 +264,13 @@ def check(text: str, hits: list[dict], context: str = "", day: datetime.date | N
     given_cases = {re.sub(r"\s", "", h["number"]): h for h in reversed(hits) if h.get("case")}
     for number in dict.fromkeys(m[0].rstrip(".") for m in cases.NUMBER.finditer(text)):
         hit = given_cases.get(re.sub(r"\s", "", number))
-        named_there = re.sub(r"\s", "", number) in re.sub(r"\s", "", " ".join(h.get("body", "") for h in hits if h.get("case")))
+        named_there = re.sub(r"\s", "", number) in re.sub(r"\s", "", " ".join(h.get("body", "") for h in hits if h.get("case") or h.get("reading")))
         citations.append({"text": number, "section": hit["case"] if hit else number, "absatz": None, "ziffer": None, "case": True,
                           "status": "ok" if hit else "mentioned" if named_there else "missing"})
     for c in citations:  # "[6] § 1" although source 6 is § 7 and does not mention § 1
         for m in re.finditer(rf"\[(\d+)\][,:]?\s*{re.escape(c['text'])}(?!\w)", text):
             source = hits[int(m[1]) - 1] if 0 < int(m[1]) <= len(hits) else {}
-            own = source.get("section") if source.get("state") else None if source.get("case") else section_of(source) if source else None
+            own = source.get("section") if source.get("state") else None if source.get("case") or source.get("reading") else section_of(source) if source else None
             cited = c["section"][c["section"].index("§"):] if "§" in c["section"] else None
             if own and cited and own != cited and c["status"] == "ok" and not re.search(rf"{re.escape(cited.removeprefix('§ '))}\b", source.get("body", "")):
                 c |= {"status": "wrong_source", "hint": own}
@@ -330,7 +350,7 @@ def ask_events(question: str, audience: str = "auto", agent: bool = False) -> It
     messages = [{"role": "user", "content": prompt}]
     for attempt in range(TRIES):
         text, finish = "", None
-        with open_chat(messages, think=False, stream=True, max_tokens=3000) as resp:
+        with open_chat(messages, think=False, stream=True, max_tokens=MAX_TOKENS) as resp:
             for line in resp:
                 if not line.startswith(b"data: ") or line.strip() == b"data: [DONE]":
                     continue
@@ -344,6 +364,8 @@ def ask_events(question: str, audience: str = "auto", agent: bool = False) -> It
             break
         yield {"type": "rewrite"}  # the text so far contradicts a result computed by rule
         messages += [{"role": "assistant", "content": text}, {"role": "user", "content": follow_up}]
+    if remark := readings.note(text, hits):
+        yield {"type": "text", "text": remark}
     yield {"type": "check", "complete": finish == "stop", "contradicts_rule": bool(follow_up), **check(text, hits, prompt.rpartition("\nFrage:")[0], day)}
 
 

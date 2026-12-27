@@ -13,4 +13,5 @@ data/
 node_modules/
 .qmd-config/
 .qmd-land/
+.qmd-readings/
 .qmd-cases/

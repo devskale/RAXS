@@ -46,6 +46,7 @@ python3 corpus_builder/lean_import.py --split --out corpus/bvergg_2018_abs   # o
 # State laws on procurement review (cities, municipalities, states), ~12 min the first time
 python3 corpus_builder/land_ingest.py && QMD/setup_land.sh     # --check compares with the RIS
 python3 corpus_builder/case_ingest.py && QMD/setup_cases.sh    # about 20 minutes, court holdings
+python3 corpus_builder/readings_import.py && QMD/setup_readings.sh   # seconds, interpretations by lean4austrianlaw (Apache-2.0), not reviewed by a lawyer
 
 # Alternative: fetch directly from RIS (BKA fair-use: 2.1s/req, ~15 min)
 python3 corpus_builder/ris_ingest.py --law "BVergG 2018" --out corpus/bvergg_2018

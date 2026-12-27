@@ -38,6 +38,8 @@ Messen: `python3 benchmarks/eval_retrieval.py --engine qmd --mode ask`
 - `cases.py`: Rechtssätze von VwGH, VfGH, OGH und Landesverwaltungsgerichten. Eigener Index `cases.sqlite` (`setup_cases.sh`). Rechtssätze zu bereits gefundenen
   Paragrafen und solche der Höchstgerichte stehen weiter vorne. Regeln melden erfundene Geschäftszahlen und Urteile, die älter sind als die heutige Fassung
   des angewendeten Paragrafen. Beträge und Fristen kommen nur aus dem Gesetz.
+- `readings.py`: Auslegungen offener Stellen aus lean4austrianlaw, mit Entscheidungen und anderen Gesetzen (z. B. KommStG). Eigener Index `readings.sqlite` (`setup_readings.sh`).
+  Nicht juristisch geprüft: Gesetz und Rechtssätze gehen vor, und jede Antwort, die eine verwendet, bekommt per Regel einen Hinweis.
 - `words.py`: lädt die Wortlisten aus `config/question_words.json` und `config/bundeslaender.json`
 - `citations.py`: liest Verweise wie „§§ 4 Abs. 1, 5 bis 10“
 - `CHUNKING.md`, `COMPARISON.md`, `OPTIONS.md`: historische Analysen zu einem gepatchten QMD v2.5.2
