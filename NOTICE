@@ -1,0 +1,25 @@
+RAXS
+Copyright 2026 devskale
+
+Code and documentation: Apache License 2.0 (see LICENSE), with the following exceptions.
+
+1. Legal texts, court holdings and metadata from the RIS
+   (generated corpora, quotations in benchmarks, configuration and documentation)
+   Source: Rechtsinformationssystem des Bundes (RIS), Bundeskanzleramt, via the OGD-RIS API,
+   https://www.data.gv.at/katalog/dataset/0fb9ae1a-92cb-4ab8-a589-470c16d4fe21
+   Data licence according to data.gv.at: Creative Commons Attribution 4.0 (CC BY 4.0),
+   https://creativecommons.org/licenses/by/4.0/
+   Texts are split into sections and paragraphs, and partly shortened.
+   Laws, regulations and official decisions are free works under § 7 (1) of the Austrian Copyright Act (UrhG).
+
+2. Decisions of the Court of Justice of the European Union
+   Source: Court of Justice of the European Union. Not covered by the Apache License.
+
+3. lean4austrianlaw
+   https://github.com/devskale/lean4austrianlaw, Copyright 2026 devskale, Apache License 2.0.
+   Law dataset, interpretations of open questions (shortened) and test cases are derived from it.
+   Its own NOTICE applies to the legal texts it contains.
+
+4. Software and models that are installed separately and are not part of this repository
+   QMD, https://github.com/tobi/qmd, MIT License, used unmodified.
+   Other packages and language models are subject to their own licences.
