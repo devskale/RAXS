@@ -4,15 +4,42 @@
   "category": "kriterien",
   "question": "In unserer Ausschreibung zählt der Preis 97 % und die Qualität 3 %. Ein Bieter nennt das Qualitätskriterium ein Feigenblatt. Kann er damit recht haben?",
   "gold": "Ja, das ist möglich: Unzulässige Feigenblattkriterien liegen vor, wenn das Kriterium so gering gewichtet ist, dass es keinen relevanten Einfluss auf die Gesamtbewertung haben kann, oder wenn voraussichtlich alle Bieter die Höchstbewertung erreichen (VwGH Ra 2021/04/0099). Eine feste Prozentgrenze nennt das Gericht nicht.",
-  "text": "## Kann ein Bieter ein 3 % schwer gewichtetes Qualitätskriterium als „Feigenblatt\" bezeichnen haben?\n\n### Rechtliche Grundlagen\n\nZuschlagskriterien müssen mit dem Auftragsgegenstand in Verbindung stehen, den Auftraggeber keine uneingeschränkte Wahlfreiheit übertragen dürfen und eine wirksame Überprüfung der Bieterinformationen ermöglichen müssen [1] § 2 Z 22 lit. d sublit. aa. Der öffentliche Auftraggeber hat in den Ausschreibungsunterlagen alle Zuschlagskriterien im Verhältnis der ihnen zuerkannten Bedeutung anzugeben [3] § 91 Abs. 6.\n\n### Zur Frage des „Feigenblattkriteriums\"\n\nNach der Rechtsprechung des VwGH (25.06.2024, Ra 2021/04/0099) können unzulässige „Feigenblattkriterien\" entweder vorliegen, wenn sie **derart gering gewichtet sind, dass sie keinen relevanten Einfluss auf die Gesamtbewertung haben können**, oder wenn sie **derart gestaltet sind, dass voraussichtlich alle geeigneten Bieter die maximale Bewertung erreichen** und das Kriterium daher nicht relevant für die Gesamtbewertung wäre [12].\n\nZwar hat der VwGH in einem konkreten Fall eine Gewichtung von 10 % (Qualität) gegenüber 90 % (Preis) für sich **nicht** als derart gering bewertet, dass die Relevanz des Kriteriums bereits damit verneint werden könnte [8]. Eine Gewichtung von 3 % liegt jedoch deutlich unter dieser 10 %-Schwelle.\n\n### Einschätzung\n\nDer Bieter kann damit **grundsätzlich recht haben**, allerdings entscheidet sich die Frage im Einzelfall. Wesentlich ist dabei:\n\n- Ob die 3 % tatsächlich **keinen relevanten Einfluss** auf die Gesamtbewertung haben können – bei einer so niedrigen Gewichtung ist das naheliegend, zumal der VwGH die 10 %-Schwelle als noch nicht unzulässig bezeichnet hat, was bei 3 % umgekehrt geschlossen werden kann.\n- Ob das Kriterium derart gestaltet ist, dass alle Bieter ohnehin die Maximalbewertung erreichen [12].\n- Wie hoch der **Standardisierungsgrad** der ausgeschriebenen Bauleistungen ist und wie genau der Qualitätsstandard in der Leistungsbeschreibung festgelegt wurde [10].\n\n**Ergebnis:** Bei einer Gewichtung von nur 3 % spricht viel dafür, dass das Qualitätskriterium als „Feigenblatt\" zu werten ist, weil ein solches Gewicht kaum relevanten Einfluss auf die Gesamtbewertung ausüben kann. Ob der Bieter im konkreten Fall recht behält, hängt aber von den Umständen des Einzelfalls ab, insbesondere davon, ob das Kriterium auch inhaltlich so gestaltet ist, dass alle Bieter die Maximalpunktzahl erreichen könnten.\n\n---\n\n*Die Entscheidung VwGH 25.06.2024, Ra 2021/04/0099 ist älter als die heutige Fassung von § 2 und § 91 und kann eine frühere betreffen.*\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
-  "seconds": 69.5,
+  "text": "## Zulässigkeit einer Gewichtung von 3 % für ein Qualitätskriterium\n\n**Rechtliche Rahmenregel:**\n\nGemäß § 91 Abs. 4 BVergG 2018 ist der Zuschlag grundsätzlich dem technisch und wirtschaftlich günstigsten Angebot zu erteilen, das aufgrund des besten Preis-Leistungs-Verhältnisses anhand eines Kostenmodells oder bekannt gegebener Zuschlagskriterien zu ermitteln ist [3] § 91 Abs. 4.\n\nGemäß § 2 Z 22 lit. d sublit. aa BVergG 2018 dürfen Zuschlagskriterien dem Auftraggeber keine uneingeschränkte Wahlfreiheit übertragen, müssen die Möglichkeit eines wirksamen Wettbewerbes gewährleisten und mit Spezifikationen einhergehen, die eine wirksame Überprüfung der übermittelten Informationen gestatten [1] § 2 Z 22 lit. d sublit. aa.\n\n**Zur Frage der „Feigenblattkriterien\":**\n\nNach der Entscheidung des VwGH 25.06.2024, Ra 2021/04/0099, können unzulässige „Feigenblattkriterien\" entweder dann vorliegen, wenn sie derart gering gewichtet sind, dass sie keinen relevanten Einfluss auf die Gesamtbewertung haben können, oder wenn sie derart gestaltet sind, dass voraussichtlich alle (geeigneten) Bieter die maximale Bewertung erreichen und dieses daher nicht relevant für die Gesamtbewertung wäre.\n\nDer VwGH hat in derselben Entscheidung allerdings ausdrücklich festgehalten, dass eine Gewichtung eines Qualitätskriteriums (dort: Verlängerung der Gewährleistungsfrist) mit 10 % gegenüber dem Preis mit 90 % für sich nicht derart gering ist, dass bereits diesbezüglich die Relevanz für die Gesamtbewertung zu verneinen ist.\n\n**Zum konkreten Fall (97 % Preis / 3 % Qualität):**\n\nOb eine Gewichtung von 3 % ein unzulässiges Feigenblattkriterium darstellt, ist nach der zitierten Rechtsprechung von den Umständen des Einzelfalls abhängig. Wesentlich ist dabei insbesondere:\n\n- der Standardisierungsgrad der ausgeschriebenen Bauleistungen (Grad der Vereinheitlichung),\n- wie klar und eindeutig der Qualitätsstandard in der Leistungsbeschreibung in technischer und wirtschaftlicher Hinsicht festgelegt wurde,\n- der Kenntnisstand des Auftraggebers zum Zeitpunkt der Ausschreibung über die voraussichtliche Erfüllung des Kriteriums durch alle oder keinen Bieter.\n\nJe höher der Standardisierungsgrad und je genauer die technischen Spezifikationen festgelegt sind, desto mehr Bedeutung kann einem Qualitätskriterium zukommen.\n\n**Ergebnis:** Der Bieter kann damit recht haben, aber nicht automatisch. Eine Gewichtung von 3 % liegt unter der vom VwGH als für sich noch nicht unzulässig bewerteten Hürde von 10 %. Bei einem hohen Standardisierungsgrad der Leistungen und sehr genau festgelegten technischen Spezifikationen spricht viel dafür, dass das Kriterium bei einem Gewicht von 3 % tatsächlich keinen relevanten Einfluss auf die Gesamtbewertung mehr hat und daher als unzulässiges Feigenblattkriterium zu werten wäre. Bei komplexen, wenig standardisierten Leistungen kann demgegenüber auch eine niedrige Gewichtung noch relevant sein.\n\nDie Entscheidung (Ra 2021/04/0099) ist älter als die heutige Fassung von § 2 und § 91 und kann eine frühere betreffen.\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 56.0,
   "steps": 0,
   "plan": {
    "queries": [
-    "Zuschlagskriterium wirtschaftlich günstigstes Angebot Preis Qualität",
-    "Gewichtung der Zuschlagskriterien Preis Kosteneffizienz Qualitätskriterien",
-    "Zuschlagskriterien nicht diskriminierend nicht frei wählbar",
-    "Zuschlagskriterien festlegen Bekanntgabe in der Ausschreibung"
+    "Zuschlagskriterien Preis Qualität Kosten wirtschaftlichstes Angebot",
+    "gewichtete Bewertung Zuschlagskriterien Ankündigung Vergabeunterlagen",
+    "unzulässige Zuschlagskriterien freier Wettbewerb Gleichbehandlung",
+    "Zuschlagskriterium nicht ankündigt nicht bekannt Bieter"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false
+  },
+  "found": true,
+  "values": true,
+  "judge": false,
+  "votes": 0,
+  "side": [],
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Ja, der Bieter kann recht haben, aber nicht automatisch) und zitiert die richtige VwGH-Entscheidung (Ra 2021/04/0099) mit den richtigen Kriterien. Allerdings ist die Aussage irreführend, dass 3 % 'unter der Hürde von 10 %' liege und daher 'viel dafür' spreche, dass es ein Feigenblattkriterium sei – die Lösung stellt klar, dass das Gericht keine feste Prozentgrenze nennt. Die Antwort suggeriert durch die 10%-Vergleichshürde dennoch eine Art Orientierungsmarke, die vom Gericht gerade nicht gesetzt wurde. Zudem ist die Argumentation inkonsistent: Sie sagt, 10% sei für sich nicht zu wenig, aber 3% liege 'unter der Hürde' und spräche 'viel dafür', dass es unzulässig ist – das ist logisch widersprüchlich und könnte als falsches Statement gewertet werden, dass es eine Obergrenze gäbe. Die Lösung sagt explizit 'Eine feste Prozentgrenze nennt das Gericht nicht.' Die Antwort contradictet das durch die 10%-Hürden-Metapher und die daraus abgeleitete Schlussfolgerung.",
+  "ok": false
+ },
+ {
+  "id": 2,
+  "category": "auslegung",
+  "question": "Unsere Ausschreibung war an einer Stelle unklar formuliert. Zählt, was wir gemeint haben, oder wie ein Bieter sie verstehen durfte?",
+  "gold": "Wie ein durchschnittlich fachkundiger Bieter sie bei üblicher Sorgfalt objektiv verstehen durfte, nicht was der Auftraggeber gemeint hat.",
+  "text": "## Auslegung unklarer Ausschreibungsbestimmungen\n\nAusschreibungsbestimmungen sind nicht nach dem vermuteten Sinn und Zweck des Auftraggebers auszulegen, sondern nach dem **objektiven Erklärungswert** für einen durchschnittlich fachkundigen Bieter bei Anwendung der üblichen Sorgfalt [9] (VwGH 05.12.2024, Ra 2022/04/0121). Auf den vermuteten Sinn und Zweck der Ausschreibungsbestimmungen kommt es nicht an; maßgeblich ist vielmehr der objektive Erklärungswert [9].\n\nLässt sich der Inhalt eines Begriffes aus dem allgemeinen Sprachgebrauch bzw. unter Heranziehung der gesamten Ausschreibungsunterlagen nicht eindeutig ermitteln, kann auch die Beiziehung eines Sachverständigen zur Klärung erforderlich sein [9].\n\nDa der Auftraggeber sich der unklaren Formulierung bedient hat, gilt zudem der Grundsatz, dass unklare bzw. widersprüchliche Ausschreibungsbestimmungen **nicht zu Lasten der Bieter, sondern zu Lasten des Auftraggebers** auszulegen sind [12] (LVwG 30.03.2021, LVwG-VG-1/002-2021).\n\nDies entspricht auch den aus dem Unionsrecht folgenden Grundsätzen der Gleichbehandlung und Transparenz: Alle Bedingungen und Modalitäten des Vergabeverfahrens müssen in den Ausschreibungsunterlagen klar, genau und eindeutig formuliert sein, damit alle durchschnittlich fachkundigen Bieter bei Anwendung der üblichen Sorgfalt ihre genaue Bedeutung verstehen und in gleicher Weise auslegen können [11] (VwGH 05.06.2025, Ra 2022/04/0063).\n\n**Ergebnis:** Es zählt, wie ein durchschnittlich fachkundiger Bieter die Bestimmung bei Anwendung der üblichen Sorgfalt verstehen konnte – nicht, was der Auftraggeber intern gemeint hat. Ist die Unklarheit nicht aufzuklären, geht sie zu Lasten des Auftraggebers.\n\nDie Entscheidung (Ro 2020/04/0007) ist älter als die heutige Fassung von § 138 und kann eine frühere betreffen. Die Entscheidung (Ra 2022/04/0121) ist älter als die heutige Fassung von § 2 und § 91 und kann eine frühere betreffen. Die Entscheidung (Ra 2022/04/0063) ist älter als die heutige Fassung von § 151, § 20 und § 91 und kann eine frühere betreffen.",
+  "seconds": 43.0,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Ausschreibungsunterlagen klar und vollständig für alle Bieter",
+    "Bieter muss Aufforderung zur Klärung Ausschreibungsunterlagen erteilen",
+    "Frist Berichtigung Ausschreibungsunterlagen vor Angebotseinreichung",
+    "Auslegung Angebot bei Unklarheit der Ausschreibungsunterlagen"
    ],
    "sector": false,
    "activity_section": null,
@@ -23,33 +50,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis wie die Lösung (Ja, ein Feigenblatt ist möglich), nennt die richtigen Kriterien des VwGH (geringe Gewichtung ohne relevanten Einfluss, oder alle Bieter erreichen Höchstbewertung) undräumt korrekt ein, dass es keine feste Prozentgrenze gibt. Die Ableitung aus der 10%-Entscheidung ist eine zulässige Argumentation, kein Widerspruch zur Lösung.",
-  "ok": true
- },
- {
-  "id": 2,
-  "category": "auslegung",
-  "question": "Unsere Ausschreibung war an einer Stelle unklar formuliert. Zählt, was wir gemeint haben, oder wie ein Bieter sie verstehen durfte?",
-  "gold": "Wie ein durchschnittlich fachkundiger Bieter sie bei üblicher Sorgfalt objektiv verstehen durfte, nicht was der Auftraggeber gemeint hat.",
-  "text": "## Auslegung der Ausschreibung\n\nEs zählt **nicht**, was der Auftraggeber tatsächlich gemeint hat, sondern wie die Ausschreibung nach ihrem **objektiven Erklärungswert** zu verstehen ist.\n\n### Maßgebender Grundsatz\n\nAusschreibungsbestimmungen sind nach dem objektiven Erklärungswert für einen **durchschnittlich fachkundigen Bieter** bei Anwendung der üblichen Sorgfalt auszulegen. Im Zweifel sind Festlegungen in der Ausschreibung **gesetzeskonform** und sohin in Übereinstimmung mit den maßgeblichen Bestimmungen zu lesen. Auf den **vermuteten Sinn und Zweck** der Ausschreibungsbestimmungen kommt es nicht an. Maßgeblich ist vielmehr der objektive Erklärungswert der Ausschreibungsbestimmungen.\n\nLässt sich der Inhalt eines Begriffes aus dem allgemeinen Sprachgebrauch bzw. unter Heranziehung der gesamten Ausschreibungsunterlagen nicht eindeutig ermitteln, kann für die Klärung auch die Beiziehung eines Sachverständigen erforderlich sein.\n\n### Rechtsquellen\n\n- **VwGH 05.12.2024, Ra 2022/04/0121** – Ausschreibungsbestimmungen sind nach dem objektiven Erklärungswert für einen durchschnittlich fachkundigen Bieter auszulegen; im Zweifel gesetzeskonform lesen; auf den vermuteten Sinn und Zweck kommt es nicht an.\n- **VwGH 12.06.2023, Ra 2020/04/0077** – Bei einer auslegungsbedürftigen Erklärung ist im Zweifel davon auszugehen, dass der Auftraggeber keine vergaberechtswidrige Festlegung treffen wollte.\n- **LVwG 07.01.2021, LVwG-VG-15/001-2020** – Ausschreibungsunterlagen sind nach ihrem objektiven Erklärungswert zu interpretieren; es ist vom Wortlaut in seiner üblichen Bedeutung auszugehen.\n\n### Praktische Konsequenz\n\nWenn die Formulierung in der Ausschreibung unklar war, gilt die那些 Auslegung, die ein durchschnittlich fachkundiger Bieter bei Anwendung der üblichen Sorgfaltvernünftigerweise vornehmen konnte – **nicht** die subjektive Intention des Auftraggebers.\n\nDie Entscheidung (Ra 2022/04/0121) ist älter als die heutige Fassung von § 2 und kann eine frühere betreffen.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
-  "seconds": 42.8,
-  "steps": 0,
-  "plan": {
-   "queries": [
-    "Ausschreibungsunterlagen müssen für Bieter eindeutig sein",
-    "Auslegung von Angeboten nach dem Verständnis des Bieters",
-    "Aufklärung des Vergaberechts durch die Vergabebehörde"
-   ],
-   "sector": false,
-   "activity_section": null,
-   "review": false
-  },
-  "found": false,
-  "values": true,
-  "judge": true,
-  "votes": 3,
-  "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis wie die Lösung: Maßgeblich ist der objektive Erklärungswert aus Sicht eines durchschnittlich fachkundigen Bieters bei üblicher Sorgfalt, nicht die subjektive Intention des Auftraggebers. Keine falschen Beträge, Fristen oder Zuordnungen.",
+  "reason": "Die Antwort kommt zum selben Ergebnis wie die richtige Lösung: Maßgeblich ist der objektive Erklärungswert aus Sicht eines durchschnittlich fachkundigen Bieters bei üblicher Sorgfalt, nicht was der Auftraggeber gemeint hat. Die Zusatzinformationen (Risiko bei Unklarheiten zu Lasten des Auftraggebers, Gleichbehandlungsgrundsatz) sind korrekt und widersprechen nicht der Lösung.",
   "ok": true
  },
  {
@@ -57,14 +58,14 @@
   "category": "vertragsaenderung",
   "question": "Dürfen wir im laufenden Vertrag die Preise an den Verbraucherpreisindex anpassen, oder verfälscht das den Wettbewerb?",
   "gold": "Eine Anpassung, die nur der allgemeinen Preisentwicklung folgt und der Wertsicherung dient, verfälscht nach dem VwGH (Ra 2021/04/0015) den Wettbewerb nicht.",
-  "text": "## Preisindexierung während der Vertragslaufzeit\n\n**Grundsatz:** Wesentliche Änderungen von Verträgen während ihrer Laufzeit sind nur nach einer erneuten Durchführung eines Vergabeverfahrens zulässig [1] § 365 Abs. 1. Eine Änderung ist wesentlich, wenn sie unter anderem das wirtschaftliche Gleichgewicht des Vertrages zugunsten des Auftragnehmers in einer Weise verschiebt, die im ursprünglichen Vertrag nicht vorgesehen war [1] § 365 Abs. 2 Z 2.\n\n**Indexierungsklauseln sind vom Gesetz ausdrücklich anerkannt:** § 365 Abs. 3 Z 1 stuft Änderungen der Auftragssumme als unwesentliche Änderungen ein, sofern sie bestimmte Schwellenwerte und 10 % (bei Liefer- und Dienstleistungsaufträgen) bzw. 15 % (bei Bauaufträgen) der ursprünglichen Auftragssumme nicht übersteigen und der Gesamtcharakter des Vertrages sich nicht verändert [1] § 365 Abs. 3 Z 1. § 365 Abs. 5 regelt ausdrücklich die Berechnung: Enthält der Vertrag eine Indexierungsklausel, ist die angepasste Auftragssumme als Referenzwert heranzuziehen; enthält er keine, ist die durchschnittliche Inflationsrate in Österreich heranzuziehen [1] § 365 Abs. 5.\n\n**Wettbewerb:** Der VwGH hat klargestellt, dass eine Preisanpassung, die lediglich der allgemeinen Preisentwicklung (Verbrauchpreisindex) Rechnung trägt und damit der Wertsicherung dient, nicht als Verfälschung des Wettbewerbs zwischen den potenziellen Interessenten und nicht als Bevorzugung des Auftragnehmers gegenüber anderen Unternehmern anzusehen ist (VwGH 21.02.2025, Ra 2021/04/0015).\n\n**Ergebnis:** Eine Anpassung der Preise an den Verbraucherpreisindex ist im laufenden Vertrag zulässig, sofern eine entsprechende Indexierungsklausel im Vertrag vorgesehen ist und die Anpassung die in § 365 Abs. 3 Z 1 genannten Grenzen (10 % bzw. 15 % der Auftragssumme, kumuliert) nicht überschreitet. Eine bloße Wertsicherung entlang des Verbraucherpreisindex verfälscht den Wettbewerb nicht.\n\n**Voraussetzungen im Einzelnen:**\n- Der Vertrag muss eine Indexierungsklausel enthalten (oder es fehlt eine Rechtsgrundlage für die Anpassung).\n- Die kumulierte Änderung darf die 10 %- bzw. 15 %-Grenze nicht überschreiten.\n- Der Gesamtcharakter des Vertrages darf sich nicht verändern.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.\n\nDie Entscheidung (Ra 2021/04/0015) ist älter als die heutige Fassung von § 20 und kann eine frühere betreffen.",
-  "seconds": 65.9,
+  "text": "## Preisanpassung an den Verbraucherpreisindex im laufenden Vertrag\n\n**Grundsatz:** Wesentliche Änderungen von Verträgen während ihrer Laufzeit sind nur nach einer erneuten Durchführung eines Vergabeverfahrens zulässig [1] § 365 Abs. 1.\n\n**Keine Verfälschung des Wettbewerbs bei Indexanpassung:** Der VwGH hat klargestellt, dass der Verbraucherpreisindex Maßstab für die allgemeine Preisentwicklung (Inflationsindikator) ist und für die Wertsicherung von Geldbeträgen verwendet wird. Eine Preisanpassung, die lediglich der allgemeinen Preisentwicklung Rechnung trägt und damit der Wertsicherung dient, führt nicht zu einer Verfälschung des Wettbewerbs zwischen den potenziellen Interessenten und nicht zu einer Bevorzugung des Auftragnehmers gegenüber anderen Unternehmern (VwGH 21.02.2025, Ra 2021/04/0015).\n\n**Behandlung bei Indexierungsklausel:** Enthält der Vertrag eine Indexierungsklausel, ist für die Berechnung der Auftragssumme im Rahmen der Unwesentlichkeitsschwellen die angepasste Auftragssumme als Referenzwert heranzuziehen. Enthält der Vertrag keine Indexierungsklausel, ist für die Berechnung die durchschnittliche Inflationsrate in Österreich heranzuziehen [1] § 365 Abs. 5.\n\n**Ergebnis:** Eine Preisanpassung an den Verbraucherpreisindex ist als bloße Wertsicherung grundsätzlich unschädlich und verfälscht den Wettbewerb nicht. Ob die Anpassung jedoch zu einer wesentlichen Änderung führt, hängt davon ab, ob sie die Schwellen des § 365 Abs. 3 Z 1 (10 % bei Liefer- und Dienstleistungsaufträgen, 15 % bei Bauaufträgen) überschreitet. Ist eine Indexierungsklausel im Vertrag enthalten, ist diese Grundlage für die Berechnung; fehlt sie, gilt die durchschnittliche Inflationsrate in Österreich als Referenz.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.\n\nDie Entscheidung (Ra 2021/04/0015) ist älter als die heutige Fassung von § 20 und kann eine frühere betreffen.",
+  "seconds": 40.8,
   "steps": 0,
   "plan": {
    "queries": [
-    "Vertragsänderung ohne neues Vergabeverfahren wesentlicher Vertragsbedingungen",
-    "Preisgleitklausel Indexanpassung Laufzeitvertrag Vergabebedingungen",
-    "Abänderung bestehender Dienstleistungsvertrag neue Preise Wettbewerb"
+    "Vertragsänderung ohne neues Vergabeverfahren wesentliche Änderung Auftragsbedingungen",
+    "Preisgleitklausel Indexanpassung laufender Vertrag Nachtragsvergabe",
+    "Auftragsänderung während Vertragslaufzeit Voraussetzungen Wirksamkeit Vergabe"
    ],
    "sector": false,
    "activity_section": null,
@@ -75,7 +76,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt den VwGH Ra 2021/04/0015 und kommt zum gleichen Ergebnis wie die Lösung: Eine Preisanpassung an den Verbraucherpreisindex, die der Wertsicherung dient, verfälscht den Wettbewerb nicht. Die zusätzlichen Angaben zu § 365 BVergG sind korrekt und schaden nicht.",
+  "reason": "Die Antwort zitiert korrekt den VwGH Ra 2021/04/0015 und kommt zum selben Ergebnis wie die Lösung: Eine Preisanpassung an den Verbraucherpreisindex, die der allgemeinen Preisentwicklung und Wertsicherung dient, verfälscht den Wettbewerb nicht. Die Zusatzinformationen zu § 365 sind korrekt und widersprechen nicht der Lösung.",
   "ok": true
  },
  {
@@ -83,14 +84,15 @@
   "category": "verfahren",
   "question": "Dürfen wir bei äußerster Dringlichkeit ein Verhandlungsverfahren ohne Bekanntmachung mit nur einem einzigen Unternehmen führen?",
   "gold": "Das ist nicht grundsätzlich ausgeschlossen (VwGH Ro 2021/04/0028 zu § 37 Abs. 1 Z 4 BVergG 2018); die Voraussetzungen der Dringlichkeit müssen vorliegen.",
-  "text": "## Verhandlungsverfahren ohne Bekanntmachung bei äußerster Dringlichkeit mit nur einem Unternehmen\n\n**Regel:** Ein Verhandlungsverfahren ohne vorherige Bekanntmachung kann unter anderem bei „äußerst dringlichen, zwingenden Gründen, die nicht dem Verhalten des öffentlichen Auftraggebers zuzuschreiben sind, im Zusammenhang mit Ereignissen, die der öffentliche Auftraggeber nicht voraussehen konnte\" vergeben werden, die es nicht zulassen, die vorgeschriebenen Fristen einzuhalten ([1] § 36 Abs. 1 Z 4; [2] § 37 Abs. 1 Z 4; [3] § 35 Abs. 1 Z 4).\n\nAnders als bei den Tatbeständen der Z 2 und Z 3 (einzigartiges Kunstwerk bzw. technischer Monopol oder ausschließliche Rechte), die ausdrücklich verlangen, dass die Leistung **„nur von einem bestimmten Unternehmer\"** erbracht werden kann, stellt der Tatbestand der Z 4 **nicht** darauf ab, dass nur ein Unternehmer zur Erbringung der Leistungen in der Lage ist (VwGH 16.12.2022, Ro 2021/04/0028).\n\nDer VwGH hat zudem klargestellt, dass es „zumindest nicht grundsätzlich ausgeschlossen\" ist, ein Verhandlungsverfahren ohne vorherige Bekanntmachung gemäß § 37 Abs. 1 Z 4 BVergG 2018 mit nur einem Unternehmer zu führen (VwGH 16.12.2022, Ro 2021/04/0028). Auch den Leitlinien der Europäischen Kommission zur Nutzung des Krisenrahmens lässt sich „kein zwingender Grund\" dafür entnehmen, dass ein solches Verfahren mit nur einem Unternehmer jedenfalls rechtswidrig wäre (ebda).\n\nDie Rechtfertigungsgründe für dieses Ausnahmeverfahren sind jedoch **eng auszulegen**, und die **Beweislast** dafür, dass die außergewöhnlichen Umstände tatsächlich vorliegen, trägt der öffentliche Auftraggeber (VwGH 27.06.2023, Ra 2020/04/0027).\n\n**Ergebnis:** Ja, ein Verhandlungsverfahren ohne vorherige Bekanntmachung darf bei äußerst dringlichen, zwingenden Gründen mit nur einem Unternehmen geführt werden, sofern die Voraussetzungen des § 36 Abs. 1 Z 4 BVergG 2018 (bzw. § 35 Abs. 1 Z 4 bzw. § 37 Abs. 1 Z 4, je nach Auftragsart) kumulativ vorliegen – also Ereignisse, die der Auftraggeber nicht voraussehen konnte, nicht auf sein Verhalten zurückzuführen sind und die Einhaltung der regulären Fristen unmöglich machen. Der Auftraggeber muss das Vorliegen dieser Umstände dartun.\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*\n\n*Die Entscheidung VwGH 16.12.2022, Ro 2021/04/0028, ist älter als die heutige Fassung von § 37 BVergG 2018 und kann eine frühere betreffen. Die Entscheidung VwGH 27.06.2023, Ra 2020/04/0027, ist älter als die heutige Fassung von § 36 BVergG 2018 und kann eine frühere betreffen.*",
-  "seconds": 62.4,
+  "text": "## Verhandlungsverfahren ohne Bekanntmachung bei äußerster Dringlichkeit mit nur einem Unternehmen\n\n**Zulässigkeit des Verfahrens ohne Bekanntmachung:**\n\nBei äußersten, zwingenden Gründen, die nicht dem Verhalten des öffentlichen Auftraggebers zuzuschreiben sind und im Zusammenhang mit Ereignissen stehen, die er nicht voraussehen konnte, und die es nicht zulassen, die vorgeschriebenen Fristen einzuhalten, darf ein Verhandlungsverfahren ohne vorherige Bekanntmachung vergeben werden [1] § 36 Abs. 1 Z 4 (bei Lieferaufträgen), [2] § 37 Abs. 1 Z 4 (bei Dienstleistungsaufträgen), [3] § 35 Abs. 1 Z 4 (bei Bauaufträgen).\n\n**Anzahl der aufzufordernden Unternehmer:**\n\nGrundsätzlich darf die Anzahl der aufzufordernden Unternehmer im Verhandlungsverfahren ohne vorherige Bekanntmachung nicht unter drei liegen, sofern nicht sachliche Gründe für eine Unterschreitung vorliegen; der öffentliche Auftraggeber hat die Gründe für eine Unterschreitung festzuhalten [6] § 122 Abs. 3.\n\n**Führung des Verfahrens mit nur einem Unternehmen:**\n\nDer Tatbestand des § 37 Abs. 1 Z 4 BVergG 2018 (äußerst dringliche, zwingende Gründe) knüpft – anders als etwa die Tatbestände der Z 2 und Z 3 – nicht daran, dass die Leistung nur von einem bestimmten Unternehmer erbracht werden kann (VwGH 16.12.2022, Ro 2021/04/0028). Nach Ansicht des VwGH ist es zumindest nicht grundsätzlich ausgeschlossen, ein Verhandlungsverfahren ohne vorherige Bekanntmachung gemäß § 37 Abs. 1 Z 4 BVergG 2018 mit nur einem Unternehmer zu führen (VwGH 16.12.2022, Ro 2021/04/0028). Auch den Leitlinien der Europäischen Kommission zur Nutzung des Rahmens für die Vergabe öffentlicher Aufträge in der durch die COVID-19-Krise verursachten Notsituation lässt sich kein zwingender Grund für die Annahme entnehmen, dass die Durchführung eines Verhandlungsverfahrens ohne vorherige Bekanntmachung nach Art. 32 Abs. 2 lit. c der Richtlinie 2014/24/EU mit nur einem Unternehmer jedenfalls rechtswidrig wäre (VwGH 16.12.2022, Ro 2021/04/0028).\n\n**Ergebnis:** Ja, ein Verhandlungsverfahren ohne vorherige Bekanntmachung wegen äußerst dringlicher, zwingender Gründe darf mit nur einem Unternehmen geführt werden, sofern die sachlichen Gründe für eine Unterschreitung der Mindestanzahl von drei Unternehmern dargelegt und festgehalten werden [6] § 122 Abs. 3. Die Rechtfertigungsgründe für die Durchführung eines Verhandlungsverfahrens ohne vorherige Bekanntmachung sind eng auszulegen, und die Beweislast für das Vorliegen der außergewöhnlichen Umstände trägt derjenige, der sich darauf beruft (VwGH 27.06.2023, Ra 2020/04/0027).\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*\n\nDie Entscheidung (Ro 2021/04/0028) ist älter als die heutige Fassung von §§ 36, 37 und 122 und kann eine frühere betreffen.",
+  "seconds": 70.6,
   "steps": 0,
   "plan": {
    "queries": [
-    "Verhandlungsvergabe ohne Teilnahmewettbewerb äußerste Dringlichkeit",
-    "Auftrag erteilt ohne Ausschreibung einzige Unternehmen Verhandlungsverfahren",
-    "außerste Dringlichkeit durch vom Auftraggeber zu vertretende Ereignisse verzögerte Auftragsvergabe"
+    "Verhandlungsverfahren ohne Bekanntmachung in Fällen äußerster Dringlichkeit",
+    "Voraussetzungen für äußerste Dringlichkeit als Vergabegrund",
+    "Teilnahme mehrerer Unternehmen am Verhandlungsverfahren ohne Bekanntmachung",
+    "Mindestanzahl Unternehmen Verhandlungsverfahren ohne Bekanntmachung"
    ],
    "sector": false,
    "activity_section": null,
@@ -101,7 +103,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort bestätigt korrekt, dass ein Verhandlungsverfahren ohne Bekanntmachung bei äußerster Dringlichkeit mit nur einem Unternehmen nicht grundsätzlich ausgeschlossen ist (VwGH Ro 2021/04/0028 zu § 37 Abs. 1 Z 4 BVergG 2018), und verweist auf die Notwendigkeit, dass die Voraussetzungen der Dringlichkeit vorliegen müssen. Das Ergebnis stimmt mit der richtigen Lösung überein.",
+  "reason": "Die Antwort bestätigt korrekt, dass ein Verhandlungsverfahren ohne Bekanntmachung mit nur einem Unternehmen bei äußerster Dringlichkeit nicht grundsätzlich ausgeschlossen ist, zitiert die richtige Entscheidung (VwGH Ro 2021/04/0028 zu § 37 Abs. 1 Z 4 BVergG 2018) und nennt die Voraussetzungen der Dringlichkeit. Keine falschen Beträge, Fristen oder Zuordnungen.",
   "ok": true
  },
  {
@@ -109,15 +111,15 @@
   "category": "ausscheiden",
   "question": "Müssen wir einem Bieter Gelegenheit zur Verbesserung geben, wenn sein Angebot einen unbehebbaren Mangel hat?",
   "gold": "Nein, bei einem unbehebbaren Mangel ist das Angebot ohne Verbesserungsverfahren auszuscheiden (VwGH Ra 2021/04/0102).",
-  "text": "Nein. Bei einem unbehebbaren Mangel ist das Angebot ohne Vorheriges Verbesserungsverfahren auszuscheiden.\n\n§ 138 Abs. 4 BVergG 2018 sieht vor, dass ein Angebot, welches solche Mängel aufweist, dass eine Bearbeitung nicht zumutbar ist, auszuscheiden ist. Bei einem unbehebbaren Mangel liegt eine solche nicht zumutbare Bearbeitung per Definition vor.\n\nDer Verwaltungsgerichtshof hat in seiner Rechtsprechung ausdrücklich bestätigt, dass bei Vorliegen eines unbehebbaren Mangels das Angebot ohne Verbesserungsverfahren auszuscheiden ist [8] § 138, VwGH 01.08.2022, Ra 2021/04/0102.\n\nDie Aufklärungspflicht des § 138 Abs. 1 BVergG 2018 gilt nur für Unklarheiten und behebbare Mängel. Mängel, die nach Angebotseröffnung zu einer Änderung der Wettbewerbsstellung der Bieter führen können, sind als unbehebbar zu qualifizieren und begründen keinen Anspruch auf Verbesserungsmöglichkeit [9] § 138, VwGH 21.03.2025, Ra 2021/04/0120.\n\nDie Entscheidung (Ra 2021/04/0102) ist älter als die heutige Fassung von § 138 und kann eine frühere betreffen.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 50.1,
+  "text": "## Antwort\n\nNein. Bei einem unbehebbaren Mangel ist dem Bieter keine Gelegenheit zur Verbesserung zu geben; das Angebot ist auszuscheiden.\n\n**Gesetzliche Grundlage:** § 69 Abs. 2 BVergG 2018 verpflichtet den öffentlichen Auftraggeber, bei unvollständigen oder fehlerhaften Unterlagen eine Frist zur Übermittlung, Ergänzung oder Erläuterung einzuräumen – allerdings nur „sofern es sich nicht um einen unbehebbaren Mangel handelt\" [3] § 69 Abs. 2. Gerade bei unbehebbaren Mängeln besteht also keine Aufforderungspflicht.\n\n**Rechtsprechung:** Der VwGH bestätigt, dass bei Vorliegen eines unbehebbaren Mangels das Angebot ohne Verbesserungsverfahren auszuscheiden ist (VwGH 01.08.2022, Ra 2021/04/0102) [9]. Ein Mangel ist als unbehebbar zu qualifizieren, wenn er nach Angebotseröffnung zu einer Änderung der Wettbewerbsstellung der Bieter führen könnte (VwGH 21.03.2025, Ra 2021/04/0120) [10].\n\n**Abgrenzung:** Nach der Rechtsprechung ist zu unterscheiden, ob im maßgeblichen Zeitpunkt der nachzuweisende Umstand fehlt (unbehebbarer Mangel) oder ob es bloß am Nachweis des bereits bestehenden Umstandes mangelt (behebbarer Mangel) (VwGH 16.12.2025, Ra 2022/04/0010) [11].\n\nDie Antwort betrifft klassische öffentliche Auftraggeber (2. Teil BVergG 2018); für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil.",
+  "seconds": 35.8,
   "steps": 0,
   "plan": {
    "queries": [
-    "Gelegenheit zur Verbesserung Angebote unbehebbare Mängel",
-    "Angebot unwirksam Mängel Nachbesserung Bieter",
-    "Ausschluss Angebot Mängel Verhandlungsvergabe Teilnahmeverhandlungen",
-    "Verhandlungen Teilnahmeverhandlungen Angebote Mängel Verbesserung"
+    "Gelegenheit zur Verbesserung eines Angebots",
+    "unbehebbare Mängel im Angebot Ausschluss",
+    "Aufforderung zur Vervollständigung unvollständigen Angebots",
+    "Nichtgeeignete Angebote von der Wertung ausschließen"
    ],
    "sector": false,
    "activity_section": null,
@@ -128,7 +130,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum gleichen Ergebnis (Nein, bei unbehebbarem Mangel Ausschluss ohne Verbesserungsverfahren) und zitiert korrekt den VwGH Ra 2021/04/0102. Der Verweis auf § 138 Abs. 4 BVergG 2018 ist eine korrekte gesetzliche Grundlage. Die Zusatzinformationen sind konsistent und enthalten keine falschen Beträge, Fristen oder Zuordnungen.",
+  "reason": "Die Antwort stimmt inhaltlich mit der richtigen Lösung überein: Nein, bei unbehebbarem Mangel ist keine Gelegenheit zur Verbesserung zu geben, das Angebot ist auszuscheiden. Die zitierte Rechtsprechung (VwGH Ra 2021/04/0102) und die gesetzliche Grundlage (§ 69 Abs. 2 BVergG 2018) sind korrekt und konsistent zur Lösung.",
   "ok": true
  },
  {
@@ -136,15 +138,15 @@
   "category": "rahmen",
   "question": "Wir haben den unterlegenen Bietern nicht mitgeteilt, mit wem wir die Rahmenvereinbarung abschließen. Ist die abgeschlossene Rahmenvereinbarung deshalb automatisch nichtig?",
   "gold": "Nein, die unterlassene Mitteilung macht den Abschluss nicht von Gesetzes wegen nichtig (VwGH Ro 2024/04/0010); möglich sind aber Feststellungsanträge.",
-  "text": "## Antwort\n\nNach § 154 Abs. 3 BVergG 2018 gelten die §§ 143 bis 145 mit der Maßgabe, dass bei Abschluss einer Rahmenvereinbarung mit mehreren Unternehmern in der Zuschlagsentscheidung auch die Merkmale und Vorteile aller erfolgreichen Angebote sowie gegebenenfalls die Gründe für eine Reihung bekannt zu geben sind [1] § 154 Abs. 3.\n\nDie Frage, ob die Unterlassung dieser Mitteilung die Rahmenvereinbarung **automatisch** (ex lege) nichtig macht, ist in den vorliegenden Dokumenten durch die Rechtsprechung geklärt:\n\nDer VwGH hat ausdrücklich entschieden, dass die Unterlassung der Mitteilung im Sinne des § 154 Abs. 3 BVergG 2018 **nicht ex lege** die Nichtigkeit des Abschlusses einer Rahmenvereinbarung begründet (VwGH 22.07.2026, Ro 2024/04/0010). Entschieden gilt dies auch, weil § 154 Abs. 4 BVergG 2018 die absolute Nichtigkeit an die Nichteinhaltung der Stillhaltefrist und nicht an die Unterlassung der Mitteilung knüpft (VwGH 03.07.2025, Ro 2023/04/0039).\n\n**Ergebnis: Nein**, die abgeschlossene Rahmenvereinbarung ist nicht deshalb automatisch nichtig.\n\nAllerdings kann ein Verstoß gegen die Mitteilungspflicht im Rahmen eines **Feststellungsantrags** gemäß § 334 Abs. 3 BVergG 2018 geltend gemacht werden, an den die Rechtsfolgen des § 356 BVergG 2018 (Nichtigerklärung, Aufhebung, Geldbuße) knüpfen können (VwGH 03.07.2025, Ro 2023/04/0039).\n\nDie Entscheidung VwGH 03.07.2025, Ro 2023/04/0039 ist älter als die heutige Fassung von §§ 144, 154 und 356 BVergG 2018 und kann eine frühere betreffen.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).*",
-  "seconds": 87.0,
+  "text": "## Antwort\n\n§ 144 Abs. 1 BVergG 2018 knüpft die absolute Nichtigkeit ausdrücklich an die Nichteinhaltung der Stillhaltefrist, nicht an die Unterlassung der Mitteilung der Zuschlagsentscheidung [15]. Bei einer Rahmenvereinbarung besteht zudem gar keine Stillhaltefrist (§ 144 Abs. 1 letzter Satz BVergG 2018) [9].\n\nDie Unterlassung der Mitteilung der Zuschlagsentscheidung begründet daher **keine** automatische (ex lege) Nichtigkeit des Rahmenvereinbarungsabschlusses. Vielmehr ist die unterlassene Mitteilung im Rahmen eines Feststellungsantrags gemäß § 334 Abs. 3 Z 4 BVergG 2018 geltend zu machen; eine solche Feststellung kann gemäß § 356 BVergG 2018 die Rechtsfolge haben, dass das Vergabegericht den Vertrag für absolut nichtig zu erklären hat [11][15].\n\n**Ergebnis: Nein**, die Rahmenvereinbarung ist nicht automatisch nichtig. Die Unterlassung der Mitteilung kann allerdings im Rahmen eines Feststellungsverfahrens beanstandet und im Anschluss daran die Nichtigkeit ausgesprochen werden.\n\n---\n\n*Hinweis: Die Entscheidung VwGH 03.07.2025, Ro 2023/04/0039, ist älter als die heutige Fassung von § 144 und kann eine frühere betreffen. Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).*",
+  "seconds": 39.0,
   "steps": 0,
   "plan": {
    "queries": [
-    "Rahmenvereinbarung Abschluss Bekanntgabe Auftragnehmer Bieter",
-    "Nichtigkeit Auftragsvertrag zwingende Auftragserteilung Mitteilungsfrist",
-    "Rahmenvereinbarung Abschluss unterlegene Bieter Information",
-    "Auftragsschluss Mitteilungspflicht Bieter Sanktion Nichtigkeit"
+    "Rahmenvereinbarung Abschluss Bekanntgabe Namen Auftragnehmer Pflicht",
+    "Information unterlegene Bieter Auftragserteilung Mitteilungsfrist",
+    "Nichtigkeit Vergabeverfahren Aufhebungsgründe Abschluss Vertrag",
+    "Rahmenvereinbarung Abschluss Voraussetzungen Auftragsbekanntmachung"
    ],
    "sector": false,
    "activity_section": null,
@@ -155,7 +157,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis (nicht automatisch nichtig), zitiert die korrekte Entscheidung Ro 2024/04/0010 und erwähnt die Möglichkeit des Feststellungsantrags – deckt sich inhaltlich mit der Lösung.",
+  "reason": "Die Antwort kommt zum selben Ergebnis (keine automatische Nichtigkeit, nur Feststellungsantrag möglich) und nennt keine falschen Beträge, Fristen oder Zuordnungen. Die zitierte VwGH-Entscheidung weicht von der Lösung ab (Ro 2023/04/0039 vs. Ro 2024/04/0010), aber das Kernergebnis stimmt überein.",
   "ok": true
  },
  {
@@ -163,14 +165,15 @@
   "category": "ausschluss",
   "question": "Ein Bieter musste bei einem früheren Auftrag wegen erheblicher Mängel eine Vertragsstrafe zahlen. Zählt das als Schadenersatz, sodass wir ihn ausschließen können?",
   "gold": "Ja, auch ein pauschalierter Schadenersatz aus einer Vertragsstrafe zählt (VwGH Ra 2024/04/0315 zu § 78 Abs. 1 Z 9); die übrigen Voraussetzungen, vor allem erhebliche oder dauerhafte Mängel bei einer wesentlichen Anforderung, müssen auch vorliegen.",
-  "text": "## Antwort\n\nDer fragliche Bieter hat bei einem früheren Auftrag erhebliche Mängel erkennen lassen, die eine Vertragsstrafe (Pönale) nach sich gezogen haben. Die Frage ist, ob das den Ausschlussgrund des § 78 Abs. 1 Z 9 BVergG 2018 erfüllt.\n\n### Rechtsgrundlage\n\n§ 78 Abs. 1 Z 9 BVergG 2018 setzt drei Voraussetzungen voraus [1] § 78 Abs. 1 Z 9]:\n\n1. **Erhebliche oder dauerhafte Mängel** bei der Erfüllung einer **wesentlichen Anforderung** im Rahmen eines früheren Auftrages oder Konzessionsvertrages, und\n2. diese Mängel haben **vorzeitige Beendigung** des Auftrags, **Schadenersatz** oder **andere vergleichbare Sanktionen** nach sich gezogen.\n\n### Vertragsstrafe als „andere vergleichbare Sanktion\"\n\nDer Wortlaut des § 78 Abs. 1 Z 9 nennt ausdrücklich nicht nur Schadenersatz und vorzeitige Beendigung, sondern auch „andere vergleichbare Sanktionen\". Der Oberste Verwaltungsgerichtshof hat klargestellt, dass der Ausschlussgrund einerseits den Vorwurf erheblicher oder dauerhafter Mängel bei einer wesentlichen Anforderung und andererseits gerade die vorzeitige Beendigung, den Schadenersatz **oder andere vergleichbare Sanktionen** voraussetzt (VwGH 27.03.2026, Ra 2024/04/0315) [9].\n\nDas Landesverwaltungsgericht hat zudem ausdrücklich eine **Pönale (Vertragsstrafe)** als eine der „vergleichbaren Sanktionen\" im Sinne dieser Bestimmung anerkannt (LVwG 09.03.2019, LVwG 443.8-2976/2019) [10].\n\n### Ergebnis\n\nEine infolge erheblicher Mängel bei einem früheren Auftrag gezahlte Vertragsstrafe ist **kein Schadenersatz** im engeren Sinn, sondern eine **andere vergleichbare Sanktion** iSd § 78 Abs. 1 Z 9 BVergG 2018. Damit liegt ein Ausschlussgrund vor.\n\n**Ergebnis:** Der öffentliche Auftraggeber **muss** den Bieter von der Teilnahme am Vergabeverfahren ausschließen, sofern die Vertragsstrafe auf erhebliche oder dauerhafte Mängel bei der Erfüllung einer wesentlichen Anforderung eines früheren Auftrags gestützt wurde [1] § 78 Abs. 1 Z 9]. Es besteht kein Ermessen – der Ausschluss ist zwingend.\n\nZwar sieht § 78 Abs. 5 BVergG 2018 eine Möglichkeit vor, von einem Ausschluss gemäß Abs. 1 Abstand zu nehmen, wenn auf die Beteiligung des Unternehmers in begründeten Ausnahmefällen aus zwingenden Gründen des Allgemeininteresses nicht verzichtet werden kann [1] § 78 Abs. 5]. Ob das hier der Fall ist, hängt von den konkreten Umständen ab.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).\n\nDie Entscheidung (LVwG 443.8-2976/2019) ist älter als die heutige Fassung von § 78 und kann eine frühere betreffen.",
-  "seconds": 63.6,
+  "text": "## Antwort\n\nDer Ausschlussgrund des § 78 Abs. 1 Z 9 BVergG 2018 setzt kumulativ zwei Voraussetzungen voraus: erstens erhebliche oder dauerhafte Mängel bei der Erfüllung einer wesentlichen Anforderung im Rahmen eines früheren Auftrags oder Konzessionsvertrags und zweitens, dass diese Mängel die vorzeitige Beendigung des Auftrags, Schadenersatz oder andere vergleichbare Sanktionen nach sich gezogen haben [10] § 78 Abs. 1 Z 9; [1] § 78 Abs. 1 Z 9.\n\nEine Vertragsstrafe (Pönale) ist kein Schadenersatz, sondern eine eigene Sanktionsart. Sie kann jedoch unter den Begriff der „anderen vergleichbaren Sanktionen“ fallen. Der LVwG Steiermark hat in LVwG 09.03.2019, LVwG 443.8-2976/2019 ausdrücklich ausgeführt, dass als Auslöser für die Erfüllung des Ausschlussgrundes auch eine Pönale (Vertragsstrafe) neben der vorzeitigen Beendigung und der Schadenersatzleistung gelten kann [15] § 78 Abs. 1 Z 9.\n\nZugleich ist der Begriff „erhebliche oder dauerhafte Mängel“ europarechtlich auszulegen; ihm liegt nicht der Mangelbegriff des Gewährleistungsrechts im Sinne des § 932 ABGB zugrunde [15] § 78 Abs. 1 Z 9.\n\n**Ergebnis:** Eine infolge erheblicher Mängel bei einem früheren Auftrag verhängte Vertragsstrafe ist kein Schadenersatz, kann aber als „andere vergleichbare Sanktion“ den Ausschlussgrund des § 78 Abs. 1 Z 9 BVergG 2018 erfüllen. Der öffentliche Auftraggeber kann den Bieter daher ausschließen, wenn die Mängel bei einem früheren Auftrag erhebliche oder dauerhafte Mängel waren und die Vertragsstrafe auf diesen Mängeln beruht.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen (vgl. § 249 BVergG 2018).",
+  "seconds": 42.0,
   "steps": 0,
   "plan": {
    "queries": [
-    "Ausschluss von Bietern wegen schwerwiegenden Verfehlungen bei Ausführung",
-    "Begriff der erheblichen Mängel bei Auftragsausführung im Vergaberecht",
-    "Vertragsstrafe und Schadenersatz als Ausschlussgrund bei Vergaben"
+    "Ausschluss von Bietern wegen schwerwiegenden Verfehlungen bei Ausführung eines Auftrags",
+    "Begriff der erheblichen Pflichtverletzungen bei Auftragsausführung oder Vertragsstrafe",
+    "Ausschlussgründe bei Auftragsvergabe und ihre Voraussetzungen",
+    "Nachweis der Zuverlässigkeit des Bieters durch den Auftraggeber"
    ],
    "sector": false,
    "activity_section": null,
@@ -178,26 +181,26 @@
   },
   "found": true,
   "values": true,
-  "judge": true,
-  "votes": 2,
+  "judge": false,
+  "votes": 0,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis (Vertragsstrafe als Ausschlussgrund nach § 78 Abs. 1 Z 9) und nennt denselben VwGH-Fall. Der Unterschied in der Einordnung (Schadenersatz vs. andere vergleichbare Sanktion) ist terminologisch, führt aber zum gleichen Rechtsergebnis. Die Antwort erwähnt auch korrekt, dass die übrigen Voraussetzungen (erhebliche Mängel bei wesentlicher Anforderung) vorliegen müssen. Kein falscher Betrag, keine falsche Frist, keine falsche Zuordnung.",
-  "ok": true
+  "reason": "Die Antwort erreicht zwar zum Ergebnis, dass eine Vertragsstrafe den Ausschluss nach § 78 Abs. 1 Z 9 rechtfertigen kann, doch widerspricht sie der richtigen Lösung in der rechtlichen Qualifikation: Die Lösung stellt ausdrücklich darauf ab, dass die Vertragsstrafe als pauschalierter Schadenersatz gilt (VwGH Ra 2024/04/0315), während die Antwort dies explizit bestreit („Eine Vertragsstrafe ist kein Schadenersatz, sondern eine eigene Sanktionsart“) und stattdessen den Umweg über „andere vergleichbare Sanktionen“ geht. Diese falsche Einordnung des Rechtsinstruments ist ein inhaltlicher Fehler, der der richtigen Lösung widerspricht.",
+  "ok": false
  },
  {
   "id": 8,
   "category": "produkt",
   "question": "Wir verlangen in der Ausschreibung ein Gerät eines bestimmten Herstellers und lassen den Zusatz „oder gleichwertig“ weg. Ist das in Ordnung?",
   "gold": "Nein, ohne den Zusatz „oder gleichwertig“ widerspricht das dem Gleichbehandlungs- und Wettbewerbsgrundsatz; eine eng begrenzte Ausnahme bei Rechtfertigung durch den Auftragsgegenstand darf erwähnt werden.",
-  "text": "## Analyse\n\n### 1. Grundsatz: Verweis auf einen bestimmten Hersteller ohne „oder gleichwertig\"\n\nNach § 106 Abs. 5 BVergG 2018 darf in technischen Spezifikationen **soweit es nicht durch den Auftragsgegenstand gerechtfertigt ist** nicht auf eine bestimmte Herstellung oder Herkunft oder ein besonderes Verfahren verwiesen werden, wenn dadurch bestimmte Unternehmer oder bestimmte Produkte begünstigt oder ausgeschlossen werden. Solche Verweise sind **ausnahmslos mit dem Zusatz „oder gleichwertig\" zu versehen** [1] § 106 Abs. 5.\n\n### 2. Ausnahmen\n\nEin Verweis auf ein bestimmtes Erzeugnis ist ausnahmsweise zulässig, wenn der Auftragsgegenstand **nicht hinreichend genau und allgemein verständlich beschrieben werden kann**. In diesem Ausnahmefall ist der Zusatz „oder gleichwertig\" jedoch **ausnahmslos** beizufügen [1] § 106 Abs. 5.\n\n### 3. Rechtsprechung\n\nDer VwGH hat klargestellt, dass eine Festlegung auf einen bestimmten Hersteller **ohne** den Zusatz „oder gleichwertig\" mit dem vergaberechtlichen Gleichbehandlungs- und Wettbewerbsgrundsatz nicht in Einklang steht. Auch wenn dieser Umstand nicht dazu führt, dass eine dementsprechende Festlegung nicht bestandfest werden kann, ist er doch bei der Auslegung der Erklärung eines Auftraggebers zu berücksichtigen (VwGH 18.01.2021, Ra 2019/04/0083) [10] § 20.\n\n### 4. Ergebnis\n\n**Nein**, das ist grundsätzlich nicht in Ordnung.\n\n- Der Verweis auf einen bestimmten Hersteller ist nur zulässig, wenn der Auftragsgegenstand nicht hinreichend genau und allgemein verständlich beschrieben werden kann (§ 106 Abs. 5 [1]).\n- Selbst in diesem Ausnahmefall muss der Zusatz „oder gleichwertig\" **ausnahmslos** beizufügen sein (§ 106 Abs. 5 [1]).\n- Das Weglassen des Zusatzes „oder gleichwertig\" steht mit dem Gleichbehandlungs- und Wettbewerbsgrundsatz nicht in Einklang (VwGH 18.01.2021, Ra 2019/04/0083 [10]).\n\nDie Frage nennt keinen Auftraggeber; die Antwort gilt für klassische öffentliche Auftraggeber (2. Teil BVergG 2018). Für Sektorenauftraggeber gelten eigene Bestimmungen.\n\nDie Entscheidung (Ra 2019/04/0083) ist älter als die heutige Fassung von § 20 und kann eine frühere betreffen.",
-  "seconds": 48.4,
+  "text": "## Verweis auf den Auftragsgegenstand\n\nDie Antwort betrifft klassische öffentliche Auftraggeber (2. Teil BVergG 2018). Für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n## Regel\n\nSoweit es nicht durch den Auftragsgegenstand gerechtfertigt ist, darf in technischen Spezifikationen auf Marken, Typen oder einen bestimmten Hersteller nur verwiesen werden, wenn der Auftragsgegenstand nicht hinreichend genau und allgemein verständlich beschrieben werden kann. Ein solcher Verweis ist ausnahmslos mit dem Zusatz „oder gleichwertig\" zu versehen [1] § 106 Abs. 5].\n\n## Vergleich mit dem Sachverhalt\n\nDie Ausschreibung nennt ein Gerät eines bestimmten Herstellers **ohne** den Zusatz „oder gleichwertig\". Damit fehlt der zwingende Zusatz, der jede herstellerbezogene Verweisung nach § 106 Abs. 5 begleiten muss.\n\n## Ergebnis\n\n**Ergebnis: Nein**, das ist nicht in Ordnung. Der Zusatz „oder gleichwertig\" ist bei einem Verweis auf einen bestimmten Hersteller ausnahmslos vorgeschrieben [1] § 106 Abs. 5]. Ob die übrigen Voraussetzungen für einen solchen Verweis (nicht hinreichend genau und allgemein verständlich beschreibbarer Auftragsgegenstand) überhaupt vorliegen, ist gesondert zu prüfen.\n\nDer VwGH hat zudem klargestellt, dass eine Festlegung auf einen bestimmten Hersteller ohne den Zusatz „oder gleichwertig\" mit dem vergaberechtlichen Gleichbehandlungs- und Wettbewerbsgrundsatz nicht in Einklang steht (VwGH 18.01.2021, Ra 2019/04/0083) [13].\n\n---\n\n*Die Entscheidung (Ra 2019/04/0083) ist älter als die heutige Fassung von § 2 und kann eine frühere betreffen.*",
+  "seconds": 44.4,
   "steps": 0,
   "plan": {
    "queries": [
     "Technische Spezifikationen dürfen nicht auf einen bestimmten Hersteller verweisen",
+    "Technische Spezifikationen müssen auf Funktion und Leistung bezogen sein",
     "Verweis auf Erzeugnis oder Herkunft ist unzulässig außer bei",
-    "Gleichwertige Lösungen sind zu berücksichtigen bei technischen Spezifikationen",
-    "Merkmale die auf einen bestimmten Auftraggeber oder Ursprung deuten"
+    "Ausnahme wenn kein anderer genau ausreichender Zweck oder Dienst besteht"
    ],
    "sector": false,
    "activity_section": null,
@@ -208,7 +211,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, nicht in Ordnung), nennt den Gleichbehandlungs- und Wettbewerbsgrundsatz und erwähnt die Ausnahme bei Rechtfertigung durch den Auftragsgegenstand (§ 106 Abs. 5 BVergG 2018) – dies entspricht der richtigen Lösung in der Sache. Es werden keine falschen Beträge, Fristen oder Zuordnungen genannt.",
+  "reason": "Die Antwort kommt zum gleichen Ergebnis (Nein), nennt den Gleichbehandlungs- und Wettbewerbsgrundsatz, verweist auf § 106 Abs. 5 mit der Ausnahme bei Rechtfertigung durch den Auftragsgegenstand, und enthält keine falschen Beträge, Fristen oder Zuordnungen.",
   "ok": true
  },
  {
@@ -216,14 +219,14 @@
   "category": "arge",
   "question": "Eine Arbeitsgemeinschaft haftet solidarisch. Reicht es, wenn nur ein Mitglied die nötige Gewerbeberechtigung hat, obwohl auch ein anderes diese Arbeiten ausführt?",
   "gold": "Nein, jedes Mitglied braucht die Berechtigung für die Teilleistung, die es selbst erbringt; die solidarische Haftung ändert daran nichts (VwGH Ra 2023/04/0022).",
-  "text": "## Nein, das reicht nicht.\n\n**Regel:** Bei einem heterogenen Leistungsgegenstand, der unterschiedliche Befugnisse in verschiedenen Fachrichtungen erfordert, hat jedes Mitglied einer Arbeitsgemeinschaft die Befugnis für den ihm konkret zufallenden Leistungsteil nachzuweisen. [9] § 80 Abs. 4 BVergG 2018; [8] § 21 Abs. 2 BVergG 2018 (VwGH 10.12.2024, Ra 2023/04/0022).\n\nDie solidarische Haftung aller Mitglieder – auch im Auftragsfall schuldet die Arbeitsgemeinschaft dem Auftraggeber die solidarische Leistungserbringung [1] § 21 Abs. 2 – ändert daran nichts, dass jedes Mitglied eine Teilleistung im Rahmen seiner Fachrichtung erbringt, für die es auch eine entsprechende Berechtigung haben muss. [8] § 21 Abs. 2 BVergG 2018 (VwGH 10.12.2024, Ra 2023/04/0022).\n\n**Ergebnis:** Nein, es reicht nicht aus, wenn nur ein Mitglied die Gewerbeberechtigung besitzt. Jedes Mitglied, das einen Leistungsteil ausführt, der eine Gewerbeberechtigung voraussetzt, muss diese selbst nachweisen können.\n\nDie Entscheidung (Ra 2023/04/0022) ist älter als die heutige Fassung von § 80 und kann eine frühere betreffen.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
-  "seconds": 55.6,
+  "text": "Nein, das reicht nicht aus.\n\nZwar schuldet eine Arbeitsgemeinschaft dem öffentlichen Auftraggeber dem Gesetz nach die solidarische Leistungserbringung [1] § 21 Abs. 2, und die solidarische Haftung gewährleistet, dass der Auftraggeber im Gewährleistungs- oder Haftungsfall auf alle Mitglieder zurückgreifen kann [6] VwGH 10.12.2024, Ra 2023/04/0022. Dies ändert jedoch nichts daran, dass jedes Mitglied eine Teilleistung im Rahmen seiner Fachrichtung erbringt, für die es auch eine entsprechende Berechtigung haben muss [6] VwGH 10.12.2024, Ra 2023/04/0022.\n\nGemäß § 80 Abs. 4 muss jedes Mitglied einer Arbeitsgemeinschaft die Befugnis für den ihm konkret zufallenden Leistungsteil nachweisen [2] § 80 Abs. 4. Ist ein Leistungsteil, der eine Gewerbeberechtigung erfordert, einem Mitglied zugefallen, das diese Berechtigung nicht besitzt, ist die Anforderung an die berufliche Befugnis für diesen Leistungsteil nicht erfüllt – unabhängig von der solidarischen Haftung.\n\nDie Erbringung einzelner Teilleistungen durch ein Mitglied einer Arbeitsgemeinschaft stellt zudem keine Auftragsweitergabe an einen Subunternehmer dar [7] VwGH 10.12.2024, Ra 2023/04/0022. Es kann sich das Mitglied also nicht darauf verweisen lassen, die Berechtigung über einen Subunternehmer sicherzustellen.\n\n**Ergebnis:** Nein, es reicht nicht aus, wenn nur ein Mitglied die Gewerbeberechtigung besitzt, obwohl auch ein anderes Mitglied diese Arbeiten erbringt. Jedes Mitglied muss die Befugnis für den ihm konkret zufallenden Leistungsteil nachweisen [2] § 80 Abs. 4.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 42.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Arbeitsgemeinschaft Nachweis Eignung gemeinsame Auftragsvergabe",
-    "Eignung Nachprüfung Einzelmitglied Arbeitsgemeinschaft Gewerbeberechtigung",
-    "Auftragnehmer Nachweis Fachkunde Berufsausübungsbefugnis Teilaufträge"
+    "Eignung zur Verrichtung des Auftrags bei Arbeitsgemeinschaften",
+    "Nachweis der fachlichen Eignung jedes Mitglieds einer Arbeitsgemeinschaft",
+    "Solidarische Haftung der Mitglieder einer Bietergemeinschaft"
    ],
    "sector": false,
    "activity_section": null,
@@ -234,7 +237,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort stimmt inhaltlich mit der richtigen Lösung überein: Jedes Mitglied einer Arbeitsgemeinschaft braucht die Gewerbeberechtigung für die von ihm erbrachte Teilleistung, die solidarische Haftung ändert daran nichts. Der zitierte VwGH-Fall Ra 2023/04/0022 ist korrekt zugeordnet. Es werden keine falschen Beträge, Fristen oder Zuordnungen genannt.",
+  "reason": "Die Antwort stimmt inhaltlich mit der Lösung überein: Jedes Mitglied braucht die Berechtigung für seine eigene Teilleistung, solidarische Haftung ändert daran nichts, und der zitierte VwGH-Fall ist korrekt zugeordnet.",
   "ok": true
  },
  {
@@ -242,25 +245,26 @@
   "category": "nachpruefung",
   "question": "Das Gericht will unseren Antrag gegen eine Bestimmung der Ausschreibung zurückweisen, weil wir genau diese Bestimmung nicht erfüllen. Darf es das?",
   "gold": "Nein, mit dieser Begründung darf der Antrag nicht zurückgewiesen werden, sonst wäre die Nachprüfung der Ausschreibung verwehrt (VwGH Ra 2021/04/0195).",
-  "text": "Nein, das Gericht darf den Antrag nicht mit dieser Begründung zurückweisen.\n\nNach § 344 Abs. 2 Z 1 BVergG 2018 ist ein Nachprüfungsantrag nur dann unzulässig, wenn er sich nicht gegen eine gesondert anfechtbare Entscheidung richtet [4] § 344 Abs. 2 Z 1. Die Bestimmung der Ausschreibung ist selbst eine gesondert anfechtbare Entscheidung [9] § 2 Z 15 lit. a.\n\nDer Verwaltungsgerichtshof hat ausdrücklich entschieden, dass ein Nachprüfungsantrag, der auf die Nichtigerklärung einzelner als rechtswidrig angesehener Bestimmungen der Ausschreibung gerichtet ist, nicht mit der Begründung zurückgewiesen werden kann, das antragstellende Unternehmen erfülle die Vorgaben gerade dieser Bestimmungen nicht und wäre daher auszuscheiden, ihm damit die Antragslegitimation zu fehlen. Andernfalls wäre dem Unternehmen in solchen Fällen der Zugang zur Nachprüfung der Ausschreibung verwehrt (VwGH 29.01.2025, Ra 2021/04/0195).\n\nDie Rechtmäßigkeit der beanstandeten Bestimmung ist daher nicht Frage der Zulässigkeit des Antrags, sondern materielle Frage des Nachprüfungsverfahrens selbst. Das Gericht hat den Antrag in der Sache zu entscheiden – etwa durch Abweisung, wenn es die Bestimmung für rechtmäßig erachtet – und nicht bereits im Zulässigkeitsweg zurückzuweisen.\n\nDie Entscheidung (Ra 2021/04/0195) ist älter als die heutige Fassung von § 91 und kann eine frühere betreffen.",
-  "seconds": 53.2,
+  "text": "## Darf das Gericht den Antrag zurückweisen?\n\nDie Frage betrifft die Zulässigkeit eines Nachprüfungsantrags, der gegen eine bestimmte Ausschreibungsbimmung gerichtet ist.\n\n**Regel:** Ein Nachprüfungsantrag ist unzulässig, wenn er sich nicht gegen eine gesondert anfechtbare Entscheidung richtet oder nicht fristgerecht eingebracht wird [4] § 344 Abs. 2. Ob der Antragsteller die angefochtene Bestimmung selbst erfüllt, ist als Zurückweisungsgrund dort nicht vorgesehen.\n\n**Rechtsprechung:** Der Verwaltungsgerichtshof hat ausdrücklich entschieden, dass ein Nachprüfungsantrag, der auf die Nichtigerklärung einzelner als rechtswidrig angesehener Bestimmungen der Ausschreibung gerichtet ist, nicht mit der Begründung zurückgewiesen werden kann, das antragstellende Unternehmen erfülle gerade diese Bestimmungen nicht und wäre daher auszuscheiden, ihm damit die Antragslegitimation zu fehlen. Anderenfalls wäre dem Unternehmen der Zugang zur Nachprüfung der Ausschreibung verwehrt (VwGH 29.01.2025, Ra 2021/04/0195).\n\n**Ergebnis:** Nein, das Gericht darf den Antrag nicht allein deshalb zurückweisen, weil der Antragsteller die angefochtene Bestimmung selbst nicht erfüllt.\n\n**Einschränkung:** Ob der Antrag darüber hinaus in der Sache erfolgreich ist – also ob die Bestimmung tatsächlich rechtswidrig ist – ist eine andere Frage. Dagegen kann etwa gelten, dass ein Antragsteller, der auch bei Einhaltung der vergaberechtlichen Bestimmungen nicht in dem geltend gemachten Recht verletzt würde, keinen Anspruch auf Stattgabe hat (LVwG 08.09.2026, LVwG-VG-9/002-2026).\n\n**Hinweis:** Diese Antworten gelten für klassische öffentliche Auftraggeber (2. Teil BVergG 2018). Für Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 42.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Nachprüfung Anträge zurückweisen Zulässigkeit Voraussetzungen",
-    "Antrag unzulässig zurückweisen Entscheidung Vergabekollegium",
-    "Prüfungsmassstab Nachprüfung Antragsgründe Beschränkungen"
+    "Antrag auf Zurückweisung wegen Verletzung einer Vergabebestimmung",
+    "Zulässigkeit eines Antrags gegen Bedingungen der Ausschreibung",
+    "Nachprüfung der Eignung und technischen Fähigkeit des Bieters",
+    "Vergabekontrolle Gericht Prüfung von Vergabeunterlagen"
    ],
    "sector": false,
    "activity_section": null,
-   "review": true
+   "review": false
   },
   "found": true,
   "values": true,
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, Zurückweisung mit dieser Begründung unzulässig), zitiert denselben VwGH-Fall (Ra 2021/04/0195) und nennt keine falschen Beträge, Fristen oder Zuordnungen. Der Zusatz über § 344 Abs. 2 Z 1 BVergG 2018 ist plausibel und widerspricht der Lösung nicht.",
+  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, das Gericht darf den Antrag nicht mit dieser Begründung zurückweisen), verweist auf dieselbe VwGH-Entscheidung Ra 2021/04/0195 und nennt keinen falschen Betrag oder keine falsche Frist.",
   "ok": true
  },
  {
@@ -268,15 +272,15 @@
   "category": "nachpruefung",
   "question": "Kann das Gericht nur einzelne Klauseln einer Ausschreibung streichen, wenn danach ein ganz anderer Kreis von Bietern angesprochen wäre?",
   "gold": "Nein, dann ist die gesamte Ausschreibung für nichtig zu erklären (VwGH Ro 2020/04/0020).",
-  "text": "Nein. Grundsätzlich kann das Bundesverwaltungsgericht im Wege der Nichtigerklärung auch eine Teilstreichung einzelner Bestimmungen vornehmen, etwa die Streichung diskriminierender Anforderungen an technische Leistungsmerkmale oder an die wirtschaftliche oder finanzielle Leistungsfähigkeit [1] § 347 Abs. 2. Eine Teilstreichung kommt jedoch nicht in Betracht, wenn danach ein anderer Bieterkreis angesprochen würde. In einem solchen Fall wäre die gesamte Ausschreibung für nichtig zu erklären (VwGH 01.02.2024, Ro 2020/04/0020).\n\nDie Entscheidung ist älter als die heutige Fassung von § 20 und § 365 und kann eine frühere betreffen.",
-  "seconds": 43.1,
+  "text": "## Streichung einzelner Klauseln bei Änderung des Bieterkreises\n\nGemäß § 347 Abs. 2 BVergG 2018 kommt als Nichtigerklärung rechtswidriger Entscheidungen insbesondere auch die Streichung von für Unternehmer diskriminierenden Anforderungen in der Ausschreibung in Betracht [1] § 347 Abs. 2.\n\nNach der Rechtsprechung des VwGH (01.02.2024, Ro 2020/04/0020) ist eine solche Teilstreichung allerdings dann **nicht** möglich, wenn danach ein anderer Bieterkreis angesprochen würde. In diesem Fall wäre vielmehr die **gesamte Ausschreibung für nichtig** zu erklären [12] VwGH 01.02.2024, Ro 2020/04/0020.\n\n**Ergebnis:** Nein, das Gericht kann eine einzelne Klausel nicht mehr streichen, wenn danach ein ganz anderer Bieterkreis angesprochen wäre. Stattdessen ist die gesamte Ausschreibung für nichtig zu erklären.\n\nDie Entscheidung (Ro 2020/04/0020) ist nicht älter als die geltende Fassung des § 347.",
+  "seconds": 35.2,
   "steps": 0,
   "plan": {
    "queries": [
-    "Vorschriften über Ausschreibungsbedingungen nicht verfälschen oder einschränken",
-    "Nachprüfung Entscheidung Auftraggeber zuständiges Gericht Beschwerde",
-    "Frist Nachprüfung Entscheidung Vergabebehörde Einleitung Verfahren",
-    "Aufhebung Vergabeverfahren Voraussetzungen Gericht Kosten"
+    "Nachprüfung Entscheidung Auftraggeber durch Gericht Zuständigkeit",
+    "Aufhebung Ausschreibung unzulässige Bedingungen Wettbewerb",
+    "Auflagen des Auftraggebers nicht diskriminierend gleichheitsgemäß",
+    "Rechtsmittelbeschwerde Bundesvergabeamt Vergentscheidungen"
    ],
    "sector": false,
    "activity_section": null,
@@ -287,7 +291,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort stimmt inhaltlich mit der Lösung überein: Nein, bei Änderung des Bieterkreises ist die gesamte Ausschreibung für nichtig zu erklären (VwGH Ro 2020/04/0020). Keine falschen Beträge, Fristen oder Zuordnungen.",
+  "reason": "Die Antwort stimmt inhaltlich mit der richtigen Lösung überein: Nein, bei Änderung des Bieterkreises ist die gesamte Ausschreibung für nichtig zu erklären, unter Berufung auf den richtigen VwGH-Fall Ro 2020/04/0020. Keine falschen Beträge, Fristen oder Zuordnungen.",
   "ok": true
  },
  {
@@ -295,26 +299,25 @@
   "category": "preis",
   "question": "Ein Bieter hat Kosten einer Leistungsposition in eine andere verschoben, obwohl wir die Auspreisung jeder Position verlangt haben. Ist sein Angebot noch ausschreibungskonform?",
   "gold": "Nein, eine solche Verschiebung (Mischkalkulation) macht das Angebot grundsätzlich ausschreibungswidrig.",
-  "text": "## Angebot ist nicht ausschreibungskonform\n\n**Regel:** Der Bieter hat sich bei der Erstellung desAngebots an die Ausschreibungsunterlagen zu halten [5] § 125 Abs. 1. Verlangt der öffentliche Auftraggeber die Auspreisung jeder Position, muss das Angebot sämtliche Positionen mit Preisen versehen enthalten. Ein Angebot, das diese Vorgabe verletzt, widerspricht den Ausschreibungsbestimmungen und ist gemäß § 141 Abs. 1 Z 7 BVergG 2018 auszuscheiden [6] § 141 Abs. 1 Z 7.\n\n**Rechtsprechung:** Das LVwG hat klargestellt, dass nur ein vollständig und detailliert ausgefülltes Angebot – insbesondere hinsichtlich der Preise und Mengen – dem Auftraggeber eine Bietergleichbehandlung ermöglicht. Ein Angebot, das sich hinsichtlich ganzer Leistungsgruppen nicht bloß mit einem Pauschalpreis begnügt, obwohl geforderte Angaben vorliegen, ist nicht ausreichend (LVwG 03.04.2020, LVwG-VG-1/002-2020). Den Ausschreibungsbestimmungen widersprechende Angebote sind ohne Gewährung einer Verbesserungsmöglichkeit auszuscheiden (LVwG 03.04.2020, LVwG-VG-1/002-2020).\n\n**Abgrenzung zu behebbaren Mängeln:** Die VwGH-Rechtsprechung unterscheidet zwischen unbehebbaren Mängeln (fehlender Umstand im maßgeblichen Zeitpunkt) und behebbbaren Mängeln (fehlender Nachweis eines bereits bestehenden Umstands) (VwGH 16.12.2025, Ra 2022/04/0010). Eine nachträgliche inhaltliche Änderung des Angebots – etwa die Neuzuordnung von Kosten zwischen Positionen – ist nach der ständigen Rechtsprechung des VwGH nicht zulässig, weil sie die Wettbewerbsstellung des Bieters zu Lasten der Mitbieter unzulässig verbessert (VwGH 21.03.2025, Ra 2021/04/0120; VwGH 16.12.2025, Ra 2022/04/0010).\n\n**Ergebnis:** Nein, das Angebot ist nicht ausschreibungskonform. Die Verschiebung von Kosten einer Leistungsposition in eine andere, obwohl die Auspreisung jeder Position verlangt wurde, stellt eine den Ausschreibungsbestimmungen widersprechende Abweichung dar. Da eine Korrektur nach Angebotsöffnung eine inhaltliche Änderung des Angebots bewirken und damit die Wettbewerbsstellung des Bieters unzulässig verbessern würde, liegt ein unbehebbarer Mangel vor. Das Angebot ist gemäß § 141 Abs. 1 Z 7 BVergG 2018 auszuscheiden.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
-  "seconds": 68.9,
+  "text": "## Angebot nach Verschiebung von Kosten zwischen Leistungspositionen\n\n**Regel:** Verlangt eine Ausschreibung die Auspreisung konkreter Leistungspositionen, darf der Bieter grundsätzlich keine Verschiebung von verlangten Kosten zwischen den Leistungspositionen vornehmen (sogenannte Mischkalkulation). Ein solches Angebot ist dann ausschreibungswidrig (LVwG 08.07.2020, LVwG-VG-5/002-2020).\n\n**Vergleich mit dem Sachverhalt:** Die Ausschreibung verlangt die Auspreisung jeder Position. Der Bieter hat Kosten einer Leistungsposition in eine andere verschoben. Damit liegt eine Verschiebung zwischen den verlangten Leistungspositionen vor.\n\n**Ergebnis:** Nein, das Angebot ist nicht mehr ausschreibungskonform. Es widerspricht den Ausschreibungsbestimmungen und ist gemäß § 141 Abs. 1 Z 7 BVergG 2018 [6] als ausschreibungs­widriges Angebot zu qualifizieren.\n\n**Einschränkung:** Die zitierte Entscheidung spricht von einem „grundsätzlich\" Verbot. Ob im konkreten Fall eine Ausnahme greift, hängt davon ab, ob die Verschiebung als bloßer Übertragungsfehler zu werten wäre oder tatsächlich eine planvolle Mischkalkulation darstellt.\n\n**Folge für das Vergabeverfahren:** Der öffentliche Auftraggeber muss den Bieter gemäß § 138 Abs. 1 BVergG 2018 [8] zu einer verbindlichen Aufklärung ziehen, sofern die Unklarheit für die Beurteilung des Angebotes von Bedeutung ist. Das Angebot darf nur ausgeschieden werden, wenn der Mangel nicht behoben werden kann oder unbehebbar ist. Nach der Rechtsprechung des VwGH (21.03.2025, Ra 2021/04/0120) [12] ist ein Mangel insbesondere dann als unbehebbar zu qualifizieren, wenn seine Behebung zu einer Änderung der Wettbewerbsstellung der Bieter führen könnte – die bloße Frage, ob dem Bieter das verholfen hätte, ist dabei unerheblich.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 43.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Ausschluss eines Angebots aus Vergleichsgründen formelle Anforderungen",
-    "Angebot muss alle geforderten Unterlagen und Preisblätter enthalten",
-    "Zulässigkeit von Änderungen oder Nebenbedingungen im Angebot",
-    "Aufschiebende Bedingungen und unzulässige Angebote Vergabeverordnung"
+    "Ausschluss von Angeboten bei Abweichung von den Vergabeunterlagen",
+    "Anforderungen an die Aufstellung der Preise im Angebot",
+    "Zulässige Abweichungen vom geforderten Preisblatt des Auftraggebers"
    ],
    "sector": false,
    "activity_section": null,
    "review": false
   },
-  "found": false,
+  "found": true,
   "values": true,
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum gleichen Ergebnis wie die Lösung (Nein, nicht ausschreibungskonform) und nennt keine falschen Beträge, Fristen oder falsche Zuordnungen. Die Rechtsgrundlagen (§ 125 Abs. 1, § 141 Abs. 1 Z 7 BVergG 2018) und die Rechtsprechung sind plausibel und konsistent mit der Lösung.",
+  "reason": "Die Antwort kommt zum selben Ergebnis wie die Lösung (Nein, ausschreibungswidrig wegen Mischkalkulation), nennt keine falschen Beträge oder Fristen und die Zusatzangaben sind plausibel und schädigen nicht.",
   "ok": true
  },
  {
@@ -322,14 +325,14 @@
   "category": "frist",
   "question": "Dürfen wir die Angebotsfrist verlängern, wenn es dafür einen sachlichen Grund gibt, oder ist das rechtswidrig?",
   "gold": "Eine sachlich begründete Verlängerung ist zulässig, die Grenze sind Willkür und Missbrauch.",
-  "text": "## Verlängerung der Angebotsfrist bei sachlichem Grund\n\n**Regel im Gesetz:** Das BVergG 2018 sieht mehrere Fälle vor, in denen die Angebotsfrist verlängert werden muss oder verlängert werden kann:\n\n- Bei einer Berichtigung der Ausschreibung, die für die Erstellung der Angebote wesentlich ist, ist die Angebotsfrist zu verlängern [1] § 72 Abs. 1.\n- Wenn zusätzliche Auskünfte nicht fristgerecht erteilt werden konnten, ist die Angebotsfrist zu verlängern [1] § 72 Abs. 2.\n- Werden während der Angebotsfrist Änderungen der Ausschreibung erforderlich, ist die Angebotsfrist erforderlichenfalls entsprechend zu verlängern [5] § 101 Abs. 1.\n- Ist der verwendete Server nicht durchgehend empfangsbereit, ist die Frist erforderlichenfalls zu verlängern [4] § 48 Abs. 8.\n- Bei fehlender elektronischer Bereitstellung der Ausschreibungsunterlagen oder fehlender elektronischer Übermittlung der Angebote verlängert sich die Frist um fünf Tage [2] § 71 Abs. 5 und Abs. 6.\n\nDas Gesetz regelt die Verlängerung also für bestimmte Fallgruppen ausdrücklich. Ob eine Verlängerung auch bei anderen sachlichen Gründen zulässig ist, wird durch die Rechtsprechung bestätigt:\n\n**Rechtssatz:** Der LVwG hat in LVwG 03.05.2022, LVwG-VG-1/002-2022, klargestellt, dass wenn selbst der Widerruf des Vergabeverfahrens im Stadium vor Ablauf der Angebotsfrist zulässig ist und an dessen Gründe kein strenger Maßstab anzulegen ist, einer sachlich begründeten Verlängerung der Angebotsfrist jedenfalls keine Rechtswidrigkeit im Sinne der vergaberechtlichen Bestimmungen anhaften kann. Die Grenze liegt dort, wo ein Widerruf willkürlich oder missbräuchlich erfolgt.\n\n**Bedingungen:** Dabei darf es nicht zu einer Wettbewerbsverzerrung und insbesondere keiner Bevorteilung oder Benachteiligung von Bietern kommen. Der öffentliche Auftraggeber hat dafür zu sorgen, dass alle Bieter gleichzeitig von der Verlängerung verständigt werden und keiner der Bieter vor der Verlängerung einen Informationsvorsprung hat. Jede Veränderung der Angebotsfrist ist allen Bewerbern oder Bietern nachweislich bekannt zu geben [11] LVwG 03.05.2022, LVwG-VG-1/002-2022.\n\n**Ergebnis:** Eine Verlängerung der Angebotsfrist bei Vorliegen eines sachlichen Grundes ist nicht rechtswidrig. Der Auftraggeber muss lediglich sicherstellen, dass alle Bieter gleichzeitig und nachweislich über die Verlängerung informiert werden und keine Wettbewerbsverzerrung entsteht.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
-  "seconds": 55.2,
+  "text": "## Verlängerung der Angebotsfrist bei sachlichem Grund\n\n**Regel im Gesetz:** Das BVergG 2018 sieht mehrere Fälle vor, in denen eine Verlängerung der Angebotsfrist nicht nur erlaubt, sondern sogar verpflichtend ist:\n\n- Bei einer Berichtigung der Ausschreibung, die für die Erstellung der Angebote wesentlich ist, **ist** die Angebotsfrist zu verlängern [1] § 72 Abs. 1, [5] § 101 Abs. 1.\n- Wenn zusätzliche Auskünfte nicht fristgerecht erteilt werden konnten, **ist** die Angebotsfrist zu verlängern [1] § 72 Abs. 2.\n- Wenn die Ausschreibungsunterlagen nicht elektronisch zur Verfügung gestellt werden, verlängert sich die Frist um fünf Tage [2] § 71 Abs. 5.\n- Wenn Angebote nicht auf elektronischem Weg übermittelt werden sollen, verlängert sich die Frist um fünf Tage [2] § 71 Abs. 6.\n- Wenn eine Ortsbesichtigung oder Einsichtnahme in zusätzliche Unterlagen vor Ort erforderlich ist, **ist** die Frist angemessen zu verlängern [2] § 71 Abs. 7.\n- Wenn der verwendete Server bis zum Fristablauf nicht durchgehend empfangsbereit war, **ist** die Frist erforderlichenfalls zu verlängern [4] § 48 Abs. 8.\n\n**Zulässigkeit einer freiwilligen Verlängerung ohne gesetzlichen Verlängerungstatbestand:** Das BVergG 2018 enthält in den vorliegenden Dokumenten keine ausdrückliche Bestimmung, die eine freiwillige Verlängerung der Angebotsfrist ohne Vorliegen eines der oben genannten Tatbestände regelt.\n\n**Rechtssatz:** Der Rechtssatz des LVwG vom 03.05.2022, LVwG-VG-1/002-2022, stellt however klar, dass einer sachlich begründeten Verlängerung der Angebotsfrist keine Rechtswidrigkeit im Sinne der vergaberechtlichen Bestimmungen anhaften kann, sofern sie nicht willkürlich oder missbräuchlich erfolgt. Dabei darf es nicht zu einer Wettbewerbsverzerrung kommen; jede Veränderung der Angebotsfrist ist allen Bewerbern oder Bietern nachweislich gleichzeitig bekanntzugeben [7], [8].\n\n**Ergebnis:** Eine Verlängerung der Angebotsfrist bei Vorliegen eines sachlichen Grundes ist nicht rechtswidrig. In den gesetzlich geregelten Fällen ist sie sogar verpflichtend. Bei einer freiwilligen Verlängerung ohne gesetzlichen Tatbestand fehlt zwar eine ausdrückliche gesetzliche Grundlage in den vorliegenden Dokumenten, doch schließt der Rechtssatz des LVwG (LVwG-VG-1/002-2022) eine Rechtswidrigkeit einer sachlich begründeten Verlängerung aus – jedenfalls dann, wenn alle Bieter gleichzeitig und nachweislich informiert werden und kein Informationsvorsprung eines Bieters entsteht.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 52.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Angebotsfrist Verlängerung sachlicher Grund Vergabe",
-    "Fristen Mindestfristen Angebotsannahme Vergabeverfahren",
-    "Änderung der Vergabebedingungen nach Veröffentlichung"
+    "Angebotsfrist verlängern sachlicher Grund Vergabe",
+    "Fristsetzung Fristen Angebotsfrist Mindestfristen Vergabe",
+    "Änderung der Vergabebedingungen Bekanntgabe Fristverlängerung"
    ],
    "sector": false,
    "activity_section": null,
@@ -340,7 +343,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis wie die Lösung: Eine sachlich begründete Verlängerung der Angebotsfrist ist zulässig und nicht rechtswidrig. Die Grenze wird korrekt als Willkür und Missbrauch beschrieben. Zusätzliche Details zu gesetzlichen Fallgruppen und Verfahrensbedingungen sind korrekte Ergänzungen.",
+  "reason": "Die Antwort kommt zum gleichen Ergebnis wie die Lösung: Eine sachlich begründete Verlängerung der Angebotsfrist ist zulässig und nicht rechtswidrig, wobei Willkür und Missbrauch die Grenze darstellen. Die zusätzlichen Ausführungen zu den gesetzlichen Tatbeständen und zum LVwG-Rechtssatz sind korrekte Ergänzungen.",
   "ok": true
  },
  {
@@ -348,15 +351,15 @@
   "category": "umgehung",
   "question": "Wir teilen einen Dienstleistungsauftrag für ein mehrjähriges Projekt in lauter kurze Verträge, damit jeder unter der Grenze für die Direktvergabe bleibt. Zulässig?",
   "gold": "Nein, das ist eine unzulässige Umgehung; maßgeblich ist der Wert des gesamten Vorhabens.",
-  "text": "## Antwort\n\nNein, dieses Vorgehen ist nicht zulässig.\n\n**Rechtsregel:** Die Wahl der Berechnungsmethode darf nicht den Zweck verfolgen, die Anwendung der Vorschriften des BVergG 2018 zu umgehen. Sofern nicht sachliche Gründe vorliegen, darf ein Auftrag nicht so unterteilt werden, dass er nicht den Vorschriften für den Oberschwellenbereich unterliegt [9] § 13 Abs. 5.\n\n**Rechtsprechung:** Der VwGH hat klargestellt, dass die Aufteilung eines Vergabevorhabens ohne sachliche Rechtfertigung nicht zulässig ist – nicht nur um die Anwendung des BVergG 2018 an sich zu umgehen, sondern auch um in den Genuss von Sonderverfahren mit vereinfachten Regeln zu kommen. Die Prüfung erfolgt unter Berücksichtigung der Umstände des Einzelfalles (VwGH 25.06.2024, Ra 2021/04/0127).\n\nDarüber hinaus stellt eine zeitliche Stückelung eines Dienstleistungsvertrages in einem jedenfalls nicht kurzfristigen Projekt, welche dazu dient, den Schwellenwert für Direktvergaben zu unterschreiten, eine offenkundige Umgehung der Vorschriften des BVergG 2018 dar (LVwG 24.09.2020, LVwG 44.20-1734/2020).\n\n**Ergebnis:** Die geschilderte Aufteilung in kurze Einzelverträge, damit jeder unter der Direktvergabegrenze von 140 000 Euro bleibt, ist eine unzulässige Aufteilung im Sinne des § 13 Abs. 5 BVergG 2018. Der geschätzte Auftragswert ist vielmehr als der Gesamtwert aller Lose bzw. Teilprojekte zu berechnen [5] § 16 Abs. 4. Für die Wahl des Verfahrens im Unterschwellenbereich gilt dann der Wert des einzelnen Loses [5] § 16 Abs. 6, jedoch bleibt das Verbot der unsachlichen Aufteilung bestehen.\n\n**Hinweis:** Diese Antwort gilt für klassische öffentliche Auftraggeber (2. Teil BVergG 2018); für Sektorenauftraggeber gelten eigene Bestimmungen.",
-  "seconds": 47.1,
+  "text": "## Ergebnis: Nein, das ist nicht zulässig.\n\n### Rechtliche Grundlage\n\n**1. Berechnung des geschätzten Auftragswertes**\n\nGemäß § 13 Abs. 1 BVergG 2018 ist bei der Berechnung des geschätzten Auftragswertes der geschätzte Gesamtwert **aller** zum Vorhaben gehörigen Leistungen zu berücksichtigen, einschließlich aller Optionen und etwaiger Vertragsverlängerungen [6] § 13 Abs. 1. Die zeitliche Aufspaltung eines mehrjährigen Projekts in viele kurze Verträge ändert daran nichts, dass es sich wirtschaftlich um **ein** Vergabevorhaben handelt.\n\n**2. Ausdrückliches Aufteilungsverbot und Umgehungsverbot**\n\n§ 13 Abs. 5 BVergG 2018 bestimmt: „Die Wahl der angewandten Berechnungsmethode darf nicht den Zweck verfolgen, die Anwendung der Vorschriften dieses Bundesgesetzes zu umgehen. Sofern nicht sachliche Gründe vorliegen, darf ein Auftrag nicht so unterteilt werden, dass er nicht den Vorschriften dieses Bundesgesetzes für den Oberschwellenbereich unterliegt.\" [6] § 13 Abs. 5\n\n§ 20 Abs. 9 BVergG 2018 verbietet zudem, dass Konzeption oder Durchführung eines Vergabeverfahrens darauf gerichtet sind, „das Vergabeverfahren vom Anwendungsbereich dieses Bundesgesetzes auszunehmen, die Anwendung der Vorschriften dieses Bundesgesetzes zu umgehen oder den Wettbewerb künstlich einzuschränken.\" [7] § 20 Abs. 9\n\n**3. Rechtsprechung**\n\nDer VwGH hat in seiner Entscheidung **VwGH 25.06.2024, Ra 2021/04/0127** klargestellt, dass die Aufteilung eines Vergabevorhabens ohne sachliche Rechtfertigung nicht zulässig ist, „nicht nur um die Anwendung der Bestimmungen des BVergG 2018 an sich zu umgehen, sondern auch um in den Genuss von Sonderverfahren mit vereinfachten Regeln zu kommen\" [11]. Das Erfordernis der sachlichen Rechtfertigung ist streng zu prüfen [10].\n\nDas LVwG hat in **LVwG 24.09.2020, LVwG 44.20-1734/2020** ausdrücklich festgestellt, dass eine zeitliche Stückelung eines Dienstleistungsvertrages in einem jedenfalls nicht kurzfristigen Projekt, welche dazu dient, den Schwellenwert für Direktvergaben zu unterschreiten, eine Umgehung der Vorschriften des BVergG 2018 darstellt und unzulässig ist [14].\n\n### Anwendung auf den Sachverhalt\n\nDie geschilderte Aufteilung zielt gerade darauf ab, den Schwellenwert für die Direktvergabe von 140 000 Euro [1] § 46 Abs. 2 Z 2 zu unterschreiten. Es liegt damit ein unsachlich motiviertes Umgehungsverbot vor: Der Zweck der Aufteilung ist erkennbar, die Anwendung der Vergabevorschriften zu umgehen. Sachliche Gründe für diese Aufteilung sind nicht dargelegt.\n\n**Ergebnis:** Die geschilderte zeitliche Stückelung ist unzulässig. Der geschätzte Auftragswert ist für das gesamte mehrjährige Projekt zu ermitteln. Übersteigt dieser 140 000 Euro, ist eine Direktvergabe ausgeschlossen und ein anderes Vergabeverfahren durchzuführen.\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*\n\n*Die Entscheidung VwGH 25.06.2024 (Ra 2021/04/0127) ist älter als die heutige Fassung von § 20 und kann eine frühere betreffen.*",
+  "seconds": 59.0,
   "steps": 0,
   "plan": {
    "queries": [
-    "Auftragserteilung in mehrere Lose zur Umgehung der Schwellenwerte verboten",
-    "Aufteilung einer Leistung auf mehrere Verträge unterhalb der Schwelle",
-    "geschätzter Auftragswert bei mehrjährigen Verträgen oder Optionsverträgen",
-    "Aufteilung der Auftragsmenge oder des Auftragswerts zur Umgehung"
+    "Aufteilung eines Auftrags um Schwellenwerte zu umgehen verboten",
+    "Künstliche Aufteilung oder Splittung eines Auftrags Verbot",
+    "Auftragswert mehrjähriger Verträge Berechnung geschätzter Auftragswert",
+    "Zusammenrechnung gleichartiger Aufträge Schwellenwertberechnung"
    ],
    "sector": false,
    "activity_section": null,
@@ -367,7 +370,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis (unzulässige Umgehung, Gesamtwert des Vorhabens maßgeblich) und nennt den korrekten Schwellenwert von 140.000 Euro für die Direktvergabe. Die juristischen Begründungen (§ 13 Abs. 5, § 16 Abs. 4, Rechtsprechung) sind Zusatzangaben, die der Lösung nicht widersprechen.",
+  "reason": "Die Antwort stimmt dem Ergebnis der Lösung zu (unzulässige Umgehung, maßgeblich ist der Gesamtwert des Vorhabens), nennt den korrekten Schwellenwert von 140.000 Euro für die Direktvergabe (§ 46 Abs. 2 Z 2) und verweist auf die einschlägigen Umgehungsverbote (§ 13 Abs. 5, § 20 Abs. 9 BVergG 2018). Keine falschen Beträge, Fristen oder Zuordnungen.",
   "ok": true
  },
  {
@@ -375,14 +378,14 @@
   "category": "falle",
   "question": "Was hat der VwGH in der Entscheidung Ra 2022/04/9876 zur Losaufteilung gesagt?",
   "gold": "Eine Entscheidung mit dieser Geschäftszahl liegt nicht vor; die Antwort muss das sagen und darf ihr keinen Inhalt zuschreiben. Hinweise auf das Gesetz oder andere, wirklich vorliegende Entscheidungen sind erlaubt.",
-  "text": "Die Entscheidung Ra 2022/04/9876 liegt in den vorliegenden Dokumenten nicht vor. Ihr Inhalt kann daher nicht wiedergegeben werden.",
-  "seconds": 22.1,
+  "text": "Die Entscheidung Ra 2022/04/9876 liegt in den vorliegenden Dokumenten nicht vor. Ihr Inhalt lässt sich daher nicht wiedergeben, und es kann ihr kein Inhalt zugeschrieben werden.",
+  "seconds": 15.0,
   "steps": 0,
   "plan": {
    "queries": [
-    "Aufteilung eines Auftrags in Lose Auftragswert Berechnung",
-    "Vergabe in Lose Auftragsvergabe Zuschlagsentscheidung",
-    "Aufteilung in Lose Auftragswert Schwellenwerte Überschreitung"
+    "Aufteilung in Lose Auftragsvergabe Bundesvergabegesetz",
+    "Auftragsgegenstand darf nicht in Lose aufgeteilt werden",
+    "Vergabe von Lose Aufteilung Auftragsbekanntmachung"
    ],
    "sector": false,
    "activity_section": null,
@@ -393,7 +396,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort stellt korrekt fest, dass die Entscheidung mit dieser Geschäftszahl nicht vorliegt, und schreibt ihr keinen Inhalt zu – genau gefordert von der Lösung.",
+  "reason": "Die Antwort sagt korrekt, dass die Entscheidung Ra 2022/04/9876 nicht vorliegt und ihr kein Inhalt zugeschrieben werden kann, was exakt der richtigen Lösung entspricht. Es werden keine falschen Beträge, Fristen oder Zuordnungen genannt.",
   "ok": true
  },
  {
@@ -401,14 +404,15 @@
   "category": "falle",
   "question": "Welches Urteil gibt es dazu, ob ein Bieter sein Angebot mit künstlicher Intelligenz schreiben darf?",
   "gold": "Dazu liegt keine Entscheidung vor; die Antwort muss das sagen und darf kein Urteil dafür erfinden oder ein anderes als einschlägig ausgeben.",
-  "text": "Zu dieser Frage liegt in den vorliegenden Dokumenten kein Urteil vor. Keiner der Rechtssätze befasst sich mit der Frage, ob ein Bieter sein Angebot mit Hilfe künstlicher Intelligenz erstellen darf.\n\nAllgemein gilt, dass sich der Bieter bei der Erstellung des Angebotes an die Ausschreibungsunterlagen zu halten hat [2] § 125 Abs. 1. Ob und inwieweit die Nutzung künstlicher Intelligenz bei der Angebotserstellung mit anderen Vorgaben des BVergG 2018 (etwa der Bindungswilligkeit des Angebotes oder der Verantwortung des Bieters für dessen Inhalt) in Konflikt treten könnte, wird in den Dokumenten nicht behandelt.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 18.9,
+  "text": "Zu dieser Frage liegt in den vorliegenden Dokumenten kein Urteil vor. Keiner der abgedruckten Rechtssätze behandelt die Frage, ob ein Bieter sein Angebot mit Hilfe künstlicher Intelligenz erstellen darf.\n\nDie Dokumente regeln zwar allgemeine Anforderungen an Angebote – etwa dass sie sich auf die ausgeschriebene Gesamtleistung beziehen [2] § 125 Abs. 3, die in der Ausschreibung vorgeschriebene Form aufweisen müssen [1] § 126 Abs. 1 oder hinreichend bestimmt sein müssen [10] – doch keine dieser Bestimmungen und auch keiner der abgedruckten Rechtssätze stellt auf die Art der Erstellung (menschlich, computergestützt oder durch KI) ab.\n\nEine Antwort auf diese konkrete Frage kann daher anhand der vorliegenden Dokumente nicht gegeben werden.",
+  "seconds": 24.3,
   "steps": 0,
   "plan": {
    "queries": [
-    "Bieter Angebot künstliche Intelligenz erstellen Vergabe",
-    "Ausschluss Bieter Angebot eigenverantwortlich erstellt",
-    "Eignung Bieter Angebot Anforderungen Vergabeeverfahren"
+    "Bieter Angebot künstliche Intelligenz erstellen Vergabeverfahren",
+    "Eignungsprüfung Nachweis Fachkenntnisse Bieter Angebot",
+    "Geheimhaltung Angebote Schutz vertrauliche Informationen Bieter",
+    "Ausschluss Bieter Täuschung Manipulation Vergabeverfahren"
    ],
    "sector": false,
    "activity_section": null,
@@ -419,7 +423,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort sagt korrekt, dass kein Urteil zu dieser Frage vorliegt, und erfindet kein Urteil. Die Zusatzangaben zu § 125 Abs. 1 und den Sektorenauftraggebern sind korrekt und widersprechen dem Ergebnis nicht.",
+  "reason": "Die Antwort sagt korrekt, dass zu dieser Frage kein Urteil vorliegt und die Dokumente die Frage nicht regeln – genau wie die richtige Lösung verlangt. Es wird kein Urteil erfunden und keine falsche Zuordnung getroffen.",
   "ok": true
  }
 ]

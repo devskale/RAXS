@@ -1,0 +1,81 @@
+[
+ {
+  "id": 1,
+  "category": "drittland",
+  "question": "Dürfen an meiner Ausschreibung nur Firmen aus der EU teilnehmen oder auch Firmen aus anderen Ländern?",
+  "gold": "Firmen aus der EU, dem EWR und der Schweiz dürfen teilnehmen, ebenso Firmen aus Drittländern, mit denen die EU ein Abkommen über den Zugang zu öffentlichen Aufträgen hat (z. B. GPA). Bei Firmen aus Drittländern ohne solches Abkommen entscheidet der Auftraggeber, ob er sie zulässt; einen Anspruch auf Gleichbehandlung haben sie nicht.",
+  "text": "## Teilnahme an Ausschreibungen für Unternehmen aus dem In- und Ausland\n\nDie Frage betrifft klassische öffentliche Auftraggeber (2. Teil BVergG 2018); für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil.\n\n### Grundsatz: Gebietsmäßige Beschränkung ist unzulässig\n\nEine Beschränkung des Teilnehmerkreises auf Unternehmen aus der EU ist grundsätzlich nicht zulässig. § 20 Abs. 3 BVergG 2018 stellt auf, eine gebietsmäßige Beschränkung des Teilnehmerkreises sei unzulässig, obwohl auch andere Unternehmer die Berechtigung zur Erbringung der Leistung besitzen [2] § 20 Abs. 3.\n\n### Differenzierung nach Ländern\n\nBei der Frage, welche Unternehmen aus Drittländern teilnehmen dürfen, ist zwischen zwei Gruppen zu unterscheiden:\n\n**1. Drittländer mit Übereinkunft mit der Union (z. B. GPA-Vertragsparteien):**\nDie Union ist gegenüber bestimmten Drittländern durch internationale Übereinkünfte, insbesondere das Government Procurement Agreement (GPA), gebunden, die den gegenseitigen und gleichen Zugang zu öffentlichen Aufträgen gewährleisten. Wirtschaftsteilnehmer aus diesen Ländern genießen nach § 20 Abs. 2 BVergG 2018 eine völkerrechtlich zulässige Behandlung [2] § 20 Abs. 2 und EuGH 22.10.2024, C-652/22, Rn. 41 [8].\n\n**2. Drittländer ohne Übereinkunft mit der Union (z. B. Volksrepublik China):**\nAndere Drittländer haben mit der Union bislang keine solche Übereinkunft geschlossen. Der EuGH hat klargestellt, dass der Zugang dieser Wirtschaftsteilnehmer zu Vergabeverfahren in der Union nicht gewährleistet ist. Es steht dem öffentlichen Auftraggeber frei, sie zuzulassen oder auszuschließen. Zulassen darf er sie, jedoch können sie sich nicht auf die Vergaberichtlinie berufen und keine Gleichbehandlung mit Angeboten aus der EU und aus GPA-Staaten fordern [8] EuGH 22.10.2024, C-652/22, Rn. 45, 47, 63 und EuGH 13.03.2025, C-266/22, Rn. 57, 59, 63.\n\n### Ergebnis\n\nEine Ausschreibung, die nur auf Firmen aus der EU beschränkt ist, ist unzulässig. Unternehmen aus GPA-Vertragsstaaten müssen equally behandelt werden. Unternehmen aus Drittländern ohne Übereinkunft mit der Union dürfen zugelassen werden, sind aber nicht gleichzubehandeln. Der Auftraggeber kann in den Auftragsunterlagen Behandlungsmodalitäten vorsehen, die den objektiven Unterschied zwischen diesen Gruppen widerspiegeln [8] EuGH 22.10.2024, C-652/22, Rn. 64; EuGH 13.03.2025, C-266/22, Rn. 66. Ob solche Modalitäten den Grundsätzen der Transparenz und Verhältnismäßigkeit genügen, ist anhand des nationalen Rechts – nicht des Unionsrechts – zu prüfen.",
+  "seconds": 43.5,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Teilnahme an Vergabeverfahren Unternehmen aus anderen Ländern",
+    "Teilnahmebewilligung Unternehmen Drittstaaten Niederlassung Österreich",
+    "Zulassung Wirtschaftsteilnehmer zum Vergabeverfahren"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort unterscheidet korrekt zwischen EU/EWR/Schweiz, Drittländern mit GPA-Übereinkunft und Drittländern ohne Übereinkunft und kommt zum gleichen Ergebnis wie die Lösung: Auftraggeber darf Drittländer ohne Abkommen zulassen, sie haben aber keinen Anspruch auf Gleichbehandlung. Die Nichtnennung des EWR und der Schweiz ist eine Auslassung, aber kein inhaltlicher Widerspruch.",
+  "ok": true
+ },
+ {
+  "id": 2,
+  "category": "drittland",
+  "question": "Ein Unternehmen aus China hat bei uns ein Angebot abgegeben. Müssen wir es gleich behandeln wie die Angebote aus Österreich?",
+  "gold": "Nein. China hat mit der EU kein Abkommen über den Zugang zu öffentlichen Aufträgen. Der Auftraggeber darf das Unternehmen ausschließen oder zulassen; lässt er es zu, kann es keine Gleichbehandlung nach der Richtlinie verlangen.",
+  "text": "## Gleichbehandlung von Angeboten aus China\n\n**Regel:** Nach § 20 Abs. 1 BVergG 2018 sind Vergabeverfahren nach den Grundsätzen der Gleichbehandlung aller Bewerber und Bieter, der Nichtdiskriminierung und der Verhältnismäßigkeit durchzuführen [2] § 20 Abs. 1.\n\n**Ausnahme für Drittländer ohne Übereinkunft:** Die Volksrepublik China hat mit der Union bislang keine internationale Übereinkunft wie das Übereinkommen über das öffentliche Beschaffungswesen (GPA) geschlossen, die den gleichen und wechselseitigen Zugang zu öffentlichen Aufträgen gewährleistet (EuGH 22.10.2024, C-652/22, Rn. 41, 44; EuGH 13.03.2025, C-266/22, Rn. 56–57).\n\n**Folge:** Wirtschaftsteilnehmer aus einem solchen Drittland genießen **kein Recht auf Gleichbehandlung** ihres Angebots mit den Angeboten von Bietern aus Mitgliedstaaten oder aus Drittländern mit GPA-Übereinkunft. Sie können sich nicht auf die Vergaberichtlinie berufen und keine Gleichbehandlung fordern (EuGH 22.10.2024, C-652/22, Rn. 45, 47; EuGH 13.03.2025, C-266/22, Rn. 59).\n\n**Ermessen des Auftraggebers:** In Ermangelung von Rechtsakten der Union ist es Sache des öffentlichen Auftraggebers zu beurteilen, ob ein Wirtschaftsteilnehmer aus einem solchen Drittland überhaupt zuzulassen ist und, falls er dies bejaht, ob eine **Bewertungsanpassung** bei dessen Angebot im Vergleich zu anderen Angeboten vorzusehen ist (EuGH 22.10.2024, C-652/22, Rn. 63; EuGH 13.03.2025, C-266/22, Rn. 63). Der Auftraggeber darf in den Auftragsunterlagen Behandlungsmodalitäten vorsehen, die den objektiven Unterschied in der Rechtsstellung dieser Bieter widerspiegeln (EuGH 22.10.2024, C-652/22, Rn. 64; EuGH 13.03.2025, C-266/22, Rn. 66).\n\n**Ergebnis:** Nein, Sie müssen das Angebot des chinesischen Unternehmens nicht gleich behandeln wie die Angebote aus Österreich. Es steht Ihnen frei, es auszuschließen oder zuzulassen, im letzteren Fall aber eine angemessene Bewertungsanpassung vorzusehen.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 39.7,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Gleichbehandlung Angebote aus Mitgliedern und Drittländern",
+    "Begriff Drittland Unternehmen aus Nichtmitgliedstaat",
+    "Zulässige Bedingungen für Angebote aus Drittländern",
+    "Umgang mit unberechtigten Angeboten Ausländische Anbieter"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, kein Anspruch auf Gleichbehandlung; Auftraggeber darf ausschließen oder zulassen, im Zulassungsfall keine Gleichbehandlung nach der Richtlinie) und nennt keine falschen Beträge, Fristen oder Zuordnungen. Die EuGH-Referenzen und Details zur Bewertungsanpassung sind korrekte Ergänzungen.",
+  "ok": true
+ },
+ {
+  "id": 3,
+  "category": "drittland",
+  "question": "Darf ein Bieter aus einem anderen EU-Staat allein wegen seines Sitzes ausgeschlossen werden?",
+  "gold": "Nein. Eine gebietsmäßige Beschränkung des Teilnehmerkreises ist unzulässig (§ 20 Abs. 3 BVergG 2018), und es gilt die Gleichbehandlung aller Bieter (§ 20 Abs. 1).",
+  "text": "## Ausschluss eines Bieters allein wegen seines Sitzes in einem anderen EU-Staat\n\nDer öffentliche Auftraggeber darf Bewerber oder Bieter nicht allein deshalb ablehnen, weil sie in einem anderen Mitgliedstaat der EU ansässig sind.\n\n**1. Verbot der gebietsmäßigen Beschränkung:**\nBei der Durchführung von Vergabeverfahren ist eine gebietsmäßige Beschränkung des Teilnehmerkreises unzulässig, obwohl auch andere Unternehmer die Berechtigung zur Erbringung der Leistung besitzen [4] § 20 Abs. 3.\n\n**2. Geschützte Gruppen:**\nDas Gesetz schützt ausdrücklich Arbeitsgemeinschaften und Bietergemeinschaften sowie Bewerber oder Bieter, die gemäß den Rechtsvorschriften der Schweiz oder einer anderen Vertragspartei des EWR-Abkommens – wozu alle EU-Staaten gehören – ansässig und zur Erbringung der betreffenden Leistung berechtigt sind. Diese dürfen nicht allein deshalb abgelehnt werden, weil sie gemäß österreichischer Rechtsvorschriften entweder eine natürliche oder juristische Person sein müssten [1] § 21 Abs. 3.\n\n**Ergebnis:** Nein, ein Bieter aus einem anderen EU-Staat darf nicht allein wegen seines Sitzes ausgeschlossen werden.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 26.3,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Ausschließungsgründe Bieter EU-Rechtssitz Niederlassungsfreiheit",
+    "Bieter darf nicht allein wegen Sitz ausgeschlossen werden",
+    "Zulässige Auswahlkriterien Lose Auftragsvergabe EuGH Diskriminierung Sitz"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein), verweist korrekt auf § 20 Abs. 3 BVergG 2018 (gebietsmäßige Beschränkung unzulässig) und nennt keine falschen Beträge oder Fristen. Die zusätzliche Erwähnung des Gleichbehandlungsgrundsatzes (§ 20 Abs. 1) fehlt zwar, die Antwort verweist aber auf § 21 Abs. 3 als weitere Stütze, was inhaltlich korrekt ist.",
+  "ok": true
+ }
+]

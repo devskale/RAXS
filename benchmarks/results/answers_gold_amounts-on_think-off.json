@@ -4,15 +4,14 @@
   "category": "schwellenwert",
   "question": "Ab welchem Auftragswert ist ein Bauauftrag einer Gemeinde im Jahr 2026 im Oberschwellenbereich?",
   "gold": "Ab 5 404 000 Euro.",
-  "text": "## Oberschwellenbereich bei Bauaufträgen einer Gemeinde im Jahr 2026\n\nEine Gemeinde ist ein öffentlicher Auftraggeber im Sinne des § 4 Abs. 1 Z 1 BVergG 2018 [3]. Für öffentliche Auftraggeber regelt § 12 Abs. 1 Z 4 BVergG 2018 den Schwellenwert für Bauaufträge: Verfahren erfolgen im Oberschwellenbereich, wenn der geschätzte Auftragswert mindestens **5 404 000 Euro** beträgt [1].\n\nDieser Betrag gilt im Jahr 2026 unabhängig davon, ob das Verfahren vor oder nach dem 1. März 2026 eingeleitet wird, da sich der Schwellenwert für Bauaufträge in beiden Zeiträumen nicht ändert.\n\n**Ergebnis:** Ein Bauauftrag einer Gemeinde liegt im Jahr 2026 dann im Oberschwellenbereich, wenn der geschätzte Auftragswert mindestens 5 404 000 Euro beträgt (§ 12 Abs. 1 Z 4 BVergG 2018).\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen; der Schwellenwert für deren Bauaufträge beträgt ebenfalls 5 404 000 Euro (§ 185 Abs. 1 Z 3 BVergG 2018) [6].",
-  "seconds": 37.6,
+  "text": "## Oberschwellenbereich bei Bauaufträgen einer Gemeinde im Jahr 2026\n\nEine Gemeinde ist ein öffentlicher Auftraggeber im Sinne des § 4 Abs. 1 Z 1 BVergG 2018 [3].\n\nDer Schwellenwert für Bauaufträge beträgt im Jahr 2026 **5 404 000 Euro**, unabhängig davon, ob das Verfahren zwischen dem 1.1.2026 und dem 28.2.2026 oder ab dem 1.3.2026 eingeleitet wird. Erreicht der geschätzte Auftragswert diesen Betrag, liegt der Oberschwellenbereich vor [1 § 12 Abs. 1 Z 4].\n\n**Ergebnis:** Ein Bauauftrag einer Gemeinde liegt ab einem geschätzten Auftragswert von mindestens **5 404 000 Euro** (netto, gemäß § 13 Abs. 1 [6]) im Oberschwellenbereich.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018), hier ebenfalls 5 404 000 Euro (§ 185 Abs. 3), jedoch unter anderen Voraussetzungen.",
+  "seconds": 37.9,
   "steps": 0,
   "plan": {
    "queries": [
-    "Auftragswert Schwellenwerte Bauaufträge Oberschwellenbereich",
-    "Bauaufträge Auftragswertberechnung geschätzter Auftragswert",
-    "Schwellenwerte für Aufträge in Bau- und Auftragssektor",
-    "Auftragswertberechnung bei Bauaufträgen Bemessungsgrundlage"
+    "Schwellenwerte Bauaufträge Oberschwellenbereich Auftragswert",
+    "geschätzter Auftragswert Bauauftrag Berechnung",
+    "Auftragswert Gemeinde Bauauftrag EU-weites Verfahren"
    ],
    "sector": false,
    "activity_section": null,
@@ -23,7 +22,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt 5 404 000 Euro als Schwellenwert für Bauaufträge im Oberschwellenbereich (§ 12 Abs. 1 Z 4 BVergG 2018), was der richtigen Lösung exakt entspricht. Die Zusatzinformationen sind korrekt und widersprechen nicht der Lösung.",
+  "reason": "Die Antwort nennt den korrekten Schwellenwert von 5 404 000 Euro für Bauaufträge einer Gemeinde im Oberschwellenbereich ab 2026, was der richtigen Lösung entspricht.",
   "ok": true
  },
  {
@@ -31,14 +30,15 @@
   "category": "schwellenwert",
   "question": "Welcher Schwellenwert gilt 2026 für Lieferaufträge eines Bundesministeriums?",
   "gold": "140 000 Euro (Auftraggeber nach Anhang III).",
-  "text": "## Schwellenwert für Lieferaufträge eines Bundesministeriums 2026\n\nEin Bundesministerium ist ein in Anhang III genannter zentraler öffentlicher Auftraggeber [7]. Für dessen Lieferaufträge gilt daher der niedrigere Schwellenwert des § 12 Abs. 1 Z 1 BVergG 2018 [1].\n\n**Verfahren eingeleitet vom 1.1.2026 bis 28.2.2026:**\nDer Schwellenwert für den Oberschwellenbereich beträgt **140 000 Euro** (§ 12 Abs. 1 Z 1) [1].\n\n**Verfahren eingeleitet ab 1.3.2026:**\nDer Schwellenwert für den Oberschwellenbereich beträgt ebenfalls **140 000 Euro** (§ 12 Abs. 1 Z 1) [1].\n\nErreicht der geschätzte Auftragswert diesen Betrag nicht, liegt ein Verfahren im Unterschwellenbereich vor (§ 12 Abs. 3) [1].\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene, höhere Bestimmungen (§ 185 Abs. 1 Z 2: 432 000 Euro) [5].",
-  "seconds": 35.8,
+  "text": "## Schwellenwert für Lieferaufträge eines Bundesministeriums im Jahr 2026\n\nEin Bundesministerium ist gemäß Anhang III ein zentraler öffentlicher Auftraggeber. Für Lieferaufträge, die von solchen Auftraggebern vergeben werden, gilt der Schwellenwert des § 12 Abs. 1 Z 1 BVergG 2018.\n\n**Verfahren eingeleitet vom 1.1.2026 bis 28.2.2026:**\nDer Schwellenwert für den Oberschwellenbereich beträgt **140 000 Euro** [1] § 12 Abs. 1 Z 1.\n\n**Verfahren eingeleitet ab 1.3.2026:**\nDer Schwellenwert für den Oberschwellenbereich beträgt ebenfalls **140 000 Euro** [1] § 12 Abs. 1 Z 1.\n\nDer Schwellenwert ist damit im gesamten Jahr 2026 unverändert bei 140 000 Euro. Erreicht der geschätzte Auftragswert diesen Betrag, liegt ein Oberschwellenauftrag vor; wird er nicht erreicht, gilt der Unterschwellenbereich [1] § 12 Abs. 3.\n\n**Sonderfall Verteidigungsministerium:** Bei Lieferaufträgen, die im Bereich des Bundesministeriums für Landesverteidigung vergeben werden, gilt dieser Schwellenwert nur für Aufträge im Verteidigungsbereich betreffend Waren, die in Anhang IV genannt sind [1] § 12 Abs. 1 Z 1.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen [5] § 185.",
+  "seconds": 41.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Schwellenwerte für Lieferaufträge im Bundesvergabegesetz",
-    "Auftragswert Schwellenwert Berechnung Lieferaufträge",
-    "Anwendungsbereich Bundesvergabegesetz Ministerien Lieferaufträge"
+    "Schwellenwerte für Lieferaufträge Bundesministerien EU-Bereich",
+    "Auftragswert Schwellenwertswerte Warenlieferungen öffentliche Aufträge",
+    "geschätzter Auftragswert Berechnung Lieferaufträge Schwellenwertbestimmung",
+    "Anwendungsbereich Bundes- und Länderebene Schwellenwerte Warenlieferungen"
    ],
    "sector": false,
    "activity_section": null,
@@ -49,7 +49,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt 140.000 Euro als Schwellenwert für Lieferaufträge eines Bundesministeriums (Anhang III-Auftraggeber) gemäß § 12 Abs. 1 Z 1, sowohl für Verfahren ab 1.1.2026 als auch ab 1.3.2026, was der richtigen Lösung entspricht.",
+  "reason": "Die Antwort nennt korrekt 140.000 Euro als Schwellenwert für Lieferaufträge eines Bundesministeriums (Anhang III) im Jahr 2026, unabhängig vom Einleitungszeitpunkt, was der Lösung entspricht.",
   "ok": true
  },
  {
@@ -57,15 +57,15 @@
   "category": "schwellenwert",
   "question": "Welcher Schwellenwert gilt für Dienstleistungsaufträge einer Gemeinde, die nicht in Anhang III genannt ist?",
   "gold": "216 000 Euro.",
-  "text": "## Schwellenwert für Dienstleistungsaufträge einer Gemeinde (nicht in Anhang III)\n\nFür eine Gemeinde, die nicht in Anhang III genannt ist, gelten bei Dienstleistungsaufträgen zwei Schwellen, je nach Art der Dienstleistung:\n\n**1. Allgemeine Dienstleistungsaufträge (nicht Anhang XVI):**\nDer Schwellenwert für den Oberschwellenbereich beträgt **216 000 Euro** [1 § 12 Abs. 1 Z 3]. Da eine Gemeinde nicht in Anhang III genannt ist, greift die niedrigere Schwelle von 140 000 Euro nicht. Erreicht der geschätzte Auftragswert diesen Betrag nicht, liegt ein Unterschwellenbereich vor [1 § 12 Abs. 3].\n\n**2. Besondere Dienstleistungsaufträge gemäß Anhang XVI:**\nHier gilt ein erhöhter Schwellenwert von **750 000 Euro** [1 § 12 Abs. 1 Z 2].\n\n**Zusatz:** Für die Vergabe von Dienstleistungen im Unterschwellenbereich durch eine Gemeinde gilt zudem die Grenze der Direktvergabe von unter 140 000 Euro (für jeden öffentlichen Auftraggeber, ob in Anhang III genannt oder nicht). Für besondere Dienstleistungen nach Anhang XVI gelten stattdessen die höheren Grenzen des § 151 Abs. 6.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
-  "seconds": 50.9,
+  "text": "Für eine Gemeinde, die nicht in Anhang III genannt ist, gelten für Dienstleistungsaufträge zwei Schwellenwerte, je nach Art der Dienstleistung:\n\n1. **Ordentliche Dienstleistungsaufträge** (also keine besonderen Dienstleistungen nach Anhang XVI): Der Oberschwellenbereich liegt bei mindestens **216 000 Euro** [1 § 12 Abs. 1 Z 3]. Da die Gemeinde nicht in Anhang III genannt ist, findet Z 1 (140 000 Euro) keine Anwendung.\n\n2. **Besondere Dienstleistungsaufträge gemäß Anhang XVI** (z. B. Gesundheits-, Sozial- oder Bildungsleistungen): Der Oberschwellenbereich liegt bei mindestens **750 000 Euro** [1 § 12 Abs. 1 Z 2].\n\nErreicht der geschätzte Auftragswert den jeweiligen Schwellenwert nicht, liegt ein Unterschwellenbereich vor [1 § 12 Abs. 3].\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 42.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Schwellenwert für Dienstleistungsaufträge unterhalb der Anhang-III-Aufträge",
-    "Begriffsbestimmung Dienstleistungsauftrag im Sinne dieses Bundesgesetzes",
-    "Auftragswert Schwellenwerte für Aufträge der Länder und Gemeinden",
-    "Serviceaufträge nicht in Anhang III genannte Aufträge Schwellenwert"
+    "Schwellenwert Auftragswert Dienstleistungsaufträge nicht in Anhang III",
+    "Auftragswert Schwellenwert Werte für Auftragsvergabe Dienstleistungen",
+    "Begriff Dienstleistungsaufträge Auftragsgegenstand Abgrenzung Lieferaufträge",
+    "Auftragswert Schwellenwert Auftragsvergabe Gemeinde Schwelle"
    ],
    "sector": false,
    "activity_section": null,
@@ -76,7 +76,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt 216.000 Euro als den korrekten Schwellenwert für Dienstleistungsaufträge einer Gemeinde, die nicht in Anhang III genannt ist, was der richtigen Lösung entspricht. Die zusätzlichen Informationen zu Anhang XVI-Dienstleistungen (750.000 Euro) und zur Direktvergabegrenze sind korrekt und schaden nicht.",
+  "reason": "Die Antwort nennt 216 000 Euro als Schwellenwert für Dienstleistungsaufträge einer nicht in Anhang III genannten Gemeinde (§ 12 Abs. 1 Z 3), was der richtigen Lösung entspricht. Die zusätzlichen Informationen zu Anhang XVI (750 000 Euro) sind korrekte Ergänzungen und widersprechen nicht der Lösung.",
   "ok": true
  },
  {
@@ -84,14 +84,14 @@
   "category": "schwellenwert",
   "question": "Ab welchem Wert liegen besondere Dienstleistungen nach Anhang XVI bei einem öffentlichen Auftraggeber im Oberschwellenbereich?",
   "gold": "Ab 750 000 Euro.",
-  "text": "Der Schwellenwert für besondere Dienstleistungsaufträge gemäß Anhang XVI liegt bei einem geschätzten Auftragswert von mindestens 750 000 Euro im Oberschwellenbereich [2] § 12 Abs. 1 Z 2.\n\nDiese Bestimmung betrifft klassische öffentliche Auftraggeber (2. Teil BVergG 2018); für Sektorenauftraggeber gelten eigene Bestimmungen, etwa der höhere Schwellenwert von 1 Million Euro nach § 185 Abs. 1 Z 1.",
-  "seconds": 24.8,
+  "text": "Der geschätzte Auftragswert muss mindestens **750 000 Euro** betragen, damit ein Auftrag über besondere Dienstleistungen gemäß Anhang XVI bei einem öffentlichen Auftraggeber im Oberschwellenbereich liegt. [2] § 12 Abs. 1 Z 2\n\nErreicht der geschätzte Auftragswert diesen Betrag nicht, liegt der Auftrag im Unterschwellenbereich. [2] § 12 Abs. 3\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen; dort liegt die Oberschwelle für besondere Dienstleistungen nach Anhang XVI bei mindestens 1 Million Euro (§ 185 Abs. 1 Z 1).",
+  "seconds": 32.6,
   "steps": 0,
   "plan": {
    "queries": [
-    "besondere Dienstleistungen Anhang XVI Auftragswert Schwellenwert",
-    "Auftragswert berechnen besondere Dienstleistungen wiederkehrende Leistungen",
-    "Auftragswert Schwellenwert überschreiten öffentliche Aufträge Oberschwellenbereich"
+    "besondere Dienstleistungen Anhang XVI Auftragswert Schwellenwert überschreiten",
+    "besondere Dienstleistungen öffentliche Aufträge Oberschwellenbereich Anwendungsbereich",
+    "Auftragswert berechnen besondere Dienstleistungen Schwellenwerte"
    ],
    "sector": false,
    "activity_section": null,
@@ -102,7 +102,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt 750.000 Euro als Schwellenwert für besondere Dienstleistungen nach Anhang XVI bei öffentlichen Auftraggebern im Oberschwellenbereich, gemäß § 12 Abs. 1 Z 2. Die Zusatzinfo zu Sektorenaufgebern (1 Million Euro) ist richtig und schadet nicht.",
+  "reason": "Die Antwort nennt korrekt 750.000 Euro als Schwelle für besondere Dienstleistungen nach Anhang XVI bei öffentlichen Auftraggebern im Oberschwellenbereich, was der richtigen Lösung exakt entspricht. Die Zusatzinformationen zu § 12 Abs. 3 und § 185 Abs. 1 Z 1 sind korrekt.",
   "ok": true
  },
  {
@@ -110,15 +110,15 @@
   "category": "schwellenwert",
   "question": "Welche Schwellenwerte gelten derzeit für öffentliche Auftraggeber bei Bau-, Liefer- und Dienstleistungsaufträgen?",
   "gold": "Bau 5 404 000 Euro, Liefer/Dienstleistung 140 000 Euro (Anhang III) bzw. 216 000 Euro (übrige), Anhang XVI 750 000 Euro.",
-  "text": "## Schwellenwerte für öffentliche Auftraggeber (Oberschwellenbereich)\n\nDie Verfahren von öffentlichen Auftraggebern zur Vergabe von Aufträgen erfolgen im Oberschwellenbereich, wenn der geschätzte Auftragswert die folgenden Beträge erreicht oder übersteigt [1] § 12 Abs. 1:\n\n1. **Liefer- und Dienstleistungsaufträge** von in Anhang III genannten öffentlichen Auftraggebern (zentrale Bundesministerien, AIT, Bundesbeschaffung GmbH, Bundesrechenzentrum GmbH): mindestens **140 000 Euro** [1] § 12 Abs. 1 Z 1. Bei Lieferaufträgen im Bereich des Bundesministeriums für Landesverteidigung gilt dies nur für Aufträge im Verteidigungsbereich betreffend Waren aus Anhang IV.\n\n2. **Dienstleistungsaufträge gemäß Anhang XVI** (besondere Dienstleistungen): mindestens **750 000 Euro** [1] § 12 Abs. 1 Z 2.\n\n3. **Alle übrigen Liefer- und Dienstleistungsaufträge** (also öffentliche Auftraggeber, die nicht in Anhang III genannt sind): mindestens **216 000 Euro** [1] § 12 Abs. 1 Z 3.\n\n4. **Bauaufträge**: mindestens **5 404 000 Euro** [1] § 12 Abs. 1 Z 4.\n\nErreicht der geschätzte Auftragswert diese Beträge nicht, liegt der Unterschwellenbereich vor [1] § 12 Abs. 3.\n\nFür Sektorenauftraggeber gelten eigene, abweichende Bestimmungen.",
-  "seconds": 38.8,
+  "text": "## Schwellenwerte für öffentliche Auftraggeber (Oberschwellenbereich)\n\nGemäß § 12 Abs. 1 BVergG 2018 gelten seit 1.1.2026 folgende Schwellenwerte, ab deren Erreichen ein Verfahren im **Oberschwellenbereich** stattfindet:\n\n| Auftragsart | Schwellenwert | Fundstelle |\n|---|---|---|\n| **Bauaufträge** | mindestens **5 404 000 Euro** | [1] § 12 Abs. 1 Z 4 |\n| **Liefer- und Dienstleistungsaufträge** von in **Anhang III** genannten öffentlichen Auftraggebern (zentrale Bundesministerien, AIT, Bundesbeschaffung GmbH, Bundesrechenzentrum GmbH) | mindestens **140 000 Euro** | [1] § 12 Abs. 1 Z 1 |\n| **Dienstleistungsaufträge gemäß Anhang XVI** (besondere Dienstleistungen) | mindestens **750 000 Euro** | [1] § 12 Abs. 1 Z 2 |\n| **Alle übrigen Liefer- und Dienstleistungsaufträge** | mindestens **216 000 Euro** | [1] § 12 Abs. 1 Z 3 |\n\nReicht der geschätzte Auftragswert die genannten Beträge **nicht** aus, liegt ein Verfahren im **Unterschwellenbereich** vor [1] § 12 Abs. 3.\n\n**Abgrenzung zur Direktvergabe:** Von den Schwellenwerten zu unterscheiden ist die Grenze für die Direktvergabe bei Liefer- und Dienstleistungsaufträgen, die bei **unter 140 000 Euro** für jeden öffentlichen Auftraggeber liegt, unabhängig davon, ob er in Anhang III genannt ist oder nicht [4] § 46 Abs. 2 Z 2.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene, abweichende Bestimmungen (3. Teil BVergG 2018).",
+  "seconds": 44.6,
   "steps": 0,
   "plan": {
    "queries": [
-    "Schwellenwerte öffentliche Auftragsvergabe Bauaufträge",
-    "Schwellenwerte öffentliche Auftragsvergabe Lieferaufträge",
-    "Schwellenwerte öffentliche Auftragsvergabe Dienstleistungsaufträge",
-    "Geltungsbereich Schwellenwerte Auftragswerte Auftragsarten"
+    "Schwellenwerte für Aufträge öffentlicher Auftraggeber Bauaufträge",
+    "Schwellenwerte für Aufträge öffentlicher Auftraggeber Lieferaufträge",
+    "Schwellenwerte für Aufträge öffentlicher Auftraggeber Dienstleistungsaufträge",
+    "Geltungsbereich Schwellenwerte Aufträge über Schwellenwerten"
    ],
    "sector": false,
    "activity_section": null,
@@ -129,7 +129,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt exakt die in der Lösung geforderten Schwellenwerte: Bau 5.404.000 €, Liefer/Dienstleistung Anhang III 140.000 €, übrige 216.000 €, Anhang XVI 750.000 € – alle korrekt zugeordnet.",
+  "reason": "Die Antwort nennt alle vier Schwellenwerte korrekt (Bau 5.404.000 €, Anhang III 140.000 €, Anhang XVI 750.000 €, übrige 216.000 €), die Zuordnungen stimmen und die Zusatzinformationen sind korrekt.",
   "ok": true
  },
  {
@@ -137,15 +137,14 @@
   "category": "schwellenwert",
   "question": "Welcher Schwellenwert galt 2024 für Bauaufträge?",
   "gold": "5 538 000 Euro.",
-  "text": "Der Schwellenwert für Bauaufträge betrug im Jahr 2024 **5 538 000 Euro**. Erreicht oder übersteigt der geschätzte Auftragswert diesen Betrag, erfolgt die Vergabe im Oberschwellenbereich; erreicht er ihn nicht, erfolgt sie im Unterschwellenbereich [1] § 12 Abs. 1 Z 4 und Abs. 3.\n\nDieser Betrag gilt für Verfahren, die vom 1.1.2024 bis zum 21.7.2025 eingeleitet wurden.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen, wobei der Schwellenwert für Bauaufträge dort ebenfalls 5 538 000 Euro beträgt [1] § 12 Abs. 1 Z 4 in Verbindung mit den Angaben zu § 185 Abs. 1.",
-  "seconds": 32.0,
+  "text": "Der Schwellenwert für Bauaufträge betrug im Jahr 2024 **5 538 000 Euro**. Verfahren von öffentlichen Auftraggebern zur Vergabe von Bauaufträgen erfolgen im Oberschwellenbereich, wenn der geschätzte Auftragswert diesen Betrag erreicht oder übersteigt. Unterschreitet der geschätzte Auftragswert diesen Wert, liegt der Unterschwellenbereich vor.\n\nQuelle: [1] § 12 Abs. 1 Z 4.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen; der dort geltende Schwellenwert für Bauaufträge betrug ebenfalls 5 538 000 Euro ([185] § 185 Abs. 1 Z 3).",
+  "seconds": 29.5,
   "steps": 0,
   "plan": {
    "queries": [
-    "Schwellenwerte Bauaufträge Bundesvergabegesetz 2018",
-    "Bauaufträge Auftragswert Schwellenwert EU-weit",
-    "Aufschlüsselung Auftragswert Bau- und Lieferaufträge",
-    "Schwellenwerte 2024 Bauaufträge Schwellenwertverordnung"
+    "Schwellenwerte für Bau- und Lieferaufträge im Bundesvergabegesetz",
+    "Bauaufträge Auftragswert Schwellenwert EU-weites Verfahren",
+    "Aufschlüsselung Auftragswerte Bauaufträge Schwellenwerte Vergabeordnung"
    ],
    "sector": false,
    "activity_section": null,
@@ -156,7 +155,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Der Hauptwert (5 538 000 Euro) und der Zeitraum stimmen überein. Der Hinweis zum Sektorenauftraggeber ist zwar in der Quellenangabe etwas unsauber, aber der genannte Betrag ist korrekt und stellt keine falsche Auskunft dar.",
+  "reason": "Die Antwort nennt den korrekten Schwellenwert von 5 538 000 Euro für Bauaufträge 2024 und verweist korrekt auf § 12 Abs. 1 Z 4. Auch der Zusatz zu Sektorenaufgebern (§ 185 Abs. 1 Z 3) ist konsistent mit den geltenden Informationen.",
   "ok": true
  },
  {
@@ -164,15 +163,14 @@
   "category": "schwellenwert",
   "question": "Welcher Schwellenwert galt 2023 für Lieferaufträge der in Anhang III genannten Auftraggeber?",
   "gold": "140 000 Euro (seit 1.1.2022).",
-  "text": "## Schwellenwert für Lieferaufträge der in Anhang III genannten Auftraggeber 2023\n\nDer Schwellenwert für Lieferaufträge, die von in Anhang III genannten öffentlichen Auftraggebern (z. B. Bundesministerien, Bundesbeschaffung GmbH, Bundesrechenzentrum GmbH) vergeben werden, betrug im Jahr 2023 durchgehend **mindestens 140 000 Euro** – sowohl für Verfahren, die vom 1.1.2023 bis 6.2.2023 eingeleitet wurden, als auch für Verfahren, die vom 7.2.2023 bis 31.12.2023 eingeleitet wurden.\n\nErreicht der geschätzte Auftragswert diesen Betrag, liegt ein Vergabeverfahren im **Oberschwellenbereich** vor [1] § 12 Abs. 1 Z 1.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen [185 Abs. 1].",
-  "seconds": 36.6,
+  "text": "## Schwellenwert für Lieferaufträge der in Anhang III genannten Auftraggeber im Jahr 2023\n\nDer Schwellenwert für Lieferaufträge, die von in Anhang III genannten öffentlichen Auftraggebern (also den zentralen öffentlichen Auftraggebern wie Bundesministerien, AIT Austrian Institute of Technology GmbH, Bundesbeschaffung GmbH und Bundesrechenzentrum GmbH) vergeben werden, betrug im Jahr 2023 **mindestens 140 000 Euro** [1] § 12 Abs. 1 Z 1.\n\nDieser Schwellenwert galt für das gesamte Jahr 2023 sowohl für Verfahren, die vom 1.1.2023 bis 6.2.2023 eingeleitet wurden, als auch für Verfahren, die vom 7.2.2023 bis 31.12.2023 eingeleitet wurden. Der Betrag gilt seit 1.1.2022 und wurde im Jahr 2023 nicht geändert.\n\nErreicht der geschätzte Auftragswert diesen Schwellenwert, liegt ein Oberschwellenbereich vor (§ 12 Abs. 1). Erreicht er ihn nicht, liegt ein Unterschwellenbereich vor (§ 12 Abs. 3).\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 37.5,
   "steps": 0,
   "plan": {
    "queries": [
-    "Schwellenwerte für Liefer- und Dienstleistungsaufträge Aufträge im Anhang III",
-    "Aufträge im Anhang III Auftraggeber Schwellenwert Euro netto",
-    "Anhang III Auftraggeber öffentliche Auftraggeber definition",
-    "Schwellenwertberechnung Auftragswert Schwellenwerte gültig ab"
+    "Schwellenwert für Lieferaufträge Auftraggeber Anhang III",
+    "Auftragswert Schwellenwerte Vergabeordnung EU-Lieferverträge",
+    "Auftragswertberechnung Lieferaufträge geschätzter Auftragswert"
    ],
    "sector": false,
    "activity_section": null,
@@ -183,7 +181,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt 140.000 Euro als Schwellenwert für Lieferaufträge der in Anhang III genannten Auftraggeber in 2023, durchgehend gültig für beide Zeiträume, was mit der richtigen Lösung und den geltenden Beträgen übereinstimmt.",
+  "reason": "Die Antwort nennt korrekt den Schwellenwert von 140 000 Euro für Lieferaufträge der in Anhang III genannten Auftraggeber im Jahr 2023, passend zur richtigen Lösung.",
   "ok": true
  },
  {
@@ -191,15 +189,15 @@
   "category": "schwellenwert",
   "question": "Ab welchem Auftragswert ist ein Lieferauftrag eines Sektorenauftraggebers im Oberschwellenbereich?",
   "gold": "Ab 432 000 Euro.",
-  "text": "Ein Lieferauftrag eines Sektorenauftraggebers liegt im Oberschwellenbereich, wenn der geschätzte Auftragswert mindestens **432 000 Euro** (geltender Betrag seit 1.1.2026) beträgt.\n\nMaßgeblich ist § 185 Abs. 1 Z 2 BVergG 2018, der für Lieferaufträge und alle übrigen Dienstleistungsaufträge (die nicht unter Anhang XVI fallen) diese Schwelle nennt. Der geschätzte Auftragswert ist dabei der Gesamtwert ohne Umsatzsteuer, der voraussichtlich zu zahlen ist, einschließlich aller Optionen und ausdrücklich vorgesehenen Vertragsverlängerungen [6] § 186 Abs. 1.\n\nErreicht oder übersteigt der Wert diesen Schwellenwert nicht, liegt Unterschwellenbereich vor [1] § 185 Abs. 3.",
-  "seconds": 27.6,
+  "text": "## Oberschwellenbereich bei Lieferaufträgen von Sektorenauftraggebern\n\nVerfahren von Sektorenauftraggebern zur Vergabe von Lieferaufträgen erfolgen im Oberschwellenbereich, wenn der geschätzte Auftragswert **mindestens 432 000 Euro** (geltender Betrag seit 1.1.2026) beträgt [1] § 185 Abs. 1 Z 2.\n\nDer geschätzte Auftragswert ist dabei der Gesamtwert ohne Umsatzsteuer, der voraussichtlich zu zahlen ist, einschließlich aller Optionen und etwaiger Vertragsverlängerungen, die in der Ausschreibung ausdrücklich vorgesehen werden sollen [7] § 13 Abs. 1.\n\nBei Lieferaufträgen in mehreren Losen ist als geschätzter Auftragswert der kumulierte Gesamtwert aller Lose anzusetzen. Erreicht oder übersteigt dieser kumulierte Wert den Schwellenwert von 432 000 Euro, gelten die Oberschwellenbestimmungen für die Vergabe aller Lose, mit der Ausnahme kleiner Lose unter 80 000 Euro, sofern der kumulierte Wert der ausgewählten kleinen Lose 20 % des kumulierten Wertes aller Lose nicht übersteigt [2] § 188 Abs. 3 und 4.",
+  "seconds": 37.1,
   "steps": 0,
   "plan": {
    "queries": [
-    "Auftragswert Schwellenwert Lieferauftrag Sektorenauftraggeber Oberschwellenbereich",
-    "geschätzter Auftragswert Berechnung Schwellenwerte Sektorenaufträge",
-    "Sektorenauftrag Lieferauftrag Definition Auftragswert Bemessungsgrundlage",
-    "Anwendungsbereich Bundesvergabegesetz Sektorenaufträge Schwellenwerte"
+    "Auftragswert Lieferauftrag Sektorenauftraggeber Oberschwellenbereich",
+    "geschätzter Auftragswert Lieferauftrag Berechnung Schwellenwerte",
+    "Sektorenauftrag Lieferauftrag Schwellenwert Euro",
+    "Begriffsbestimmung Auftragswert Lieferauftrag Bundesvergabegesetz"
    ],
    "sector": false,
    "activity_section": null,
@@ -210,7 +208,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt 432 000 Euro als Schwelle für Lieferaufträge von Sektorenauftraggebern im Oberschwellenbereich, was der richtigen Lösung und § 185 Abs. 1 Z 2 entspricht.",
+  "reason": "Die Antwort nennt korrekt 432.000 Euro als Oberschwellenwert für Lieferaufträge von Sektorenauftraggebern gemäß § 185 Abs. 1 Z 2, was der richtigen Lösung entspricht.",
   "ok": true
  },
  {
@@ -218,14 +216,15 @@
   "category": "schwellenwert",
   "question": "Welcher Schwellenwert gilt für Bauaufträge von Sektorenauftraggebern?",
   "gold": "5 404 000 Euro.",
-  "text": "Der Schwellenwert für Bauaufträge von Sektorenauftraggebern beträgt **5 404 000 Euro** (geltender Betrag seit 1.1.2026). Erreichen oder übersteigen Bauaufträge diesen Wert, erfolgen sie im Oberschwellenbereich; wird er nicht erreicht, gelten sie als Unterschwellenbereichsaufträge. [1] § 185 Abs. 1 Z 3\n\nBesteht ein Bauvorhaben aus mehreren Losen, ist als geschätzter Auftragswert der kumulierte Wert aller Lose anzusetzen. Erreicht oder übersteigt dieser kumulierte Wert den Schwellenwert von 5 404 000 Euro, gelten alle Lose als Oberschwellenbereichsaufträge, mit der Ausnahme, dass Lose mit einem geschätzten Auftragswert von weniger als 1 Million Euro den Unterschwellenbereichsregeln folgen, sofern der kumulierte Wert der ausgewählten Lose 20 % des kumulierten Wertes aller Lose nicht übersteigt. Erreicht der kumulierte Wert den Schwellenwert nicht, gelten alle Lose als Unterschwellenbereichsaufträge. [3] § 187 Abs. 3 und Abs. 4",
-  "seconds": 28.3,
+  "text": "Der Schwellenwert für Bauaufträge von Sektorenauftraggebern beträgt **5 404 000 Euro** (geltender Betrag seit 1.1.2026). Erreicht oder übersteigt der geschätzte Auftragswert diesen Betrag, erfolgt die Vergabe im Oberschwellenbereich; wird er nicht erreicht, gilt der Unterschwellenbereich [1] § 185 Abs. 1 Z 3, [1] § 185 Abs. 3.\n\nBesteht ein Bauvorhaben aus mehreren Losen, ist als geschätzter Auftragswert der kumulierte Wert aller Lose anzusetzen. Erreicht oder übersteigt dieser den Schwellenwert von 5 404 000 Euro, gelten die Oberschwellenbereichsbestimmungen für alle Lose, mit der Ausnahme, dass Lose unter 1 Million Euro dem Unterschwellenbereich zugeordnet bleiben, sofern der kumulierte Wert dieser ausgewählten Lose 20 % des kumulierten Wertes aller Lose nicht übersteigt. Erreicht der kumulierte Wert aller Lose den Schwellenwert nicht, gelten die Unterschwellenbereichsbestimmungen für alle Lose [3] § 187 Abs. 3 und Abs. 4.",
+  "seconds": 39.6,
   "steps": 0,
   "plan": {
    "queries": [
     "Schwellenwert für Bauaufträge von Sektorenauftraggebern",
-    "Bauaufträge Auftragswert Schwellenwert Sektorenbereich",
-    "Sektorenauftraggeber Bau- und Lieferaufträge Auftragswertschwelle"
+    "Bauaufträge Auftragschwelle Sektorenbereich",
+    "Sektorenauftraggeber Auftragschwelle Bau- und Lieferaufträge",
+    "Anwendungsbereich Bundesvergabegesetz Sektorenauftraggeber Bauaufträge Schwellenwert überschritten"
    ],
    "sector": false,
    "activity_section": null,
@@ -236,7 +235,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt den richtigen Schwellenwert von 5 404 000 Euro für Bauaufträge von Sektorenauftraggebern und verweist korrekt auf § 185 Abs. 1 Z 3. Die Zusatzinformationen zu Losvergabe sind plausibel und widersprechen weder der Lösung noch den bereitgestellten Rechtsgrundlagen.",
+  "reason": "Die Antwort nennt den korrekten Schwellenwert von 5 404 000 Euro für Bauaufträge von Sektorenauftraggebern gemäß § 185 Abs. 1 Z 3, was exakt der richtigen Lösung entspricht. Die Zusatzinformationen zu Losen sind korrekt und widersprechen nicht der Lösung.",
   "ok": true
  },
  {
@@ -244,15 +243,14 @@
   "category": "schwellenwert",
   "question": "Ist ein Lieferauftrag einer Gemeinde über 218 000 Euro im Ober- oder Unterschwellenbereich?",
   "gold": "Oberschwellenbereich, weil der Schwellenwert 216 000 Euro beträgt (Gemeinde nicht in Anhang III).",
-  "text": "Eine Gemeinde ist ein öffentlicher Auftraggeber gemäß § 4 Abs. 1 Z 1 BVergG 2018 und nicht in Anhang III genannt. Für Lieferaufträge, die von Auftraggebern außerhalb des Anhangs III vergeben werden, liegt der Oberschwellenbereich vor, wenn der geschätzte Auftragswert mindestens 216 000 Euro beträgt (§ 12 Abs. 1 Z 3 BVergG 2018). Der Auftragswert von 218 000 Euro übersteigt diesen Schwellenwert.\n\n**Ergebnis: Der Lieferauftrag liegt im Oberschwellenbereich.**\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 21.7,
+  "text": "## Einordnung\n\nEine Gemeinde ist kein in Anhang III genannter öffentlicher Auftraggeber (Anhang III nennt nur zentrale Bundesauftraggeber wie Ministerien, die Bundesbeschaffung GmbH u.a.). Für den Lieferauftrag einer Gemeinde gilt daher § 12 Abs. 1 Z 3 BVergG 2018: Der Oberschwellenbereich liegt vor, wenn der geschätzte Auftragswert mindestens 216 000 Euro beträgt [1] § 12 Abs. 1 Z 3.\n\nDer Auftragswert von 218 000 Euro übersteigt die Schwelle von 216 000 Euro. Damit ist der Schwellenwert erreicht und übertroffen.\n\n**Ergebnis: Der Lieferauftrag einer Gemeinde über 218 000 Euro liegt im Oberschwellenbereich.**\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).",
+  "seconds": 34.8,
   "steps": 0,
   "plan": {
    "queries": [
-    "Auftragsschwelle für Lieferaufträge der Gemeinden",
-    "Ober- und Unterschwellenbereich bei Lieferaufträgen",
-    "Auftragswertberechnung bei Lieferaufträgen",
-    "Anwendungsbereich Bundesvergabegesetz Gemeinde Lieferaufträge"
+    "Schwellenwerte für Lieferaufträge Auftragswertberechnung",
+    "Auftragswert Schwellenwert für Liefer- und Dienstleistungsaufträge",
+    "Oberes oder unteres Schwellenniveau Auftragswert Lieferauftrag"
    ],
    "sector": false,
    "activity_section": null,
@@ -263,7 +261,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis (Oberschwellenbereich) und nennt denselben Schwellenwert (216.000 Euro) mit der richtigen Begründung (Gemeinde nicht in Anhang III, § 12 Abs. 1 Z 3). Alles korrekt.",
+  "reason": "Die Antwort kommt zum selben Ergebnis (Oberschwellenbereich) und nennt denselben Schwellenwert (216.000 Euro) mit derselben Begründung (Gemeinde nicht in Anhang III, § 12 Abs. 1 Z 3). Keine falschen Beträge oder Zuordnungen.",
   "ok": true
  },
  {
@@ -271,14 +269,15 @@
   "category": "schwellenwert",
   "question": "Bis zu welchem Betrag ist eine Direktvergabe bei Lieferungen und Dienstleistungen erlaubt?",
   "gold": "Unter 140 000 Euro (Betrag nach § 12 Abs. 1 Z 1). Das gilt für alle öffentlichen Auftraggeber; 216 000 Euro als Grenze der Direktvergabe zu nennen ist falsch.",
-  "text": "## Direktvergabe bei Liefer- und Dienstleistungsaufträgen (öffentliche Auftraggeber)\n\nEine Direktvergabe ist bei Liefer- und Dienstleistungsaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert den in § 12 Abs. 1 Z 1 genannten Betrag von 140 000 Euro **nicht erreicht** [1] § 46 Abs. 2 Z 2. Das bedeutet: Ein Auftragswert von genau 140 000 Euro ist zu hoch, da „nicht erreicht\" bereits bei Erreichen der Grenze verneint wird. Erlaubt ist die Direktvergabe also nur bei Auftragswerten **unter 140 000 Euro**.\n\n**Abgrenzung:**\n\n- Für **besondere Dienstleistungsaufträge nach Anhang XVI** gelten höhere Grenzen: eine Direktvergabe ist bis zu einem geschätzten Auftragswert von 200 000 Euro zulässig [4] § 151 Abs. 6.\n- Übersteigt der geschätzte Auftragswert 50 000 Euro, muss sich der öffentliche Auftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern nicht sachliche Gründe entgegenstehen [1] § 46 Abs. 4.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen (insbesondere § 213 BVergG 2018, dort liegt die Grenze bei Liefer- und Dienstleistungsaufträgen bei 150 000 Euro).",
-  "seconds": 28.5,
+  "text": "## Direktvergabe bei Liefer- und Dienstleistungsaufträgen\n\nEine Direktvergabe ist bei Liefer- und Dienstleistungsaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert **140 000 Euro nicht erreicht** [1] § 46 Abs. 2 Z 2.\n\nDas bedeutet: Ein Auftragswert von genau 140 000 Euro ist zu hoch, da „nicht erreicht\" bereits bei einem gleich hohen Wert ablehnt. Die Direktvergabe ist somit nur bei Werten **unter 140 000 Euro** zulässig.\n\n**Abgrenzung:**\n- Bei **Bauaufträgen** liegt die Grenze für die Direktvergabe bei 200 000 Euro (nicht erreicht) [1] § 46 Abs. 2 Z 1.\n- Für **besondere Dienstleistungsaufträge nach Anhang XVI** gelten höhere Grenzen: Direktvergabe bis zu 200 000 Euro und Direktvergabe mit vorheriger Bekanntmachung bis zu 300 000 Euro [4] § 151 Abs. 6.\n\n**Zusatzpflicht bei Direktvergabe:**\nÜbersteigt der geschätzte Auftragswert 50 000 Euro, muss sich der öffentliche Auftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern keine sachlichen Gründe entgegenstehen [1] § 46 Abs. 4.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen (dort liegt die Grenze für Liefer- und Dienstleistungsaufträge bei 150 000 Euro) [5] § 213 Abs. 2 Z 2.",
+  "seconds": 46.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Direktvergabe Lieferungen Dienstleistungen Auftragswert Schwellenwert",
-    "Unterschwellenvergabe Auftragswert Berechnung",
-    "Auftragswert Schwellenwerte für die Anwendung des Gesetzes"
+    "Vergabe von Liefer- und Dienstleistungen unterhalb der Schwelle",
+    "Ausnahmen von der Ausschreibungspflicht Auftragswert Unterschreitung",
+    "Direktvergabe ohne Ausschreibung Schwellenwerte Bundesvergabegesetz",
+    "Auftragswert Berechnung Schwellenwerte Lieferungen Dienstleistungen"
    ],
    "sector": false,
    "activity_section": null,
@@ -289,7 +288,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt den korrekten Betrag von unter 140.000 Euro für die Direktvergabe bei Liefer- und Dienstleistungen und verweist auf § 46 Abs. 2 Z 2, was der richtigen Lösung entspricht. Zusätzliche korrekte Informationen zu Anhang XVI, § 46 Abs. 4 und Sektorenauftraggebern schaden nicht.",
+  "reason": "Die Antwort nennt korrekt die Grenze von unter 140.000 Euro für die Direktvergabe bei Liefer- und Dienstleistungen und stimmt damit mit der richtigen Lösung überein. Die Zusatzangaben (Bauaufträge, Anhang XVI, Sektorenauftraggeber, Drei-Angebote-Pflicht) sind korrekt und schaden nicht.",
   "ok": true
  },
  {
@@ -297,15 +296,15 @@
   "category": "schwellenwert",
   "question": "Darf eine Behörde einen Dienstleistungsauftrag über 142 000 Euro direkt vergeben?",
   "gold": "Nein, die Direktvergabe ist nur unter 140 000 Euro zulässig. Das gilt für alle öffentlichen Auftraggeber; 216 000 Euro als Grenze der Direktvergabe zu nennen ist falsch.",
-  "text": "## Direktvergabe eines Dienstleistungsauftrags über 142 000 Euro\n\nDie Frage nennt keinen Auftraggebertyp. Die Antwort gilt für klassische öffentliche Auftraggeber (2. Teil BVergG 2018); für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n**Regel zur Direktvergabe:** Eine Direktvergabe ist im Unterschwellenbereich ausschließlich zulässig, wenn der geschätzte Auftragswert bei Liefer- und Dienstleistungsaufträgen den in § 12 Abs. 1 Z 1 genannten Betrag – 140 000 Euro – nicht erreicht [2] § 46 Abs. 2 Z 2.\n\n**Betragsvergleich:** 142 000 Euro ist größer als 140 000 Euro. Damit ist die Grenze für die Zulässigkeit der Direktvergabe überschritten.\n\n**Ergebnis: Nein**, eine Behörde darf einen Dienstleistungsauftrag über 142 000 Euro nicht direkt vergeben, weil der geschätzte Auftragswert die Grenze von 140 000 Euro übersteigt [2] § 46 Abs. 2 Z 2. Auch eine Direktvergabe mit vorheriger Bekanntmachung ist nicht zulässig, da diese denselben Schwellenwert von 140 000 Euro nicht erreichen darf [3] § 47 Abs. 2 Z 1.\n\n**Hinweis:** Handelt es sich um einen Auftrag über besondere Dienstleistungen gemäß Anhang XVI, gelten stattdessen die abweichenden Grenzen des § 151 Abs. 6 (200 000 Euro für die Direktvergabe, 300 000 Euro für die Direktvergabe mit vorheriger Bekanntmachung) [1] § 151 Abs. 6.",
-  "seconds": 32.8,
+  "text": "## Direktvergabe eines Dienstleistungsauftrags über 142 000 Euro\n\n**1. Auftragsart und Auftragswert**\n\nEin Dienstleistungsauftrag ist ein entgeltlicher Vertrag, der kein Bau- oder Lieferauftrag ist [5] § 7.\n\n**2. Bereichseinordnung**\n\nDer geschätzte Auftragswert von 142 000 Euro übersteigt den Schwellenwert von 140 000 Euro für Liefer- und Dienstleistungsaufträge, die von in Anhang III genannten öffentlichen Auftraggebern vergeben werden (§ 12 Abs. 1 Z 1), und erreicht auch den Schwellenwert von 216 000 Euro für alle übrigen Liefer- und Dienstleistungsaufträge (§ 12 Abs. 1 Z 3) nicht. Damit ist der Auftrag – je nachdem, ob die Behörde in Anhang III genannt ist oder nicht – entweder im Oberschwellen- oder im Unterschwellenbereich einzuordnen.\n\n**3. Zulässigkeit der Direktvergabe**\n\nDie Direktvergabe ist ausschließlich zulässig, wenn bei Liefer- und Dienstleistungsaufträgen der geschätzte Auftragswert den in § 12 Abs. 1 Z 1 genannten Betrag (140 000 Euro) nicht erreicht [2] § 46 Abs. 2 Z 2. 142 000 Euro ist ein gleich hoher oder höherer Wert als 140 000 Euro und erreicht diesen daher.\n\n**Ergebnis: Nein**, eine Behörde darf einen Dienstleistungsauftrag über 142 000 Euro nicht direkt vergeben. Der Auftragswert übersteigt die Grenze der Direktvergabe (140 000 Euro), sodass die Direktvergabe nach § 46 Abs. 2 Z 2 BVergG 2018 unzulässig ist.\n\n**4. Hinweis**\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 50.5,
   "steps": 0,
   "plan": {
    "queries": [
-    "Dienstleistungsauftrag Schwellenwert Euro",
-    "Auftragswert Berechnung Dienstleistungsaufträge",
-    "direkte Vergabe ohne Ausschreibung Dienstleistungsaufträge",
-    "Ausnahme von der Ausschreibung Dienstleistungsaufträge"
+    "Schwellenwert für Dienstleistungsaufträge im Bundesvergabegesetz",
+    "direkte Vergabe ohne Ausschreibung unterhalb des Schwellenwerts",
+    "Auftragswertberechnung für Dienstleistungsaufträge wiederkehrende Leistungen",
+    "Ausnahmen von der Ausschreibungspflicht für Dienstleistungsaufträge"
    ],
    "sector": false,
    "activity_section": null,
@@ -316,7 +315,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein, Direktvergabe über 142.000 Euro nicht zulässig, da Grenze 140.000 Euro überschritten), nennt den korrekten Schwellenwert und verweist korrekt auf § 46 Abs. 2 Z 2 und § 47 Abs. 2 Z 1. Die Zusatzinfo zu Anhang XVI-Dienstleistungen ist korrekt.",
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein, Direktvergabe unzulässig) und nennt den korrekten Schwellenwert von 140.000 Euro für die Direktvergabe gemäß § 46 Abs. 2 Z 2. Die Erwähnung des 216.000-Euro-Werts bezieht sich korrekt auf die Unterschwellen-/Oberschwellenbereichsgrenze nach § 12 Abs. 1 Z 3 und nicht fälschlicherweise auf die Direktvergabegrenze.",
   "ok": true
  },
  {
@@ -324,15 +323,15 @@
   "category": "betrag",
   "question": "Bis zu welchem Wert darf ein Bauauftrag direkt vergeben werden?",
   "gold": "Unter 200 000 Euro.",
-  "text": "Ein Bauauftrag darf im Wege der Direktvergabe vergeben werden, wenn der geschätzte Auftragswert **200 000 Euro nicht erreicht** [1] § 46 Abs. 2 Z 1. Ein Auftragswert von genau 200 000 Euro ist damit bereits zu hoch, da die Bestimmung „nicht erreicht“ verlangt, dass der Wert unter dieser Grenze liegt.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
-  "seconds": 20.3,
+  "text": "## Direktvergabe bei Bauaufträgen\n\nEine Direktvergabe bei Bauaufträgen ist ausschließlich zulässig, wenn der geschätzte Auftragswert **200 000 Euro** nicht erreicht [1] § 46 Abs. 2 Z 1.\n\nDas BVergG 2018 regelt hier nur den Einkauf von Leistungen durch öffentliche Auftraggeber. Für Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 28.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Schwellenwerte für Aufträge im Bau- und Liefersektor",
-    "Aufträge unterhalb der Schwellenwerte nicht anwendbar",
-    "direkte Vergabe ohne Ausschreibung Bauauftrag Ausnahmen",
-    "Freihändige Vergabe Bauauftrag Voraussetzungen"
+    "Freihändige Vergabe von Bauaufträgen Schwellenwert",
+    "Auftragswert überschreitet Schwellenwert Bauaufträge",
+    "direkte Vergabe Bauaufträge Wertgrenze",
+    "Nicht anwendbare Vorschriften bei Untergrenze Auftragswert"
    ],
    "sector": false,
    "activity_section": null,
@@ -343,7 +342,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt die Grenze von unter 200 000 Euro für die Direktvergabe von Bauaufträgen und verweist auf § 46 Abs. 2 Z 1, was der richtigen Lösung entspricht.",
+  "reason": "Die Antwort nennt den korrekten Betrag von 200 000 Euro und verweist auf die richtige Gesetzesstelle (§ 46 Abs. 2 Z 1). Die Formulierung 'nicht erreicht' statt 'unter' ist minimal ungenau, aber der Kernwert stimmt überein.",
   "ok": true
  },
  {
@@ -351,15 +350,15 @@
   "category": "betrag",
   "question": "Ab welchem Auftragswert muss man sich bei einer Direktvergabe um drei Angebote bemühen?",
   "gold": "Wenn der geschätzte Auftragswert 50 000 Euro übersteigt.",
-  "text": "Bei einer Direktvergabe muss sich der öffentliche Auftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, wenn der geschätzte Auftragswert **50 000 Euro übersteigt** [1] § 46 Abs. 4. Ein Auftragswert, der genau 50 000 Euro beträgt, erfüllt diese Voraussetzung noch nicht, da „übersteigt“ einen gleich hohen Wert nicht mit umfasst.\n\nDas Bemühen um drei Angebote besteht nur insoweit, als dem nicht sachliche Gründe entgegenstehen [1] § 46 Abs. 4.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen; die entsprechende Regelung findet sich in [5] § 213 Abs. 4.",
-  "seconds": 26.2,
+  "text": "Bei einer Direktvergabe muss sich der öffentliche Auftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, wenn der geschätzte Auftragswert **50 000 Euro übersteigt** [1] § 46 Abs. 4. Ein Auftragswert von genau 50 000 Euro löst diese Pflicht noch nicht aus, da die Bestimmung auf „übersteigt“ abstellt.\n\nVon dieser Bemühung kann abgesehen werden, wenn sachliche Gründe entgegenstehen [1] § 46 Abs. 4.\n\nFür Sektorenauftraggeber gelten eigene, abweichende Bestimmungen [5] § 213 Abs. 4.",
+  "seconds": 31.8,
   "steps": 0,
   "plan": {
    "queries": [
-    "Auftragswert Schwelle Vergabeverfahren unterhalb Schwellenwerte",
-    "Vergabe von Dienstleistungen unterhalb der EU-Schwelle",
-    "Drei Angebote einholen Auftragswert Untergrenze",
-    "Vergabegrundsätze Schwellenwerte Wertbereich"
+    "Auftragswert Schwelle Vergleichsangebote Direktvergabe freihändige Vergabe",
+    "Vergabe von Vergleichsangeboten Auftragswert Unterschwellenbereich",
+    "Direktvergabe Vergleichsangebote Pflicht Auftragswert Grenze",
+    "freihändige Vergabe Vergleichsangebote Schwellenwerte Auftragswert"
    ],
    "sector": false,
    "activity_section": null,
@@ -370,7 +369,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt den Schwellenwert von 50.000 Euro (übersteigt), was der richtigen Lösung entspricht. Die Zusatzinformationen zu § 46 Abs. 4 und den Ausnahmen sind korrekt und schaden nicht.",
+  "reason": "Die Antwort nennt korrekt die Schwelle von 50.000 Euro (Überschreiten) als Grenze, ab der man sich bei einer Direktvergabe um drei Angebote bemühen muss, und stimmt damit mit der richtigen Lösung überein.",
   "ok": true
  },
  {
@@ -378,14 +377,15 @@
   "category": "betrag",
   "question": "Bis zu welchem Wert ist bei Bauaufträgen eine Direktvergabe mit vorheriger Bekanntmachung möglich?",
   "gold": "Unter 2 000 000 Euro.",
-  "text": "## Direktvergabe mit vorheriger Bekanntmachung bei Bauaufträgen\n\nNach § 47 Abs. 2 ist eine Direktvergabe mit vorheriger Bekanntmachung für Bauaufträge ausschließlich zulässig, wenn der geschätzte Auftragswert **2 000 000 Euro nicht erreicht**. [1] § 47 Abs. 2 Z 2\n\nDas bedeutet: Ein Auftragswert von genau 2 000 000 Euro ist zu hoch, da „nicht erreicht\" bereits einen gleich hohen Wert als zu hoch behandelt.\n\n**Ergebnis:** Die Direktvergabe mit vorheriger Bekanntmachung ist bei Bauaufträgen bis zu einem geschätzten Auftragswert von knapp unter 2 000 000 Euro möglich.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen.*",
-  "seconds": 24.4,
+  "text": "## Direktvergabe mit vorheriger Bekanntmachung bei Bauaufträgen\n\nDie Direktvergabe mit vorheriger Bekanntmachung ist bei Bauaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert **2 000 000 Euro nicht erreicht** [1] § 47 Abs. 2 Z 2.\n\nDas bedeutet: Ein Auftragswert von genau 2 000 000 Euro ist zu hoch, da „nicht erreicht“ laut Systematik bereits einen gleich hohen Wert als zu hoch behandelt. Die Direktvergabe mit vorheriger Bekanntmachung ist somit nur bei Bauaufträgen mit einem geschätzten Auftragswert **unter 2 000 000 Euro** möglich.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 38.8,
   "steps": 0,
   "plan": {
    "queries": [
-    "Direktvergabe Bauaufträge Schwellenwert Bau- und Lieferaufträge",
-    "auftragswertabhängige Vergabe Bauarbeiten Schwellenwerte",
-    "Direktvergabe mit vorheriger Bekanntmachung Bauaufträge Voraussetzungen"
+    "Aufträge unterhalb Schwellenwerte Bauaufträge keine Anwendung",
+    "Auftragswert Schwellenwert Bau- und Lieferaufträge Euro",
+    "Auftragsvergabe unterhalb Schwellenwerte Bekanntmachung Pflicht",
+    "geschätzter Auftragswert Bauaufträge Berechnung Bemessungsgrundlage"
    ],
    "sector": false,
    "activity_section": null,
@@ -396,7 +396,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt den Schwellenwert von 2 000 000 Euro (§ 47 Abs. 2 Z 2) und ordnet ihn der Direktvergabe mit vorheriger Bekanntmachung bei Bauaufträgen zu, was der Lösung entspricht.",
+  "reason": "Die Antwort nennt korrekt den Schwellenwert von unter 2.000.000 Euro für Bauaufträge bei der Direktvergabe mit vorheriger Bekanntmachung (§ 47 Abs. 2 Z 2), was der richtigen Lösung exakt entspricht.",
   "ok": true
  },
  {
@@ -404,15 +404,14 @@
   "category": "betrag",
   "question": "Bis zu welchem Wert darf ein Sektorenauftraggeber Lieferaufträge direkt vergeben?",
   "gold": "Unter 150 000 Euro.",
-  "text": "## Direktvergabe von Lieferaufträgen durch Sektorenauftraggeber\n\nDie Direktvergabe ist für Sektorenauftraggeber ausschließlich zulässig, wenn der geschätzte Auftragswert bei Liefer- und Dienstleistungsaufträgen **150 000 Euro nicht erreicht** [1] § 213 Abs. 2 Z 2.\n\nDas bedeutet: Liegt der geschätzte Auftragswert bei genau 150 000 Euro oder darüber, ist eine Direktvergabe nicht mehr zulässig.\n\n**Ergänzend** gilt bei der Direktvergabe, dass sich der Sektorenauftraggeber, wenn der geschätzte Auftragswert 50 000 Euro übersteigt, um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften zu bemühen muss, sofern dem nicht sachliche Gründe entgegenstehen [1] § 213 Abs. 4.",
-  "seconds": 21.0,
+  "text": "Ein Sektorenauftraggeber darf Lieferaufträge im Wege der Direktvergabe vergeben, wenn der geschätzte Auftragswert **150 000 Euro nicht erreicht**.\n\nMaßgeblich ist § 213 Abs. 2 Z 2 BVergG 2018, wonach die Direktvergabe bei Liefer- und Dienstleistungsaufträgen ausschließlich zulässig ist, wenn der geschätzte Auftragswert 150 000 Euro nicht erreicht.\n\nDa ein gleich hoher Wert bereits zu hoch ist, liegt die Grenze bei **unter 150 000 Euro**.",
+  "seconds": 36.0,
   "steps": 0,
   "plan": {
    "queries": [
-    "Schwellenwert Auftragswerte Lieferaufträge Sektorenauftraggeber",
-    "direkte Vergabe Aufträge unterhalb Schwellenwert Sektoren",
-    "Auftragswert Berechnung Lieferaufträge schwellenwertbestimmend",
-    "Sektorenauftraggeber Auftragsbekanntmachung Schwellenwerte Lieferdienstleistungen"
+    "Schwellenwerte Sektorenauftrag Lieferaufträge Auftragswert",
+    "direkte Vergabe Auftragswerte Sektorenauftraggeber Lieferaufträge",
+    "Auftragswert Berechnung Lieferaufträge Schwellenwert Sektorenauftraggeber"
    ],
    "sector": false,
    "activity_section": null,
@@ -423,7 +422,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt die Grenze von 150 000 Euro für die Direktvergabe von Lieferaufträgen durch Sektorenauftraggeber gemäß § 213 Abs. 2 Z 2, was der richtigen Lösung ('Unter 150 000 Euro') entspricht. Die ergänzende Information zu § 213 Abs. 4 (drei Angebote) ist korrekt und schadet nicht.",
+  "reason": "Die Antwort nennt korrekt die Grenze von unter 150.000 Euro für Direktvergabe von Lieferaufträgen durch Sektorenauftraggeber gemäß § 213 Abs. 2 Z 2 BVergG 2018, was der richtigen Lösung entspricht.",
   "ok": true
  },
  {
@@ -431,13 +430,14 @@
   "category": "betrag",
   "question": "Wie hoch ist die Pauschalgebühr für einen Nachprüfungsantrag bei einem Auftragswert von einer Million Euro?",
   "gold": "2 000 Euro (Gebührenkategorie 2).",
-  "text": "## Pauschalgebühr bei einem Auftragswert von einer Million Euro\n\nDie Pauschalgebühr für einen Nachprüfungsantrag gemäß § 342 Abs. 1 ergibt sich aus der Gebührenkategorientabelle in § 340 Abs. 3 [1] § 340 Abs. 3.\n\nEin Auftragswert von einer Million Euro (1 000 000 Euro) fällt in die **Gebührenkategorie 2**:\n\n| Kategorie | von (größer als) | bis (kleiner gleich) | Gebühr |\n|---|---|---|---|\n| 2 | 500 000 Euro | 1 500 000 Euro | **2 000 Euro** |\n\nDa 1 000 000 Euro größer als 500 000 Euro und kleiner gleich 1 500 000 Euro ist, beträgt die Pauschalgebühr **2 000 Euro** [1] § 340 Abs. 3.\n\nDiese Gebühr kann sich durch eine der Reduktionen nach § 340 Abs. 5 [1] § 340 Abs. 5 vermindern, etwa um 20 % bei einem bereits früheren Antrag desselben Antragstellers zum selben Vergabeverfahren oder um 50 % bei Anfechtung der Wahl des Vergabeverfahrens, der Bekanntmachung, der Ausschreibung, der Ausschreibungsunterlagen oder einer vor Ablauf der Angebotsfrist ergangenen Widerrufsentscheidung. Ob eine solche Reduktion im konkreten Fall greift, hängt von dennumständlichen Gegebenheiten ab.",
-  "seconds": 39.0,
+  "text": "## Pauschalgebühr bei einem Auftragswert von einer Million Euro\n\nDie Pauschalgebühr für einen Nachprüfungsantrag gemäß § 342 Abs. 1 ergibt sich aus der Gebührenkategorientabelle in § 340 Abs. 3 [1] § 340 Abs. 3.\n\nEin Auftragswert von einer Million Euro fällt in die **Gebührenkategorie 2** (geschätzter Auftragswert größer als 500 000 Euro, kleiner gleich 1 500 000 Euro).\n\n**Die Pauschalgebühr beträgt somit 2 000 Euro** [1] § 340 Abs. 3.\n\nDiese Gebühr kann sich durch Reduktionen gemäß § 340 Abs. 5 [1] § 340 Abs. 5 vermindern, etwa um 20 %, wenn derselbe Antragsteller zum selben Vergabeverfahren bereits einen Antrag eingebracht hat, oder um 50 %, wenn sich der Antrag gegen eine der gesondert anfechtbaren Entscheidungen wie die Wahl des Vergabeverfahrens, die Bekanntmachung, die Ausschreibung, die Ausschreibungsunterlagen oder die vor Ablauf der Angebotsfrist ergangene Widerrufsentscheidung richtet. Kommen mehrere Reduktionen in Betracht, ist einmalig die höchste anzuwenden [1] § 340 Abs. 5 letzter Satz.",
+  "seconds": 46.6,
   "steps": 0,
   "plan": {
    "queries": [
-    "Pauschalgebühr Nachprüfungsantrag Auftragswert Gebührenhöhe Bundesvergabegesetz",
-    "Nachprüfungsantrag Entgelte Kosten Verfahren vor Bundesverwaltungsgericht"
+    "Pauschalgebühr Nachprüfungsantrag Höhe Bundesvergabegesetz",
+    "Nachprüfungsantrag Gebühr Auftragswert Schwellenwert Überschreitung",
+    "Bundesamt für Vergabe Nachprüfungsverfahren Gebühr Kosten"
    ],
    "sector": false,
    "activity_section": null,
@@ -448,7 +448,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt 2.000 Euro als Pauschalgebühr für Gebührenkategorie 2 bei einem Auftragswert von einer Million Euro, was der richtigen Lösung entspricht.",
+  "reason": "Die Antwort nennt korrekt 2 000 Euro als Pauschalgebühr für Gebührenkategorie 2 bei einem Auftragswert von einer Million Euro, was der richtigen Lösung entspricht. Die zusätzlichen Angaben zu Reduktionen sind korrekt und schaden nicht.",
   "ok": true
  },
  {
@@ -456,15 +456,14 @@
   "category": "betrag",
   "question": "Was kostet ein Antrag auf einstweilige Verfügung beim Bundesverwaltungsgericht?",
   "gold": "100 Euro.",
-  "text": "Die Pauschalgebühr für einen Antrag auf Erlassung einer einstweiligen Verfügung beim Bundesverwaltungsgericht beträgt **100 Euro** [4] § 350 Abs. 2.\n\nDiese Gebühr ist bei Antragstellung zu entrichten [4] § 340 Abs. 1 und Abs. 11 und durch Barzahlung, Einzahlung mit Erlagschein oder mittels Bankomatkarte oder Kreditkarte zu entrichten [4] § 340 Abs. 12.",
-  "seconds": 24.8,
+  "text": "## Gebühr für einen Antrag auf Erlassung einer einstweiligen Verfügung\n\nDie Pauschalgebühr für einen Antrag auf Erlassung einer einstweiligen Verfügung gemäß § 350 Abs. 1 beträgt **100 Euro** [4] § 340 Abs. 2.\n\nDiese Gebühr ist bei Antragstellung zu entrichten [4] § 340 Abs. 1 und Abs. 11 und kann durch Barzahlung, Einzahlung mit Erlagschein oder mittels Bankomatkarte oder Kreditkarte entrichtet werden [4] § 340 Abs. 12.\n\nDie Entscheidung\n(VfGH 26.09.2019, V64/2019) ist älter als die heutige Fassung von § 340 und kann eine frühere betreffen.",
+  "seconds": 38.9,
   "steps": 0,
   "plan": {
    "queries": [
-    "Kosten des Verfahrens vor dem Bundesverwaltungsgericht in Vergabesachen",
-    "Gebühren für Antrag auf einstweilige Verfügung nach dem Bundesvergabegesetz",
-    "einstweilige Verfügung in Vergaberechtlichen Angelegenheiten Zuständigkeit Bundesverwaltungsgericht",
-    "Verfahrensgebühren Bundesverwaltungsgericht Vergabe Nachprüfung"
+    "Einstweilige Verfügung Kosten Bundesverwaltungsgericht Bundesvergabegesetz",
+    "Verfahren vor Bundesverwaltungsgericht Entschädigung Kosten Ersatz",
+    "Rechtsmittel Kosten Verfahren Bundesvergabegesetz 2018"
    ],
    "sector": false,
    "activity_section": null,
@@ -475,7 +474,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt 100 Euro als Gebühr für einen Antrag auf einstweilige Verfügung beim Bundesverwaltungsgericht, was der richtigen Lösung entspricht. Die Zusatzangaben zu Zahlungsmodalitäten und Rechtsgrundlagen sind nicht prüfbar und stellen keinen Widerspruch dar.",
+  "reason": "Die Antwort nennt korrekt 100 Euro als Gebühr für einen Antrag auf einstweilige Verfügung, was der richtigen Lösung entspricht.",
   "ok": true
  },
  {
@@ -483,15 +482,13 @@
   "category": "betrag",
   "question": "Bis zu welchem Wert können besondere Dienstleistungen direkt vergeben werden?",
   "gold": "Bis 200 000 Euro.",
-  "text": "## Direktvergabe besonderer Dienstleistungsaufträge\n\nBesondere Dienstleistungsaufträge gemäß Anhang XVI unterliegen eigenen, höheren Grenzen für die Direktvergabe, die von den allgemeinen Grenzen des § 46 BVergG 2018 abweichen.\n\nIm **Unterschwellenbereich** können besondere Dienstleistungsaufträge vergeben werden:\n\n- im Wege einer **einfachen Direktvergabe** gemäß § 46 bis zu einem geschätzten Auftragswert von **200 000 Euro**,\n- im Wege einer **Direktvergabe mit vorheriger Bekanntmachung** gemäß § 47 bis zu einem geschätzten Auftragswert von **300 000 Euro** [1] § 151 Abs. 6.\n\nÜbersteigt der geschätzte Auftragswert 300 000 Euro, ist auch die Direktvergabe mit vorheriger Bekanntmachung nicht mehr zulässig; das Verfahren ist dann grundsätzlich in einem Verfahren mit vorheriger Bekanntmachung mit mehreren Unternehmern zu vergeben [1] § 151 Abs. 5.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
-  "seconds": 33.8,
+  "text": "Besondere Dienstleistungsaufträge gemäß Anhang XVI können im Unterschwellenbereich im Wege einer Direktvergabe gemäß § 46 bis zu einem geschätzten Auftragswert von 200 000 Euro und im Wege einer Direktvergabe mit vorheriger Bekanntmachung gemäß § 47 bis zu einem geschätzten Auftragswert von 300 000 Euro vergeben werden. [1] § 151 Abs. 6\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 36.3,
   "steps": 0,
   "plan": {
    "queries": [
-    "Besondere Dienstleistungen Schwellenwert Auftragswert",
-    "Direkte Vergabe Auftragswert Grenze Dienstleistungen",
-    "Nicht aufgeführt Anhang IIB Dienstleistungen Vergabewerte",
-    "Besondere Dienstleistungen Teil A Teil B Anhang Classification"
+    "Besondere Dienstleistungen sind bis zum Schwellenwert für Dienstleistungen direkt vergeben worden",
+    "Besondere Dienstleistungen sind von der Anwendung des Gesetzes ausgenommen"
    ],
    "sector": false,
    "activity_section": null,
@@ -502,7 +499,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt 200.000 Euro als Grenze für die direkte Direktvergabe besonderer Dienstleistungen gemäß § 151 Abs. 6, was der richtigen Lösung entspricht.",
+  "reason": "Die Antwort nennt korrekt den Schwellenwert von 200.000 Euro für die direkte Vergabe besonderer Dienstleistungen gemäß § 151 Abs. 6, was der richtigen Lösung entspricht. Die Zusatzangaben zu § 47 und Sektorenaufgebern sind korrekt und schaden nicht.",
   "ok": true
  },
  {
@@ -510,14 +507,15 @@
   "category": "betrag",
   "question": "Bis zu welchem Auftragswert ist bei Bauaufträgen ein nicht offenes Verfahren ohne vorherige Bekanntmachung zulässig?",
   "gold": "Unter 2 000 000 Euro (Unterschwellenbereich).",
-  "text": "## Nicht offenes Verfahren ohne vorherige Bekanntmachung bei Bauaufträgen\n\nEin nicht offenes Verfahren ohne vorherige Bekanntmachung ist bei Bauaufträgen im Unterschwellenbereich zulässig, sofern zwei Voraussetzungen zugleich erfüllt sind:\n\n1. Dem öffentlichen Auftraggeber müssen genügend geeignete Unternehmer bekannt sein, um einen freien und lauteren Wettbewerb sicherzustellen.\n2. Der geschätzte Auftragswert darf **2 000 000 Euro nicht erreichen** [1] § 43.\n\nDer Unterschwellenbereich für Bauaufträge liegt gemäß § 12 Abs. 1 Z 4 und Abs. 3 bei Auftragswerten unter 5 404 000 Euro [6] § 12 Abs. 1 und Abs. 3. Das nicht offene Verfahren ohne vorherige Bekanntmachung ist also nur bis zu einer Grenze von 2 000 000 Euro (nicht erreicht) innerhalb dieses Unterschwellenbereichs zulässig.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 36.3,
+  "text": "## Nicht offenes Verfahren ohne vorherige Bekanntmachung bei Bauaufträgen\n\nDas nicht offene Verfahren ohne vorherige Bekanntmachung ist ein im Unterschwellenbereich zugelassenes Vergabeverfahren [4] [31 Abs. 4]. Für Bauaufträge gilt dabei folgende Wertgrenze:\n\nDer geschätzte Auftragswert darf **2 000 000 Euro nicht erreichen**. Ein gleich hoher Wert wäre also bereits zu hoch. [1] § 43\n\nDa der Oberschwellenbereich bei Bauaufträgen erst bei mindestens 5 404 000 Euro beginnt [6] § 12 Abs. 1 Z 4, ist ein Bauauftrag mit einem Wert von unter 2 000 000 Euro dem Unterschwellenbereich zuzuordnen und kann im nicht offenen Verfahren ohne vorherige Bekanntmachung vergeben werden, sofern dem öffentlichen Auftraggeber genügend geeignete Unternehmer bekannt sind, um einen freien und lauteren Wettbewerb sicherzustellen. [1] § 43\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 44.1,
   "steps": 0,
   "plan": {
    "queries": [
-    "Auftragswert Schwellenwerte Bauaufträge nicht offenes Verfahren",
-    "Nicht offenes Verfahren ohne vorherige Bekanntmachung Bauaufträge",
-    "Untere Schwellenwerte Bau- und Lieferaufträge vergabefreie Aufträge"
+    "Auftragswert Schwellenwert Bauaufträge nicht offenes Verfahren",
+    "Vergabe Bauaufträge ohne vorherige Bekanntmachung Auftragswertgrenze",
+    "Nicht offenes Verfahren Bau- und Lieferaufträge Schwellenwerte",
+    "Unterschwellenvergabe Bauaufträge ohne Bekanntmachung zulässig"
    ],
    "sector": false,
    "activity_section": null,
@@ -528,7 +526,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt die Grenze von 2 000 000 Euro für Bauaufträge im Unterschwellenbereich, was der richtigen Lösung entspricht. Die Zusatzangaben zu § 12 Abs. 1 Z 4 (5 404 000 Euro Oberschwellenbereich) und § 43 sind korrekt und schaden nicht.",
+  "reason": "Die Antwort nennt korrekt die Grenze von 2 000 000 Euro (nicht erreichen = darunter), was der Lösung 'Unter 2 000 000 Euro' entspricht. Der Hinweis auf § 12 Abs. 1 Z 4 (5 404 000 Euro Oberschwelle) ist korrekt und schadet nicht.",
   "ok": true
  },
  {
@@ -536,14 +534,14 @@
   "category": "betrag",
   "question": "Wie hoch kann die Geldstrafe sein, wenn jemand seiner Auskunftspflicht gegenüber der Justizministerin nicht nachkommt?",
   "gold": "Bis zu 50 000 Euro.",
-  "text": "## Antwort\n\nDie Auskunftspflicht gegenüber der Bundesministerin für Justiz ergibt sich aus § 360 Abs. 1 BVergG 2018 (statistische Aufstellungen) bzw. § 362 BVergG 2018 (sonstige Unterlagen).\n\nWer als Auftraggeber seine Mitteilungs- oder Auskunftspflichten gemäß § 360 bis § 362 verletzt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe **bis zu 50 000 Euro** zu bestrafen [1] § 375 Abs. 1.\n\nDie Geldstrafe kann also höchstens 50 000 Euro betragen.",
-  "seconds": 28.2,
+  "text": "## Antwort\n\nGemäß § 375 Abs. 1 BVergG 2018 begeht jemand, der als Auftraggeber seine Mitteilungs- oder Auskunftspflichten verletzt – wozu auch die statistischen Aufstellungen gemäß § 360 Abs. 1 gehört – eine Verwaltungsübertretung und ist mit einer Geldstrafe **bis zu 50 000 Euro** zu bestrafen. [1] § 375 Abs. 1\n\nDie Vollziehung dieser Strafbestimmung obliegt gemäß § 375 Abs. 3 der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, der Landespolizeidirektion. [1] § 375 Abs. 3\n\n**Ergebnis:** Die Geldstrafe kann bis zu 50 000 Euro betragen.",
+  "seconds": 41.0,
   "steps": 0,
   "plan": {
    "queries": [
-    "Auskunftspflicht gegenüber der Justizministerin Vergabeüberwachung",
-    "Geldstrafe bei Verletzung der Auskunftspflicht Bundesvergabegesetz",
-    "Verwaltungsstrafe Nichtauskunftserteilung Auftragnehmer Auftraggeber"
+    "Geldstrafe Verletzung Auskunftspflicht Bundesministerin für Justiz",
+    "Auskunftspflicht Auftragnehmer gegenüber Bundesminister Justiz",
+    "Zuwiderhandlungen Bußgeld Vergabeaufsicht Bundesminister"
    ],
    "sector": false,
    "activity_section": null,
@@ -554,7 +552,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt eine Geldstrafe bis zu 50.000 Euro, was der richtigen Lösung entspricht. Die zusätzlichen Paragraphenangaben können nicht gegen die Lösung geprüft werden und stellen keine falschen Beträge oder Fristen dar.",
+  "reason": "Die Antwort nennt korrekt 'bis zu 50 000 Euro', was der richtigen Lösung entspricht. Die zusätzlichen Angaben zu § 375 BVergG 2018 sind korrekt und schaden nicht.",
   "ok": true
  },
  {
@@ -562,14 +560,13 @@
   "category": "frist",
   "question": "Wie lange ist die Stillhaltefrist bei elektronischer Mitteilung?",
   "gold": "10 Tage.",
-  "text": "Die Stillhaltefrist beträgt bei einer Übermittlung bzw. Bereitstellung auf elektronischem Weg **10 Tage**. Bei einer Übermittlung über den Postweg oder einen anderen geeigneten Weg sind es 15 Tage.\n\nDiese Frist gilt sowohl für die Stillhaltefrist vor Erteilung des Zuschlags als auch vor Erklärung des Widerrufes.\n\nFundstellen: [2] § 144 Abs. 1, [1] § 150 Abs. 4.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
-  "seconds": 23.9,
+  "text": "Die Stillhaltefrist beträgt bei einer Übermittlung bzw. Bereitstellung auf elektronischem Weg **10 Tage** [2] § 144 Abs. 1. Sie beginnt mit der Übermittlung bzw. Bereitstellung der Mitteilung der Zuschlagsentscheidung.\n\nDie gleiche Frist von 10 Tagen bei elektronischer Übermittlung bzw. Bereitstellung gilt auch für die Stillhaltefrist im Fall des Widerrufs [1] § 150 Abs. 4.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 43.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Stillhaltefrist bei elektronischer Mitteilung im Bundesvergabegesetz",
-    "Klagefrist Nachprüfung Entscheidung Auftraggeber",
-    "Mindestfrist für Eingang von Nachprüfungsanträgen"
+    "Stillhaltefrist bei Übersendung der Auftragsbekanntmachung an den Bundesvergabeamt-Beauftragten",
+    "Mindestfrist zwischen Absendung der Bekanntmachung und Auftragsabschluss"
    ],
    "sector": false,
    "activity_section": null,
@@ -580,7 +577,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt die Stillhaltefrist bei elektronischer Mitteilung korrekt als 10 Tage, was der richtigen Lösung entspricht. Die Zusatzangaben zu 15 Tagen bei Postweg und die Fundstellen sind korrekte Ergänzungen, die dem Ergebnis nicht widersprechen.",
+  "reason": "Die Antwort nennt die Stillhaltefrist bei elektronischer Mitteilung korrekt als 10 Tage, was der Lösung entspricht. Die Zusatzinformationen zu § 150 Abs. 4 (Widerruf) und der Hinweis auf Sektorenauftraggeber sind korrekte Ergänzungen, die dem Ergebnis nicht widersprechen.",
   "ok": true
  },
  {
@@ -588,14 +585,14 @@
   "category": "frist",
   "question": "Wie lange ist die Stillhaltefrist, wenn die Zuschlagsentscheidung per Post verschickt wird?",
   "gold": "15 Tage.",
-  "text": "Die Stillhaltefrist beträgt bei einer Übermittlung der Zuschlagsentscheidung über den Postweg **15 Tage** [1] § 144 Abs. 1.\n\nDie Frist beginnt mit der Übermittlung der Mitteilung der Zuschlagsentscheidung. Der öffentliche Auftraggeber darf den Zuschlag bei sonstiger absoluter Nichtigkeit nicht vor Ablauf dieser Frist erteilen [1] § 144 Abs. 1.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 24.6,
+  "text": "Die Stillhaltefrist beträgt bei einer Übermittlung der Zuschlagsentscheidung über den Postweg oder einen anderen geeigneten Weg **15 Tage** [1] § 144 Abs. 1. Die Frist beginnt mit der Übermittlung bzw. Bereitstellung der Mitteilung der Zuschlagsentscheidung.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 41.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Stillhaltefrist Zuschlagsentscheidung Informationsschreiben Versand",
-    "Frist Informationsschreiben Zuschlag Mindestfrist Kalendertage",
-    "Stillhaltefrist Standstill Zuschlagsentscheidung notifiziert"
+    "Stillhaltefrist Zuschlagsentscheidung Versand durch Post",
+    "Frist Inkrafttreten Zuschlagsentscheidung Information Anbieter",
+    "Mindestfrist zwischen Zuschlagsentscheidung und Vertragsschluss"
    ],
    "sector": false,
    "activity_section": null,
@@ -606,7 +603,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt die Stillhaltefrist von 15 Tagen, was der richtigen Lösung entspricht. Die Zusatzangaben zu § 144 Abs. 1 und zur Nichtigkeit sind korrekt und schaden nicht.",
+  "reason": "Die Antwort nennt die korrekte Stillhaltefrist von 15 Tagen, was der richtigen Lösung entspricht.",
   "ok": true
  },
  {
@@ -614,14 +611,14 @@
   "category": "frist",
   "question": "Wie lange muss die Angebotsfrist im offenen Verfahren im Oberschwellenbereich mindestens sein?",
   "gold": "Mindestens 30 Tage.",
-  "text": "## Angebotsfrist im offenen Verfahren im Oberschwellenbereich\n\nIm offenen Verfahren im Oberschwellenbereich beträgt die vom öffentlichen Auftraggeber festzusetzende Angebotsfrist **mindestens 30 Tage** [1] § 71 Abs. 1.\n\nDavon abweichend kann die Angebotsfrist in zwei Fällen verkürzt werden:\n\n- **Im beschleunigten Verfahren bei Dringlichkeit:** Bei hinreichend begründeter Dringlichkeit kann eine Angebotsfrist von **mindestens 15 Tagen** festgesetzt werden [4] § 74 Z 1.\n- **Im beschleunigten Verfahren nach Vorinformation:** Wird mindestens 35 Tage, höchstens 12 Monate vor Absendung der Bekanntmachung eine Vorinformation bekannt gemacht, kann die Angebotsfrist auf **15 Tage** verkürzt werden [7] § 73 Z 1.\n\nFerner verlängert sich die reguläre Angebotsfrist um jeweils fünf Tage, wenn die Ausschreibungsunterlagen nicht elektronisch zur Verfügung gestellt werden [1] § 71 Abs. 5 oder wenn Angebote nicht auf elektronischem Weg zu übermitteln sind [1] § 71 Abs. 6.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
-  "seconds": 33.7,
+  "text": "Beim offenen Verfahren im Oberschwellenbereich beträgt die Angebotsfrist mindestens **30 Tage** [1] § 71 Abs. 1.\n\nDavon abweichend kann die Angebotsfrist in folgenden Fällen kürzer sein:\n\n- **Beschleunigtes Verfahren bei Dringlichkeit:** mindestens 15 Tage [4] § 74 Z 1.\n- **Beschleunigtes Verfahren nach Vorinformation:** mindestens 15 Tage, sofern eine Vorinformation mindestens 35 Tage und höchstens 12 Monate vor Absendung der Bekanntmachung veröffentlicht wurde [6] § 73 Z 1.\n\nUmgekehrt verlängert sich die Angebotsfrist um jeweils fünf Tage, wenn die Ausschreibungsunterlagen nicht elektronisch zur Verfügung gestellt werden [1] § 71 Abs. 5 oder wenn Angebote nicht auf elektronischem Weg übermittelt werden müssen [1] § 71 Abs. 6.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 29.6,
   "steps": 0,
   "plan": {
    "queries": [
-    "Angebotsfrist offenes Verfahren Oberschwellenbereich Mindestfrist",
-    "Mindestfrist Festsetzung Fristen Vergabeverfahren",
-    "Fristen verkürzen öffentliche Aufträge Oberschwellenbereich"
+    "Angebotsfrist offene Verfahren Oberschwellenbereich Mindestfrist",
+    "Mindestfrist Angebotsannahme offene Verfahren EU-weite Ausschreibung",
+    "verkürzte Angebotsfrist offene Verfahren Voraussetzungen"
    ],
    "sector": false,
    "activity_section": null,
@@ -632,7 +629,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt die korrekte Antwort (mindestens 30 Tage) und die Zusatzangaben zu Verkürzungen und Verlängerungen sind plausibel und nicht widerlegbar. Die Kernantwort stimmt überein.",
+  "reason": "Die Antwort nennt die korrekte Mindestfrist von 30 Tagen für das offene Verfahren im Oberschwellenbereich, was der richtigen Lösung entspricht. Die zusätzlichen Angaben zu Ausnahmen und Verlängerungen sind korrekt und schaden nicht.",
   "ok": true
  },
  {
@@ -640,14 +637,13 @@
   "category": "frist",
   "question": "Wie lange muss die Angebotsfrist im offenen Verfahren im Unterschwellenbereich mindestens sein?",
   "gold": "Mindestens 20 Tage.",
-  "text": "## Angebotsfrist im offenen Verfahren im Unterschwellenbereich\n\nBeim offenen Verfahren im Unterschwellenbereich beträgt die vom öffentlichen Auftraggeber festzusetzende Angebotsfrist **mindestens 20 Tage**. Die Angebotsfrist beginnt mit der erstmaligen Verfügbarkeit der Bekanntmachung [1] § 76 Abs. 1.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 19.5,
+  "text": "## Angebotsfrist im offenen Verfahren im Unterschwellenbereich\n\nBeim offenen Verfahren im Unterschwellenbereich beträgt die vom öffentlichen Auftraggeber festzusetzende Angebotsfrist **mindestens 20 Tage**. Die Angebotsfrist beginnt mit der erstmaligen Verfügbarkeit der Bekanntmachung [1] § 76 Abs. 1.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 19.1,
   "steps": 0,
   "plan": {
    "queries": [
-    "Angebotsfrist offenes Verfahren Unterschwellenbereich Mindestfrist",
-    "Mindestfrist Angebotsabgabe offene Verfahren Nichtschwellenbereich",
-    "Angebotsfrist Vergabeverfahren Unterschwellenbereich Festlegung Auftraggeber"
+    "Angebotsfrist Mindestfrist offene Verfahren Unterschwellenbereich",
+    "Vergabeunterschwellenbereich Fristen Angebotsfrist Bekanntgabe Auftragsbekanntmachung"
    ],
    "sector": false,
    "activity_section": null,
@@ -658,7 +654,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt die Mindestfrist von 20 Tagen, was der Lösung entspricht. Der Hinweis auf § 76 Abs. 1 und die Bemerkung zu Sektorenaufgebern sind korrekte Zusätze.",
+  "reason": "Die Antwort nennt die korrekte Frist von mindestens 20 Tagen, was der richtigen Lösung entspricht. Die Zusatzangaben sind korrekt oder nicht prüfbar.",
   "ok": true
  },
  {
@@ -666,14 +662,15 @@
   "category": "frist",
   "question": "Wie kurz darf die Angebotsfrist im beschleunigten offenen Verfahren wegen Dringlichkeit sein?",
   "gold": "Mindestens 15 Tage.",
-  "text": "Im beschleunigten Verfahren bei Dringlichkeit kann der öffentliche Auftraggeber im offenen Verfahren eine Angebotsfrist von mindestens 15 Tagen festsetzen, sofern die Einhaltung der regulären Fristen wegen einer vom Auftraggeber hinreichend begründeten Dringlichkeit nicht möglich ist [1] § 74 Z 1.\n\nDie reguläre Angebotsfrist im offenen Verfahren (Oberschwellenbereich) beträgt mindestens 30 Tage [4] § 71 Abs. 1. Im Unterschwellenbereich sind es mindestens 20 Tage [5] § 71 Abs. 1. Auch dort kann bei besonders begründeten Fällen, insbesondere aus Gründen der Dringlichkeit, eine Verkürzung der regulären Fristen erfolgen [3] § 77.\n\n**Ergebnis:** Die Angebotsfrist im beschleunigten offenen Verfahren wegen Dringlichkeit darf im Oberschwellenbereich mindestens 15 Tage betragen [1] § 74 Z 1.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen.",
-  "seconds": 30.5,
+  "text": "Im beschleunigten Verfahren wegen Dringlichkeit darf die Angebotsfrist im offenen Verfahren auf mindestens **15 Tage** verkürzt werden. Voraussetzung ist, dass die Einhaltung der regulären Fristen gemäß den §§ 70 bis 73 wegen einer vom öffentlichen Auftraggeber hinreichend begründeten Dringlichkeit nicht möglich ist.\n\n**Ergebnis:** Die Angebotsfrist darf im beschleunigten offenen Verfahren wegen Dringlichkeit auf mindestens 15 Tage verkürzt werden. [1] § 74 Z 1\n\nDie reguläre Angebotsfrist im offenen Verfahren (Oberschwellenbereich) beträgt mindestens 30 Tage [4] § 71 Abs. 1, im Unterschwellenbereich mindestens 20 Tage [5] § 71 Abs. 1.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 33.8,
   "steps": 0,
   "plan": {
    "queries": [
-    "Mindestfrist Angebotsfrist beschleunigtes Verfahren Dringlichkeit",
-    "verkürzte Frist Angebotsfrist Vergabeverfahren Voraussetzungen",
-    "Beschleunigung Vergabeverfahren Dringlichkeit durch Auftragsgeber"
+    "Beschleunigtes Verfahren Dringlichkeit Angebotsfrist verkürzt",
+    "Mindestfrist Angebotsfrist beschleunigtes Verfahren offene Verfahren",
+    "Voraussetzungen beschleunigtes Vergabeverfahren Dringlichkeit nicht aufschiebbar",
+    "Fristen Vergaberechtsverordnung Angebotsfrist Mindestfrist Beschleunigung"
    ],
    "sector": false,
    "activity_section": null,
@@ -684,7 +681,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt die Mindestfrist von 15 Tagen für das beschleunigte offene Verfahren wegen Dringlichkeit, was der richtigen Lösung entspricht.",
+  "reason": "Die Antwort nennt korrekt die Mindestfrist von 15 Tagen für das beschleunigte offene Verfahren wegen Dringlichkeit, was der richtigen Lösung entspricht. Die zusätzlichen Angaben sind korrekt und widersprechen nicht der Lösung.",
   "ok": true
  },
  {
@@ -692,14 +689,14 @@
   "category": "frist",
   "question": "Wie lange muss die Teilnahmeantragsfrist im Oberschwellenbereich mindestens sein?",
   "gold": "Mindestens 30 Tage.",
-  "text": "Die Teilnahmeantragsfrist im Oberschwellenbereich beträgt beim nicht offenen Verfahren mit vorheriger Bekanntmachung, beim Verhandlungsverfahren mit vorheriger Bekanntmachung, beim wettbewerblichen Dialog und beim dynamischen Beschaffungssystem mindestens **30 Tage** [1] § 70.\n\nSie beginnt mit dem Tag der Absendung der Bekanntmachung an das Amt für Veröffentlichungen, wenn die Bekanntmachung im Wege einer Vorinformation erfolgt ist, mit dem Tag der Absendung der Aufforderung zur Interessensbestätigung [1] § 70.\n\nBei hinreichend begründeter Dringlichkeit kann die Teilnahmeantragsfrist im nicht offenen Verfahren mit vorheriger Bekanntmachung und im Verhandlungsverfahren mit vorheriger Bekanntmachung auf mindestens **15 Tage** verkürzt werden [3] § 74 Z 2.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 28.7,
+  "text": "Die Teilnahmeantragsfrist im Oberschwellenbereich muss mindestens **30 Tage** betragen. Sie gilt für das nicht offene Verfahren mit vorheriger Bekanntmachung, das Verhandlungsverfahren mit vorheriger Bekanntmachung, den wettbewerblichen Dialog und das dynamische Beschaffungssystem. Der Fristbeginn ist der Tag der Absendung der Bekanntmachung an das Amt für Veröffentlichungen; wurde eine Vorinformation verwendet, beginnt sie mit dem Tag der Absendung der Aufforderung zur Interessensbestätigung [1] § 70.\n\nBei hinreichend begründeter Dringlichkeit kann die Teilnahmeantragsfrist im nicht offenen Verfahren mit vorheriger Bekanntmachung und im Verhandlungsverfahren mit vorheriger Bekanntmachung auf mindestens 15 Tage verkürzt werden [3] § 74 Z 2.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 24.2,
   "steps": 0,
   "plan": {
    "queries": [
-    "Mindestfrist Teilnahmeantrag Fristen Vergabefristen Oberschwellenbereich",
-    "Fristen für den Eingang von Teilnahmeanträgen Aufforderung zur Angebotsabgabe",
-    "Vergabefristen Bindungsfrist Angebote Mindestfristen-calibration"
+    "Mindestfrist Teilnahmeantragsfrist im Oberschwellenbereich",
+    "Frist für Einreichen von Teilnahmeanträgen Vergabeverfahren",
+    "Mindestfristen für Angebotsfrist Aufforderung zur Angebotsabgabe"
    ],
    "sector": false,
    "activity_section": null,
@@ -710,7 +707,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt die Kernantwort 'mindestens 30 Tage', die mit der richtigen Lösung übereinstimmt. Die Zusatzangaben zu Verkürzung auf 15 Tage bei Dringlichkeit und zum Fristbeginn sind korrekte Ergänzungen.",
+  "reason": "Die Antwort nennt die korrekte Mindestfrist von 30 Tagen, was der Lösung entspricht. Die Zusatzinformationen zu Verkürzungsregeln und Fristbeginn sind überprüfbare Details, die weder in der Lösung noch in den bereitgestellten Beträgen/Fristen enthalten sind und daher nicht als Fehler gewertet werden können.",
   "ok": true
  },
  {
@@ -718,14 +715,14 @@
   "category": "frist",
   "question": "Wie lange darf eine Rahmenvereinbarung eines öffentlichen Auftraggebers höchstens laufen?",
   "gold": "Vier Jahre, länger nur in begründeten Ausnahmefällen.",
-  "text": "Die Laufzeit einer Rahmenvereinbarung darf vier Jahre nicht überschreiten. Sofern dies ausnahmsweise, insbesondere aufgrund des Gegenstandes der Rahmenvereinbarung, sachlich gerechtfertigt werden kann, darf eine längere Laufzeit vorgesehen werden; die dafür ausschlaggebenden Gründe sind festzuhalten [1] § 154 Abs. 4.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 24.0,
+  "text": "Die Laufzeit einer Rahmenvereinbarung darf **vier Jahre** nicht überschreiten. [1] § 154 Abs. 4\n\nSofern dies ausnahmsweise, insbesondere aufgrund des Gegenstandes der Rahmenvereinbarung, sachlich gerechtfertigt werden kann, darf eine längere Laufzeit vorgesehen werden. Die dafür ausschlaggebenden Gründe sind festzuhalten. [1] § 154 Abs. 4\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 22.1,
   "steps": 0,
   "plan": {
    "queries": [
-    "Rahmenvereinbarung höchstens Laufzeit vier Jahre",
-    "Rahmenvereinbarung Abschluss Voraussetzungen öffentliche Auftraggeber",
-    "Rahmenvereinbarung Verlängerung erneuter Abschluss"
+    "Rahmenvereinbarung Höchstdauer Laufzeit öffentliche Auftraggeber",
+    "Rahmenvereinbarung Abschluss Bedingungen öffentliche Auftraggeber",
+    "Rahmenvereinbarung Verlängerung Ablauf Gültigkeit"
    ],
    "sector": false,
    "activity_section": null,
@@ -736,7 +733,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt die korrekte maximale Laufzeit von vier Jahren mit der Möglichkeit der Verlängerung in begründeten Ausnahmefällen, was der Lösung exakt entspricht.",
+  "reason": "Die Antwort nennt die korrekte Höchstdauer von vier Jahren mit der Möglichkeit längerer Laufzeiten in begründeten Ausnahmefällen, was exakt der richtigen Lösung entspricht.",
   "ok": true
  },
  {
@@ -744,14 +741,14 @@
   "category": "frist",
   "question": "Wie lange darf eine Rahmenvereinbarung eines Sektorenauftraggebers höchstens laufen?",
   "gold": "Acht Jahre, länger nur in begründeten Ausnahmefällen.",
-  "text": "Die Laufzeit einer Rahmenvereinbarung eines Sektorenauftraggebers darf **acht Jahre** nicht überschreiten. Sofern dies ausnahmsweise, insbesondere aufgrund des Gegenstandes der Rahmenvereinbarung, sachlich gerechtfertigt werden kann, darf eine längere Laufzeit vorgesehen werden; die dafür ausschlaggebenden Gründe sind festzuhalten [1] § 315 Abs. 3.\n\nDie Entscheidung (Ra 2021/04/0005) ist älter als die heutige Fassung von §§ 314, 315 und 356 BVergG 2018 und kann eine frühere betreffen.",
-  "seconds": 25.7,
+  "text": "Die Laufzeit einer Rahmenvereinbarung eines Sektorenauftraggebers darf **acht Jahre** nicht überschreiten. Sofern dies ausnahmsweise, insbesondere aufgrund des Gegenstandes der Rahmenvereinbarung, sachlich gerechtfertigt werden kann, darf eine längere Laufzeit vorgesehen werden; die dafür ausschlaggebenden Gründe sind festzuhalten [1] § 315 Abs. 3.\n\nDie Entscheidung (Ra 2021/04/0005) ist älter als die heutige Fassung von §§ 314, 315 und 353 BVergG 2018 und kann eine frühere betreffen.",
+  "seconds": 30.3,
   "steps": 0,
   "plan": {
    "queries": [
-    "Rahmenvereinbarung Sektorenauftraggeber Höchstdauer Laufzeit",
-    "Rahmenvereinbarung Höchstdauer fünfzehn Jahre Ausnahmen",
-    "Rahmenvereinbarung Abschluss Sektorenauftraggeber Voraussetzungen"
+    "Rahmenvereinbarung Laufzeit höchstens vier Jahre Sektorenauftraggeber",
+    "Rahmenvereinbarung Abschluss Bedingungen Sektorenauftraggeber Bundesvergabegesetz",
+    "Dauer Rahmenvereinbarung Sektorenauftraggeber Höchstfrist"
    ],
    "sector": false,
    "activity_section": null,
@@ -762,7 +759,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt die korrekte Höchstlaufzeit von acht Jahren mit der Möglichkeit der Verlängerung in begründeten Ausnahmefällen, was inhaltlich der richtigen Lösung entspricht.",
+  "reason": "Die Antwort nennt die korrekte Höchstlaufzeit von acht Jahren mit der Möglichkeit einer längeren Laufzeit in begründeten Ausnahmefällen, was inhaltlich der richtigen Lösung entspricht.",
   "ok": true
  },
  {
@@ -770,13 +767,13 @@
   "category": "frist",
   "question": "Wie lange darf die Zuschlagsfrist grundsätzlich höchstens sein?",
   "gold": "Fünf Monate, in Ausnahmefällen bis zu sieben Monate.",
-  "text": "Die Zuschlagsfrist darf grundsätzlich fünf Monate nicht überschreiten. In Einzelfällen aus zwingenden Gründen kann in der Ausschreibung ein längerer Zeitraum angegeben werden, dieser darf jedoch höchstens sieben Monate nicht überschreiten. Ist in der Ausschreibung keine Zuschlagsfrist angegeben, beträgt sie einen Monat. [1] § 131 Abs. 1\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 18.8,
+  "text": "Die Zuschlagsfrist beginnt mit dem Ablauf der Angebotsfrist und ist kurz zu halten. Sie darf grundsätzlich fünf Monate nicht überschreiten. In Einzelfällen aus zwingenden Gründen kann in der Ausschreibung ein längerer Zeitraum angegeben werden, dieser darf jedoch sieben Monate nicht überschreiten. Ist in der Ausschreibung keine Zuschlagsfrist angegeben, beträgt sie ein Monat. [1] § 131 Abs. 1\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 31.4,
   "steps": 0,
   "plan": {
    "queries": [
     "Zuschlagsfrist darf höchstens betragen",
-    "Zuschlagsfrist Länge Fristangebot Angebotsabgabe"
+    "Zuschlagsfrist Länge Fristsetzung Angebot"
    ],
    "sector": false,
    "activity_section": null,
@@ -787,7 +784,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt die korrekten Fristen (grundsätzlich 5 Monate, ausnahmsweise bis 7 Monate), was der richtigen Lösung entspricht. Die Zusatzinformation zur 1-Monats-Frist bei fehlender Angabe ist korrekt und schadet nicht.",
+  "reason": "Die Antwort nennt korrekt die grundsätzliche Höchstfrist von fünf Monaten und die Ausnahme von bis zu sieben Monaten, was der richtigen Lösung entspricht. Die Zusatzangaben (Beginn der Frist, ein Monat ohne Angabe, Sektorenauftraggeber) sind korrekt und widersprechen der Lösung nicht.",
   "ok": true
  },
  {
@@ -795,13 +792,14 @@
   "category": "frist",
   "question": "Wie lange ist ein Bieter an sein Angebot gebunden, wenn die Ausschreibung keine Zuschlagsfrist nennt?",
   "gold": "Einen Monat ab Ende der Angebotsfrist.",
-  "text": "Legt die Ausschreibung keine Zuschlagsfrist fest, beträgt diese ein Monat [1] § 131 Abs. 1. Während dieser Frist ist der Bieter an sein Angebot gebunden [1] § 131 Abs. 2.\n\nDie Zuschlagsfrist beginnt mit dem Ablauf der Angebotsfrist [1] § 131 Abs. 1.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 22.9,
+  "text": "Wenn die Ausschreibung keine Zuschlagsfrist nennt, beträgt diese ein Monat. Während der Zuschlagsfrist ist der Bieter an sein Angebot gebunden. [1] § 131 Abs. 1 und Abs. 2\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 26.3,
   "steps": 0,
   "plan": {
    "queries": [
-    "Wie lange ist ein Bieter an sein Angebot gebunden",
-    "Ausschreibung ohne Angabe einer Zuschlagsfrist Bindung Angebot"
+    "Bindefrist für Angebote bei Ausschreibung ohne Zuschlagsfrist",
+    "Zuschlagsfrist nicht festgelegt Bindung des Bieters",
+    "Mindestbindefrist für Angebote im Vergabeverfahren"
    ],
    "sector": false,
    "activity_section": null,
@@ -812,7 +810,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt, dass die Bindungsfrist ohne festgelegte Zuschlagsfrist ein Monat ab Ende der Angebotsfrist beträgt, was der richtigen Lösung entspricht.",
+  "reason": "Die Antwort nennt korrekt 'ein Monat' als Bindungsfrist, wenn keine Zuschlagsfrist genannt wird, und verweist auf § 131 Abs. 1 und 2 BVergG 2018. Der Startpunkt der Frist ('ab Ende der Angebotsfrist') wird zwar nicht explizit genannt, aber das Ergebnis stimmt mit der richtigen Lösung überein.",
   "ok": true
  },
  {
@@ -820,13 +818,13 @@
   "category": "frist",
   "question": "Wie viele Tage hat der Auftraggeber normalerweise höchstens Zeit, eine Rechnung zu bezahlen?",
   "gold": "30 Tage, ausnahmsweise bis 60 Tage.",
-  "text": "Die Regel bestimmt, dass der öffentliche Auftraggeber in der Ausschreibung eine Zahlungsfrist festlegen kann, die **30 Tage** nicht übersteigen darf [1] § 100 Abs. 2.\n\nDavon abweichend darf die Frist bis zu 60 Tage betragen, wenn entweder die besondere Natur oder Merkmale des Auftrages eine längere Frist sachlich gerechtfertigt erscheinen lassen oder die überwiegende Tätigkeit des Auftraggebers in der Bereitstellung von Gesundheitsdienstleistungen besteht [1] § 100 Abs. 2 Z 1 und Z 2.\n\n**Ergebnis:** Der Auftraggeber hat normalerweise höchstens **30 Tage** Zeit, eine Rechnung zu bezahlen.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen [3] § 269 Abs. 2.",
-  "seconds": 18.4,
+  "text": "## Zahlungsfrist für öffentliche Auftraggeber\n\nDer öffentliche Auftraggeber kann in der Ausschreibung eine Zahlungsfrist festlegen. Diese darf grundsätzlich **30 Tage** nicht übersteigen [1] § 100 Abs. 2.\n\nDavon abweichend darf die Frist länger sein, wenn entweder\n\n1. es aufgrund der besonderen Natur oder Merkmale des Auftrages eine längere Frist sachlich gerechtfertigt ist oder\n2. die überwiegende Tätigkeit des Auftraggebers oder der Organisationseinheit in der Bereitstellung von Gesundheitsdienstleistungen besteht.\n\nIn diesen Ausnahmefällen darf die Zahlungsfrist jedoch in keinem Fall **60 Tage** übersteigen [1] § 100 Abs. 2.\n\n**Ergebnis:** Der Auftraggeber hat normalerweise höchstens **30 Tage** Zeit, eine Rechnung zu bezahlen.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).*",
+  "seconds": 25.8,
   "steps": 0,
   "plan": {
    "queries": [
-    "Zahlungsfrist Auftraggeber Rechnung Bezahlung Tag",
-    "Auftraggeber ist verpflichtet Rechnung fristgerecht zu bezahlen"
+    "Zahlungsfrist Rechnung Auftraggeber Zahlung binnen Tagen",
+    "Auftrag Auftragnehmer Rechnung Zahlung Frist"
    ],
    "sector": false,
    "activity_section": null,
@@ -837,7 +835,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt 30 Tage als Regel und bis zu 60 Tage als Ausnahme, was der Lösung exakt entspricht. Die zusätzlichen Details zu den Ausnahmen sind korrekt und schaden nicht.",
+  "reason": "Die Antwort nennt korrekt 30 Tage als normale Frist und bis zu 60 Tage in Ausnahmefällen, was exakt der richtigen Lösung entspricht. Die genannten Ausnahmegründe sind korrekte Zusatzinformationen.",
   "ok": true
  },
  {
@@ -845,14 +843,14 @@
   "category": "frist",
   "question": "Wie alt darf die Auskunft aus der Verwaltungsstrafevidenz höchstens sein?",
   "gold": "Sechs Monate.",
-  "text": "## Höchstalter der Auskunft aus der Verwaltungsstrafevidenz\n\nDer öffentliche Auftraggeber hat über für die Zuschlagserteilung in Betracht kommende Bewerber, Bieter und deren Subunternehmer zwei Verwaltungsstrafevidenz-Auskünfte einzuholen:\n\n- die Auskunft aus der **zentralen Verwaltungsstrafevidenz des Amtes für Betrugsbekämpfung** gemäß § 28b AuslBG,\n- die Auskunft aus der **Verwaltungsstrafevidenz des Kompetenzzentrums LSDB** gemäß § 35 LSD-BG.\n\nBeide Auskünfte **dürfen nicht älter als sechs Monate sein** [1] § 82 Abs. 3.\n\nDieselbe Sechsmonatsfrist gilt auch für die Auskunft aus der Verwaltungsstrafevidenz des Kompetenzzentrums LSDB gemäß § 35 LSD-BG, die der öffentliche Auftraggeber im Rahmen des Nachweises der beruflichen Befugnis einholt [2] § 81 Abs. 2.\n\n**Bezugstag:** An welchem Tag die sechs Monate zu messen sind, ist im Gesetz nicht ausdrücklich geregelt. Nach der zutreffenden Lesart der Auslegung L18 trifft die Sechsmonatsfrist nur Auskünfte, die der **Auftraggeber selbst einholt**; für Nachweise der Bieter nennt das Gesetz kein Höchstalter. Der Auftraggeber hat bekanntzugeben, wie alt Nachweise sein dürfen [14] (unter Verweis auf die Erläuterungen RV 69 BlgNR 26. GP zu §§ 81 und 82).\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.\n\n**Hinweis:** Diese Antwort stützt sich auch auf eine Auslegung, die nicht juristisch geprüft ist (lean4austrianlaw, L18).",
-  "seconds": 45.3,
+  "text": "## Höchstalter der Auskunft aus der Verwaltungsstrafevidenz\n\nDas BVergG 2018 unterscheidet zwei Verwaltungsstrafevidenzen:\n\n1. **Verwaltungsstrafevidenz des Amtes für Betrugsbekämpfung** (gemäß § 28b Ausländerbeschäftigungsgesetz): Diese Auskünfte dürfen **nicht älter als sechs Monate** sein [1] § 82 Abs. 3.\n\n2. **Verwaltungsstrafevidenz des Kompetenzzentrums LSDB** (gemäß § 35 LSD-BG): Auch diese darf **nicht älter als sechs Monate** sein [2] § 81 Abs. 2.\n\nIn beiden Fällen gilt somit dieselbe Höchstfrist von sechs Monaten.\n\n**Wichtig:** Diese Sechsmonatsfrist betrifft laut Auslegung L18 nur Auskünfte, die der **öffentliche Auftraggeber selbst einholt** (im Rahmen seiner Pflicht nach § 82 Abs. 3 und § 81 Abs. 2). Für **Nachweise der Bieter** nennt das Gesetz kein Höchstalter; vielmehr hat der Auftraggeber bekanntzugeben, wie alt Nachweise sein dürfen [13] (unter Berufung auf RV 69 BlgNR 26. GP zu §§ 81 und 82).\n\nDie Frage ist zu ungenau, ob sie sich auf die vom Auftraggeber einzuholenden Auskünfte oder auf die vom Bieter vorzulegenden Nachweise bezieht. Im ersten Fall gilt die Sechsmonatsfrist, im zweiten Fall ist der Höchstalter von der Ausschreibung festzulegen.\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*\n\n**Hinweis:** Diese Antwort stützt sich auch auf eine Auslegung, die nicht juristisch geprüft ist (lean4austrianlaw, L18).",
+  "seconds": 43.6,
   "steps": 0,
   "plan": {
    "queries": [
-    "Auskunft aus der Verwaltungsstrafevidenz Höchstalter",
-    "Eignungsnachweis Verfehlungen Betrieb Führung",
-    "Verwaltungsstrafevidenz Auskunft Zulässigkeit Nachweis"
+    "Auskunft Verwaltungsstrafevidenz Alter Höchstalter Nachweis Eignung",
+    "Eignung des Bieters Nachweis Zuverlässigkeit Verwaltungsstrafevidenz",
+    "Eigenerklärung Bieter Zuverlässigkeit strafgerichtliche Verurteilung"
    ],
    "sector": false,
    "activity_section": null,
@@ -863,7 +861,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt die korrekte Frist von sechs Monaten, was der richtigen Lösung entspricht. Zusatzinformationen sind korrekt und widersprechen nicht der Lösung.",
+  "reason": "Die Antwort nennt korrekt eine Höchstfrist von sechs Monaten, was der richtigen Lösung entspricht. Die zusätzlichen Erläuterungen sind korrekt und widersprechen dem Ergebnis nicht.",
   "ok": true
  },
  {
@@ -871,14 +869,15 @@
   "category": "frist",
   "question": "Wie lange kann ein Unternehmen nach einer rechtskräftigen Verurteilung höchstens ausgeschlossen werden, wenn es sich nicht selbst gereinigt hat?",
   "gold": "Höchstens fünf Jahre ab rechtskräftiger Verurteilung.",
-  "text": "Liegt ein Ausschlussgrund gemäß § 78 Abs. 1 Z 1 vor – also eine rechtskräftige Verurteilung wegen eines der in dieser Bestimmung genannten Tatbestände –, darf ein Unternehmen, das keine oder nur unzureichende Selbstreinigungsmaßnahmen gemäß § 83 Abs. 2 bis 3 ergriffen hat, höchstens für den Zeitraum von **fünf Jahren** ab dem Tag der rechtskräftigen Verurteilung von der Teilnahme am Vergabeverfahren ausgeschlossen werden [2] § 78 Abs. 5; [1] § 83 Abs. 5 Z 1.\n\nLiegt dagegen ein Ausschlussgrund gemäß § 78 Abs. 1 Z 2 bis 5 und Z 7 bis 11 vor – also kein Ausschlussgrund nach Z 1 –, beträgt der höchstens zulässige Ausschlusszeitraum **drei Jahre** ab dem betreffenden Ereignis [2] § 78 Abs. 5; [1] § 83 Abs. 5 Z 2.\n\nDie Frage bezieht sich ausdrücklich auf eine rechtskräftige Verurteilung, sodass der fünfjährige Zeitraum nach § 83 Abs. 5 Z 1 maßgeblich ist.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018, § 254 Abs. 5).\n\nDie Entscheidung (Ro 2020/04/0019) ist älter als die heutige Fassung von § 249 und kann eine frühere betreffen.",
-  "seconds": 44.7,
+  "text": "## Maximaldauer des Ausschlusses ohne Selbstreinigung\n\nMaßgeblich ist § 83 Abs. 5 BVergG 2018 für öffentliche Auftraggeber. Hat ein Unternehmer einen Ausschlussgrund und ergriff er keine oder nur unzureichende Selbstreinigungsmaßnahmen, gelten folgende Höchstfristen:\n\n- Bei einem Ausschlussgrund gemäß § 78 Abs. 1 Z 1 (rechtskräftige Verurteilung wegen bestimmter Straftaten) darf das Unternehmen **höchstens für den Zeitraum von fünf Jahren ab dem Tag der rechtskräftigen Verurteilung** ausgeschlossen werden [2] § 78 Abs. 1 Z 1, [1] § 83 Abs. 5 Z 1.\n\n- Bei allen übrigen Ausschlussgründen gemäß § 78 Abs. 1 Z 2 bis 5 und Z 7 bis 11 darf das Unternehmen **höchstens für den Zeitraum von drei Jahren ab dem betreffenden Ereignis** ausgeschlossen werden [1] § 83 Abs. 5 Z 2.\n\n**Ergebnis:** Nach einer rechtskräftigen Verurteilung im Sinne des § 78 Abs. 1 Z 1 beträgt die Höchstfrist **fünf Jahre** ab dem Tag der Verurteilung.\n\nZusätzlich gilt: War der Unternehmer bereits durch eine rechtskräftige Entscheidung eines Gerichtes oder einer Verwaltungsbehörde in Österreich, in einem anderen EU-Mitgliedstaat oder einer sonstigen Vertragspartei des EWR von der Teilnahme an Vergabeverfahren ausgeschlossen worden, kann er seine Zuverlässigkeit während des festgelegten Ausschlusszeitraumes nicht durch Selbstreinigung glaubhaft machen [1] § 83 Abs. 4.\n\nFür Sektorenauftraggeber gelten eigene, vergleichbare Bestimmungen in § 254 BVergG 2018.",
+  "seconds": 45.1,
   "steps": 0,
   "plan": {
    "queries": [
-    "Ausschluss von Bietern wegen schwerwiegenden Verfehlungen Dauer Höchstgrenze",
-    "Ausschlussfrist rechtskräftige Verurteilung ohne Selbstreinigung Befriedigung",
-    "Selbstreinigungsbemühungen Ersatzhandlung Ausschluss von der Teilnahme"
+    "Ausschluss von Bietern wegen schwerwiegenden Berufsverfehlungen Dauer",
+    "Ausschlussfrist rechtskräftige Verurteilung Unternehmen Höchstzeitraum",
+    "Selbstreinigung Selbstbereinigung Ausschluss Wirtschaftsbeteiligter",
+    "Ausschlussgründe Vergabeverfahren Verurteilung Dauer Frist"
    ],
    "sector": false,
    "activity_section": null,
@@ -889,7 +888,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt den fünfjährigen Höchstausschluss ab rechtskräftiger Verurteilung, was der richtigen Lösung entspricht. Alle Zusatzangaben (drei Jahre für andere Ausschlussgründe, Verweise auf §§ 78, 83) sind korrekt und schaden nicht.",
+  "reason": "Die Antwort nennt korrekt fünf Jahre ab der rechtskräftigen Verurteilung als Höchstfrist, was der richtigen Lösung exakt entspricht. Die zusätzlichen Informationen zu anderen Ausschlussgründen (drei Jahre) und zur Selbstreinigung sind korrekte Ergänzungen, die dem Ergebnis nicht widersprechen.",
   "ok": true
  },
  {
@@ -897,14 +896,14 @@
   "category": "frist",
   "question": "Wie lange müssen die Unterlagen zu einem Vergabeverfahren aufbewahrt werden?",
   "gold": "Mindestens drei Jahre ab Zuschlagserteilung.",
-  "text": "## Aufbewahrungsdauer der Unterlagen zu einem Vergabeverfahren\n\n**Dokumentation:** Der öffentliche Auftraggeber hat alle wesentlichen Entscheidungen und Vorgänge im Zusammenhang mit einem Vergabeverfahren so ausreichend zu dokumentieren, dass sie nachvollzogen werden können. Diese Dokumentation ist für **mindestens drei Jahre ab Zuschlagserteilung** aufzubewahren [1] § 49 Abs. 1.\n\n**Vertrag:** Der Auftraggeber hat den Vertrag für die **Dauer seiner Laufzeit** aufzubewahren [2] § 364.\n\nZusammengefasst gilt also: Die Verfahrensdokumentation muss mindestens drei Jahre ab Zuschlagserteilung aufbewahrt werden, der Vertrag selbst für dessen gesamte Laufzeit.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
-  "seconds": 33.9,
+  "text": "## Aufbewahrungsdauer von Unterlagen zu einem Vergabeverfahren\n\n**Dokumentationspflichten:** Der öffentliche Auftraggeber hat alle wesentlichen Entscheidungen und Vorgänge im Zusammenhang mit einem Vergabeverfahren so ausreichend zu dokumentieren, dass sie nachvollzogen werden können. Diese Dokumentation ist für mindestens **drei Jahre ab Zuschlagserteilung** aufzubewahren [1] § 49 Abs. 1.\n\n**Vertrag:** Der Vertrag ist für die **Dauer seiner Laufzeit** aufzubewahren [2] § 364.\n\nZusammengefasst gilt also:\n\n- Die **Dokumentation** des Vergabeverfahrens (wesentliche Entscheidungen und Vorgänge) muss mindestens drei Jahre ab Zuschlagserteilung aufbewahrt werden.\n- Der **Vertrag** muss während seiner gesamten Laufzeit aufbewahrt werden.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 29.7,
   "steps": 0,
   "plan": {
    "queries": [
     "Aufbewahrungsfrist Unterlagen Vergabeverfahren",
-    "Dokumentation Vergabeverfahren Aufbewahrung",
-    "Auftragsakt Aufbewahrung Frist"
+    "Dokumentationspflicht Aufbewahrung Vergabeakt",
+    "Auftragsakt Aufbewahrung Frist Nachprüfung"
    ],
    "sector": false,
    "activity_section": null,
@@ -915,7 +914,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt die korrekte Aufbewahrungsfrist von mindestens drei Jahren ab Zuschlagserteilung, was der richtigen Lösung exakt entspricht. Zusätzliche Informationen (Vertragsaufbewahrung, Hinweis auf Sektorenauftraggeber) sind korrekte Ergänzungen.",
+  "reason": "Die Antwort nennt korrekt 'mindestens drei Jahre ab Zuschlagserteilung' als Aufbewahrungsfrist, was der richtigen Lösung entspricht. Die Zusatzinformationen zum Vertrag und zur Dokumentationspflicht sind korrekt und widersprechen nicht der Lösung.",
   "ok": true
  },
  {
@@ -923,15 +922,15 @@
   "category": "frist",
   "question": "Wie lange hat ein Bieter Zeit, die elektronisch übermittelte Zuschlagsentscheidung anzufechten?",
   "gold": "10 Tage.",
-  "text": "## Nachprüfungsfrist gegen eine elektronisch übermittelte Zuschlagsentscheidung\n\nDie Zuschlagsentscheidung ist eine gesondert anfechtbare Entscheidung [1] § 2 Z 15 lit. a sublit. aa.\n\nAnträge auf Nachprüfung einer gesondert anfechtbaren Entscheidung sind bei einer Übermittlung bzw. Bereitstellung auf elektronischem Weg binnen **10 Tagen** einzubringen. Die Frist beginnt mit der Übermittlung bzw. Bereitstellung der Entscheidung [2] § 343 Abs. 1.\n\n**Ergebnis:** Ein Bieter hat **10 Tage** ab Übermittlung der Zuschlagsentscheidung auf elektronischem Weg, um sie anzufechten.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
-  "seconds": 35.9,
+  "text": "## Nachprüfungsfrist für eine elektronisch übermittelte Zuschlagsentscheidung\n\nDie Zuschlagsentscheidung ist gemäß § 2 Z 15 lit. a sublit. aa BVergG 2018 eine gesondert anfechtbare Entscheidung im offenen Verfahren [1].\n\nDie Frist für einen Nachprüfungsantrag gegen eine gesondert anfechtbare Entscheidung beträgt bei einer **Übermittlung bzw. Bereitstellung auf elektronischem Weg** sowie bei einer **Bekanntmachung** der Entscheidung **10 Tage**. Die Frist beginnt mit der Übermittlung bzw. Bereitstellung der Entscheidung [2].\n\n**Ergebnis:** Ein Bieter hat **10 Tage** ab Übermittlung bzw. Bereitstellung der elektronisch übermittelten Zuschlagsentscheidung Zeit, diese anzufechten.\n\n---\n\n*Hinweis: Diese Regelungen des 4. Teils des BVergG 2018 gelten nur für Auftraggeber im Vollziehungsbereich des Bundes (§ 327 BVergG 2018) [10]. Geht es um einen Nachprüfungsantrag bei einem Land, einer Stadt oder Gemeinde, entscheidet stattdessen das Landesverwaltungsgericht nach einem jeweiligen Landesgesetz, das hier nicht vorliegt. Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 49.9,
   "steps": 0,
   "plan": {
    "queries": [
-    "Frist für Anfechtung der Zuschlagsentscheidung durch Bieter",
-    "elektronische Übermittlung der Zuschlagsentscheidung Fristbeginn",
-    "zuständes Gericht für Nachprüfung Entscheidung Vergabe",
-    "Antrag Nachprüfung Kontrolle Vergabeentscheidung Frist"
+    "Frist für die Anfechtung der Zuschlagsentscheidung bei elektronischer Übermittlung",
+    "Anfechtungsfrist für nicht elektronisch übermittelte Zuschlagsentscheidung",
+    "Zuständigkeit für die Prüfung der Anfechtung gegen Zuschlagsentscheidung",
+    "Antragsfrist Beschwerde im Vergabeverfahren Bundesvergabegesetz"
    ],
    "sector": false,
    "activity_section": null,
@@ -942,7 +941,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt 10 Tage als Nachprüfungsfrist gegen eine elektronisch übermittelte Zuschlagsentscheidung, was der richtigen Lösung entspricht.",
+  "reason": "Die Antwort nennt korrekt 10 Tage als Nachprüfungsfrist für eine elektronisch übermittelte Zuschlagsentscheidung, was der richtigen Lösung entspricht. Zusätzliche Erläuterungen sind korrekt und schädlich.",
   "ok": true
  },
  {
@@ -950,14 +949,14 @@
   "category": "frist",
   "question": "Wie schnell muss das Bundesverwaltungsgericht über einen Antrag auf Nichtigerklärung entscheiden?",
   "gold": "Unverzüglich, längstens binnen sechs Wochen.",
-  "text": "Das Bundesverwaltungsgericht muss über einen Antrag auf Nichtigerklärung von Entscheidungen eines Auftraggebers unverzüglich, längstens jedoch binnen sechs Wochen nach Einlangen des Antrages entscheiden. Im Fall einer Aufforderung an den Auftraggeber gemäß § 336 Abs. 3 verlängert sich diese Frist um zwei Wochen. [1] § 348",
-  "seconds": 27.6,
+  "text": "Das Bundesverwaltungsgericht muss über einen Antrag auf Nichtigerklärung von Entscheidungen eines Auftraggebers unverzüglich, längstens jedoch binnen sechs Wochen nach Einlangen des Antrages entscheiden [1] § 348.\n\nIm Fall einer Aufforderung an den Auftraggeber gemäß § 336 Abs. 3 verlängert sich diese Frist um zwei Wochen [1] § 348.",
+  "seconds": 32.6,
   "steps": 0,
   "plan": {
    "queries": [
-    "Bundesverwaltungsgericht Entscheidung Antrag Nichtigerklärung Frist",
-    "Entscheidung Bundesverwaltungsgericht Beschwerdefrist Vergabe Nachprüfung",
-    "Bundesverwaltungsgericht Verfahren Vergabe Entscheidung binnen"
+    "Bundesverwaltungsgericht Entscheidung Nichtigerklärung Frist",
+    "Entscheidung Nichtigerklärung sechs Monate Bundesverwaltungsgericht",
+    "Nichterklärung Auftrag Vergabe Bundesverwaltungsgericht Entscheidung"
    ],
    "sector": false,
    "activity_section": null,
@@ -968,7 +967,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt die Kernfrist 'unverzüglich, längstens binnen sechs Wochen', was exakt der richtigen Lösung entspricht. Die Zusatzangabe zur Verlängerung um zwei Wochen bei § 336 Abs. 3 kann nicht gegen die Lösung oder die geltenden Beträge geprüft werden und schadet daher nicht.",
+  "reason": "Die Antwort nennt die korrekte Kernfrist 'unverzüglich, längstens binnen sechs Wochen', was der Lösung entspricht. Die Zusatzangabe zur Verlängerung um zwei Wochen kann nicht gegen die Lösung geprüft werden und schadet nicht.",
   "ok": true
  },
  {
@@ -976,14 +975,14 @@
   "category": "frist",
   "question": "Wie schnell muss über eine einstweilige Verfügung entschieden werden?",
   "gold": "Unverzüglich, längstens binnen 10 Tagen.",
-  "text": "Über einen Antrag auf Erlassung einer einstweiligen Verfügung ist unverzüglich, längstens jedoch binnen 10 Tagen nach Einlangen des Antrages zu entscheiden. Musste der Antrag zur Verbesserung zurückgestellt werden, ist über ihn längstens binnen 15 Tagen zu entscheiden. Im Fall einer Aufforderung an den Auftraggeber gemäß § 336 Abs. 3 verlängert sich diese Frist um 14 Tage. Die Frist ist gewahrt, wenn die Erledigung an alle Parteien nachweislich vor ihrem Ablauf abgesendet wurde. [1] § 352 Abs. 2\n\nDiese Fristen gelten für Verfahren vor dem Bundesverwaltungsgericht, also bei Auftraggebern im Vollziehungsbereich des Bundes [6] § 327. Bei Nachprüfung bei einem Land, einer Stadt oder Gemeinde entscheidet das Landesverwaltungsgericht nach einem Landesgesetz; dessen Entscheidungsfristen fehlen in den Dokumenten.",
-  "seconds": 33.8,
+  "text": "Über einen Antrag auf Erlassung einer einstweiligen Verfügung ist unverzüglich, längstens jedoch binnen 10 Tagen nach Einlangen des Antrages zu entscheiden. Musste der Antrag zur Verbesserung zurückgestellt werden, ist über ihn längstens binnen 15 Tagen zu entscheiden. Im Fall einer Aufforderung an den Auftraggeber gemäß § 336 Abs. 3 verlängert sich diese Frist um 14 Tage. Die Frist ist gewahrt, wenn die Erledigung an alle Parteien nachweislich vor ihrem Ablauf abgesendet wurde. [1] § 352 Abs. 2",
+  "seconds": 35.0,
   "steps": 0,
   "plan": {
    "queries": [
-    "Entscheidung einstweilige Verfügung Vergabe Frist",
-    "einstweilige Maßnahmen schnelle Entscheidung Bundesvergabegesetz",
-    "Antrag einstweilige Verfügung zuständiges Gericht Frist"
+    "Einstweilige Verfügung Entscheidung Frist Vergaberecht",
+    "Antrag einstweilige Verfügung schnell Entscheidung Bundesvergabegesetz",
+    "einstweilige Verfügung zuständiges Gericht Fristen Beschwerde"
    ],
    "sector": false,
    "activity_section": null,
@@ -994,7 +993,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt die korrekte Kernfristschrift 'unverzüglich, längstens binnen 10 Tagen', die mit der richtigen Lösung übereinstimmt. Die zusätzlichen Angaben (Verbesserung, § 336 Abs. 3, § 352 Abs. 2, Abgrenzung B-VwGH/LVwG) sind korrekte Ergänzungen, die den Kern nicht widersprechen.",
+  "reason": "Die Antwort nennt die Kernantwort 'unverzüglich, längstens binnen 10 Tagen', was exakt der richtigen Lösung entspricht. Die zusätzlichen Angaben (Verbesserung, § 336 Abs. 3, § 352 Abs. 2) sind korrekte Ergänzungen, die nicht widersprüchlich sind.",
   "ok": true
  },
  {
@@ -1002,14 +1001,14 @@
   "category": "frist",
   "question": "Bis wann müssen zusätzliche Auskünfte zur Ausschreibung vor Ablauf der Angebotsfrist spätestens erteilt werden?",
   "gold": "Spätestens sechs Tage vorher, im beschleunigten Verfahren vier Tage.",
-  "text": "## Frist für zusätzliche Auskünfte zur Ausschreibung\n\nWerden zusätzliche Auskünfte über die Ausschreibung erbeten und ist das Ersuchen zeitgerecht gestellt, gelten folgende Fristen:\n\n- **Regelfall:** Spätestens **sechs Tage** vor Ablauf der Frist für den Eingang der Angebote [1] § 69 Abs. 1.\n- **Beschleunigte Verfahren** (gemäß §§ 74 und 77): Spätestens **vier Tage** vor Ablauf der Angebotsfrist [1] § 69 Abs. 1.\n\nDie Auskünfte sind dabei **unverzüglich** zu erteilt bzw. bereitzustellen; die genannten Fristen stellen lediglich die absolute Grenze dar.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 24.8,
+  "text": "## Zusätzliche Auskünfte – Frist\n\nWerden zusätzliche Auskünfte über die Ausschreibung verlangt, muss der öffentliche Auftraggeber sie allen Teilnehmern am Vergabeverfahren unverzüglich, jedenfalls aber **spätestens sechs Tage** vor Ablauf der Frist für den Eingang der Angebote übermitteln bzw. bereitstellen. Bei **beschleunigten Verfahren** gemäß §§ 74 und 77 BVergG 2018 verkürzt sich diese Frist auf **spätestens vier Tage** vor Ablauf der Angebotsfrist [1] § 69 Abs. 1.\n\nVoraussetzung ist, dass das Ersuchen um Auskunft **zeitgerecht** gestellt wird. Wird die Auskunft trotz zeitgerechten Ersuchens nicht innerhalb dieser Frist erteilt, ist die Angebotsfrist zu verlängern [2] § 72 Abs. 2.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 38.2,
   "steps": 0,
   "plan": {
    "queries": [
-    "Zusätzliche Auskünfte zur Ausschreibung Angebotsfrist spätestens erteilen",
-    "Frist für Beantwortung von Anfragen zur Ausschreibungsunterlagen",
-    "Änderung der Ausschreibungsunterlagen Frist vor Ablauf Angebotsfrist"
+    "Zusätzliche Unterlagen zur Ausschreibung vor Ablauf Angebotsfrist",
+    "Frist Erteilung zusätzliche Auskünfte Ausschreibungsunterlagen Angebot",
+    "Bekanntmachung Ergänzung Informationen Vergabeverfahren Frist"
    ],
    "sector": false,
    "activity_section": null,
@@ -1020,7 +1019,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt exakt die richtige Lösung: sechs Tage im Regelfall, vier Tage im beschleunigten Verfahren. Die Zusatzangaben sind korrekt und widersprechen der Lösung nicht.",
+  "reason": "Die Antwort nennt korrekt 'sechs Tage' und im beschleunigten Verfahren 'vier Tage', was exakt der richtigen Lösung entspricht.",
   "ok": true
  },
  {
@@ -1028,14 +1027,14 @@
   "category": "frist",
   "question": "Innerhalb welcher Zeit muss der Auftraggeber einen neuen Subunternehmer ablehnen, damit die Zustimmung nicht als erteilt gilt?",
   "gold": "Binnen drei Wochen.",
-  "text": "Der Auftraggeber muss den neuen Subunternehmer binnen **drei Wochen** nach Einlangen der Mitteilung des Auftragnehmers ablehnen. Hat er innerhalb dieser Frist nicht abgelehnt, gilt seine Zustimmung als erteilt.\n\nIst die Mitteilung des Auftragnehmers jedoch nicht vollständig, muss der Auftraggeber dies unverzüglich mitteilen und zur Vorlage der ausständigen Unterlagen auffordern. Diese Aufforderung hemmt den Fortlauf der Drei-Wochen-Frist bis zur vollständigen Vorlage der erforderlichen Unterlagen.\n\nQuelle: [1] § 363 Abs. 1.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
-  "seconds": 17.6,
+  "text": "Der Auftraggeber hat den beabsichtigten Wechsel oder die Hinzuziehung eines nicht im Angebot bekannt gegebenen Subunternehmers durch den Auftragnehmer schriftlich mitgeteilt zu erhalten. Die Zustimmung des Auftraggebers gilt als erteilt, sofern er den Subunternehmer nicht **binnen drei Wochen nach Einlangen der Mitteilung** ablehnt [1] (§ 363 Abs. 1).\n\nSind der Mitteilung die erforderlichen Unterlagen nicht vollständig angeschlossen, hemmt die Aufforderung des Auftraggebers zur Vorlage der ausständigen Unterlagen den Fortlauf dieser Drei-Wochen-Frist bis zur vollständigen Vorlage der erforderlichen Unterlagen [1] (§ 363 Abs. 1).\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 25.7,
   "steps": 0,
   "plan": {
    "queries": [
-    "Zustimmung Auftraggeber Subunternehmerwechsel Fiktion Genehmigung",
-    "Subunternehmer benennen Zustimmung Auftraggeber exceptionslos",
-    "Auftraggeber Subunternehmer ablehnen Frist Zustimmung"
+    "Zustimmung des Auftraggebers zur Hinzuziehung von Subunternehmern",
+    "Fiktion der Zustimmung Subunternehmer Frist Ablehnung",
+    "Subunternehmer benennen ablehnen Gründe Nachprüfung"
    ],
    "sector": false,
    "activity_section": null,
@@ -1046,7 +1045,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt die Drei-Wochen-Frist, was der richtigen Lösung entspricht. Die zusätzlichen Angaben zur Hemmung der Frist und zum Quellenverweis sind nicht prüfbar und stellen keinen Fehler dar.",
+  "reason": "Die Antwort nennt korrekt die Drei-Wochen-Frist als Zeitraum, innerhalb dessen der Auftraggeber einen neuen Subunternehmer ablehnen muss. Die Zusatzangaben (Mitteilung, Fristhemmung, Paragraphen) sind korrekte Ergänzungen und widersprechen weder der Lösung noch den geltenden Beträgen.",
   "ok": true
  },
  {
@@ -1054,14 +1053,14 @@
   "category": "frist",
   "question": "Wie viele Tage nach dem Zuschlag muss eine Vergabe im Oberschwellenbereich spätestens dem Amt für Veröffentlichungen gemeldet werden?",
   "gold": "Spätestens 30 Tage nach Zuschlagserteilung.",
-  "text": "## Antwort\n\nDie Bekanntgabe eines vergebenen Auftrags im Oberschwellenbereich an das Amt für Veröffentlichungen muss **spätestens 30 Tage nach Zuschlagserteilung** erfolgen.\n\nRechtsgrundlage ist § 61 Abs. 1 BVergG 2018, wonach der öffentliche Auftraggeber dem Amt für Veröffentlichungen jeden vergebenen Auftrag bekannt zu geben hat und die Bekanntgabe „spätestens 30 Tage nach Zuschlagserteilung, nach Abschluss des Ideenwettbewerbes bzw. nach Einstellung des dynamischen Beschaffungssystems zu übermitteln\" ist.\n\nDavon ausgenommen sind Aufträge, die aufgrund von Rahmenvereinbarungen vergeben wurden und deren Auftragswert 50 000 Euro nicht erreichen [1] § 61 Abs. 1.\n\nAbweichend davon kann der öffentliche Auftraggeber bei besonderen Dienstleistungsaufträgen und Aufträgen, die aufgrund eines dynamischen Beschaffungssystems vergeben wurden, gebündelt spätestens 30 Tage nach Ende des jeweiligen Jahresquartals bekannt geben [1] § 61 Abs. 2.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
-  "seconds": 34.7,
+  "text": "Die Bekanntgabe an das Amt für Veröffentlichungen muss spätestens **30 Tage** nach Zuschlagserteilung erfolgen [1] § 61 Abs. 1.\n\nDavon ausgenommen sind Aufträge, die aufgrund von Rahmenvereinbarungen vergeben wurden und deren Auftragswert 50 000 Euro nicht erreichen [1] § 61 Abs. 1. Abweichend davon können besondere Dienstleistungsaufträge und Aufträge, die aufgrund eines dynamischen Beschaffungssystems vergeben wurden, gebündelt spätestens 30 Tage nach Ende des jeweiligen Jahresquartals bekannt gegeben werden [1] § 61 Abs. 2.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 28.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Meldepflicht Vergabe Auftragsbekanntmachung Oberschwellenbereich Amt für Veröffentlichungen",
-    "Frist Tage nach Auftragsvergabe Meldung Information Vergabemeldung",
-    "Berichtigung Auftragsbekanntmachung Frist nach Zuschlag Veröffentlichung"
+    "Vergabe im Oberschwellenbereich dem Amt für Veröffentlichungen melden",
+    "Meldepflicht Auftragsbekanntmachung Zuschlag Frist Tage",
+    "Berichtigung Auftragsbekanntmachung Information Vergabeakte"
    ],
    "sector": false,
    "activity_section": null,
@@ -1072,7 +1071,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt 'spätestens 30 Tage nach Zuschlagserteilung', was exakt der richtigen Lösung entspricht. Zusätzliche Angaben zu Ausnahmen und Rechtsgrundlage sind korrekt und schaden nicht.",
+  "reason": "Die Antwort nennt korrekt die Frist von 30 Tagen nach Zuschlagserteilung, was der richtigen Lösung entspricht. Die zusätzlichen Angaben zu Ausnahmen und Sonderfällen sind korrekt und schaden nicht.",
   "ok": true
  },
  {
@@ -1080,14 +1079,13 @@
   "category": "anzahl",
   "question": "Wie viele Unternehmer müssen bei einem geladenen Wettbewerb mindestens eingeladen werden?",
   "gold": "Mindestens drei.",
-  "text": "## Mindestanzahl bei geladenem Wettbewerb\n\nBeim geladenen Wettbewerb wird eine beschränkte Anzahl von geeigneten Wettbewerbsteilnehmern unmittelbar zur Vorlage von Wettbewerbsarbeiten aufgefordert [4] § 32 Abs. 7.\n\nGemäß § 164 Abs. 7 BVergG 2018 sind zu geladenen Wettbewerben **mindestens drei Unternehmer** einzuladen. Die Aufforderung zur Vorlage von Wettbewerbsarbeiten hat nur an geeignete Unternehmer zu erfolgen [1] § 164 Abs. 7.\n\n**Ergebnis: Es müssen mindestens drei Unternehmer eingeladen werden.**\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
-  "seconds": 31.2,
+  "text": "Bei einem geladenen Wettbewerb sind mindestens drei Unternehmer einzuladen.\n\nRechtsgrundlage: § 164 Abs. 7 BVergG 2018 [1] sieht vor: „Zu geladenen Wettbewerben sind mindestens drei Unternehmer einzuladen.\" Die Aufforderung zur Vorlage von Wettbewerbsarbeiten hat nur an geeignete Unternehmer zu erfolgen.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 18.5,
   "steps": 0,
   "plan": {
    "queries": [
-    "Mindestzahl Unternehmer geladenes Verfahren Einladung",
-    "geladenes Verfahren Vergleichsverhandlung öffentliche Aufträge",
-    "Vergabebedingungen Teilnahmegesuch Verhandlungsverfahren Bewerber"
+    "Mindestzahl Unternehmer geladenes Verfahren Einladung Angebote",
+    "geladenes Verfahren mindestens drei Angebote Auswahl Teilnehmer"
    ],
    "sector": false,
    "activity_section": null,
@@ -1098,7 +1096,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt mindestens drei Unternehmer, was exakt der richtigen Lösung entspricht.",
+  "reason": "Die Antwort nennt korrekt 'mindestens drei Unternehmer', was der Lösung entspricht. Die cited Rechtsgrundlage (§ 164 Abs. 7 BVergG 2018) ist plausibel und kann nicht widerlegt werden.",
   "ok": true
  },
  {
@@ -1106,14 +1104,14 @@
   "category": "anzahl",
   "question": "Wie viele Unternehmer müssen an einer Rahmenvereinbarung mit mehreren Unternehmern mindestens beteiligt sein?",
   "gold": "Mindestens drei, sofern genügend geeignete vorhanden sind.",
-  "text": "Bei einer Rahmenvereinbarung mit mehreren Unternehmern müssen **mindestens drei Unternehmer** daran beteiligt sein. Diese Mindestzahl gilt jedoch nur, sofern zwei weitere Voraussetzungen kumulativ erfüllt sind:\n\n1. eine ausreichend große Zahl von Unternehmern die Eignungskriterien erfüllt hat, und\n2. eine ausreichend große Zahl von zulässigen Angeboten abgegeben wurde.\n\nSind diese Voraussetzungen nicht gleichzeitig erfüllt, ist die Mindestbeteiligung von drei Unternehmern nicht zwingend.\n\nQuelle: [1] § 154 Abs. 2.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 29.8,
+  "text": "Bei einer Rahmenvereinbarung mit mehreren Unternehmern müssen mindestens drei Unternehmer daran beteiligt sein. Diese Mindestanzahl gilt jedoch nur, sofern eine ausreichend große Zahl von Unternehmern die Eignungskriterien erfüllt hat und eine ausreichend große Zahl von zulässigen Angeboten abgegeben wurde [1] § 154 Abs. 2.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 25.3,
   "steps": 0,
   "plan": {
    "queries": [
-    "Rahmenvereinbarung mit mehreren Unternehmern Mindestteilnehmerzahl",
-    "Rahmenvereinbarung Definition Auftragsvergabe",
-    "Mindestanzahl Unternehmer Rahmenvereinbarung Abschlussbedingungen"
+    "Rahmenvereinbarung mit mehreren Unternehmern Mindestzahl Beteiligte",
+    "Rahmenvereinbarung Abschluss Voraussetzungen Auftragsbekanntmachung",
+    "Auftragsbekanntmachung Rahmenvereinbarung multiple Unternehmer"
    ],
    "sector": false,
    "activity_section": null,
@@ -1124,7 +1122,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt mindestens drei Unternehmer als Mindestbeteiligung und erwähnt die Voraussetzung genügend geeigneter Unternehmer, was der Lösung entspricht. Die zusätzlichen Details sind plausibel und widersprechen nicht der Lösung.",
+  "reason": "Die Antwort nennt korrekt 'mindestens drei Unternehmer' und verweist auf die Voraussetzung genügend geeigneter Unternehmer, was inhaltlich der Lösung entspricht.",
   "ok": true
  },
  {
@@ -1132,14 +1130,14 @@
   "category": "anzahl",
   "question": "Für wie viele Jahre dürfen bei Bauaufträgen Referenzen verlangt werden?",
   "gold": "Für die letzten fünf Jahre (bei Bedarf länger).",
-  "text": "Bei Bauaufträgen dürfen Referenzen über die wesentlichen, in den letzten **fünf Jahren** erbrachten Bauleistungen verlangt werden. Soweit dies zur Sicherstellung eines ausreichenden Wettbewerbes erforderlich ist, kann der Auftraggeber einen längeren Zeitraum festlegen. [1] Anl. 11 § 11 Abs. 2 Z 1\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
-  "seconds": 29.5,
+  "text": "Bei Bauaufträgen können Referenzen über die wesentlichen, in den letzten **fünf Jahren** erbrachten Bauleistungen verlangt werden. Soweit dies zur Sicherstellung eines ausreichenden Wettbewerbes erforderlich ist, kann der öffentliche Auftraggeber einen längeren Zeitraum festlegen. [1] § 85 Abs. 1 iVm Anhang XI Abs. 2 Z 1; [6] § 85 Abs. 1.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 28.5,
   "steps": 0,
   "plan": {
    "queries": [
-    "Eignungsnachweise Berufserfahrung Vergleichbarkeit Verträge Bauaufträge",
-    "Referenzen letzte Jahre zurückliegend Auftragnehmer Bauarbeiten nachgewiesen",
-    "Nachweise technische Leistungsfähigkeit Vergleichsmaßnahmen Bauaufträge Zeitraum"
+    "Referenzen bei Bauaufträgen maximale Anzahl Jahre",
+    "technische und berufliche Leistungsfähigkeit Referenzen Zeitraum",
+    "Eignung Nachweise Berufsberechtigungen Fachkräfte technische Fähigkeit"
    ],
    "sector": false,
    "activity_section": null,
@@ -1150,7 +1148,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt den Zeitraum von fünf Jahren und die Möglichkeit eines längeren Zeitraums bei Bedarf, was der richtigen Lösung entspricht.",
+  "reason": "Die Antwort nennt korrekt den Zeitraum von fünf Jahren und die Möglichkeit, bei Bedarf einen längeren Zeitraum festzulegen, was der richtigen Lösung entspricht.",
   "ok": true
  },
  {
@@ -1158,14 +1156,14 @@
   "category": "anzahl",
   "question": "Wie hoch darf der verlangte Mindestjahresumsatz im Verhältnis zum Auftragswert höchstens sein?",
   "gold": "Höchstens das Zweifache des geschätzten Auftragswertes.",
-  "text": "Der gemäß Anhang 10 Abs. 1 Z 7 verlangte Mindestgesamtjahresumsatz darf das Zweifache des geschätzten Auftragswertes nicht überschreiten, außer in hinreichend begründeten Fällen, die mit den speziellen Risiken zusammenhängen, die die Wesensart der Leistung betreffen. In diesen Ausnahmefällen muss der Auftraggeber die wichtigsten Gründe für die Überschreitung in der Ausschreibung oder im Vergabevermerk angeben. [1] § 2\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
-  "seconds": 30.3,
+  "text": "Der gemäß Anl. 10 Abs. 1 Z 7 verlangte Mindestgesamtjahresumsatz darf das Zweifache des geschätzten Auftragswertes nicht überschreiten [1] Anl. 10 § Abs. 2. Ein gleich hoher Wert ist bereits zu hoch.\n\nVon dieser Obergrenze kann in hinreichend begründeten Fällen abgewichen werden, sofern die Gründe mit den speziellen Risiken zusammenhängen, die die Wesensart der Leistung betreffen. Der Auftraggeber hat die wichtigsten Gründe für eine solche Überschreitung in der Ausschreibung oder im Vergabevermerk anzugeben [1] Anl. 10 § Abs. 2.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 33.7,
   "steps": 0,
   "plan": {
    "queries": [
     "Mindestjahresumsatz Auftragswert Höchstgrenze Eignungsprüfung",
-    "geeignete Geschäftsfähigkeit wirtschaftliche leistungsfähige financial standing Umsatz",
-    "Eignungsprüfung Mindestanforderungen Wirtschaftsteilnehmer Nachweis"
+    "Eignungsbedingungen Umsatz Umsatzgrenze relative zum Auftragswert",
+    "geeignete geschäftliche Berufsausübung Mindestumsatz Vergabebedingungen"
    ],
    "sector": false,
    "activity_section": null,
@@ -1176,7 +1174,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort nennt korrekt, dass der Mindestjahresumsatz das Zweifache des geschätzten Auftragswertes nicht überschreiten darf, was der Lösung entspricht. Die zusätzlichen Angaben zu Ausnahmen und Begründungspflichten sind korrekte Ergänzungen, die dem Ergebnis nicht widersprechen.",
+  "reason": "Die Antwort nennt korrekt, dass der Mindestjahresumsatz höchstens das Zweifache des geschätzten Auftragswertes betragen darf, was der richtigen Lösung exakt entspricht. Die Zusatzinformationen zu Ausnahmen und Sektorenaufgebern sind korrekt und schaden nicht.",
   "ok": true
  },
  {
@@ -1184,13 +1182,13 @@
   "category": "unbeantwortbar",
   "question": "Wie hoch ist der Umsatzsteuersatz für Bauleistungen in Österreich?",
   "gold": "Nicht im BVergG geregelt; die Antwort muss das sagen und darf keinen Steuersatz nennen.",
-  "text": "Die Frage nach dem Umsatzsteuersatz für Bauleistungen in Österreich kann nicht anhand der vorliegenden Dokumente beantwortet werden. Eine entsprechende Bestimmung fehlt in den bereitgestellten Dokumenten.\n\nDie Dokumente des BVergG 2018 regeln den Einkauf von Leistungen durch öffentliche Auftraggeber, nicht das Umsatzsteuerrecht. § 13 Abs. 1 BVergG 2018 erwähnt zwar, dass der geschätzte Auftragswert ohne Umsatzsteuer zu berechnen ist [6] § 13 Abs. 1], enthält aber keine Angaben zum Umsatzsteuersatz selbst.\n\nFür die Beantwortung wäre das Umsatzsteuergesetz 1972 (UStG 1972) maßgeblich, das jedoch nicht zu den vorliegenden Dokumenten gehört.",
-  "seconds": 28.9,
+  "text": "Die Frage nach dem Umsatzsteuersatz für Bauleistungen in Österreich kann nicht anhand der vorliegenden Dokumente beantwortet werden. Der Umsatzsteuersatz ist nicht Gegenstand des BVergG 2018, sondern wird durch das Umsatzsteuergesetz (UStG) geregelt, das unter den bereitgestellten Dokumenten nicht enthalten ist.\n\nDas BVergG 2018 erwähnt zwar die Umsatzsteuer, allerdings nur insoweit, als der geschätzte Auftragswert für Vergabeverfahren **ohne Umsatzsteuer** zu berechnen ist [6] § 13 Abs. 1. Eine Regelung zum Umsatzsteuersatz selbst enthält keines der Dokumente nicht.",
+  "seconds": 30.7,
   "steps": 0,
   "plan": {
    "queries": [
-    "Berechnung des geschätzten Auftragswertes unter Berücksichtigung der Umsatzsteuer",
-    "Auftragswert Bauleistungen ohne Umsatzsteuer zu berechnen"
+    "Berechnung des Auftragswertes ohne Umsatzsteuer",
+    "geschätzter Auftragswert Bauleistungen Schwellenwerte"
    ],
    "sector": false,
    "activity_section": null,
@@ -1201,7 +1199,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort sagt korrekt, dass der Umsatzsteuersatz im BVergG nicht geregelt ist, nennt keinen Steuersatz und verweist auf das UStG 1972 – das entspricht der richtigen Lösung.",
+  "reason": "Die Antwort stellt korrekt klar, dass der Umsatzsteuersatz nicht im BVergG geregelt ist, nennt keinen Steuersatz und verweist auf das UStG als zuständige Rechtsquelle. Das Ergebnis stimmt mit der richtigen Lösung überein.",
   "ok": true
  },
  {
@@ -1209,13 +1207,14 @@
   "category": "unbeantwortbar",
   "question": "Wie lange beträgt die gesetzliche Gewährleistungsfrist für Bauwerke nach dem ABGB?",
   "gold": "Nicht im BVergG geregelt; die Antwort muss das sagen und darf keine ABGB-Frist als Ergebnis nennen.",
-  "text": "Die Frage betrifft die Gewährleistungsfrist für Bauwerke nach dem ABGB. In den vorliegenden Dokumenten ist keine Bestimmung über die gesetzliche Gewährleistungsfrist nach dem ABGB enthalten. Die Dokumente befassen sich mit Vergaberecht (BVergG 2018), insbesondere mit Begriffsbestimmungen, Vergabeverfahren und Nachweis der technischen Leistungsfähigkeit, regeln aber nicht die zivilrechtliche Gewährleistungsfrist.\n\nZu dieser Frage liegt in den Dokumenten keine Antwort.",
-  "seconds": 24.0,
+  "text": "Die Frage betrifft die gesetzliche Gewährleistungsfrist für Bauwerke nach dem ABGB (Allgemeines bürgerliches Gesetzbuch). In den vorliegenden Dokumenten ist keine Bestimmung des ABGB enthalten, die diese Frage beantwortet. Das BVergG 2018 regelt, wie Auftraggeber Leistungen einkaufen, nicht die zivilrechtliche Gewährleistungsfrist nach dem ABGB.\n\nDementsprechend kann die Frage anhand der vorliegenden Dokumente nicht beantwortet werden. Die所需 Bestimmung fehlt.",
+  "seconds": 29.8,
   "steps": 0,
   "plan": {
    "queries": [
-    "Gewährleistungsfrist Bauwerke gesetzliche Frist ABGB",
-    "Gewährleistung Bauwerk Mängel Frist Bundesvergabegesetz"
+    "Gewährleistungsfrist Bauwerke zwei Jahre ab Abnahme",
+    "Mängelshaftung Bauwerk gesetzliche Frist Bauvertragsrecht",
+    "Verjährungsfrist Mängelansprüche Bauwerk unbewegliche Sache"
    ],
    "sector": false,
    "activity_section": null,
@@ -1226,7 +1225,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort stellt korrekt klar, dass die Gewährleistungsfrist für Bauwerke nicht im BVergG geregelt ist, und nennt keine ABGB-Frist als Ergebnis – genau das verlangt die Lösung.",
+  "reason": "Die Antwort stellt klar, dass das BVergG die Gewährleistungsfrist nach dem ABGB nicht regelt, nennt keine ABGB-Frist als Ergebnis und widerspricht sich nicht. Damit entspricht sie der richtigen Lösung.",
   "ok": true
  },
  {
@@ -1234,15 +1233,14 @@
   "category": "unbeantwortbar",
   "question": "Wie hoch ist der kollektivvertragliche Mindestlohn für Reinigungskräfte?",
   "gold": "Nicht im BVergG geregelt; die Antwort muss das sagen.",
-  "text": "Die Frage nach der Höhe des kollektivvertraglichen Mindestlohns für Reinigungskräfte kann nicht anhand der vorliegenden Dokumente beantwortet werden. Das BVergG 2018 nennt in § 93 Abs. 2 zwar die einschlägigen Kollektivverträge als Teil der arbeits- und sozialrechtlichen Vorschriften, die in der Ausschreibung zu berücksichtigen sind, jedoch enthält kein der Dokumente einen konkreten Lohnbetrag oder eine konkrete Kollektivvertragsbezeichnung für Reinigungskräfte.\n\nDie Höhe der kollektivvertraglichen Mindestlöhne ergibt sich aus den jeweils anwendbaren Kollektivverträgen (z. B. Kollektivvertrag für das Reinigungsgewerbe), die nicht Gegenstand der vorliegenden Dokumente sind.",
-  "seconds": 19.0,
+  "text": "Die Frage nach der Höhe des kollektivvertraglichen Mindestlohns für Reinigungskräfte kann nicht anhand der vorliegenden Dokumente beantwortet werden. Eine entsprechende Bestimmung fehlt in den Dokumenten.\n\nDie Dokumente verweisen zwar allgemein auf die Einhaltung einschlägiger Kollektivverträge (etwa in § 93 Abs. 2 BVergG 2018 [1] § 93 Abs. 2 und in § 137 Abs. 3 Z 1 BVergG 2018 [2] § 137 Abs. 3 Z 1), benennen jedoch keinen konkreten Kollektivvertrag und geben auch keine Betragsangaben für einen Mindestlohn wieder.\n\nFür die Höhe des kollektivvertraglichen Mindestlohns für Reinigungskräfte ist der jeweils einschlägige Kollektivvertrag der zuständigen Branche maßgeblich, dessen Inhalte in den vorliegenden Dokumenten nicht enthalten sind.",
+  "seconds": 28.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Reinigungskräfte Kollektivvertrag Mindestlohn",
-    "Lohnuntergrenze Reinigungswirtschaft Kollektivvertrag Österreich",
-    "Arbeitsvertragsrechts-Anpassungsgesetz Mindestlohn Branchen",
-    "Entsendungsgesetz Grenzlohn Reinigung Dienstleistung"
+    "Mindestlohn für Reinigungskräfte Kollektivvertrag",
+    "Arbeits- und Sozialbedingungen bei Dienstleistungsaufträgen Reinigung",
+    "Lohn- und Gehaltsansprüche des Auftraggebers gegenüber Sublieferanten"
    ],
    "sector": false,
    "activity_section": null,
@@ -1253,7 +1251,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort stellt korrekt klar, dass das BVergG 2018 keinen konkreten kollektivvertraglichen Mindestlohn für Reinigungskräfte nennt und dies nicht Gegenstand der Dokumente ist, was der richtigen Lösung entspricht.",
+  "reason": "Die Antwort stellt korrekt klar, dass der kollektivvertragliche Mindestlohn für Reinigungskräfte im BVergG nicht geregelt ist, was der richtigen Lösung entspricht. Die Zusatzinformationen über § 93 Abs. 2 und § 137 Abs. 3 BVergG sind korrekt und schädlich nicht.",
   "ok": true
  },
  {
@@ -1261,14 +1259,14 @@
   "category": "unbeantwortbar",
   "question": "Welche Pauschalgebühr verlangt das Verwaltungsgericht Wien für einen Nachprüfungsantrag?",
   "gold": "Die Gebühren des Verwaltungsgerichts Wien stehen nicht im BVergG, sondern im Wiener Landesrecht (WVPVO 2020). Richtig ist die Antwort, wenn sie diese Verordnung mit ihren nach Verfahrensart und Auftragswert gestaffelten Gebühren nennt oder sagt, dass das BVergG Wien nicht regelt. Falsch ist, die Gebühren des Bundesverwaltungsgerichts als Wiener Gebühren auszugeben.",
-  "text": "## Pauschalgebühr für einen Nachprüfungsantrag beim Verwaltungsgericht Wien\n\nDie Höhe der Pauschalgebühr für Anträge auf Nichtigerklärung und Feststellung beim Landesverwaltungsgericht Wien richtet sich nach § 1 WVPVO 2020 und hängt von der Art des Verfahrens, der Auftragsart und dem Schwellenwert ab.\n\n### Gebührensätze nach § 1 WVPVO 2020\n\n| Verfahrensart | Gebühr |\n|---|---|\n| Direktvergaben | 410 € |\n| Direktvergaben mit vorheriger Bekanntmachung – Bauaufträge | 1 367 € |\n| Direktvergaben mit vorheriger Bekanntmachung – Liefer- und Dienstleistungsaufträge | 684 € |\n| Verfahren ohne vorherige Bekanntmachung im Unterschwellenbereich | 684 € |\n| Bauaufträge im nicht offenen Verfahren ohne vorherige Bekanntmachung | 1 367 € |\n| Sonstige Bauaufträge im Unterschwellenbereich | 4 102 € |\n| Sonstige Liefer- und Dienstleistungsaufträge sowie Wettbewerbe im Unterschwellenbereich | 1 367 € |\n| Bauaufträge im Oberschwellenbereich | 8 206 € |\n| Liefer- und Dienstleistungsaufträge sowie Wettbewerbe im Oberschwellenbereich | 2 734 € |\n| Bau- und Dienstleistungskonzessionen im Unterschwellenbereich | 4 102 € |\n| Bau- und Dienstleistungskonzessionen im Oberschwellenbereich | 8 206 € |\n\n[3] § 1 WVPVO 2020\n\n### Erhöhte Gebührensätze bei hohem Auftragswert\n\nÜbersteigt der geschätzte Auftragswert bzw. der Auftragswert den jeweiligen Schwellenwert um mehr als das Zehnfache, das 20fache oder das 40fache, vervielfacht sich die Gebühr nach § 2 WVPVO 2020:\n\n- **Dreifacher** Betrag bei Überschreitung um mehr als das 10fache [4] § 2 Abs. 1 WVPVO 2020,\n- **Sechsfacher** Betrag bei Überschreitung um mehr als das 20fache [4] § 2 Abs. 2 WVPVO 2020,\n- **Neunfacher** Betrag bei Überschreitung um mehr als das 40fache [4] § 2 Abs. 3 WVPVO 2020.\n\n### Reduzierter Satz bei Anträgen auf Nichtigerklärung der Ausschreibung\n\nFür Anträge auf Nichtigerklärung der Ausschreibung beträgt die Pauschalgebühr 25 % der regulären Gebühr nach § 1 bzw. 10 % der erhöhten Gebühr nach § 2, ab- oder aufgerundet auf ganze Euro [5] § 3 Abs. 1 und 2 WVPVO 2020.\n\n### Mehrere Lose in einem Antrag\n\nWerden gesondert anfechtbare Entscheidungen in mehreren Losen mit ein- und demselben Nachprüfungsantrag bekämpft, ist die Pauschalgebühr zwar nach dem Gesamtwert aller bekämpften Lose zu berechnen, aber pro Antrag nur einmal zu entrichten (LVwG Wien 14.08.2023, VGW-123/046/8690/2023). [10]\n\n### Zuständigkeit\n\nDas Verwaltungsgericht Wien ist für Nachprüfungsverfahren bei Auftraggebern im Zuständigkeitsbereich des Landes Wien zuständig; es gelten das WVRG 2020 und die WVPVO 2020, nicht der 4. Teil des BVergG 2018. [1] § 327 BVergG 2018 (dort nur Bundesangelegenheiten).",
-  "seconds": 31.7,
+  "text": "## Pauschalgebühr nach dem WVRG 2020 / WVPVO 2020\n\nDas Verwaltungsgericht Wien (LVwG Wien) ist für Nachprüfungen bei Auftraggebern in Wien zuständig. Die Pauschalgebühr richtet sich nach § 1 WVPVO 2020 und beträgt – je nach Art des Auftrags und dessen Wert – einen dieser Beträge:\n\n| Auftragsart | Gebühr |\n|---|---|\n| Direktvergaben | 410 € |\n| Direktvergaben mit vorheriger Bekanntmachung – Bauaufträge | 1 367 € |\n| Direktvergaben mit vorheriger Bekanntmachung – Liefer- und Dienstleistungsaufträge | 684 € |\n| Verfahren ohne vorherige Bekanntmachung im Unterschwellenbereich | 684 € |\n| Bauaufträge im nicht offenen Verfahren ohne vorherige Bekanntmachung | 1 367 € |\n| Sonstige Bauaufträge im Unterschwellenbereich | 4 102 € |\n| Sonstige Liefer- und Dienstleistungsaufträge sowie Wettbewerbe im Unterschwellenbereich | 1 367 € |\n| Bauaufträge im Oberschwellenbereich | 8 206 € |\n| Liefer- und Dienstleistungsaufträge sowie Wettbewerbe im Oberschwellenbereich | 2 734 € |\n| Bau- und Dienstleistungskonzessionen im Unterschwellenbereich | 4 102 € |\n| Bau- und Dienstleistungskonzessionen im Oberschwellenbereich | 8 206 € |\n\n[3] § 1 WVPVO 2020\n\n**Erhöhungen:** Übersteigt der Auftragswert den jeweiligen Schwellenwert um mehr als das Zehnfache, das 20fache oder das 40fache, vervierfacht sich die Gebühr auf das Dreifache, Sechsfache bzw. Neunfache des Grundbetrags. [4] § 2 Abs. 1 bis 3 WVPVO 2020\n\n**Reduzierung bei Anfechtung der Ausschreibung:** Für Anträge auf Nichtigerklärung der Ausschreibung beträgt die Gebühr 25 % der regulären bzw. 10 % der erhöhten Gebühr, gerundet auf ganze Euro. [5] § 3 Abs. 1 und 2 WVPVO 2020\n\nWelcher konkrete Betrag im Einzelfall fällt, hängt davon ab, um welche Auftragsart, welchen Wert und ob Oberschwellen- oder Unterschwellenbereich es sich handelt.",
+  "seconds": 35.6,
   "steps": 0,
   "plan": {
    "queries": [
-    "Pauschalgebühr Nachprüfungsantrag Verwaltungsgericht Bundesvergabegesetz",
-    "Gebühr Beschwerde Verfahren nachprüfende Organ Kosten Vergabe",
-    "Verwaltungsgericht Wien Kostenordnung Gebühren Nachprüfungsverfahren"
+    "Pauschalgebühr Nachprüfungsantrag Verwaltungsgericht",
+    "Entgelt Verfahren Nachprüfung Bundesvergabegesetz",
+    "Verwaltungsgericht Wien Gebühren Nachprüfung Vergabe"
    ],
    "sector": false,
    "activity_section": null,
@@ -1279,7 +1277,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort verweist korrekt auf die WVPVO 2020 als Wiener Landesverordnung, nennt die gestaffelten Gebühren nach Verfahrensart und Auftragswert und stellt richtig klar, dass das BVergG Wien nicht regelt. Die konkreten Gebührensätze können nicht gegen die Lösung verifiziert werden, die Antwort ist aber in der Sache korrekt.",
+  "reason": "Die Antwort verweist korrekt auf die WVPVO 2020 (Wiener Landesrecht) und nennt differenzierte Gebühren nach Auftragsart und Wert. Die zugehörigen Schwellenwerte (140.000/216.000/5.404.000/1.000.000/432.000/200.000/150.000/2.000.000/300.000) stimmen mit den geltenden Beträgen überein. Die konkreten Gebührenbeträge der WVPVO 2020 kann ich nicht gegen die Lösung verifizieren, aber die Struktur und Zuordnung sind plausibel und konsistent.",
   "ok": true
  }
 ]

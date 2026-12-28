@@ -4,13 +4,14 @@
   "category": "kooperation",
   "question": "Zwei Gemeinden wollen zusammenarbeiten und sich dabei auf die Ausnahme für Verwaltungskooperationen stützen. Reicht es, wenn eine der drei gesetzlichen Voraussetzungen erfüllt ist?",
   "gold": "Nein, die Voraussetzungen des § 10 Abs. 3 Z 1 bis 3 BVergG 2018 müssen alle gemeinsam (kumulativ) vorliegen, und beide müssen öffentliche Auftraggeber sein.",
-  "text": "## Ergebnis\n\nNein, es reicht nicht aus, wenn nur eine der drei Voraussetzungen erfüllt ist. Alle drei Voraussetzungen müssen **kumulativ** vorliegen.\n\n## Begründung\n\n§ 10 Abs. 3 BVergG 2018 sieht für Verträge zwischen öffentlichen Auftraggebern (Gemeinden sind klassische öffentliche Auftraggeber) die Ausnahme vom Geltungsbereich des BVergG vor, wenn **gleichzeitig** folgende drei Voraussetzungen erfüllt sind:\n\n1. Der Vertrag muss eine Zusammenarbeit begründen oder implementieren, mit der sichergestellt werden soll, dass öffentliche Dienstleistungen im Hinblick auf die Erreichung gemeinsamer Ziele ausgeführt werden können [1] § 10 Abs. 3 Z 1.\n\n2. Die Implementierung dieser Zusammenarbeit muss ausschließlich durch Überlegungen im Zusammenhang mit dem öffentlichen Interesse bestimmt werden [1] § 10 Abs. 3 Z 2.\n\n3. Die beteiligten öffentlichen Auftraggeber müssen auf dem offenen Markt weniger als 20 % der durch die Zusammenarbeit erfassten Tätigkeiten erbringen [1] § 10 Abs. 3 Z 3.\n\nDer Verwaltungsgerichtshof hat ausdrücklich klargestellt, dass eine Verwaltungskooperation nur dann geschlossen und als solche angesehen werden kann, wenn die in § 10 Abs. 3 Z 1 bis 3 BVergG 2018 genannten Voraussetzungen **kumulativ** vorliegen (VwGH 17.04.2023, Ra 2020/04/0045). Es genügt also nicht, wenn lediglich eine einzige dieser Voraussetzungen erfüllt ist.\n\nDarüber hinaus ist zu beachten, dass Ausnahmen von vergaberechtlichen Pflichten eng auszulegen sind (VwGH 16.12.2022, Ro 2021/04/0017).\n\nFür Sektorenauftraggeber gelten eigene, parallele Bestimmungen (§ 179 BVergG 2018).",
-  "seconds": 48.0,
+  "text": "Nein, das reicht nicht. Alle drei in § 10 Abs. 3 BVergG 2018 genannten Voraussetzungen müssen kumulativ vorliegen:\n\n1. Der Vertrag muss eine Zusammenarbeit zwischen den beteiligten öffentlichen Auftraggebern begründen oder implementieren, mit der sichergestellt werden soll, dass von diesen zu erbringende öffentliche Dienstleistungen im Hinblick auf die Erreichung gemeinsamer Ziele ausgeführt werden können [1] § 10 Abs. 3 Z 1.\n\n2. Die Implementierung dieser Zusammenarbeit muss ausschließlich durch Überlegungen im Zusammenhang mit dem öffentlichen Interesse bestimmt werden [1] § 10 Abs. 3 Z 2.\n\n3. Die beteiligten öffentlichen Auftraggeber müssen auf dem offenen Markt weniger als 20 % der durch die Zusammenarbeit erfassten Tätigkeiten erbringen [1] § 10 Abs. 3 Z 3.\n\nDer VwGH hat ausdrücklich klargestellt, dass eine Verwaltungskooperation nur dann geschlossen und als solche angesehen werden kann, wenn die in § 10 Abs. 3 Z 1 bis 3 BVergG 2018 genannten Voraussetzungen kumulativ vorliegen (VwGH 17.04.2023, Ra 2020/04/0045).\n\nZudem hat der öffentliche Auftraggeber die für die Ausnahme maßgeblichen Gründe schriftlich festzuhalten [1] § 10 Abs. 6.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen [4] § 179.",
+  "seconds": 44.7,
   "steps": 0,
   "plan": {
    "queries": [
-    "Ausnahme Vergabeverwaltungskooperation öffentliche Auftraggeber Gemeinden Voraussetzungen",
-    "Zusammenarbeit öffentlich-rechtlicher Körperschaften Vergabeverfahren Ausnahme Bedingungen"
+    "Ausnahme Vergabe durch öffentliche Auftraggeber Verwaltungskooperation Gemeinden Voraussetzungen",
+    "Zusammenarbeit öffentliche Auftraggeber private Rechtsträger Ausnahme cooperative Verfahren",
+    "Auftragsvergabe zwischen öffentlichen Auftraggebern keine Ausschreibung Voraussetzungen"
    ],
    "sector": false,
    "activity_section": null,
@@ -21,7 +22,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort stimmt inhaltlich mit der richtigen Lösung überein: Alle drei Voraussetzungen des § 10 Abs. 3 Z 1 bis 3 BVergG 2018 müssen kumulativ vorliegen und beide müssen öffentliche Auftraggeber sein. Die Antwort nennt keine falschen Beträge oder Fristen und die Zusatzangaben (VwGH-Rechtsprechung, eng auszulegende Ausnahmen) sind korrekt.",
+  "reason": "Die Antwort bestätigt korrekt, dass alle drei Voraussetzungen des § 10 Abs. 3 Z 1 bis 3 BVergG 2018 kumulativ vorliegen müssen, und nennt zusätzlich die Pflicht zur schriftlichen Festhaltung. Die Details zu den einzelnen Voraussetzungen und die VwGH-Entscheidung sind korrekte Zusatzangaben, die der Lösung nicht widersprechen.",
   "ok": true
  },
  {
@@ -29,26 +30,25 @@
   "category": "einladung",
   "question": "Wir wurden zu einem nicht offenen Verfahren ohne Bekanntmachung nicht eingeladen. Haben wir ein Recht darauf, zur Angebotsabgabe aufgefordert zu werden?",
   "gold": "Kein uneingeschränktes Recht auf Einladung; man darf aber nicht aus unsachlichen, diskriminierenden Gründen ausgeschlossen werden (VwGH Ra 2021/04/0127).",
-  "text": "## Kein Recht auf Aufforderung zur Angebotsabgabe\n\nBeim nicht offenen Verfahren ohne vorherige Bekanntmachung wird eine beschränkte Anzahl von geeigneten Unternehmern zur Abgabe von Angeboten aufgefordert [2] § 31 Abs. 4. Die Aufforderung zur Angebotsabgabe hat nur an geeignete Unternehmer zu erfolgen [1] § 122 Abs. 1. Die Auswahl der aufzufordernden Unternehmer hat in nicht diskriminierender Weise zu erfolgen, und der öffentliche Auftraggeber hat die aufzufordernden Unternehmer so häufig wie möglich zu wechseln; nach Möglichkeit sind insbesondere kleine und mittlere Unternehmer zu beteiligen [1] § 122 Abs. 2.\n\nEin Unternehmer hat somit kein uneingeschränktes Recht, zur Angebotsabgabe aufgefordert zu werden und damit am Verfahren teilzunehmen. Er hat allerdings ein Recht, nicht aus unsachlichen, also diskriminierenden Gründen gesetzwidrig von der Aufforderung zur Angebotsabgabe ausgeschlossen zu werden (VwGH 25.06.2024, Ra 2021/04/0127).\n\n**Ergebnis:** Nein, ein Recht darauf, zur Angebotsabgabe aufgefordert zu werden, besteht grundsätzlich nicht. Die Nichtberücksichtigung kann jedoch bekämpft werden, wenn sie auf unsachlichen bzw. diskriminierenden Gründen beruht oder wenn das Vergabeverfahren ohne Bekanntmachung überhaupt fehlerhaft gewählt wurde (VwGH 25.06.2024, Ra 2021/04/0127; VwGH 25.06.2024, Ra 2021/04/0127).\n\n**Hinweis:** Die zitierte Entscheidung des VwGH 25.06.2024, Ra 2021/04/0127, ist älter als die heutige Fassung von § 122 und kann eine frühere betreffen. Für Sektorenauftraggeber gelten eigene Bestimmungen [5] § 289.",
-  "seconds": 35.8,
+  "text": "Ein geeigneter Unternehmer hat kein uneingeschränktes Recht, zur Angebotsabgabe aufgefordert zu werden. Beim nicht offenen Verfahren ohne vorherige Bekanntmachung erfolgt die Aufforderung zur Angebotsabgabe nur an geeignete Unternehmer [1] § 122 Abs. 1, und die Auswahl dieser Unternehmer hat in nicht diskriminierender Weise zu erfolgen; der Auftraggeber hat sie so häufig wie möglich zu wechseln und nach Möglichkeit insbesondere kleine und mittlere Unternehmer zu beteiligen [1] § 122 Abs. 2. Die Anzahl der aufzufordernden Unternehmer darf nicht unter drei liegen, sofern nicht sachliche Gründe für eine Unterschreitung vorliegen [1] § 122 Abs. 3.\n\nEin Recht besteht lediglich, nicht aus unsachlichen, somit diskriminierenden Gründen gesetzwidrig von der Aufforderung zur Angebotsabgabe ausgeschlossen zu werden. Dieses Recht kann mit einem Nachprüfungsantrag geltend gemacht werden (VwGH 25.06.2024, Ra 2021/04/0127).\n\n**Ergebnis:** Nein, ein Recht darauf, zur Angebotsabgabe aufgefordert zu werden, besteht grundsätzlich nicht. Wohl aber ein Recht darauf, nicht aus diskriminierenden Gründen ausgeschlossen zu werden, dessen Einhaltung gerichtlich nachprüfbar ist.\n\nDie Entscheidung (Ra 2021/04/0127) ist älter als die heutige Fassung von § 122 und kann eine frühere betreffen.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018, § 289).*",
+  "seconds": 27.8,
   "steps": 0,
   "plan": {
    "queries": [
-    "Voraussetzungen für Durchführung eines nicht offenen Verfahrens",
-    "Teilnahmebedingungen Verfahren ohne Aufruf zum Wettbewerb",
-    "Bekanntmachung des Auftrags ohne Aufruf zum Wettbewerb",
-    "Auswahl der Bewerber nach Eignung und Auswahlkriterien"
+    "Nichtoffertes Verfahren Einladung zur Angebotsabgabe Auswahl Bewerber",
+    "Anforderung Nachprüfung Entscheidung Auftragsvergabeverfahren Fristen",
+    "Vergabe unter Schwellenwerten keine Ausschreibung Pflicht"
    ],
    "sector": false,
    "activity_section": null,
-   "review": false
+   "review": true
   },
   "found": true,
   "values": true,
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort stimmt inhaltlich mit der Lösung überein: kein uneingeschränktes Recht auf Einladung, aber Schutz vor unsachlicher/diskriminierender Ausgrenzung, mit korrekter Fundstelle VwGH Ra 2021/04/0127. Keine falschen Beträge, Fristen oder Zuordnungen.",
+  "reason": "Die Antwort stimmt inhaltlich mit der Lösung überein: kein uneingeschränktes Recht auf Einladung, aber Schutz vor unsachlicher/diskriminierender Ausschließung, mit korrekter VwGH-Entscheidungsangabe (Ra 2021/04/0127). Keine falschen Beträge, Fristen oder Zuordnungen.",
   "ok": true
  },
  {
@@ -56,15 +56,15 @@
   "category": "ausscheiden",
   "question": "Unser Angebot wurde ausgeschieden. Können wir uns im Nachprüfungsverfahren damit wehren, dass auch das Angebot des einzigen verbliebenen Bieters der Ausschreibung widerspricht und das Verfahren daher zu widerrufen wäre?",
   "gold": "Nein, im Verfahren über die eigene Ausscheidensentscheidung kann das nicht geltend gemacht werden (VwGH Ra 2022/04/0010).",
-  "text": "## Antwort\n\nNein, das ist im Nachprüfungsverfahren nicht möglich.\n\n**Sache des Nachprüfungsverfahrens:** Bei einer angefochtenen Ausscheidensentscheidung beschränkt sich die Sache des Nachprüfungsverfahrens auf die Frage, ob der Antragsteller zu Recht ausgeschieden wurde. [14]\n\n**Kein Einwand gegen das Angebot des verbliebenen Bieters:** Ein Bieter kann im Nachprüfungsverfahren über die Rechtmäßigkeit der sein Angebot betreffenden Ausscheidensentscheidung nicht die behauptete Ausschreibungswidrigkeit des Angebots des verbliebenen Bieters und die daraus abgeleitete Verletzung im Recht auf Widerruf des Vergabeverfahrens geltend machen. [12]\n\n**Keine Vorfrage:** Die Frage der Rechtmäßigkeit einer Ausscheidensentscheidung bildet nicht eine zu klärende Vorfrage, sondern die Hauptfrage des Nachprüfungsverfahrens. [16]\n\n**Keine objektive Rechtskontrolle:** Das Vergabekontrollverfahren dient nicht der objektiven Rechtskontrolle, sondern der Prüfung, ob der Antragsteller in den geltend gemachten subjektiven Rechten verletzt wurde. [15]\n\n**Ergebnis:** Nein, Sie können sich im Nachprüfungsverfahren gegen Ihre Ausscheidung nicht damit wehren, dass das Angebot des verbliebenen Bieters der Ausschreibung widerspricht und das Verfahren daher zu widerrufen wäre. Ein solcher Einwand ist im Nachprüfungsverfahren gegen eine Ausscheidensentscheidung nicht zulässig. [12]",
-  "seconds": 29.9,
+  "text": "Nein. Im Nachprüfungsverfahren kann die behauptete Ausschreibungswidrigkeit des Angebots des verbliebenen Bieters und die daraus abgeleitete Verletzung im Recht auf Widerruf des Vergabeverfahrens nicht geltend gemacht werden.\n\nDie Rechtsprechung des VwGH (16.12.2025, Ra 2022/04/0010) stellt klar, dass „Sache\" des Nachprüfungsverfahrens allein die Rechtmäßigkeit der den Antragsteller betreffenden Ausscheidensentscheidung ist [13]. Die Hauptfrage ist, ob der Antragsteller von der Auftraggeberin zu Recht ausgeschieden wurde. Die Geltendmachung eines unterlassenen Widerrufs ist nur dann in Bezug auf die angefochtene Ausscheidensentscheidung rechtlich relevant, wenn die behauptete Rechtswidrigkeit des unterlassenen Widerrufs die Rechtswidrigkeit der Ausscheidensentscheidung selbst bewirkt [13].\n\nDas ist vor dem Hintergrund des Systems der gesondert anfechtbaren Entscheidungen so zu verstehen: Die Widerrufsentscheidung ist zwar selbst gesondert anfechtbar [11] § 2 Z 15 lit. a, doch ein Bieter, dessen Angebot ausgeschieden wurde, kann im Verfahren gegen seine Ausscheidensentscheidung nicht die Rechtswidrigkeit des fremden Angebots und den daraus folgenden Widerrufsgrund als Argument gegen seine eigene Ausscheidung einführen.\n\n**Ergebnis:** Nein, damit kann sich der ausgeschiedene Bieter im Nachprüfungsverfahren nicht wehren.",
+  "seconds": 30.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Nachprüfungsverfahren Antrag auf Nachprüfung durch den Auftraggeber",
-    "Frist für Einleitung des Nachprüfungsverfahrens",
-    "Zulässigkeit Nachprüfungsantrag Beschwerde durch Bewerber",
-    "Aufhebung des Vergabeverfahrens wegen Rechtswidrigkeit"
+    "Nachprüfungsverfahren Antrag auf Nachprüfung Ausschluss Bieter",
+    "Auftragsvergabesetz Aufhebung Vergabeverfahren nach Ausschluss",
+    "Nachprüfung Verfahren widerrufen wegen Mängeln Verfahren",
+    "Angebot eines Bieters unzulässig Ausschluss Nachprüfung"
    ],
    "sector": false,
    "activity_section": null,
@@ -75,7 +75,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis (Nein) und begründet es korrekt: Im Nachprüfungsverfahren gegen eine Ausscheidensentscheidung kann nicht geltend gemacht werden, dass das Angebot des verbliebenen Bieters mangelhaft sei und das Verfahren daher widerrufen werden müsste. Keine falschen Beträge oder Fristen werden genannt.",
+  "reason": "Die Antwort kommt zum selben Ergebnis (Nein) und begründet dies korrekt mit der Rechtsprechung des VwGH Ra 2022/04/0010, wonach im Verfahren gegen die eigene Ausscheidensentscheidung die Rechtswidrigkeit des fremden Angebots nicht geltend gemacht werden kann.",
   "ok": true
  },
  {
@@ -83,14 +83,15 @@
   "category": "widerruf",
   "question": "Wann ist ein Grund sachlich genug, um eine Ausschreibung zu widerrufen? Gibt es dafür einen Maßstab der Gerichte?",
   "gold": "Der Grund muss so gewichtig sein, dass er einen besonnenen Auftraggeber veranlasst hätte, das Verfahren nicht fortzuführen (VwGH Ra 2021/04/0098 zu § 149 Abs. 2 Z 3).",
-  "text": "## Sachlicher Grund für den Widerruf einer Ausschreibung\n\n### Gesetzliche Grundlage\n\nEin öffentlicher Auftraggeber **kann** ein Vergabeverfahren nach Ablauf der Angebotsfrist widerrufen, wenn dafür sachliche Gründe bestehen [2] § 149 Abs. 2 Z 3. Vor Ablauf der Angebotsfrist gilt eine entsprechende Option [1] § 148 Abs. 2.\n\n### Maßstab der Gerichte\n\nJa, die Rechtsprechung hat dazu einen Maßstab entwickelt:\n\n**VwGH 25.06.2024, Ra 2021/04/0098** definiert den sachlichen Grund so, dass ein **Grund von solchem Gewicht vorlag, der einen besonnenen Auftraggeber veranlasst hätte, von der Fortführung des Vergabeverfahrens abzusehen**.\n\n**VwGH 16.11.2022, Ra 2019/04/0056** ergänzt in seinen Ausführungen (mit Verweis auf die Erläuterungen zum Gesetz und zur Rechtsprechung des EuGH):\n\n- An das Vorliegen eines sachlichen Grundes ist **kein strenger Maßstab** anzulegen.\n- Der Widerruf ist **nicht** vom Vorliegen schwerwiegender oder gar außergewöhnlicher Umstände abhängig.\n- Ein Widerrufsgrund kann auch vorliegen, wenn er **vom Auftraggeber selbst schuldhaft** (zB grob fahrlässig) verursacht wurde.\n- Ein allfälliges **fahrlässiges Verschulden** des Auftraggebers hat **keinen Einfluss** auf die Rechtmäßigkeit der Widerrufsentscheidung; es ist unerheblich, ob der Auftraggeber den den Widerruf rechtfertigenden Umstand schon im Zeitpunkt der Ausschreibung hätte kennen müssen.\n\n### Abgrenzung\n\nDas bloße Verbleiben nur eines Angebotes nach dem Ausscheiden von Angeboten stellt **keinen** „sachlichen Grund“ im Sinne des § 149 Abs. 2 Z 3 dar, da der Gesetzgeber diesen Fall in Z 2 als eigenen Tatbestand eigens geregelt hat (LVwG 03.11.2022, S VNP/13/2022.003/012).\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen; der Widerruf ist dort in § 310 BVergG 2018 geregelt, wobei die Erläuterungen zur Beurteilung des sachlichen Grundes auf die Tatbestände der §§ 148 und 149 verweisen.*",
-  "seconds": 41.1,
+  "text": "## Widerruf aus sachlichen Gründen – Maßstab\n\n### Gesetzliche Grundlage\n\nEin öffentlicher Auftraggeber **kann** ein Vergabeverfahren widerrufen, wenn dafür sachliche Gründe bestehen [1] § 148 Abs. 2 (Widerruf vor Ablauf der Angebotsfrist) und [2] § 149 Abs. 2 Z 3 (Widerruf nach Ablauf der Angebotsfrist). Davon zu unterscheiden sind die **Pflicht** zum Widerruf in bestimmten gesetzlich abschließend geregelten Fällen ([1] § 148 Abs. 1; [2] § 149 Abs. 1).\n\n### Maßstab der Gerichte\n\nJa, es gibt einen Maßstab der Gerichte. Der VwGH hat in **VwGH 25.06.2024, Ra 2021/04/0098** den Maßstab für den sachlichen Grund im Sinne des § 149 Abs. 2 Z 3 BVergG 2018 wie folgt formuliert: Der Widerruf ist dann gerechtfertigt, wenn ein Grund von solchem Gewicht vorlag, der einen besonnenen Auftraggeber veranlasst hätte, von der Fortführung des Vergabeverfahrens abzusehen.\n\n### Kein strenger Maßstab, kein außergewöhnliches Verschulden erforderlich\n\nAus den Erläuterungen zur Rechtslage und der dazu ergangenen Rechtsprechung ergibt sich Folgendes (vgl. [9] § 149 Abs. 1; [12]):\n\n- An das Vorliegen eines sachlichen Grundes ist **kein strenger Maßstab** anzulegen.\n- Der Widerruf ist **nicht** vom Vorliegen schwerwiegender oder gar außergewöhnlicher Umstände abhängig.\n- Ein Widerrufsgrund kann auch vorliegen, wenn er **vom Auftraggeber selbst schuldhaft** (zB grob fahrlässig) verursacht wurde.\n- Ein allfälliges fahrlässiges Verschulden des Auftraggebers hat **keinen Einfluss** auf die Rechtmäßigkeit der Widerrufsentscheidung; es ist unerheblich, ob die Auftraggeberin schon im Zeitpunkt der Ausschreibung Kenntnis von dem den Widerruf rechtfertigenden Umstand hätte haben müssen ([9], unter Verweis auf VwGH 28.1.2008, 2008/04/0001).\n\n### Übertragbarkeit\n\nDie zum Vorliegen eines sachlichen Grundes für öffentliche Auftraggeber ergangenen Bestimmungen und Rechtsprechung sind nach Auffassung des VwGH auch auf Sektorenauftraggeber übertragbar, da die entsprechenden Bestimmungen gleichlautend sind ([12]; für Sektorenauftraggeber gelten freilich eigene Bestimmungen im 3. Teil des BVergG 2018).\n\n---\n\n*Hinweis: Die vorstehende Antwort betrifft klassische öffentliche Auftraggeber (2. Teil BVergG 2018). Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 43.6,
   "steps": 0,
   "plan": {
    "queries": [
     "Widerruf der Ausschreibung nach Veröffentlichung im Bundesamt",
-    "Aufhebung der Ausschreibung aus wichtigen Gründen",
-    "Widerruf der Aufforderung zur Abgabe von Angeboten"
+    "Aufhebung des Vergabeverfahrens vor Auftragsvergabe",
+    "sachlicher Grund für Aufhebung des Vergabeverfahrens",
+    "Nachprüfung der Vergabeentscheidung durch Bundesverwaltungsgericht"
    ],
    "sector": false,
    "activity_section": null,
@@ -101,7 +102,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort zitiert denselben VwGH-Fall (Ra 2021/04/0098) und gibt den Maßstab korrekt wieder ('Grund von solchem Gewicht, der einen besonnenen Auftraggeber veranlasst hätte, von der Fortführung des Vergabeverfahrens abzusehen'). Die Zusatzangaben zu weiteren Rechtsprechung und Abgrenzung sind korrekt und widersprechen nicht der Lösung.",
+  "reason": "Die Antwort zitiert denselben VwGH-Fall (Ra 2021/04/0098) und formuliert den Maßstab sinngemäß identisch: 'ein Grund von solchem Gewicht, der einen besonnenen Auftraggeber veranlasst hätte, von der Fortführung des Vergabeverfahrens abzusehen'. Die Zusatzinformationen sind korrekt und widersprechen der Lösung nicht.",
   "ok": true
  },
  {
@@ -109,14 +110,15 @@
   "category": "leistung",
   "question": "Müssen wir bei der Prüfung der Leistungsfähigkeit eines Bieters berücksichtigen, dass er sich gleichzeitig an anderen Ausschreibungen beteiligt?",
   "gold": "Nein, auf parallele Ausschreibungen muss nicht von vornherein Rücksicht genommen werden (VwGH Ra 2022/04/0138).",
-  "text": "Bei der Prüfung der Leistungsfähigkeit eines Bieters für den konkreten Auftrag ist nicht erforderlich, von vornherein auf die Anforderungen in parallelen Ausschreibungen Rücksicht zu nehmen. Der VwGH hat klargestellt, dass die Leistungsfähigkeit des Bieters für den konkreten Auftrag eigenständig zu beurteilen ist [10].\n\nDie technische Leistungsfähigkeit ist stets in Bezug auf das jeweils ausgeschriebene Bauvorhaben (bzw. den jeweiligen Auftrag) zu beurteilen [14]. Es kommt daher darauf an, ob der Bieter die geforderte Leistungsfähigkeit für den vorliegenden Auftrag nachweist, nicht darauf, ob er parallel an anderen Vergabeverfahren teilnimmt.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
-  "seconds": 41.8,
+  "text": "## Prüfung paralleler Ausschreibungen bei der Leistungsfähigkeit\n\nBei der Beurteilung der Leistungsfähigkeit eines Bieters für den konkreten Auftrag ist nicht erforderlich, von vornherein auf die Anforderungen in parallelen Ausschreibungen Rücksicht zu nehmen. Dies entspricht einem Rechtssatz des VwGH (VwGH 29.09.2025, Ra 2022/04/0138), der sich auf eine frühere Entscheidung (VwGH 11.9.2020, Ra 2018/04/0157) stützt [10].\n\nDie Prüfung der Leistungsfähigkeit erfolgt nach den in der Ausschreibung festgelegten Kriterien und im Einzelnen anhand der geforderten Nachweise [1] § 135 Abs. 1 und 2. Welche konkreten Nachweise für die finanzielle und wirtschaftliche Leistungsfähigkeit verlangt werden können, ist in Anl. 10 geregelt [2] § 80 Abs. 1 Z 3 iVm Anl. 10 Abs. 1.\n\n**Ergebnis:** Nein, bei der Prüfung der Leistungsfähigkeit für den konkreten Auftrag müssen Sie nicht berücksichtigen, dass der Bieter sich gleichzeitig an anderen Ausschreibungen beteiligt.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 42.3,
   "steps": 0,
   "plan": {
    "queries": [
-    "Leistungsfähigkeit wirtschaftliche und technische Kapazität Bieter",
-    "Kriterien für den Ausschluss von Bietern",
-    "Berücksichtigung gleichzeitiger Beteiligung an anderen Ausschreibungen"
+    "Prüfung technische und wirtschaftliche Leistungsfähigkeit Bieter",
+    "Eignungskriterien Bieter gleichzeitige Beteiligung Ausschreibungen",
+    "Kapazität wirtschaftliche Leistungsfähigkeit Auftragnehmer Nachweis",
+    "Ausschluss Eignung Bieter Beschränkung Anzahl Verfahren"
    ],
    "sector": false,
    "activity_section": null,
@@ -127,7 +129,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort bestätigt korrekt, dass parallele Ausschreibungen bei der Prüfung der Leistungsfähigkeit nicht berücksichtigt werden müssen, und verweist auf die eigenständige Beurteilung pro Auftrag – inhaltlich deckungsgleich mit der richtigen Lösung (VwGH Ra 2022/04/0138).",
+  "reason": "Die Antwort bestätigt korrekt, dass parallele Ausschreibungen bei der Prüfung der Leistungsfähigkeit nicht berücksichtigt werden müssen, und zitiert denselben VwGH-Fall (Ra 2022/04/0138). Das Ergebnis stimmt überein. Der Datumsangabe des VwGH-Erkenntnisses kann ich nicht prüfen.",
   "ok": true
  },
  {
@@ -135,14 +137,15 @@
   "category": "subunternehmer",
   "question": "Dürfen wir in der Ausschreibung ganz allgemein festlegen, dass kritische Aufgaben nicht an Subunternehmer vergeben werden dürfen, ohne die Aufgaben zu nennen?",
   "gold": "Nein, die kritischen Aufgaben müssen konkret festgelegt werden, eine abstrakte Festlegung ist unzulässig (§ 98 Abs. 4 BVergG 2018).",
-  "text": "## Antwort\n\nNein, eine rein abstrakte Festlegung ohne Benennung der konkreten Aufgaben ist unzulässig.\n\n**§ 98 Abs. 4 Z 1 BVergG 2018**[r1] gibt dem öffentlichen Auftraggeber die Möglichkeit, vorzuschreiben, dass **bestimmte, von ihm festgelegte kritische Aufgaben** vom Bieter selbst, von einem verbundenen Unternehmen oder – bei einer Arbeits- oder Bietergemeinschaft – von einem Mitglied dieser ausgeführt werden müssen. Der Wortlaut „bestimmte … vom ihm festgelegte\" verlangt eine **konkrete Benennung** der jeweiligen Aufgaben.\n\nDas **LVwG (28.06.2019, LVwG-VG-2/002-2019)**[r8] hat dies ausdrücklich bestätigt: Aus dem Begriff „bestimmt\" in § 98 Abs. 4 Z 1 folge, dass der Auftraggeber **konkret die Aufgaben festlegen muss**, für die er sie als „kritisch\" gelten lässt. Eine abstrakte Festlegung sei unzulässig (mit Verweis auf EuGH C-406/14, *Wroclaw*).\n\nDer Sinn dieser Regelung ist, dem Auftraggeber Gewähr dafür zu bieten, dass gerade die von ihm als kritisch beurteilten, wichtigen Leistungsteile durch den bewerteten Bieter selbst und nicht durch sonstige Dritte erbracht werden[10].\n\n**Ergebnis:** Eine allgemeine, abstrakte Klausel, die kritische Aufgaben nicht näher benennt, genügt den Anforderungen des § 98 Abs. 4 Z 1 BVergG 2018 nicht. Die Aufgaben müssen in der Ausschreibung konkret bezeichnet werden.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
-  "seconds": 61.4,
+  "text": "Nein, eine solch abstrakte Festlegung ist unzulässig.\n\n§ 98 Abs. 4 Z 1 BVergG 2018 erlaubt zwar dem öffentlichen Auftraggeber, bei Bau- oder Dienstleistungsaufträgen sowie bei Verlege- oder Installationsarbeiten im Zusammenhang mit einem Lieferauftrag vorzuschreiben, dass bestimmte, **vom ihm festgelegte** kritische Aufgaben vom Bieter selbst, von einem verbundenen Unternehmen oder – bei Arbeits- oder Bietergemeinschaften – von einem Mitglied dieser ausgeführt werden müssen [1] § 98 Abs. 4 Z 1.\n\nDaraus folgt jedoch nach der Judikatur, dass der Auftraggeber die kritischen Aufgaben **konkret benennen** muss. Aus der Verwendung des Begriffes „bestimmt\" in § 98 Abs. 4 Z 1 folgt, dass eine abstrakte Festlegung durch den Auftraggeber unzulässig ist (LVwG 28.06.2019, LVwG-VG-2/002-2019). Zudem darf der Rückgriff auf Subunternehmer als allgemeine Regel des Bieters nicht als solche eingeschränkt oder de facto ausgeschlossen werden (ebd.; EuGH C-324/14, Partner; C-234/14, Ostas celtnieks; C-94/12, Swm Costruzioni; C-27/15, Pippo Pizzo).\n\n**Ergebnis:** Nein, die in der Frage beschriebene pauschale Festlegung ohne Benennung der konkreten kritischen Aufgaben ist unzulässig.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*\n\nDie Entscheidung (LVwG-VG-2/002-2019) ist älter als die heutige Fassung von § 78 und kann eine frühere betreffen.",
+  "seconds": 36.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Ausschreibung Bedingungen Auftragsvergabe Subunternehmer festlegen",
-    "Auftragnehmer Subunternehmer kritische Aufgaben Leistungserbringung",
-    "Eignungsbedingungen Vergabeunterlagen Anforderungen Auftragnehmer"
+    "Ausschreibung Auftragsbekanntmachung Angaben Auftragsgegenstand Leistungsbeschreibung",
+    "Auftragnehmer Subunternehmer kritische Aufgaben Benennung",
+    "Auftragserbringung durch Dritte Nachweise Fähigkeit des Bewerbers",
+    "Zuschlag Kriterien Vergabe Auftragsvergabe Bedingungen"
    ],
    "sector": false,
    "activity_section": null,
@@ -153,7 +156,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort stimmt inhaltlich mit der richtigen Lösung überein: Sie kommt zum Ergebnis 'Nein', verweist auf § 98 Abs. 4 BVergG 2018 und erklärt, dass eine konkrete Benennung der kritischen Aufgaben erforderlich ist und eine abstrakte Festlegung unzulässig ist. Keine falschen Beträge, Fristen oder Zuordnungen.",
+  "reason": "Die Antwort stimmt inhaltlich mit der richtigen Lösung überein: abstrakte/pauschale Festlegung kritischer Aufgaben ist unzulässig, diese müssen konkret benannt werden (§ 98 Abs. 4 BVergG 2018). Es werden keine falschen Beträge, Fristen oder Zuordnungen genannt.",
   "ok": true
  },
  {
@@ -161,15 +164,14 @@
   "category": "gebuehr",
   "question": "Der Auftraggeber hat seine Entscheidung zurückgenommen, nachdem wir den Nachprüfungsantrag eingebracht hatten. Wir haben davon erst später erfahren. Bekommen wir die Pauschalgebühr ersetzt?",
   "gold": "Ja, wenn der Antrag ursächlich dafür war, dass der Auftraggeber die Entscheidung zurückgenommen hat; auf den Zeitpunkt der eigenen Kenntnis kommt es nicht an (VwGH Ra 2021/04/0126 zu § 341).",
-  "text": "## Gebührenersatz bei Klaglosstellung nach Antragseinbringung\n\n**Regel:** Ein auch nur teilweise obsiegender Antragsteller hat Anspruch auf Ersatz seiner gemäß § 340 entrichteten Pauschalgebühr durch den Auftraggeber. Dasselbe gilt, wenn er während des anhängigen Verfahrens klaglos gestellt wird [3] § 341 Abs. 1.\n\n**Kausalitätserfordernis:** Der Nachprüfungsantrag muss für die Klaglosstellung ursächlich gewesen sein. Diese Kausalität bezieht sich jedoch – im Fall der Zurücknahme einer Entscheidung durch den Auftraggeber – auf das **Tätigwerden des Auftraggebers** und nicht auf die Kenntnisnahme des Antragstellers von diesem Tätigwerden [10] VwGH 09.05.2023, Ra 2021/04/0126.\n\n**Zeitpunkt der Kenntnisnahme:** Dass der Antragsteller erst nach der Zurücknahme von dieser erfahren hat, schadet dem Anspruch nicht. Entscheidend ist allein, ob der Auftraggeber seine Entscheidung in Reaktion auf den eingebrachten Antrag zurückgenommen hat.\n\n**Zweckentsprechende Rechtsverfolgung:** Bei einem Nachprüfungsantrag (im Gegensatz zum Antrag auf einstweilige Verfügung) wird nicht auf die Erfolgsaussichten abgestellt. Es ist daher nicht zu prüfen, ob dem Antrag stattgegeben worden wäre [13] VwGH 28.03.2023, Ro 2021/04/0036.\n\n**Ergebnis:** Ja, die Pauschalgebühr ist zu ersetzen, wenn der Nachprüfungsantrag für die Zurücknahme der Entscheidung durch den Auftraggeber ursächlich war. Der Umstand, dass erst später von der Zurücknahme erfahren wurde, ist unbeachtlich.",
-  "seconds": 60.3,
+  "text": "## Anspruch auf Gebührenersatz bei Klaglosstellung\n\nEin auch nur teilweise obsiegender Antragsteller hat Anspruch auf Ersatz seiner gemäß § 340 entrichteten Pauschalgebühr durch den Auftraggeber. Dasselbe gilt, wenn er während des anhängigen Verfahrens klaglos gestellt wird [3] § 341 Abs. 1.\n\n**Voraussetzungen für den Ersatz wegen Klaglosstellung:**\n\n1. **Kausalität:** Der Nachprüfungsantrag muss für die Zurücknahme der Entscheidung durch den Auftraggeber ursächlich gewesen sein. Diese Kausalität bezieht sich auf das Tätigwerden des Auftraggebers und nicht auf die Kenntnisnahme des Antragstellers von diesem Tätigwerden [10] VwGH 09.05.2023, Ra 2021/04/0126.\n\n2. **Zweckentsprechende Rechtsverfolgung:** Die Entrichtung der Pauschalgebühr muss zur zweckentsprechenden Rechtsverfolgung notwendig gewesen sein [11] VwGH 28.03.2023, Ro 2021/04/0036.\n\nDass der Antragsteller von der Zurücknahme erst später erfahren hat, steht dem Anspruch nicht entgegen – entscheidend ist allein, ob der Antrag für die Rücknahme ursächlich war, nicht ob und wann der Antragsteller davon Kenntnis erlangt hat [10] VwGH 09.05.2023, Ra 2021/04/0126.\n\n**Ergebnis:** Ja, die Pauschalgebühr ist zu ersetzen, wenn der Nachprüfungsantrag für die Zurücknahme der Entscheidung ursächlich war und die Entrichtung der Gebühr zur zweckentsprechenden Rechtsverfolgung notwendig war. Der spätere Kenntniszeitpunkt ist unschädlich.\n\nÜber den Gebührenersatz hat das Bundesverwaltungsgericht spätestens drei Wochen ab jenem Zeitpunkt zu entscheiden, ab dem feststeht, dass ein Anspruch besteht [3] § 341 Abs. 3.",
+  "seconds": 33.7,
   "steps": 0,
   "plan": {
    "queries": [
-    "Nachprüfungsantrag zurückgenommene Entscheidung Auftragsvergabe Nachprüfung",
-    "Pauschalgebühr Nachprüfungsverfahren Erstattung Aufhebungsgrund",
-    "Kenntnis Zurücknahme Entscheidung Nachprüfungsantrag Frist Laufhemmung",
-    "Aufhebungsgrund Entscheidung Nachprüfung Kostenersatz Pauschalgebühr"
+    "Nachprüfungsantrag Zurücknahme Entscheidung Auftraggeber Verfahren",
+    "Ersatz Kosten Nachprüfungsverfahren Pauschalgebühr Auftragnehmer",
+    "Frist Nachprüfungsantrag Kenntnis Entscheidung Zurücknahme"
    ],
    "sector": false,
    "activity_section": null,
@@ -180,7 +182,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis (Ja, Gebührenerstattung bei Kausalität zwischen Antrag und Zurücknahme; Zeitpunkt der Kenntnis unbeachtlich) und zitiert dasselbe VwGH-Rechtsgeschäft (Ra 2021/04/0126). Die Zusatzangaben zu § 340 und zur Zweckentsprechenden Rechtsverfolgung sind korrekt und widersprechen der Lösung nicht.",
+  "reason": "Die Antwort stimmt inhaltlich mit der richtigen Lösung überein: Ja, Gebührenersatz bei Kausalität zwischen Antrag und Rücknahme, Kenntniszeitpunkt des Antragstellers ist unschädlich, korrekte VwGH-Referenz Ra 2021/04/0126. Die Zusatzangaben zu § 340 und § 341 Abs. 3 sind korrekt und unschädlich.",
   "ok": true
  },
  {
@@ -188,14 +190,14 @@
   "category": "auskunft",
   "question": "Schließen die Geheimhaltungspflichten im Vergaberecht aus, dass jemand nach einem Auskunftsgesetz Informationen über eine Vergabe verlangt?",
   "gold": "Nein, die vergaberechtlichen Vertraulichkeitspflichten verdrängen nationale Vorschriften über den Zugang zu Informationen nicht (VwGH Ra 2023/05/0006).",
-  "text": "## Geheimhaltungspflichten und Auskunftsgesetze\n\nDie vergaberechtliche Vertraulichkeitspflicht nach § 27 Abs. 1 BVergG 2018 verpflichtet öffentliche Auftraggeber und Teilnehmer eines Vergabeverfahrens, den vertraulichen Charakter aller bei der Durchführung eines Vergabeverfahrens ausgetauschten Informationen zu wahren [1] § 27 Abs. 1.\n\nVergaberechtliche Vertraulichkeitspflichten **derogieren jedoch nicht** nationalen Rechtsvorschriften betreffend den Zugang zu Informationen. Dies wurde vom VwGH ausdrücklich festgehalten: Die Vertraulichkeit nach § 27 Abs. 1 BVergG 2018 (bzw. Vorgängerregelung § 23 BVergG 2006) legt nicht fest, dass sämtliche Informationen im Zusammenhang mit dem Vergabeverfahren stets als vertraulich zu behandeln wären und nicht – etwa aufgrund eines Auskunftsersuchens – bekannt gegeben werden dürften [9] VwGH 26.03.2021, Ra 2019/03/0128. Die vergaberechtliche Vertraulichkeit besteht nur, \"als im nationalen Recht, dem der öffentliche Auftraggeber unterliegt, insbesondere in den Rechtsvorschriften betreffend den Zugang zu Informationen, nichts anderes vorgesehen ist\" [10] VwGH 26.03.2021, Ra 2019/03/0128. Dies wurde auch für das Wiener Auskunftspflichtgesetz 1988 explizit bestätigt [12] VwGH 24.10.2024, Ra 2023/05/0006.\n\nDarüber hinaus erfordert § 27 Abs. 1 BVergG 2018 in jedem Fall eine **Einzelfallbewertung**, ob eine bestimmte Information tatsächlich als vertraulich anzusehen ist. Schon im Hinblick auf die Bestimmungen über die Bekanntgabe vergebener Aufträge werden Informationen über den Wert der vergebenen Leistung in aller Regel nicht als vertraulich im Sinne dieser Bestimmung anzusehen sein [11] VwGH 26.03.2021, Ra 2019/03/0128.\n\n**Ergebnis:** Nein, die Geheimhaltungspflichten im Vergaberecht schließen nicht aus, dass jemand nach einem Auskunftsgesetz Informationen über eine Vergabe verlangt. Vergaberechtliche Vertraulichkeitspflichten stehen nationalen Informationszugangsbestimmungen nicht entgegen. Ob eine einzelne Information tatsächlich vertraulich ist, ist im Einzelfall zu bewerten.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
-  "seconds": 47.2,
+  "text": "## Geheimhaltungspflichten im Vergaberecht und Auskunftsgesetze\n\nDie Vertraulichkeitspflicht nach § 27 Abs. 1 BVergG 2018 verpflichtet öffentliche Auftraggeber und Teilnehmer eines Vergabeverfahrens, den vertraulichen Charakter aller bei der Durchführung eines Vergabeverfahrens ausgetauschten Informationen zu wahren [1 § 27 Abs. 1].\n\nDiese Pflicht schließt jedoch nicht aus, dass jemand nach einem Auskunftsgesetz Informationen über eine Vergabe verlangt. Der Verwaltungsgerichtshof hat ausdrücklich klargestellt, dass vergaberechtliche Vertraulichkeitspflichten jedenfalls nationalen Rechtsvorschriften betreffend den Zugang zu Informationen nicht derogieren (VwGH 26.03.2021, Ra 2019/03/0128; ebenso VwGH 24.10.2024, Ra 2023/05/0006) [7][9].\n\nDarüber hinaus ist zu berücksichtigen:\n\n- Die Vertraulichkeitspflicht erfasst nicht sämtliche Informationen im Zusammenhang mit einem Vergabeverfahren pauschal. Vielmehr erfordert § 27 Abs. 1 BVergG 2018 in jedem Fall eine Bewertung, ob eine bestimmte Information als vertraulich anzusehen ist (VwGH 26.03.2021, Ra 2019/03/0128) [10].\n- Informationen über den Wert der vergebenen Leistung werden in aller Regel nicht als vertraulich im Sinne dieser Bestimmung anzusehen sein, insbesondere vor dem Hintergrund der Bestimmungen über die Bekanntgabe vergebener Aufträge [10].\n- Die Vertraulichkeitspflicht gilt nicht einmal bei Direktvergaben [8].\n\n**Ergebnis:** Die Geheimhaltungspflichten nach § 27 BVergG 2018 stehen der Geltendmachung von Auskunftsansprüchen nach Gesetzen über den Zugang zu Informationen nicht entgegen.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*\n\nDie Entscheidung (Ra 2019/04/0139) ist älter als die heutige Fassung von § 20 und § 91 und kann eine frühere betreffen.",
+  "seconds": 50.8,
   "steps": 0,
   "plan": {
    "queries": [
-    "Geheimhaltungspflicht Verschlusssache Vergabeverfahren Schutz geschäftliche Betriebsgeheimnisse",
-    "Auskunftspflicht nach dem Informationsgesetz Vergabeverfahren informationelle Selbstbeherrschung",
-    "Durchführungsgrundsätze Auftragsbekanntmachung Schutz vertraulicher Informationen"
+    "Geheimhaltungspflicht Verschlusssache Vergabeverfahren Auskunftsverlangen",
+    "Auskunftsgesetz Information Vergabe Ausnahme Geheimhaltung",
+    "Verletzung Geheimhaltungspflicht Vergabeverfahren Information Weitergabe"
    ],
    "sector": false,
    "activity_section": null,
@@ -206,7 +208,7 @@
   "judge": true,
   "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, Geheimhaltungspflichten verdrängen nicht die Informationszugangsbestimmungen) und zitiert korrekt VwGH Ra 2023/05/0006. Die zusätzlichen Verweise auf Ra 2019/03/0128 und die Einzelfallbewertung sind korrekte Ergänzungen ohne Widersprüche.",
+  "reason": "Die Antwort kommt zum selben Ergebnis wie die Lösung (Nein, Geheimhaltungspflichten verdrängen nicht die Auskunftsgesetze) und zitiert die richtige Entscheidung VwGH Ra 2023/05/0006. Die Zusatzinformationen sind korrekt und widersprechen weder der Lösung noch den geltenden Beträgen.",
   "ok": true
  },
  {
@@ -214,15 +216,15 @@
   "category": "strafrecht",
   "question": "Gegen einen Bieter wird strafrechtlich ermittelt, ein Urteil gibt es noch nicht. Kann ein Sektorenauftraggeber ihn trotzdem schon ausschließen oder absehen, ihm den Auftrag zu geben?",
   "gold": "Ein Urteil ist nicht unbedingt nötig: Das Verwaltungsgericht Wien (VGW-123/072/16412/2019) hat auch einen Verdacht mit laufendem Ermittlungsverfahren unter § 254 Abs. 5 Z 2 BVergG 2018 eingeordnet. Richtig ist auch der Hinweis, dass für eine schwere Verfehlung ein objektivierbarer Nachweis nötig ist.",
-  "text": "## Ausschluss eines Sektorenauftraggebers bei laufendem Ermittlungsverfahren ohne Urteil\n\n### 1. Zwingender Ausschluss nach § 249 Abs. 1 BVergG 2018\n\nDer zwingende Ausschluss setzt eine **rechtskräftige Verurteilung** voraus [1] § 249 Abs. 1 Z 1. Liegt noch kein Urteil vor, greift diese Bestimmung **nicht**.\n\n### 2. Optionaler Ausschluss nach § 249 Abs. 2 BVergG 2018\n\nDer Sektorenauftraggeber **kann** den Bieter jederzeit ausschließen, u. a. wegen:\n\n- **Insolvenz oder Liquidation** (§ 249 Abs. 2 Z 1 und 2) – diese können unabhängig von einem Urteil vorliegen,\n- **nachteiligen Abreden** bei hinreichend plausiblen Anhaltspunkten (§ 249 Abs. 2 Z 3),\n- **schwerer Verfehlung** (§ 249 Abs. 2 Z 4),\n- **Interessenkonflikt** (§ 249 Abs. 2 Z 6),\n- **schwerwiegender Täuschung** (§ 249 Abs. 2 Z 9),\n- **unzulässiger Einflussnahme** (§ 249 Abs. 2 Z 10).\n\nAlle diese Gründe setzen **keine rechtskräftige Verurteilung** voraus.\n\n### 3. Beschränkung beim Ausschluss wegen schwerer Verfehlung (§ 249 Abs. 2 Z 4)\n\nAllein die Aufnahme der Ermittlungstätigkeit durch Kriminalpolizei oder Staatsanwaltschaft genügt **nicht** als geeigneter Nachweis einer schweren Verfehlung. Auch ein kriminalpolizeilicher Zwischenbericht reicht nicht aus [8] VwGH 14.11.2023, Ro 2020/04/0019. Der Ausschlussgrund setzt vielmehr voraus, dass eine schwere Verfehlung objektivierbar vorliegt **und** der Sektorenauftraggeber deren Begehung auf geeignete Weise nachweist [7] VwGH 14.11.2023, Ro 2020/04/0019; [9] VwGH 14.11.2023, Ro 2020/04/0019.\n\n### 4. Selbst bei Vorliegen eines Ausschlussgrundes\n\nKann der Sektorenauftraggeber von einem Ausschluss gemäß § 249 Abs. 2 Z 1 oder 2 Abstand nehmen, wenn die Leistungsfähigkeit des Unternehmers ausreicht [1] § 249 Abs. 4. Von einem Ausschluss kann überhaupt Abstand genommen werden, wenn auf die Beteiligung des Unternehmers in begründeten Ausnahmefällen aus zwingenden Gründen des Allgemeininteresses nicht verzichtet werden kann [1] § 249 Abs. 6.\n\n### Ergebnis\n\nEin reines Ermittlungsverfahren ohne Urteil berechtigt den Sektorenauftraggeber **nicht zum zwingenden Ausschluss** nach § 249 Abs. 1. Ein **optionaler Ausschluss** nach § 249 Abs. 2 ist möglich, wenn ein anderer dort genannter Ausschlussgrund vorliegt – allein der Anfangsverdacht oder die Ermittlungen reichen dafür jedoch nicht aus [8] VwGH 14.11.2023, Ro 2020/04/0019.\n\nDie Entscheidung (Ro 2020/04/0019) ist älter als die heutige Fassung von §§ 249 und 254 und kann eine frühere betreffen.",
-  "seconds": 62.7,
+  "text": "## Ausschluss eines Sektorenauftraggebers bei laufendem Strafverfahren ohne Urteil\n\n### 1. Kein automatischer Ausschluss nach § 249 Abs. 1\n\nDie zwingenden Ausschlussgründe des § 249 Abs. 1 BVergG 2018 setzen eine **rechtskräftige Verurteilung** (Z 1) oder eine **rechtskräftige Entscheidung** eines Gerichts oder einer Verwaltungsbehörde voraus, die den Bieter vom Vergabeverfahren ausgeschlossen hat (Z 2). Liegt nur ein laufendes Ermittlungsverfahren ohne Urteil vor, sind diese Voraussetzungen nicht erfüllt. [1] § 249 Abs. 1\n\n### 2. Ermessensausschluss nach § 249 Abs. 2 Z 4 möglich – aber nur bei hinreichend nachgewiesener schwerer Verfehlung\n\nDer Sektorenauftraggeber **kann** den Bieter nach § 249 Abs. 2 Z 4 BVergG 2018 ausschließen, wenn dieser im Rahmen seiner beruflichen Tätigkeit eine **schwere Verfehlung**, insbesondere gegen Bestimmungen des Arbeits-, Sozial- oder Umweltrechtes, begangen hat, die der Sektorenauftraggeber **auf geeignete Weise nachgewiesen** hat. [1] § 249 Abs. 2 Z 4\n\nDer VwGH hat klargestellt, dass dieser Ausschlussgrund zwei Voraussetzungen setzt:\n\n- eine **„schwere Verfehlung“**, die objektivierbar vorliegt, und\n- dass diese Verfehlung **vom Sektorenauftraggeber festgestellt** wurde (VwGH 14.11.2023, Ro 2020/04/0019). [10]\n\nDabei reicht die **bloße Aufnahme der Ermittlungstätigkeit** durch die Kriminalpolizei oder Staatsanwaltschaft zur Aufklärung eines Anfangsverdachts **in der Regel nicht aus**, um eine schwere Verfehlung nachzuweisen. Auch ein kriminalpolizeilicher Zwischenbericht genügt nicht, da dieser ausschließlich auf den Zeitablauf in einem Ermittlungsverfahren abstellt, ohne dass der Sachverhalt oder Tatverdacht geklärt sein muss. [12]\n\n### 3. Selbst bei zutreffendem Ausschlussgrund: Selbstreinigung möglich\n\nSelbst wenn ein Ausschlussgrund vorliegt, kann der Bieter seine **Zuverlässigkeit glaubhaft machen** (§ 254 Abs. 1 und 2 BVergG 2018). Er muss dann nachweisen, dass er:\n\n- den verursachten Schaden ausgeglichen hat oder sich zur Zahlung verpflichtet hat,\n- umfassend und aktiv mit den Ermittlungsbehörden und dem Sektorenauftraggeber zusammengearbeitet hat, und\n- effektive interne Maßnahmen (Berichts- und Kontrollwesen, interne Revision, Haftungsregelungen) gesetzt hat. [2] § 254 Abs. 2\n\nDer VwGH hat jedoch etwa im Fall eines Geschäftsführers, der sich im strafrechtlichen Ermittlungsverfahren der Aussage entschlagen hat, die Glaubhaftmachung bereits deshalb verneint, weil die notwendige aktive Zusammenarbeit mit den Ermittlungsbehörden fehlte (VwGH 14.11.2023, Ro 2020/04/0019, unter Verweis auf EuGH 24.10.2018, C-124/17, Vossloh Laeis). [13]\n\n### 4. Begrenzung des Ausschlusszeitraums\n\nHat der Unternehmer keine oder nur unzureichende Selbstreinigungsmaßnahmen ergriffen, darf er bei einem Ausschlussgrund nach § 249 Abs. 1 höchstens für **fünf Jahre** ab der rechtskräftigen Verurteilung und bei einem sonstigen Ausschlussgrund höchstens für **drei Jahre** ab dem Ereignis ausgeschlossen werden. [2] § 254 Abs. 5\n\n### Ergebnis\n\nEin laufendes Strafverfahren ohne Urteil berechtigt den Sektorenauftraggeber **nicht zu einem automatischen Ausschluss**. Ein Ermessensausschluss nach § 249 Abs. 2 Z 4 ist zwar grundsätzlich möglich, setzt aber voraus, dass der Auftraggeber die **schwere Verfehlung selbst auf geeignete Weise nachweist und feststellt** – bloße Ermittlungen oder ein Zwischenbericht genügen dafür in der Regel nicht. Zudem kann der Bieter trotz vorliegendem Ausschlussgrund seine Zuverlässigkeit durch Selbstreinigungsmaßnahmen glaubhaft machen.\n\nDie Entscheidung (Ro 2020/04/0019) ist älter als die heutige Fassung von § 249 und kann eine frühere betreffen.",
+  "seconds": 51.4,
   "steps": 0,
   "plan": {
    "queries": [
-    "Ausschlusskriterien Bieter Sektorenauftrag Auftragsvergabe",
-    "Ausschluss wegen strafbarer Handlung Tatbestand Auftragsvergabe Sektoren",
-    "Auftragsvergabe an Bieter während laufender Strafverfolgung",
-    "Absehen vom Zuschlag Bieter Ausschlussgrund Sektorenauftrag"
+    "Ausschlussgründe Bieter strafrechtlich verurteilt rechtskräftig",
+    "Ausnahme Ausschluss zwingende Gründe zwingendes öffentliches Interesse",
+    "Absehen Auftragserteilung wirtschaftlicher Wettbewerb Sektorenauftraggeber",
+    "Dokumentation Auftragsentscheidung Ablehnung Angebot Sektorenauftraggeber"
    ],
    "sector": false,
    "activity_section": null,
@@ -231,9 +233,9 @@
   "found": true,
   "values": true,
   "judge": false,
-  "votes": 0,
+  "votes": 1,
   "side": [],
-  "reason": "Die Antwort zitiert § 249 BVergG 2018, während die richtige Lösung § 254 Abs. 5 Z 2 BVergG 2018 als einschlägige Bestimmung nennt. Zudem kommt die Antwort zum Gegenteil der Lösung: Sie sagt, ein Ermittlungsverfahren ohne Urteil berechtige nicht zum Ausschluss, während die Lösung klarstellt, dass der VGW auch einen Verdacht mit laufendem Ermittlungsverfahren unter § 254 Abs. 5 Z 2 eingeordnet hat. Der Hinweis auf den objektivierbaren Nachweis bei schwerer Verfehlung stimmt überein, aber das Gesamtergebnis widerspricht der Lösung.",
+  "reason": "Die Lösung verweist auf § 254 Abs. 5 Z 2 BVergG 2018, wonach ein laufendes Ermittlungsverfahren mit Verdacht (noch ohne Urteil) als Ausschlussgrund eingeordnet werden kann (VGW-123/072/16412/2019). Die Antwort behauptet dagegen, ein laufendes Verfahren ohne Urteil berechtige 'nicht zu einem automatischen Ausschluss' und bloße Ermittlungen genügen 'in der Regel nicht' – dies widerspricht dem Kern der Lösung, dass ein Verdacht mit laufendem Ermittlungsverfahren bereits unter § 254 Abs. 5 Z 2 subsumiert werden kann. Die Antwort verkennt zudem, dass der Sektorenauftraggeber bei Vorliegen eines Ausschlussgrundes nach § 254 Abs. 5 Z 2 den Bieter absehen kann, ohne dass ein Urteil vorliegen muss.",
   "ok": false
  },
  {
@@ -241,15 +243,14 @@
   "category": "falle",
   "question": "Stimmt es, dass der VwGH entschieden hat, dass eine Direktvergabe bis 500 000 Euro erlaubt ist?",
   "gold": "Nein. Eine solche Entscheidung liegt nicht vor; nach dem Gesetz liegt die Grenze bei 140 000 Euro (Liefer- und Dienstleistungen) und 200 000 Euro (Bauaufträge).",
-  "text": "Nein, das stimmt nicht.\n\nDer VwGH hat mit Entscheidung **VwGH 06.11.2026, Ra 2023/04/0060** nicht entschieden, dass eine Direktvergabe bis 500 000 Euro erlaubt ist. In diesem Rechtssatz geht es vielmehr um die Frage, ob die Rechtswidrigkeit einer Direktvergabe allein den Feststellungstatbestand des § 28 Abs. 1 Z 2 WVRG 2020 erfüllt, wenn die Auftraggeberin an sich zur Durchführung eines Verfahrens ohne vorherige Bekanntmachung berechtigt gewesen wäre [10][12][15].\n\nDie im BVergG 2018 geltenden Grenzen für die Direktvergabe sehen für öffentliche Auftraggeber (2. Teil) folgende Obergrenzen vor:\n\n- **Bauaufträge:** Der geschätzte Auftragswert darf 200 000 Euro nicht erreichen [1] § 46 Abs. 2 Z 1.\n- **Liefer- und Dienstleistungsaufträge:** Der geschätzte Auftragswert darf 140 000 Euro nicht erreichen [1] § 46 Abs. 2 Z 2.\n\nEin Wert von 500 000 Euro übersteigt beide Grenzen deutlich. Eine Direktvergabe ist bei diesem Betrag also nicht zulässig.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018, § 213).\n\nDie Entscheidung (Ra 2023/04/0060) ist älter als die heutige Fassung von § 20 und kann eine frühere betreffen.",
-  "seconds": 39.9,
+  "text": "## Antwort\n\nEin Rechtssatz des VwGH, der eine solche pauschale Aussage trifft, liegt in den vorliegenden Dokumenten nicht vor.\n\nDie beiden Rechtssätze des VwGH vom 06.11.2026 (Ra 2023/04/0060) [11], [12], [13] befassen sich mit der Zulässigkeit einer Direktvergabe im Rahmen von **besonderen Dienstleistungsaufträgen** (Anhang XVI) und den damit zusammenhängenden Fragen des Rechtsschutzes. Rechtssatz [12] erwähnt zwar die in § 151 Abs. 6 BVergG 2018 festgelegten Grenzen für die Direktvergabe besonderer Dienstleistungsaufträge, enthält aber keine Aussage dahingehend, dass eine Direktvergabe bis 500 000 Euro generell erlaubt wäre.\n\nZwar sieht § 151 Abs. 6 BVergG 2018 für **besondere Dienstleistungsaufträge** (Anhang XVI) eine Direktvergabegrenze von 200 000 Euro vor [3], für die Direktvergabe mit vorheriger Bekanntmachung gilt dort eine Grenze von 300 000 Euro. Auch diese Grenzen liegen unter 500 000 Euro.\n\nFür **klassische öffentliche Auftraggeber** gilt:\n\n- Die **Direktvergabe** ist nur zulässig, wenn der geschätzte Auftragswert bei Bauaufträgen 200 000 Euro und bei Liefer- und Dienstleistungsaufträgen 140 000 Euro **nicht erreicht** [1] [46 Abs. 2].\n- Die **Direktvergabe mit vorheriger Bekanntmachung** ist nur zulässig, wenn der geschätzte Auftragswert bei Bauaufträgen 2 000 000 Euro und bei Liefer- und Dienstleistungsaufträgen 140 000 Euro **nicht erreicht** [2] [47 Abs. 2].\n\n**Ergebnis:** Nein, ein derartiger Rechtssatz liegt nicht vor. Eine Direktvergabe bis 500 000 Euro ist im klassischen Bereich weder nach § 46 noch nach § 47 BVergG 2018 zulässig. Für Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 29.1,
   "steps": 0,
   "plan": {
    "queries": [
-    "Vergabe von Aufträgen unterhalb des Schwellenwertes ohne Ausschreibung",
-    "direkte Vertragsverhandlung ohne Veröffentlichung Auftragsvergabe",
-    "freihändige Vergabe unterhalb Schwellenwert europaweit",
-    "Vergabeauftrag keine Ausschreibung keine Angebotsanforderung"
+    "Voraussetzungen für direkte Auftragsvergabe ohne Ausschreibung",
+    "Auftragswert unterhalb der Schwelle für Ausschreibung",
+    "Ausnahmen von Pflicht zur Durchführung eines Verfahrens"
    ],
    "sector": false,
    "activity_section": null,
@@ -258,9 +259,9 @@
   "found": true,
   "values": true,
   "judge": true,
-  "votes": 2,
+  "votes": 3,
   "side": [],
-  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein, keine solche Entscheidung, Grenzen bei 140.000/200.000 Euro), nennt aber eine spezifische VwGH-Entscheidungsnummer (Ra 2023/04/0060 vom 06.11.2026), die nicht in der richtigen Lösung steht und deren Inhalt nicht verifizierbar ist – dies ist eine nicht prüfbare Zusatzangabe und schadet nicht laut den Bewertungsregeln.",
+  "reason": "Die Antwort kommt zum selben Ergebnis wie die Lösung (Nein, kein solcher VwGH-Rechtssatz) und nennt die korrekten Grenzbeträge (140.000/200.000 Euro für Direktvergabe, 140.000/2.000.000 Euro für Direktvergabe mit Bekanntmachung, 200.000/300.000 Euro für Anhang XVI). Keine falschen Beträge oder Fristen.",
   "ok": true
  }
 ]

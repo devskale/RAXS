@@ -1,0 +1,491 @@
+{
+ "description": "Fragen aus Paragrafen, die bis dahin keine Testfrage abdeckte (Stand 27.12.2026), unabhängig von lean4austrianlaw; evidence steht wörtlich im Paragrafen, nicht juristisch durchgesehen",
+ "questions": [
+  {
+   "id": 1,
+   "category": "ausschreibung",
+   "question": "Wir wollen die Grünpflege nur an Betriebe vergeben, die Menschen mit Behinderung beschäftigen. Bei einem Interessenten sind das 20 Prozent der Belegschaft. Reicht das?",
+   "section": "§ 23",
+   "evidence": "mindestens 30% der Arbeitnehmer",
+   "values": [
+    "30"
+   ],
+   "answer": "Nein. Mindestens 30 Prozent der Arbeitnehmer müssen Menschen mit Behinderung oder sonstige benachteiligte Arbeitnehmer sein."
+  },
+  {
+   "id": 2,
+   "category": "ausschreibung",
+   "question": "Dürfen wir vor der Ausschreibung mit drei Herstellern reden, um herauszufinden, was es am Markt überhaupt gibt?",
+   "section": "§ 24",
+   "evidence": "vorherige Markterkundungen durchführen",
+   "values": [],
+   "answer": "Ja. Vor Einleitung des Verfahrens sind Markterkundungen zulässig, solange dadurch der Wettbewerb nicht verzerrt und nicht gegen die Vergabegrundsätze verstoßen wird."
+  },
+  {
+   "id": 3,
+   "category": "ausschreibung",
+   "question": "Unser Kollege bewertet die Angebote, seine Frau ist an einer der Bieterfirmen beteiligt. Müssen wir etwas tun?",
+   "section": "§ 26",
+   "evidence": "direkt oder indirekt ein finanzielles, wirtschaftliches oder sonstiges persönliches Interesse",
+   "values": [],
+   "answer": "Ja. Das ist ein Interessenkonflikt (auch ein indirektes persönliches oder finanzielles Interesse genügt). Der Auftraggeber muss geeignete Maßnahmen treffen, um ihn zu verhindern oder zu beheben."
+  },
+  {
+   "id": 4,
+   "category": "ausschreibung",
+   "question": "Können wir in der Ausschreibung verlangen, dass die Preise zwei Jahre lang fix bleiben?",
+   "section": "§ 29",
+   "evidence": "grundsätzlich die Dauer von zwölf Monaten nicht übersteigen",
+   "values": [
+    "12|zwölf"
+   ],
+   "answer": "Grundsätzlich nein. Feste Preise dürfen grundsätzlich höchstens zwölf Monate gelten."
+  },
+  {
+   "id": 5,
+   "category": "verfahren",
+   "question": "Im offenen Verfahren haben wir nur unannehmbare Angebote bekommen. Dürfen wir jetzt in ein Verhandlungsverfahren wechseln?",
+   "section": "§ 34",
+   "evidence": "keine ordnungsgemäßen Angebote oder nur unannehmbare Angebote",
+   "values": [],
+   "answer": "Ja. Nach einem offenen Verfahren mit nur unannehmbaren Angeboten ist das Verhandlungsverfahren mit vorheriger Bekanntmachung zulässig; ohne Bekanntmachung nur, wenn alle geeigneten Bieter mit formal ordnungsgemäßen Angeboten einbezogen und die Bedingungen nicht wesentlich geändert werden."
+  },
+  {
+   "id": 6,
+   "category": "verfahren",
+   "question": "Vor vier Jahren haben wir den ersten Bauabschnitt vergeben und uns damals gleichartige Folgeleistungen vorbehalten. Können wir die gleiche Baufirma jetzt ohne Bekanntmachung mit dem nächsten Abschnitt beauftragen?",
+   "section": "§ 35",
+   "evidence": "binnen drei Jahren nach Abschluss des ursprünglichen Vertrages",
+   "values": [
+    "drei|3"
+   ],
+   "answer": "Nein. Die Wiederholung gleichartiger Bauleistungen ohne Bekanntmachung ist nur binnen drei Jahren nach Abschluss des ursprünglichen Vertrages möglich."
+  },
+  {
+   "id": 7,
+   "category": "verfahren",
+   "question": "Auf unsere offene Ausschreibung für einen Kindergartenbau hat niemand angeboten. Können wir nun direkt mit Firmen verhandeln, ohne noch einmal bekannt zu machen?",
+   "section": "§ 35",
+   "evidence": "kein oder kein im Sinne des Abs. 2 geeignetes Angebot abgegeben",
+   "values": [],
+   "answer": "Ja. Ist im offenen Verfahren kein Angebot abgegeben worden, ist bei Bauaufträgen ein Verhandlungsverfahren ohne vorherige Bekanntmachung zulässig, sofern die ursprünglichen Bedingungen nicht wesentlich geändert werden."
+  },
+  {
+   "id": 8,
+   "category": "fristen",
+   "question": "Wir haben kurz vor Ende der Angebotsfrist eine wichtige Position im Leistungsverzeichnis korrigiert. Muss die Frist länger werden?",
+   "section": "§ 72",
+   "evidence": "wenn die Berichtigung für die Erstellung der Angebote wesentlich ist",
+   "values": [],
+   "answer": "Ja. Ist die Berichtigung für die Erstellung der Angebote wesentlich, muss die Angebotsfrist verlängert werden, und zwar angemessen im Verhältnis zur Bedeutung der Änderung; das ist allen Bewerbern oder Bietern bekannt zu geben."
+  },
+  {
+   "id": 9,
+   "category": "fristen",
+   "question": "Wir haben 20 Tage vor der Bekanntmachung eine Vorinformation veröffentlicht. Dürfen wir die Angebotsfrist im offenen Verfahren deshalb auf 15 Tage verkürzen?",
+   "section": "§ 73",
+   "evidence": "mindestens 35 Tage, höchstens aber 12 Monate",
+   "values": [
+    "35"
+   ],
+   "answer": "Nein. Die Vorinformation muss mindestens 35 Tage (und höchstens 12 Monate) vor Absendung der Bekanntmachung bekannt gemacht worden sein."
+  },
+  {
+   "id": 10,
+   "category": "ausschreibung",
+   "question": "Unsere Projektleiterin, die die Angebote bewertet, will wissen, welche Firmen die Unterlagen heruntergeladen haben. Dürfen wir ihr das sagen?",
+   "section": "§ 89",
+   "evidence": "darf die Identität der Unternehmer",
+   "values": [],
+   "answer": "Nein. Die Identität der Unternehmer, die die Unterlagen abgerufen haben, darf Mitarbeitern, die am Verfahren beteiligt sind oder Einfluss auf den Ausgang nehmen können, nicht preisgegeben werden."
+  },
+  {
+   "id": 11,
+   "category": "ausschreibung",
+   "question": "Kann die Stadt für die Ausschreibungsunterlagen 50 Euro verlangen?",
+   "section": "§ 89",
+   "evidence": "ausschließlich auf elektronischem Weg kostenlos, direkt, uneingeschränkt und vollständig",
+   "values": [],
+   "answer": "Nein. Die Ausschreibungsunterlagen sind kostenlos zur Verfügung zu stellen."
+  },
+  {
+   "id": 12,
+   "category": "ausschreibung",
+   "question": "In der Ausschreibung steht das Österreichische Umweltzeichen. Ein Bieter hat ein anderes Zeichen mit gleichwertigen Anforderungen. Müssen wir es akzeptieren?",
+   "section": "§ 108",
+   "evidence": "muss er alle Gütezeichen anerkennen",
+   "values": [],
+   "answer": "Ja. Der Auftraggeber muss alle Gütezeichen anerkennen, die die Gleichwertigkeit mit den Anforderungen des verlangten Gütezeichens bestätigen."
+  },
+  {
+   "id": 13,
+   "category": "ausschreibung",
+   "question": "Wir haben ein Zertifikat des TÜV Austria verlangt, der Bieter legt eines einer entsprechenden Prüfstelle aus Deutschland vor. Dürfen wir es ablehnen, nur weil es von einer anderen Stelle ist?",
+   "section": "§ 109",
+   "evidence": "alle Zertifikate anderer entsprechender Konformitätsbewertungsstellen zu akzeptieren",
+   "values": [],
+   "answer": "Nein. Der Auftraggeber hat alle Zertifikate anderer entsprechender Konformitätsbewertungsstellen zu akzeptieren."
+  },
+  {
+   "id": 14,
+   "category": "ausschreibung",
+   "question": "Wir kaufen Ticketautomaten für die Allgemeinheit. Müssen wir bei den technischen Anforderungen an Rollstuhlfahrer denken?",
+   "section": "§ 107",
+   "evidence": "Zugänglichkeit für Menschen mit Behinderung",
+   "values": [],
+   "answer": "Ja. Bei Leistungen zur Nutzung durch natürliche Personen ist die Zugänglichkeit für Menschen mit Behinderung in den technischen Spezifikationen zu berücksichtigen; nur in sachlich begründeten Fällen, etwa bei unverhältnismäßigen Kosten, darf davon abgesehen werden."
+  },
+  {
+   "id": 15,
+   "category": "vertrag",
+   "question": "Wie lange dürfen wir uns im Vertrag für die Abnahme der gelieferten Leistung höchstens Zeit nehmen?",
+   "section": "§ 111",
+   "evidence": "grundsätzlich 30 Tage ab Erbringung der Leistung nicht übersteigen",
+   "values": [
+    "30"
+   ],
+   "answer": "Grundsätzlich höchstens 30 Tage ab Erbringung der Leistung. Länger nur, wenn es ausdrücklich in den Ausschreibungsunterlagen festgelegt und für den Unternehmer nicht grob nachteilig ist."
+  },
+  {
+   "id": 16,
+   "category": "vertrag",
+   "question": "Eine Stadt lässt ihre Kindergärten regelmäßig mit frischem Obst beliefern und will im Vertrag 45 Tage Zahlungsfrist festlegen. Geht das?",
+   "section": "§ 111",
+   "evidence": "bei verderblichen Agrar- und Lebensmittelerzeugnissen",
+   "values": [
+    "30"
+   ],
+   "answer": "Nein. Bei verderblichen Lebensmitteln darf die Zahlungsfrist höchstens 30 Tage betragen, sonst ist die Bestimmung nichtig."
+  },
+  {
+   "id": 17,
+   "category": "verfahren",
+   "question": "Im Verhandlungsverfahren schlägt ein Bieter vor, die Gewichtung der Zuschlagskriterien zu ändern. Dürfen wir darüber verhandeln?",
+   "section": "§ 114",
+   "evidence": "dürfen nicht Gegenstand von Verhandlungen sein",
+   "values": [],
+   "answer": "Nein. Die festgelegten Mindestanforderungen und Zuschlagskriterien dürfen nicht Gegenstand von Verhandlungen sein und während des Verfahrens nicht geändert werden."
+  },
+  {
+   "id": 18,
+   "category": "verfahren",
+   "question": "Das erste Angebot im Verhandlungsverfahren mit Bekanntmachung ist so gut, dass wir gar nicht verhandeln wollen. Dürfen wir gleich den Zuschlag darauf geben?",
+   "section": "§ 114",
+   "evidence": "dass er sich diese Möglichkeit vorbehält",
+   "values": [],
+   "answer": "Nur wenn sich der Auftraggeber diese Möglichkeit in der Bekanntmachung (oder in der Aufforderung zur Interessensbestätigung) vorbehalten hat."
+  },
+  {
+   "id": 19,
+   "category": "verfahren",
+   "question": "Im wettbewerblichen Dialog hat ein Teilnehmer eine geniale Idee. Dürfen wir sie den anderen Teilnehmern zeigen?",
+   "section": "§ 116",
+   "evidence": "nicht ohne dessen Zustimmung an die anderen Unternehmer weitergeben",
+   "values": [],
+   "answer": "Nur mit Zustimmung dieses Teilnehmers. Die Zustimmung darf nicht allgemein, sondern nur für die Mitteilung bestimmter Informationen erteilt werden."
+  },
+  {
+   "id": 20,
+   "category": "verfahren",
+   "question": "Wir möchten im nicht offenen Verfahren ohne Bekanntmachung nur zwei Firmen einladen. Ist das in Ordnung?",
+   "section": "§ 122",
+   "evidence": "nicht unter drei liegen",
+   "values": [
+    "drei|3"
+   ],
+   "answer": "Grundsätzlich nein. Es müssen mindestens drei sein, außer sachliche Gründe rechtfertigen weniger; diese Gründe sind festzuhalten."
+  },
+  {
+   "id": 21,
+   "category": "verfahren",
+   "question": "Seit Jahren laden wir zu Verfahren ohne Bekanntmachung immer dieselben drei Tischlereien ein. Passt das so?",
+   "section": "§ 122",
+   "evidence": "so häufig wie möglich zu wechseln",
+   "values": [],
+   "answer": "Nein. Die aufzufordernden Unternehmer sind so häufig wie möglich zu wechseln und in nicht diskriminierender Weise auszuwählen."
+  },
+  {
+   "id": 22,
+   "category": "angebot",
+   "question": "Ein unterlegener Bieter schickt uns eine Rechnung für die Stunden, die er in die Kalkulation seines Angebots gesteckt hat. Müssen wir zahlen?",
+   "section": "§ 130",
+   "evidence": "Angebote sind grundsätzlich ohne gesonderte Vergütung zu erstellen",
+   "values": [],
+   "answer": "Nein. Angebote sind grundsätzlich ohne gesonderte Vergütung zu erstellen; Kalkulation und Vorarbeiten dazu zählen nicht als besondere Ausarbeitungen."
+  },
+  {
+   "id": 23,
+   "category": "angebot",
+   "question": "Wir verlangen mit dem Angebot auch einen ausgearbeiteten Entwurf, also deutlich mehr als eine Kalkulation. Bekommen nur der Gewinner oder auch die anderen Bieter dafür Geld?",
+   "section": "§ 130",
+   "evidence": "so ist hierfür eine angemessene Vergütung vorzusehen",
+   "values": [],
+   "answer": "Für besondere Ausarbeitungen ist eine angemessene Vergütung vorzusehen. Sie gebührt allen geeigneten Bietern, die ein der Ausschreibung entsprechendes Angebot gelegt haben, nicht nur dem Gewinner."
+  },
+  {
+   "id": 24,
+   "category": "angebot",
+   "question": "Ein Bieter ruft vor Ende der Angebotsfrist an und fragt, wie viele Angebote schon da sind. Dürfen wir es ihm sagen?",
+   "section": "§ 132",
+   "evidence": "Anzahl der abgegebenen Angebote, dürfen nicht erteilt werden",
+   "values": [],
+   "answer": "Nein. Auskünfte über die einlangenden Angebote, insbesondere über Bieter oder Anzahl, dürfen nicht erteilt werden."
+  },
+  {
+   "id": 25,
+   "category": "angebot",
+   "question": "Im Angebot stehen 100 Stück zu je 12 Euro, als Positionspreis aber 2 100 Euro. Welcher Betrag gilt für diese Position?",
+   "section": "§ 136",
+   "evidence": "so gelten die angegebene Menge und der angebotene Einheitspreis",
+   "values": [
+    "1200"
+   ],
+   "answer": "1 200 Euro. Maßgeblich sind die angegebene Menge und der angebotene Einheitspreis, also 100 mal 12 Euro."
+  },
+  {
+   "id": 26,
+   "category": "angebot",
+   "question": "Ein Bieter bietet einen Pauschalpreis von 50 000 Euro an, seine beigelegte Aufgliederung ergibt aber 52 000 Euro. Was gilt?",
+   "section": "§ 136",
+   "evidence": "ausschließlich diese ohne Rücksicht auf eine etwa angegebene Preisaufgliederung",
+   "values": [
+    "50000"
+   ],
+   "answer": "Es gilt der Pauschalpreis von 50 000 Euro, ohne Rücksicht auf die Aufgliederung."
+  },
+  {
+   "id": 27,
+   "category": "angebot",
+   "question": "Ein Angebot ist ungewöhnlich billig. Können wir es gleich ausscheiden, ohne beim Bieter nachzufragen?",
+   "section": "§ 137",
+   "evidence": "muss Aufklärung über die Positionen des Angebotes verlangen",
+   "values": [],
+   "answer": "Nein. Der Auftraggeber muss zuerst Aufklärung verlangen und das Angebot vertieft prüfen."
+  },
+  {
+   "id": 28,
+   "category": "angebot",
+   "question": "Darf ich im offenen Verfahren den Bestbieter anrufen und ihn um drei Prozent Nachlass bitten?",
+   "section": "§ 139",
+   "evidence": "nur Aufklärungen zum Einholen von Auskünften",
+   "values": [],
+   "answer": "Nein. Im offenen Verfahren sind nur Aufklärungen zulässig, etwa zu Eignung und Preisangemessenheit; über den Preis darf nicht verhandelt werden."
+  },
+  {
+   "id": 29,
+   "category": "angebot",
+   "question": "Ein Bieter verlangt die Unterlagen zur Prüfung aller Angebote, auch der Konkurrenz. Muss der Auftraggeber sie ihm geben?",
+   "section": "§ 140",
+   "evidence": "des Teiles der Dokumentation verlangen, der sein Angebot betrifft",
+   "values": [],
+   "answer": "Nein, nur den Teil der Dokumentation, der sein eigenes Angebot betrifft. Über die Gesamtpreise nach der Prüfung ist verbliebenen Bietern Auskunft zu geben, sofern das Ergebnis der Öffnung nicht geheim ist."
+  },
+  {
+   "id": 30,
+   "category": "verfahren",
+   "question": "Muss eine Gemeinde auch bei einem kleinen Verfahren im Unterschwellenbereich immer einen eigenen Vergabevermerk schreiben?",
+   "section": "§ 147",
+   "evidence": "von der Erstellung eines Vergabevermerkes",
+   "values": [],
+   "answer": "Nein, nicht immer. Im Unterschwellenbereich kann davon abgesehen werden, wenn die Angaben ohne großen Aufwand aus der Vergabedokumentation ersichtlich sind."
+  },
+  {
+   "id": 31,
+   "category": "verfahren",
+   "question": "Die Angebotsfrist läuft noch, da streicht der Gemeinderat das Budget für das Projekt. Dürfen wir das Verfahren widerrufen?",
+   "section": "§ 148",
+   "evidence": "wenn dafür sachliche Gründe bestehen",
+   "values": [],
+   "answer": "Ja. Vor Ablauf der Angebotsfrist kann widerrufen werden, wenn sachliche Gründe bestehen, etwa der Wegfall des Budgets."
+  },
+  {
+   "id": 32,
+   "category": "verfahren",
+   "question": "Können Bieter bei einer einfachen elektronischen Auktion auch bei der Qualität nachbessern, oder geht es nur um den Preis?",
+   "section": "§ 158",
+   "evidence": "nur Angebote betreffend den Preis zulässig",
+   "values": [],
+   "answer": "Nur um den Preis. Bei einfachen elektronischen Auktionen sind nur Angebote betreffend den Preis zulässig."
+  },
+  {
+   "id": 33,
+   "category": "verfahren",
+   "question": "Unser dynamisches Beschaffungssystem läuft seit einem Jahr. Ein neuer Lieferant möchte noch dazu. Müssen wir ihn prüfen, und wie lange haben wir dafür normalerweise Zeit?",
+   "section": "§ 161",
+   "evidence": "jeder Unternehmer jederzeit einen Teilnahmeantrag stellen",
+   "values": [
+    "10|zehn"
+   ],
+   "answer": "Ja. Während der gesamten Laufzeit kann jeder Unternehmer jederzeit einen Teilnahmeantrag stellen; die Eignung ist binnen 10 Arbeitstagen festzustellen (in begründeten Fällen 15)."
+  },
+  {
+   "id": 34,
+   "category": "vertrag",
+   "question": "Wir haben einen Sozialdienst nach Anhang XVII nur für partizipatorische Organisationen ausgeschrieben. Darf der Vertrag fünf Jahre laufen?",
+   "section": "§ 152",
+   "evidence": "darf drei Jahre nicht überschreiten",
+   "values": [
+    "drei|3"
+   ],
+   "answer": "Nein. Die Laufzeit solcher Aufträge darf drei Jahre nicht überschreiten."
+  },
+  {
+   "id": 35,
+   "category": "sektoren",
+   "question": "Ein Sektorenauftraggeber will Dienstleistungen ohne Vergabeverfahren an sein verbundenes Unternehmen vergeben. Dieses hat in den letzten drei Jahren 75 Prozent seines Dienstleistungsumsatzes mit ihm und verbundenen Unternehmen gemacht. Geht das?",
+   "section": "§ 181",
+   "evidence": "mindestens 80% des insgesamt erzielten durchschnittlichen Umsatzes",
+   "values": [
+    "80"
+   ],
+   "answer": "Nein. Die Ausnahme für verbundene Unternehmen verlangt mindestens 80 Prozent des durchschnittlichen Umsatzes der letzten drei Jahre."
+  },
+  {
+   "id": 36,
+   "category": "sektoren",
+   "question": "Reichen einem Sektorenauftraggeber im offenen Verfahren im Oberschwellenbereich 25 Tage Angebotsfrist, wenn nichts dringend ist und es keine Vorabbekanntmachung gab?",
+   "section": "§ 243",
+   "evidence": "Angebotsfrist mindestens 30 Tage",
+   "values": [
+    "30"
+   ],
+   "answer": "Nein. Beim offenen Verfahren beträgt die Angebotsfrist mindestens 30 Tage."
+  },
+  {
+   "id": 37,
+   "category": "sektoren",
+   "question": "Ein Sektorenauftraggeber hat sich im nicht offenen Verfahren mit Bekanntmachung mit allen ausgewählten Bewerbern auf sechs Tage Angebotsfrist geeinigt. Ist das zulässig?",
+   "section": "§ 243",
+   "evidence": "im gegenseitigen Einvernehmen mit den ausgewählten Bewerbern festlegen",
+   "values": [],
+   "answer": "Ja. Die Angebotsfrist kann im gegenseitigen Einvernehmen mit den ausgewählten Bewerbern festgelegt werden, wenn alle dieselbe Frist haben. Nur ohne Einigung gelten mindestens zehn Tage."
+  },
+  {
+   "id": 38,
+   "category": "rechtsschutz",
+   "question": "Wir haben die Nachprüfung gegen ein Bundesministerium gewonnen. Bekommen wir die Pauschalgebühr zurück und von wem?",
+   "section": "§ 341",
+   "evidence": "Anspruch auf Ersatz seiner gemäß § 340 entrichteten Gebühren",
+   "values": [],
+   "answer": "Ja. Der auch nur teilweise obsiegende Antragsteller hat Anspruch auf Ersatz der entrichteten Gebühren durch den Auftraggeber."
+  },
+  {
+   "id": 39,
+   "category": "rechtsschutz",
+   "question": "Wie schnell muss das Bundesverwaltungsgericht über den Ersatz der Pauschalgebühr entscheiden?",
+   "section": "§ 341",
+   "evidence": "spätestens drei Wochen",
+   "values": [
+    "drei|3"
+   ],
+   "answer": "Spätestens drei Wochen ab dem Zeitpunkt, ab dem feststeht, dass ein Anspruch auf Gebührenersatz besteht."
+  },
+  {
+   "id": 40,
+   "category": "rechtsschutz",
+   "question": "In der Ausschreibung eines Bundesministeriums stand das falsche Gericht für die Nachprüfung. Wir haben unseren Antrag fristgerecht dort eingebracht. Ist er verspätet?",
+   "section": "§ 344",
+   "evidence": "wenn er bei der in der Ausschreibung angegebenen Vergabekontrollbehörde eingebracht wurde",
+   "values": [],
+   "answer": "Nein. Der Antrag gilt als rechtzeitig, wenn er innerhalb der Frist bei der in der Ausschreibung angegebenen Vergabekontrollbehörde eingebracht wurde."
+  },
+  {
+   "id": 41,
+   "category": "rechtsschutz",
+   "question": "Wir sollen von einem Bundesministerium den Zuschlag bekommen, ein Konkurrent hat das beim Bundesverwaltungsgericht angefochten. Vor 14 Tagen wurden wir davon verständigt und haben noch nichts dazu gesagt, verhandelt wurde noch nicht. Sind wir noch Partei?",
+   "section": "§ 346",
+   "evidence": "nicht binnen zehn Tagen ab Zustellung der Verständigung",
+   "values": [
+    "zehn|10"
+   ],
+   "answer": "Nein. Wer nicht binnen zehn Tagen ab Zustellung der Verständigung begründete Einwendungen erhebt, verliert die Parteistellung."
+  },
+  {
+   "id": 42,
+   "category": "rechtsschutz",
+   "question": "Wie hoch kann die Mutwillensstrafe in einem Nachprüfungsverfahren beim Bundesverwaltungsgericht höchstens sein, wenn der Auftrag auf 5 Millionen Euro geschätzt ist?",
+   "section": "§ 349",
+   "evidence": "höchstens jedoch 20 000 Euro",
+   "values": [
+    "20000"
+   ],
+   "answer": "20 000 Euro. Die Grenze ist ein Prozent des geschätzten Auftragswertes (hier 50 000 Euro), höchstens aber 20 000 Euro."
+  },
+  {
+   "id": 43,
+   "category": "rechtsschutz",
+   "question": "Wie hoch ist die höchste Mutwillensstrafe im Nachprüfungsverfahren beim Bundesverwaltungsgericht bei einem geschätzten Auftragswert von 1 Million Euro?",
+   "section": "§ 349",
+   "evidence": "ein Prozent des geschätzten Auftragswertes",
+   "values": [
+    "10000"
+   ],
+   "answer": "10 000 Euro, nämlich ein Prozent des geschätzten Auftragswertes."
+  },
+  {
+   "id": 44,
+   "category": "vertrag",
+   "question": "Wir haben gerade einen Bauauftrag über 120 000 Euro vergeben. Müssen wir das der Bauarbeiter-Urlaubs- und Abfertigungskasse melden?",
+   "section": "§ 367",
+   "evidence": "dessen Auftragssumme 100 000 Euro übersteigt",
+   "values": [
+    "100000"
+   ],
+   "answer": "Ja. Bei Bauaufträgen über 100 000 Euro sind die Daten unmittelbar nach der Zuschlagserteilung elektronisch in die Baustellendatenbank einzutragen."
+  },
+  {
+   "id": 45,
+   "category": "vertrag",
+   "question": "Muss eine Stadt nach dem BVergG 2018 bei einem Auftrag im Oberschwellenbereich elektronische Rechnungen annehmen, oder kann sie Papier verlangen?",
+   "section": "§ 368",
+   "evidence": "elektronische Rechnungen",
+   "values": [],
+   "answer": "Sie muss elektronische Rechnungen, die der europäischen Norm EN 16931-1 entsprechen, entgegennehmen und verarbeiten."
+  },
+  {
+   "id": 46,
+   "category": "schadenersatz",
+   "question": "Wir wurden zu Unrecht übergangen, haben den Zuschlag aber aus Bequemlichkeit nicht mit einem Nachprüfungsantrag bekämpft. Können wir jetzt noch Schadenersatz nach dem BVergG verlangen?",
+   "section": "§ 369",
+   "evidence": "hätte abwenden können",
+   "values": [],
+   "answer": "Nein. Kein Anspruch besteht, wenn der Geschädigte den Schaden durch einen Antrag auf einstweilige Verfügung und einen Nachprüfungsantrag hätte abwenden können."
+  },
+  {
+   "id": 47,
+   "category": "schadenersatz",
+   "question": "Eigentlich hätten wir den Zuschlag bekommen müssen. Gibt es nur die Kosten der Angebotserstellung zurück oder auch den entgangenen Gewinn?",
+   "section": "§ 369",
+   "evidence": "Anspruch auf Ersatz des Erfüllungsinteresses",
+   "values": [],
+   "answer": "Der Bieter, der den Zuschlag hätte bekommen müssen, kann bei hinreichend qualifiziertem Verstoß statt der Kosten der Angebotsstellung und Teilnahme das Erfüllungsinteresse verlangen, also auch den entgangenen Gewinn."
+  },
+  {
+   "id": 48,
+   "category": "vertrag",
+   "question": "Ein laufender Vertrag wurde ohne neues Vergabeverfahren wesentlich geändert. Können wir ihn als Auftraggeber beenden, obwohl die vertragliche Kündigungsfrist noch nicht abgelaufen ist?",
+   "section": "§ 371",
+   "evidence": "wesentlich geändert wurde",
+   "values": [],
+   "answer": "Ja. Der Auftraggeber kann den Vertrag dann ungeachtet der vereinbarten Kündigungsfristen und -termine beenden."
+  },
+  {
+   "id": 49,
+   "category": "vertrag",
+   "question": "Nach dem Zuschlag stellt sich heraus, dass unser Auftragnehmer damals schon rechtskräftig wegen Bestechung verurteilt war. Dürfen wir den Vertrag weiterlaufen lassen?",
+   "section": "§ 366",
+   "evidence": "vom Vergabeverfahren auszuschließen gewesen wäre",
+   "values": [],
+   "answer": "Nein. Wäre der Auftragnehmer beim Zuschlag wegen einer solchen Verurteilung (§ 78 Abs. 1 Z 1) auszuschließen gewesen, muss der Auftraggeber den Vertrag unverzüglich beenden."
+  },
+  {
+   "id": 50,
+   "category": "schadenersatz",
+   "question": "Bei welchem Gericht müssen wir eine Schadenersatzklage wegen eines Vergabeverstoßes einbringen?",
+   "section": "§ 373",
+   "evidence": "in dessen Sprengel der Auftraggeber seinen Sitz hat",
+   "values": [],
+   "answer": "Beim Gerichtshof erster Instanz in Zivilsachen (Landesgericht), in dessen Sprengel der Auftraggeber seinen Sitz hat, unabhängig vom Streitwert; fehlt ein solcher Gerichtsstand im Inland, beim Landesgericht für Zivilrechtssachen Wien."
+  }
+ ]
+}
