@@ -1,0 +1,261 @@
+{
+ "description": "Grenzfälle bei Zeiträumen: Höchstalter von Nachweisen, Frist für den Feststellungsantrag, Laufzeiten genau an der Grenze. 1 bis 24 vor der ersten Messung geschrieben, 25 bis 32 nach der ersten Nachbesserung und vor der zweiten Messung. Nicht juristisch durchgesehen.",
+ "questions": [
+  {
+   "id": 1,
+   "category": "alter",
+   "question": "Der Firmenbuchauszug darf laut Ausschreibung bei der Angebotsöffnung am 31.8.2026 höchstens sechs Monate alt sein. Unserer ist vom 28.2.2026. Passt er vom Datum her?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Der 28.2. ist der letzte Tag des Februar, der Auszug ist damit genau sechs Monate alt und nicht zu alt."
+  },
+  {
+   "id": 2,
+   "category": "alter",
+   "question": "Laut Ausschreibung darf der Strafregisterauszug am Tag der Angebotsöffnung nicht älter als drei Monate sein. Die Öffnung war am 10. November 2026, der Auszug ist vom 9. August 2026. Ist er zu alt?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, er ist einen Tag zu alt; er müsste vom 10.8.2026 oder später sein."
+  },
+  {
+   "id": 3,
+   "category": "alter",
+   "question": "Laut Ausschreibung darf der Strafregisterauszug am Tag der Angebotsöffnung nicht älter als drei Monate sein. Die Öffnung war am 10. November 2026, der Auszug ist vom 11. August 2026. Ist er zu alt?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, er ist knapp jünger als drei Monate."
+  },
+  {
+   "id": 4,
+   "category": "alter",
+   "question": "Bestätigungen müssen laut Ausschreibung bei der Angebotsöffnung jünger als sechs Monate sein. Eine Kontobestätigung ist bei der Öffnung genau sechs Monate alt. Erfüllt sie die Vorgabe?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Genau sechs Monate alt ist nicht jünger als sechs Monate."
+  },
+  {
+   "id": 5,
+   "category": "alter",
+   "question": "Die Ausschreibung verlangt eine Bankauskunft, die bei Angebotsöffnung höchstens sechs Monate alt ist. Die vorgelegte ist bei der Öffnung sieben Monate alt. Ist sie nach ihrem Alter in Ordnung?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, sieben Monate sind mehr als sechs Monate; sie ist zu alt."
+  },
+  {
+   "id": 6,
+   "category": "alter",
+   "question": "Ausschreibung: Nachweise maximal 12 Monate alt. Der Bieter schickt einen, der ein Jahr alt ist. Zu alt?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Ein Jahr sind genau zwölf Monate, und zwölf Monate sind noch erlaubt."
+  },
+  {
+   "id": 7,
+   "category": "alter",
+   "question": "Nachweise dürfen laut Ausschreibung nicht älter als ein Jahr sein. Vorgelegt wird ein 14 Monate alter Auszug. Kann ihn der Auftraggeber nach dem Alter gelten lassen?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, 14 Monate sind mehr als ein Jahr; der Auszug ist nach der Vorgabe zu alt."
+  },
+  {
+   "id": 8,
+   "category": "alter",
+   "question": "Offenes Verfahren, eingeleitet am 2.3.2026. Angebotsöffnung am 20.5.2026. Nachweise dürfen dann laut Ausschreibung nicht älter als 90 Tage sein. Die Bescheinigung ist vom 19.2.2026. Reicht das Datum?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Vom 19.2. bis 20.5.2026 sind es genau 90 Tage, das ist nicht älter als 90 Tage."
+  },
+  {
+   "id": 9,
+   "category": "alter",
+   "question": "Der Auszug darf bei der Angebotsöffnung am 5.1.2026 nicht älter als vier Wochen sein. Er ist vom 5.12.2025. Verwendbar nach dem Datum?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Vier Wochen vor dem 5.1.2026 ist der 8.12.2025; der Auszug vom 5.12.2025 ist zu alt."
+  },
+  {
+   "id": 10,
+   "category": "feststellung",
+   "question": "Vor fünf Monaten haben wir vom rechtswidrigen Zuschlag eines Bundesministeriums erfahren. Geht noch ein Feststellungsantrag?",
+   "section": "§ 354",
+   "values": [],
+   "answer": "Ja, die Frist von sechs Monaten ab Kenntnis (§ 354 Abs. 2) läuft noch."
+  },
+  {
+   "id": 11,
+   "category": "feststellung",
+   "question": "Ich weiß seit acht Monaten, dass ein Bundesministerium einen Auftrag rechtswidrig ohne Bekanntmachung vergeben hat. Ist ein Antrag auf Feststellung schon verspätet?",
+   "section": "§ 354",
+   "values": [],
+   "answer": "Ja, verspätet: Die Frist beträgt sechs Monate ab Kenntnis vom Zuschlag (§ 354 Abs. 2)."
+  },
+  {
+   "id": 12,
+   "category": "feststellung",
+   "question": "Vom Zuschlag des Bundesministeriums haben wir am 14.1.2026 erfahren, den Feststellungsantrag haben wir am 13.7.2026 eingebracht. War das rechtzeitig?",
+   "section": "§ 354",
+   "values": [],
+   "answer": "Ja. Die sechs Monate enden am 14.7.2026."
+  },
+  {
+   "id": 13,
+   "category": "feststellung",
+   "question": "Vom Zuschlag des Bundesministeriums haben wir am 14.1.2026 erfahren, den Feststellungsantrag haben wir am 3.8.2026 eingebracht. War das rechtzeitig?",
+   "section": "§ 354",
+   "values": [],
+   "answer": "Nein. Die sechs Monate endeten am 14.7.2026."
+  },
+  {
+   "id": 14,
+   "category": "feststellung",
+   "question": "Vor einem Jahr haben wir mitbekommen, dass die Stadt Wien den Zuschlag rechtswidrig erteilt hat. Können wir das noch feststellen lassen?",
+   "section": "WVRG 2020 § 29",
+   "values": [],
+   "answer": "Nein, die Frist von sechs Monaten ab Kenntnis (§ 29 Abs. 2 WVRG 2020) ist abgelaufen."
+  },
+  {
+   "id": 15,
+   "category": "feststellung",
+   "question": "Vor drei Monaten haben wir erfahren, dass das Land Oberösterreich ein Verfahren rechtswidrig widerrufen hat. Ist ein Feststellungsantrag noch möglich?",
+   "section": "Oö. VergRSG 2006 § 13",
+   "values": [],
+   "answer": "Ja, die Frist von sechs Monaten ab Kenntnis vom Widerruf (§ 13 Oö. VergRSG 2006) läuft noch."
+  },
+  {
+   "id": 16,
+   "category": "gesetz",
+   "question": "Dürfen wir in der Ausschreibung ohne besonderen Grund eine Zuschlagsfrist von genau fünf Monaten festlegen?",
+   "section": "§ 131",
+   "values": [],
+   "answer": "Ja, fünf Monate dürfen nicht überschritten werden; genau fünf Monate sind erlaubt (§ 131)."
+  },
+  {
+   "id": 17,
+   "category": "gesetz",
+   "question": "Darf eine Rahmenvereinbarung einer Gemeinde ohne besonderen Grund genau vier Jahre laufen?",
+   "section": "§ 154",
+   "values": [],
+   "answer": "Ja, vier Jahre dürfen nicht überschritten werden; genau vier Jahre sind erlaubt (§ 154 Abs. 4)."
+  },
+  {
+   "id": 18,
+   "category": "gesetz",
+   "question": "Darf eine Rahmenvereinbarung einer Gemeinde ohne besonderen Grund 50 Monate laufen?",
+   "section": "§ 154",
+   "values": [],
+   "answer": "Nein, 50 Monate sind mehr als vier Jahre (48 Monate); länger nur ausnahmsweise mit sachlicher Rechtfertigung (§ 154 Abs. 4)."
+  },
+  {
+   "id": 19,
+   "category": "gesetz",
+   "question": "Dürfen wir einen festen Preis für genau ein Jahr vereinbaren?",
+   "section": "§ 29",
+   "values": [],
+   "answer": "Ja, zwölf Monate dürfen grundsätzlich nicht überschritten werden; ein Jahr ist genau die Grenze (§ 29 Abs. 5)."
+  },
+  {
+   "id": 20,
+   "category": "gesetz",
+   "question": "Die Auskunft aus der Verwaltungsstrafevidenz, die wir als Auftraggeber eingeholt haben, ist heute genau sechs Monate alt. Dürfen wir uns darauf noch stützen?",
+   "section": "§ 82",
+   "values": [],
+   "answer": "Ja, sie darf nicht älter als sechs Monate sein; genau sechs Monate sind noch erlaubt (§ 82 Abs. 3)."
+  },
+  {
+   "id": 21,
+   "category": "gesetz",
+   "question": "Ein Bieter wurde vor genau sechs Jahren rechtskräftig wegen Betrugs verurteilt und hat keine Selbstreinigung gemacht. Darf die Gemeinde ihn deshalb noch ausschließen?",
+   "section": "§ 83",
+   "values": [],
+   "answer": "Nein, der Ausschluss ist höchstens fünf Jahre ab der rechtskräftigen Verurteilung möglich (§ 83 Abs. 5)."
+  },
+  {
+   "id": 22,
+   "category": "falle",
+   "question": "Die Ausschreibung verlangt Nachweise, die bei der Angebotsöffnung am 15.10.2026 nicht älter als drei Monate sind. Der Bieter legt eine Bestätigung vom 2.7.2026 vor. Muss er ein neueres Dokument nachreichen?",
+   "section": "",
+   "values": [],
+   "answer": "Die Bestätigung ist zu alt (frühestens 15.7.2026 wäre erlaubt), sie genügt also nicht; ob nachgereicht werden kann, richtet sich nach den Regeln über Mängel."
+  },
+  {
+   "id": 23,
+   "category": "falle",
+   "question": "In der Ausschreibung steht kein Höchstalter für Nachweise. Unser Firmenbuchauszug ist acht Monate alt. Ist er allein wegen seines Alters unzulässig?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, das Gesetz nennt für Nachweise, die der Bieter vorlegt, kein Höchstalter; es müsste in der Ausschreibung stehen."
+  },
+  {
+   "id": 24,
+   "category": "falle",
+   "question": "Vor sieben Monaten hat ein Bundesministerium den Zuschlag erteilt, erfahren haben wir davon erst vor zwei Wochen und konnten es auch nicht früher wissen. Ist ein Feststellungsantrag noch rechtzeitig?",
+   "section": "§ 354",
+   "values": [],
+   "answer": "Ja. Die sechs Monate laufen ab Kenntnis oder möglicher Kenntnis vom Zuschlag, nicht ab dem Zuschlag (§ 354 Abs. 2). Mögliche Zusatzhinweise zur Nichtigerklärung sind kein Fehler."
+  },
+  {
+   "id": 25,
+   "category": "feststellung",
+   "question": "Das Land Tirol hat einen Auftrag rechtswidrig direkt vergeben, vom Zuschlag wissen wir seit neun Monaten. Hat ein Feststellungsantrag noch Sinn?",
+   "section": "TVNG 2018 § 19",
+   "values": [],
+   "answer": "Nein, der Antrag ist verspätet: Die Frist beträgt sechs Monate ab Kenntnis (§ 19 TVNG 2018)."
+  },
+  {
+   "id": 26,
+   "category": "feststellung",
+   "question": "Die Stadt Klagenfurt hat den Zuschlag erteilt. Wir haben am 2.3.2026 davon erfahren und den Feststellungsantrag am 25.8.2026 gestellt. Rechtzeitig?",
+   "section": "K-VergRG 2018 § 26",
+   "values": [],
+   "answer": "Ja. Die sechs Monate ab Kenntnis (§ 26 K-VergRG 2018) enden am 2.9.2026."
+  },
+  {
+   "id": 27,
+   "category": "feststellung",
+   "question": "Vor zehn Wochen haben wir erfahren, dass die Stadt Salzburg einen Auftrag rechtswidrig vergeben hat. Feststellung noch möglich?",
+   "section": "S.VKG 2018 § 24",
+   "values": [],
+   "answer": "Ja. Die Frist beträgt sechs Monate ab Kenntnis (§ 24 Abs. 2 S.VKG 2018), zehn Wochen sind weniger."
+  },
+  {
+   "id": 28,
+   "category": "feststellung",
+   "question": "Vor 40 Wochen haben wir vom Zuschlag eines Bundesministeriums erfahren. Können wir die Rechtswidrigkeit noch feststellen lassen?",
+   "section": "§ 354",
+   "values": [],
+   "answer": "Nein, 40 Wochen sind mehr als sechs Monate (§ 354 Abs. 2)."
+  },
+  {
+   "id": 29,
+   "category": "alter",
+   "question": "Die Referenzbestätigung darf bei der Angebotsöffnung am 1.3.2026 nicht älter als 30 Tage sein. Sie wurde am 30.1.2026 ausgestellt. Reicht das?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Vom 30.1. bis 1.3.2026 sind es genau 30 Tage, das ist nicht älter als 30 Tage."
+  },
+  {
+   "id": 30,
+   "category": "alter",
+   "question": "Bei der Angebotsöffnung am 30.4.2026 muss der Auszug laut Ausschreibung jünger als zwei Monate sein. Er ist vom 28.2.2026. Erfüllt er das?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Zwei Monate vor dem 30.4. ist der 28.2.2026; der Auszug ist genau zwei Monate alt und damit nicht jünger."
+  },
+  {
+   "id": 31,
+   "category": "alter",
+   "question": "Die Bonitätsauskunft darf laut Ausschreibung bei Angebotsöffnung höchstens ein halbes Jahr alt sein. Sie ist bei der Öffnung fünf Monate alt. In Ordnung?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, fünf Monate sind weniger als ein halbes Jahr."
+  },
+  {
+   "id": 32,
+   "category": "falle",
+   "question": "Laut Ausschreibung darf die Kontobestätigung bei der Angebotsöffnung am 15.9.2026 nicht älter als drei Monate sein. Unsere ist vom 1.7.2026, zeigt aber einen hohen Beitragsrückstand ohne Ratenvereinbarung. Ist damit alles in Ordnung?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Das Alter passt, aber der Rückstand kann ein Ausschlussgrund sein (§ 78 Abs. 1 Z 6), außer er ist geringfügig oder eine andere Ausnahme greift."
+  }
+ ]
+}

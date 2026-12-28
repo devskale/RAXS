@@ -11,6 +11,7 @@ import re
 from pathlib import Path
 
 from qmd_client import search
+from timespans import DECLARATION
 from words import STATES, either
 
 LAND = Path(__file__).resolve().parents[1] / "corpus" / "land"
@@ -36,7 +37,8 @@ def wanted(question: str, review: bool = False) -> list[str]:
 
     `review`: the planning step says that the question is about a review, whatever words it uses.
     """
-    if not (review or re.search(REVIEW, question, re.I)) or not (LAND / "manifest.json").exists():
+    after_award = re.search("feststell", question, re.I) and re.search(r"zuschlag|vergeben|widerruf", question, re.I)
+    if not (review or after_award or re.search(REVIEW, question, re.I)) or not (LAND / "manifest.json").exists():
         return []
     if is_federal(question):
         return []
@@ -136,6 +138,10 @@ def documents(question: str, states: list[str], per_state: int = 4) -> list[dict
     if len(states) <= 2 or re.search(r"\b(?:frist\w*|wann|lange|noch|tage?n?|wochen?|monate?n?|rechtzeitig|spät\w*)\b", question, re.I):
         for d in manifest()["documents"]:
             if d["state"] in states and re.match(r"Fristen (?:für|bei) (?:Nachprüfung|Nichtigerklärung)", d["title"]):
+                chosen[d["state"]].append(d)
+    if re.search("feststell", question, re.I):  # the same for an application after the award
+        for d in manifest()["documents"]:
+            if d["state"] in states and d not in chosen[d["state"]] and DECLARATION.search(text_of(f"{d['short']} {d['section']}")):
                 chosen[d["state"]].append(d)
     for hit in search(question, [collection(s) for s in states], "vec", n=40 * len(states), index="land"):
         m = re.match(r"qmd://(land_\w+)/(.+)", hit["file"])

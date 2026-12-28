@@ -350,6 +350,8 @@ def required_sections(question: str, sectors: bool | None = None, review: bool =
         names += ["§ 168", *(f"§ {n}" for n in range(170, 176))]
     if review or re.search(r"nachprüf|anfecht|bekämpf|einstweilig|feststellungsantr|pauschalgebühr|vergabekontroll|verwaltungsgericht", question, re.I):
         names += ["§ 327", "§ 343"]  # who is covered, and the deadlines (ask.py drops § 343 where state law applies)
+    if re.search("feststell", question, re.I) and re.search(r"zuschlag|vergeben|widerruf", question, re.I):
+        names.append("§ 354")  # the deadline after the award
     return list(dict.fromkeys(names))
 
 

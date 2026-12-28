@@ -22,6 +22,7 @@ import cases
 import functools
 import land
 import readings
+import timespans
 from citations import find_citations
 from glossary import matches
 from plan import plan
@@ -46,6 +47,7 @@ Rechtsschutz: Der 4. Teil gilt nur für Auftraggeber im Vollziehungsbereich des 
 oder Gemeinde oder deren Unternehmen, entscheidet das Landesverwaltungsgericht nach einem Landesgesetz. {land}Die Stillhaltefrist steht im 2. und 3. Teil und gilt für alle.
 Das BVergG 2018 gilt seit August 2018 und regelt nur, wie Auftraggeber Leistungen einkaufen, nicht den Verkauf eigener Sachen.
 „Nicht erreicht“ heißt: Ein gleich hoher Wert ist schon zu hoch. „Übersteigt“ heißt: Ein gleich hoher Wert zählt noch nicht.
+„Höchstens“, „bis zu“, „nicht mehr als“ und „nicht älter als“ heißen: Ein genau gleicher Wert ist noch erlaubt. „Mindestens“ heißt: Ein genau gleicher Wert genügt.
 „Bis spätestens 7 Tage vor Ablauf“ heißt: 8 Tage vorher ist rechtzeitig, 6 Tage vorher ist zu spät.
 Erlaubt das Gesetz etwas bis zu einer Grenze, ist weniger auch erlaubt. Müssen mehrere Voraussetzungen zugleich erfüllt sein, zum Beispiel a) und b), nenne im Ergebnis alle.
 „§§ 5 bis 9“ umfasst auch die §§ 6, 7 und 8.
@@ -245,6 +247,8 @@ def build_prompt(question: str, hits: list[dict], assumed: str | bool, *, amount
                     "betrifft, und widersprich ihm nicht. Berechne den Auftragswert nicht selbst anders:\n" + as_text(decided))
     if amounts and (deadline := deadline_check(question, hits)):
         context += f"\n\nErgebnis der Fristprüfung, per Regel berechnet und verbindlich:\n{deadline['text']}"
+    if amounts and (timed := timespans.check(question, hits)):
+        context += f"\n\nErgebnis der Zeitprüfung, per Regel im Kalender berechnet und verbindlich. Sie sagt nichts über andere Voraussetzungen:\n{timed['text']}"
     terms = "".join(f"\nBegriff: {t} = im Gesetz: {s}" for t, s in matches(question)) + "\n"
     states = list(dict.fromkeys(h["state"] for h in hits if h.get("state")))
     federal = "Der Auftraggeber dieser Frage gehört zum Bund oder steht in seinem Eigentum (per Regel am Namen erkannt): Zuständig ist das Bundesverwaltungsgericht nach dem 4. Teil. "
@@ -283,6 +287,8 @@ def correction(question: str, hits: list[dict], assumed: str | bool, text: str, 
     ignored = contradiction(text, decided, deadline_check(question, hits))
     if ignored and decided and (kind := one_kind(decided)):
         ignored += f"\nDer Auftrag ist: {kind}. Ordne ihn nicht anders ein und wende keine Grenze für andere Auftragsarten an."
+    if not ignored:
+        ignored = timespans.contradiction(text, question, timespans.check(question, hits))
     if not ignored and assumed == "sectors" and uses_classic_rules(text):
         ignored = "Der Auftrag gehört zu einer Sektorentätigkeit. Das Ergebnis richtet sich nach dem 3. Teil (§§ 166 bis 326), nicht nach dem 2. Teil (§§ 4 bis 165)."
     names = [f"{h['law']} {h['section']}" if h.get("state") else None for h in hits]
