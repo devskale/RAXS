@@ -19,6 +19,12 @@ def result(question, sectors=None):
 class RulesTest(FrozenTestCase):
     """2026 amounts, so every question names the year."""
 
+    def test_english_words(self):
+        self.assertIn("(unless, below)", ask.correction("Frage", [], "", "Nein, unless der Wert ist below 5 000 Euro.") or "")
+        self.assertIsNone(ask.correction("Frage", [], "", "Die IT des AIT Austrian Institute of Technology ist also still ausgenommen, Open-House-Modell inklusive."))
+        self.assertIsNone(ask.correction("Was heißt „without prejudice“?", [], "", "Without prejudice heißt unbeschadet."))
+        self.assertIsNone(ask.correction("Frage", [{"file": "Anl. 9", "body": "Registrar of the Companies"}], "", "Im Register „the Companies“."))
+
     def test_amount_of_an_earlier_purchase(self):
         for question in ("Die Gemeinde hat Laptops um 135 000 Euro direkt gekauft und will jetzt vom selben Händler noch Zubehör dazu. Darf sie das direkt vergeben?",
                          "Wir haben Laptops um 135 000 Euro gekauft. Jetzt brauchen wir Monitore. Direkt vergeben?",

@@ -312,6 +312,21 @@ def wrong_numbers(text: str, hits: list[dict]) -> list[str]:
 TRIES = 3  # the first answer and at most two corrections
 
 
+# English words the model slips into German sentences; none is also German ("also", "still") or usual in names ("of", "and")
+ENGLISH = re.compile(r"(?<![\w-])(?:the|this|these|those|which|however|therefore|thus|hence|moreover|furthermore|further|otherwise|instead|unless|although|though|whether|because|since|while"
+                     r"|if|is|are|been|has|have|does|would|should|could|must|cannot|not|only|very|already|earlier|later|previous|below|above|between|within|without|with|from"
+                     r"|according|regardless|respectively|actually|usually|generally|typically|clearly|purchase|contract|both|either|neither|each|its|their)(?![\w-])", re.I)
+
+
+def english(text: str, question: str, hits: list[dict]) -> list[str]:
+    """English words of the answer that stand neither in the question nor in a document."""
+    found = dict.fromkeys(ENGLISH.findall(text))
+    if not found:
+        return []
+    known = " ".join([question, *(f"{h['file']} {h.get('body') or h.get('snippet') or ''}" for h in hits)])
+    return [w for w in found if not re.search(rf"\b{w}\b", known, re.I)]
+
+
 def correction(question: str, hits: list[dict], assumed: str | bool, text: str, sectors: bool | None = None) -> str | None:
     """Follow-up message if a finished answer contradicts a result computed by rule, None if it fits."""
     decided = decide(question, True if assumed == "sectors" else sectors)
@@ -341,6 +356,9 @@ def correction(question: str, hits: list[dict], assumed: str | bool, text: str, 
                 "am Sachverhalt der Frage und nenne ihre Fundstelle. Passt eine nicht, sage in einem Satz warum. Erwähne weder diese Korrektur noch die erste Fassung.")
     if not ignored:
         ignored = special.unfollowed(question, text, hits) or None
+    if not ignored and (foreign_words := english(text, question, hits)):
+        return (f"Deine Antwort enthält englische Wörter ({', '.join(foreign_words)}). Schreibe die ganze Antwort neu, nur auf Deutsch und inhaltlich unverändert. "
+                "Erwähne diese Korrektur nicht.")
     return ignored and (f"Deine Antwort widerspricht diesem vorab geprüften, verbindlichen Ergebnis:\n{ignored}\n\n"
                         "Schreibe die ganze Antwort neu, sodass Begründung und Ergebnis dazu passen. Erwähne weder diese Korrektur noch die erste Fassung.")
 
