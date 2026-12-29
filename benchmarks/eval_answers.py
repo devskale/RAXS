@@ -183,7 +183,7 @@ def main() -> int:
             fast = None
             hits, assumed, planned = (*retrieve(q["question"], "vec", library=False), {}) if args.simple else retrieve_case(q["question"])
             steps = len(list(core.collect(q["question"], hits, None))) if args.agent else 0
-            text = answer(q["question"], hits, assumed, amounts=not args.no_amounts, think=think)
+            text = answer(q["question"], hits, assumed, amounts=not args.no_amounts, think=think, proven=planned.get("lean"))
         seconds = time.perf_counter() - t0
         verdict = judge({"question": q["question"], "gold": q["answer"], "facts": facts_for(q["question"]), "answer": text}, quick=not args.full_judge)
         side = ask_json(SIDE.format(question=q["question"], facts=FACTS, answer=text, context="\n\n".join(f"{h['file']}\n{h.get('body') or ''}"[:9000] for h in hits)), "errors")["errors"] if args.side else []

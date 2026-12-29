@@ -84,6 +84,15 @@ class LawTest(unittest.TestCase):
               mock.patch.object(core, "doubts", return_value=["Satz der ersten Fassung"]), mock.patch.object(core, "correction", side_effect=lambda *a: next(corrections))):
             self.assertEqual(core.ask_law("Was ist ein Bieter?")["doubtful"], [])
 
+    def test_sentence_from_lean_stands_above_every_version(self):
+        proven = {"sentence": "Er ist verwendbar.", "text": "**Er ist verwendbar.**\n\n", "citations": ["§ 79 Abs. 1 Z 1 BVergG 2018"], "facts": {}}
+        replies = iter(["Erste Fassung.", "Zweite Fassung."])
+        with (mock.patch.object(core, "events", lambda _: iter([("content", next(replies)), ("finish", "stop")])), mock.patch.object(core, "doubts", return_value=[]),
+              mock.patch.object(core, "retrieve_case", return_value=([], "", {"queries": [], "lean": proven})), mock.patch.object(core, "correction", side_effect=["Falsch.", None])):
+            result = core.ask_law("Ist er verwendbar?")
+        self.assertEqual(result["answer"], "**Er ist verwendbar.**\n\nZweite Fassung.")
+        self.assertEqual([(c["section"], c["absatz"], c["status"]) for c in result["citations"]], [("§ 79", "1", "ok")])
+
     def test_day_before_this_law(self):
         day = datetime.date(2015, 1, 1)
         self.assertRaises(core.TooOld, core.get_section, "§ 46", day)

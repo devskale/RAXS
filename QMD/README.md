@@ -49,6 +49,7 @@ Messen: `uv run python benchmarks/eval_retrieval.py --engine qmd --mode ask`
   des angewendeten Paragrafen. Beträge und Fristen kommen nur aus dem Gesetz.
 - `readings.py`: Auslegungen offener Stellen aus lean4austrianlaw, mit Entscheidungen und anderen Gesetzen (z. B. KommStG). Eigener Index `readings.sqlite` (`setup_readings.sh`).
   Nicht juristisch geprüft: Gesetz und Rechtssätze gehen vor, und jede Antwort, die eine verwendet, bekommt per Regel einen Hinweis.
+- `lean.py`: Datum von Eignungsnachweisen, entschieden vom Programm aus lean4austrianlaw, siehe [Lean](#lean-datum-von-nachweisen)
 - `words.py`: lädt die Wortlisten aus `config/question_words.json` und `config/bundeslaender.json`
 - `citations.py`: liest Verweise wie „§§ 4 Abs. 1, 5 bis 10“
 - `CHUNKING.md`, `COMPARISON.md`, `OPTIONS.md`: historische Analysen zu einem gepatchten QMD v2.5.2
@@ -82,6 +83,25 @@ uv run python QMD/ask.py --mode vec "Wie lange ist die Stillhaltefrist?"
 
 `embed_proxy.py` ist nötig, weil QMD die Präfixe `query:`/`passage:` nicht setzt. Ohne sie fiel Recall@5
 in unserem Test von 0,87 auf 0,33.
+
+## Lean: Datum von Nachweisen
+
+„Ist der Firmenbuchauszug vom 14.1.2026 noch verwendbar?“ entscheidet das Programm `legal-demo` aus [lean4austrianlaw](https://github.com/devskale/lean4austrianlaw), wenn `QMD_LEAN` den Befehl dafür nennt,
+lokal oder über SSH:
+
+```bash
+export QMD_LEAN="ssh -o BatchMode=yes -o ConnectTimeout=5 <rechner> code/lean4austrianlaw-pruefung/legal-demo"
+```
+
+1. Das Sprachmodell liest nur die Tatsachen aus der Frage: Art des Nachweises, Verfahren, Tage, Höchstalter.
+2. Regeln vergleichen sie mit dem Wortlaut der Frage. Ein Tag, der dort nicht steht oder ausgelassen wurde, eine unpassende Nachweisart oder ein anderes Höchstalter: Dann wird Lean nicht verwendet.
+3. Lean rechnet. Sein Satz steht unverändert über der Antwort, darunter die Fundstellen und die Tatsachen, von denen er ausgeht. Das Sprachmodell schreibt nur die Erklärung.
+
+- An Lean gehen nur Tage und Kennungen, nie die Frage.
+- Ohne `QMD_LEAN`, bei fehlenden Angaben, mehreren Nachweisen oder Sektorenauftraggebern antwortet RAXS wie bisher, mit `timespans.py`. Ist das Programm nicht erreichbar, auch; die Webseite und `ask.py` sagen das.
+- Fehlt der Tag der Einleitung, wird mit der alten und der neuen Fassung des § 79 gerechnet. Unterscheiden sich die Ergebnisse, wird Lean nicht verwendet.
+- Zählt am Monatsende die Rechenweise, nennt Lean das Ergebnis offen; `timespans.py` rechnet dort vom Stichtag zurück.
+- Die Erklärung kann trotzdem Fehler enthalten. Die Regeln sind nicht juristisch geprüft.
 
 ## Sprachmodelle
 

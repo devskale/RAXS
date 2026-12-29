@@ -398,13 +398,14 @@ def ask_events(question: str, audience: str = "auto", agent: bool = False, detai
         return
     hits, assumed, steps = retrieve_case(question, sectors=sectors, extra=EXTRA)
     decision = decide(question, True if assumed == "sectors" else sectors)
-    yield {"type": "plan", "queries": steps["queries"], "failed": steps.get("failed", False)}
+    yield {"type": "plan", "queries": steps["queries"], "failed": steps.get("failed", False), "lean_failed": steps.get("lean_failed", False)}
     yield {"type": "decision", "decision": decision, "decision_text": as_text(decision)}
     yield {"type": "sources", "sources": describe(hits, day), "assumed_scope": assumed}
     if agent:
         yield from collect(question, hits, sectors)
         yield {"type": "sources", "sources": describe(hits, day), "assumed_scope": assumed}
-    prompt = build_prompt(question, hits, assumed, sectors=sectors)
+    proven = steps.get("lean")
+    prompt = build_prompt(question, hits, assumed, sectors=sectors, proven=proven)
     if sectors is not None:
         who = "Sektorenauftraggeber (3. Teil BVergG 2018)" if sectors else "klassische öffentliche Auftraggeber (2. Teil BVergG 2018)"
         prompt = f"Die Frage betrifft {who}.\n{prompt}"
@@ -412,6 +413,8 @@ def ask_events(question: str, audience: str = "auto", agent: bool = False, detai
     rewritten, found = False, []
     for attempt in range(TRIES):
         text, finish = "", None
+        if proven:  # not written by the model, stands above every version
+            yield {"type": "text", "text": proven["text"]}
         try:
             for kind, piece in events(messages):
                 if kind == "finish":
@@ -424,7 +427,7 @@ def ask_events(question: str, audience: str = "auto", agent: bool = False, detai
                 yield {"type": "rewrite"}
                 continue
             finish = "length"
-        follow_up = correction(question, hits, assumed, text, sectors)
+        follow_up = correction(question, hits, assumed, text, sectors, proven)
         contradicts = bool(follow_up)
         found = []  # doubts about a text that is written again are void
         if not follow_up:
@@ -437,7 +440,11 @@ def ask_events(question: str, audience: str = "auto", agent: bool = False, detai
         messages += [{"role": "assistant", "content": text}, {"role": "user", "content": follow_up}]
     if remark := remarks(question, hits, assumed, text, sectors):
         yield {"type": "text", "text": remark}
-    yield {"type": "check", "complete": finish == "stop", "contradicts_rule": contradicts, "doubtful": found, **check(text, hits, prompt.rpartition("\nFrage:")[0], day)}
+    checked = check(text, hits, prompt.rpartition("\nFrage:")[0], day)
+    if proven:  # its citations come from the program, not from the model
+        known = {c["text"] for c in checked["citations"]}
+        checked["citations"] = [c | {"status": "ok"} for c in find_citations("\n".join(proven["citations"]), every_wording=True) if c["text"] not in known] + checked["citations"]
+    yield {"type": "check", "complete": finish == "stop", "contradicts_rule": contradicts, "doubtful": found, **checked}
 
 
 def ask_law(question: str, audience: str = "auto", agent: bool = False, detailed: bool = False) -> dict:

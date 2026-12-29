@@ -176,9 +176,10 @@ async function ask(question, detailed = false) {
       sources = e.sources;
       showSources();
       $("progress").textContent = agent && !$("steps").children.length && !e.final ? "Weitere Bestimmungen werden geprüft …" : "Die Antwort wird geschrieben …";
-    } else if (e.type === "plan" && (e.failed || e.queries.length)) {
+    } else if (e.type === "plan" && (e.failed || e.lean_failed || e.queries.length)) {
       $("steps").hidden = false;
-      $("steps").append(el("li", {}, e.failed ? "Der Fall konnte nicht in Rechtsfragen zerlegt werden, gesucht wurde nur mit der Frage selbst." : `Zusätzlich gesucht: ${e.queries.join("; ")}`));
+      if (e.failed || e.queries.length) $("steps").append(el("li", {}, e.failed ? "Der Fall konnte nicht in Rechtsfragen zerlegt werden, gesucht wurde nur mit der Frage selbst." : `Zusätzlich gesucht: ${e.queries.join("; ")}`));
+      if (e.lean_failed) $("steps").append(el("li", {}, "Das Rechenprogramm für das Datum von Nachweisen (Lean) war nicht erreichbar."));
     } else if (e.type === "step") {
       $("steps").hidden = false;
       const what = e.tool === "get_section" ? `${e.input} gelesen` : `Gesucht: ${e.input}`;

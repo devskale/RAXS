@@ -1,0 +1,83 @@
+{
+  "description": "Eingaben, die das Programm von lean4austrianlaw zum Datum eines Eignungsnachweises kennt (reports/nachweisregeln.json). words: reguläre Ausdrücke, an denen QMD/lean.py prüft, ob die gelesene Nachweisart zur Frage passt.",
+  "kinds": {
+    "authorization": {
+      "text": "Nachweis der Befugnis (Berufs- oder Handelsregister)",
+      "words": "\\bbefugnis|gewerbe|\\bgisa\\b|(?:berufs|handels)register|firmenbuch"
+    },
+    "wageRecord": {
+      "text": "Auskunft aus der Verwaltungsstrafevidenz nach § 35 LSD-BG",
+      "words": "lsd-?bg|lohn- und sozialdumping|verwaltungsstraf"
+    },
+    "penaltyRecord": {
+      "text": "Auskünfte aus den Verwaltungsstrafevidenzen nach § 28b AuslBG und § 35 LSD-BG",
+      "words": "lsd-?bg|auslbg|ausländerbeschäftigung|verwaltungsstraf"
+    },
+    "criminalRecord": {
+      "text": "Strafregisterbescheinigung oder Registerauskunft für Verbände",
+      "words": "strafregister|registerauskunft"
+    },
+    "insolvencyFile": {
+      "text": "Insolvenzdatei",
+      "words": "insolvenz|ediktsdatei"
+    },
+    "companyRegister": {
+      "text": "Firmenbuchauszug und GISA-Auskunft",
+      "words": "firmenbuch|\\bgisa\\b|gewerberegister"
+    },
+    "socialInsurance": {
+      "text": "Kontobestätigung oder Unbedenklichkeitsbescheinigung der Sozialversicherung",
+      "words": "sozialversicherung|kontobestätigung|unbedenklichkeit|\\bögk\\b"
+    },
+    "taxArrears": {
+      "text": "Rückstandsbescheinigung nach § 229a BAO",
+      "words": "rückstand|229a|finanzamt"
+    },
+    "capacity": {
+      "text": "Nachweis der Leistungsfähigkeit",
+      "words": "leistungsfähig|bankerklärung|bankauskunft|bonität|referenz|umsatz|bilanz|jahresabschluss|haftpflicht"
+    }
+  },
+  "procedures": {
+    "open": {
+      "text": "offenes Verfahren",
+      "event": "Angebotsöffnung"
+    },
+    "restrictedWithNotice": {
+      "text": "nicht offenes Verfahren mit vorheriger Bekanntmachung",
+      "event": "Ablauf der Teilnahmeantragsfrist"
+    },
+    "restrictedWithoutNotice": {
+      "text": "nicht offenes Verfahren ohne vorherige Bekanntmachung",
+      "event": "Aufforderung zur Angebotsabgabe"
+    },
+    "negotiatedWithNotice": {
+      "text": "Verhandlungsverfahren mit vorheriger Bekanntmachung, wettbewerblicher Dialog, Innovationspartnerschaft",
+      "event": "Ablauf der Teilnahmeantragsfrist"
+    },
+    "negotiatedWithoutNotice": {
+      "text": "Verhandlungsverfahren ohne vorherige Bekanntmachung",
+      "event": "Aufforderung zur Angebotsabgabe"
+    },
+    "openContest": {
+      "text": "offener Wettbewerb",
+      "event": "Vorlage der Wettbewerbsarbeiten"
+    },
+    "restrictedContest": {
+      "text": "nicht offener Wettbewerb",
+      "event": "Ablauf der Teilnahmeantragsfrist"
+    },
+    "invitedContest": {
+      "text": "geladener Wettbewerb",
+      "event": "Aufforderung zur Vorlage von Wettbewerbsarbeiten"
+    },
+    "directAward": {
+      "text": "Direktvergabe",
+      "event": "Zuschlag"
+    },
+    "directAwardWithNotice": {
+      "text": "Direktvergabe mit vorheriger Bekanntmachung",
+      "event": "Zuschlag"
+    }
+  }
+}

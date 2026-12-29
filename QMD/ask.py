@@ -20,6 +20,7 @@ import cases
 import claims
 import functools
 import land
+import lean
 import readings
 import special
 import timespans
@@ -143,13 +144,21 @@ def retrieve_case(question: str, n: int = 5, sectors: bool | None = None, extra:
     """`retrieve` plus the provisions behind the legal questions a concrete case raises (plan.py), law only.
 
     Returns (documents, assumed scope: "", "public" or "sectors", plan). The plain search always comes first and stays complete.
+    `lean` of the plan is what the program lean4austrianlaw decided (lean.py), None if it did not; `lean_failed` says it could not be reached.
     """
-    with ThreadPoolExecutor(2) as pool:
-        unusual = pool.submit(special.find, question)
+    with ThreadPoolExecutor(3) as pool:
+        unusual, proven = pool.submit(special.find, question), pool.submit(lean.find, question)
         steps = plan(question)
         steps["special"], kind = unusual.result()
+        try:
+            steps["lean"] = proven.result()
+        except OSError as e:
+            lean.log.warning("Lean: %s", e)
+            steps |= {"lean": None, "lean_failed": True}
     by_activity = sectors is None and steps["sector"] and not re.search("sektor", question, re.I)
     wanted = True if by_activity else sectors
+    if wanted:
+        steps["lean"] = None  # its rules are those for classic contracting authorities
     with ThreadPoolExecutor(4) as pool:
         first = pool.submit(retrieve, question, "vec", n, wanted, False)
         more = [pool.submit(retrieve, q, "vec", 2, wanted, False) for q in steps["queries"]]
@@ -161,6 +170,7 @@ def retrieve_case(question: str, n: int = 5, sectors: bool | None = None, extra:
             known.add(d["file"])
             docs.append(d)
     docs += [law_document(s) for s in required_sections(question, wanted, steps["review"]) if not any(f.startswith(f"{s} ") for f in known)]
+    docs += [law_document(s) for s in lean.sections(steps["lean"]) if not any(d["file"].startswith(f"{s} ") for d in docs)]
     if steps.get("activity_section") and by_activity and not any(d["file"].startswith(steps["activity_section"] + " ") for d in docs):
         docs.append(law_document(steps["activity_section"]))
     if not problem():
@@ -247,8 +257,10 @@ def remarks(question: str, hits: list[dict], assumed: str | bool, text: str, sec
     return direct + readings.note(text, hits)
 
 
-def build_prompt(question: str, hits: list[dict], assumed: str | bool, *, amounts: bool = True, sectors: bool | None = None) -> str:
-    """Question and retrieved documents. `amounts` adds the thresholds in force and, for a contract value, the result by rule."""
+def build_prompt(question: str, hits: list[dict], assumed: str | bool, *, amounts: bool = True, sectors: bool | None = None, proven: dict | None = None) -> str:
+    """Question and retrieved documents. `amounts` adds the thresholds in force and, for a contract value, the result by rule.
+
+    `proven` is the result of lean.py: its text stands above the answer, the model only explains it."""
     texts = [(h.get("body") or h.get("snippet") or "")[:30000] for h in hits]
     broken = amounts and problem()
     amounts = amounts and not broken
@@ -279,13 +291,13 @@ def build_prompt(question: str, hits: list[dict], assumed: str | bool, *, amount
         context += f"\n\nErgebnis der Betragsprüfung, per Regel aus dem Gesetz berechnet und verbindlich:\n{earlier}"
     if amounts and (deadline := deadline_check(question, hits)):
         context += f"\n\nErgebnis der Fristprüfung, per Regel berechnet und verbindlich:\n{deadline['text']}"
-    if amounts and (timed := timespans.check(question, hits)):
+    if amounts and (timed := {"text": proven["sentence"]} if proven else timespans.check(question, hits)):
         context += f"\n\nErgebnis der Zeitprüfung, per Regel im Kalender berechnet und verbindlich. Sie sagt nichts über andere Voraussetzungen:\n{timed['text']}"
     terms = "".join(f"\nBegriff: {t} = im Gesetz: {s}" for t, s in matches(question)) + "\n"
     states = list(dict.fromkeys(h["state"] for h in hits if h.get("state")))
     federal = "Der Auftraggeber dieser Frage gehört zum Bund oder steht in seinem Eigentum (per Regel am Namen erkannt): Zuständig ist das Bundesverwaltungsgericht nach dem 4. Teil. "
     note = land.prompt_note(states) if states else federal if land.is_federal(question) else "Fragt jemand danach, sage, dass dieses hier fehlt, und nenne Fristen und Gebühren des 4. Teils nur als Regel für den Bund. "
-    return PROMPT.format(scope=SCOPE_NOTES.get("public" if assumed is True else assumed or "", ""), land=note + cases.prompt_note(hits, question) + readings.prompt_note(hits), context=context, terms=terms, question=question)
+    return PROMPT.format(scope=SCOPE_NOTES.get("public" if assumed is True else assumed or "", ""), land=note + cases.prompt_note(hits, question) + readings.prompt_note(hits), context=context, terms=terms, question=question) + lean.instruction(proven)
 
 
 def uses_classic_rules(text: str) -> bool:
@@ -327,13 +339,13 @@ def english(text: str, question: str, hits: list[dict]) -> list[str]:
     return [w for w in found if not re.search(rf"\b{w}\b", known, re.I)]
 
 
-def correction(question: str, hits: list[dict], assumed: str | bool, text: str, sectors: bool | None = None) -> str | None:
+def correction(question: str, hits: list[dict], assumed: str | bool, text: str, sectors: bool | None = None, proven: dict | None = None) -> str | None:
     """Follow-up message if a finished answer contradicts a result computed by rule, None if it fits."""
     decided = decide(question, True if assumed == "sectors" else sectors)
     ignored = contradiction(text, decided, deadline_check(question, hits))
     if ignored and decided and (kind := one_kind(decided)):
         ignored += f"\nDer Auftrag ist: {kind}. Ordne ihn nicht anders ein und wende keine Grenze für andere Auftragsarten an."
-    if not ignored:
+    if not ignored and not proven:  # Lean has decided this, the explanation states no result of its own
         ignored = timespans.contradiction(text, question, timespans.check(question, hits))
     if not ignored and assumed == "sectors" and uses_classic_rules(text):
         ignored = "Der Auftrag gehört zu einer Sektorentätigkeit. Das Ergebnis richtet sich nach dem 3. Teil (§§ 166 bis 326), nicht nach dem 2. Teil (§§ 4 bis 165)."
@@ -363,12 +375,14 @@ def correction(question: str, hits: list[dict], assumed: str | bool, text: str, 
                         "Schreibe die ganze Antwort neu, sodass Begründung und Ergebnis dazu passen. Erwähne weder diese Korrektur noch die erste Fassung.")
 
 
-def answer(question: str, hits: list[dict], assumed: str | bool, *, amounts: bool = True, think: bool | None = None) -> str:
-    messages = [{"role": "user", "content": build_prompt(question, hits, assumed, amounts=amounts)}]
+def answer(question: str, hits: list[dict], assumed: str | bool, *, amounts: bool = True, think: bool | None = None, proven: dict | None = None) -> str:
+    """`proven`: "lean" of the plan retrieve_case returns; its text opens the answer."""
+    proven = proven if amounts else None
+    messages = [{"role": "user", "content": build_prompt(question, hits, assumed, amounts=amounts, proven=proven)}]
     checked = not amounts
     for attempt in range(TRIES):
         text = chat(messages, think)["content"]
-        follow_up = correction(question, hits, assumed, text) if amounts else None
+        follow_up = correction(question, hits, assumed, text, proven=proven) if amounts else None
         if not follow_up and not checked and attempt < TRIES - 1:
             checked = True  # one rewrite for this reason is enough
             if found := doubts(question, hits, assumed, text):
@@ -376,7 +390,7 @@ def answer(question: str, hits: list[dict], assumed: str | bool, *, amounts: boo
         if not follow_up:
             break
         messages += [{"role": "assistant", "content": text}, {"role": "user", "content": follow_up}]
-    return text + (remarks(question, hits, assumed, text) if amounts else readings.note(text, hits))
+    return (proven["text"] if proven else "") + text + (remarks(question, hits, assumed, text) if amounts else readings.note(text, hits))
 
 
 def main() -> int:
@@ -388,18 +402,20 @@ def main() -> int:
     args = ap.parse_args()
 
     if args.collection:
-        hits, assumed = search(args.question, args.collection, args.mode, n=5, full=True), False
+        hits, assumed, steps = search(args.question, args.collection, args.mode, n=5, full=True), False, {}
     else:
         hits, assumed, steps = retrieve_case(args.question) if args.mode == "vec" and not args.simple else (*retrieve(args.question, args.mode), {})
         if steps.get("failed"):
             print("Kein Sprachmodell erreichbar: Gesucht wurde nur mit der Frage selbst, es können Bestimmungen fehlen.", file=sys.stderr)
+        if steps.get("lean_failed"):
+            print("Lean ist nicht erreichbar (QMD_LEAN): Das Datum des Nachweises wurde nicht damit berechnet.", file=sys.stderr)
     if not hits:
         print("Keine relevanten Dokumente gefunden.")
         return 1
     print("Quellen:", *(f"  [{i}] {h['file']}" for i, h in enumerate(hits, 1)), sep="\n")
 
     try:
-        print("\n" + answer(args.question, hits, assumed))
+        print("\n" + answer(args.question, hits, assumed, proven=steps.get("lean")))
     except (OSError, ValueError) as e:
         print(f"Keine Antwort vom Sprachmodell: {e}. Zugang siehe QMD/README.md.", file=sys.stderr)
         return 1

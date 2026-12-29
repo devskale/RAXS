@@ -25,6 +25,7 @@ Claude Code verbinden: `claude mcp add --transport http raxs http://127.0.0.1:80
 - **Betragsprüfung:** Nennt die Frage einen Auftragswert, entscheidet eine Regel (`QMD/rules.py`) über Ober- oder Unterschwellenbereich und
   Direktvergabe. Das Sprachmodell erklärt das Ergebnis nur. Was die Frage offen lässt, wird für jeden Fall angegeben.
 - **Sofortantwort:** Reine Betragsfragen beantwortet ein fester Text nach Regel (`QMD/quick.py`), mit Knopf „Ausführlich beantworten“ (API und MCP: `detailed`).
+- **Datum von Nachweisen:** Mit `QMD_LEAN` entscheidet das Programm aus lean4austrianlaw, ob ein Nachweis nach seinem Datum verwendbar ist (`QMD/lean.py`). Sein Satz steht unverändert über der Erklärung, mit den Tatsachen, von denen er ausgeht.
 - **Sonderfälle:** Vor den Beträgen wird geprüft, ob eine Ausnahme vom Gesetz oder ein anderes Verfahren ohne Bekanntmachung in Frage kommt (`QMD/special.py`).
 - **Aussagen:** Ein zweites Modell hält jede Aussage mit Fundstelle gegen den Wortlaut (`QMD/claims.py`). Widerspricht eine, wird die Antwort einmal neu geschrieben; was danach zweifelhaft bleibt, zeigt die Seite an.
 - **Fundstellen:** Jede Fundstelle und jedes wörtliche Zitat der Antwort wird per Regel gegen die gelieferten Paragrafen geprüft.
@@ -47,6 +48,8 @@ QMD_OPENAI_BASE_URL=https://<gateway>/v1
 QMD_OPENAI_KEY=<Schlüssel>
 EMBED_UPSTREAM_MODEL=<anbieter>@nvidia/Nemotron-3.5-Embed-1B-BF16
 QMD_EMBED_URI=http://localhost:7996/v1#nvidia/Nemotron-3.5-Embed-1B-BF16
+# optional, siehe QMD/README.md
+QMD_LEAN=<Befehl, der legal-demo startet>
 # für andere Rechner im internen Netz
 RAXS_WEB_HOST=<Adresse>
 RAXS_WEB_PORT=8090

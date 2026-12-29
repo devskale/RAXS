@@ -54,8 +54,8 @@ def main() -> int:
 
     def one(q: dict) -> dict:
         expected = [s for s in q["expected_sections"] if s in sections]
-        hits, assumed = retrieve_case(q["question"])[:2]
-        text = answer(q["question"], hits, assumed, think=False)
+        hits, assumed, steps = retrieve_case(q["question"])
+        text = answer(q["question"], hits, assumed, think=False, proven=steps.get("lean"))
         law = "\n\n".join(f"{s} {sections[s]['title']}\n{core.text_in_force(s)[:20000]}" for s in expected)
         try:
             verdict = chat(JUDGE.format(law=law, question=q["question"], answer=text))

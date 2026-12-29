@@ -62,7 +62,7 @@ This creates `corpus/bvergg_2018/*.md` (1 structured Markdown file with YAML fro
 | **Step 0 (`corpus_builder/` + `benchmarks/`)** | Shared RIS + synthetic dept corpus | Engine-neutral Markdown + JSON | Single source of truth for fair A/B tests | Ready |
 | [`QMD/`](QMD/) *(Step 1)* | Upstream [`tobi/qmd`](https://github.com/tobi/qmd) v2.9+ | SQLite (`FTS5` + `sqlite-vec`) | Zero-infra instant search, Collections, DGX remote embeddings, Cache & MCP | Runs: Nemotron embeddings, Absatz search, answers |
 | [`RAX/`](RAX/) | Python Hybrid RAG | Postgres (`pgvector`+`pg_search`) / Qdrant *(TBD)* | German BM25/Sparse, DGX reranker, §-graph, legal glossary, synthesis & ACLs | Baseline + Review done |
-| [`devskale/lean4austrianlaw`](https://github.com/devskale/lean4austrianlaw) *(external)* | Lean 4 formal proofs | Separate repo | Deterministic `verify` layer for thresholds & 4-law cross-references | In use as a data source; live `verify` call still planned, see [below](#sister-project-lean4austrianlaw) |
+| [`devskale/lean4austrianlaw`](https://github.com/devskale/lean4austrianlaw) *(external)* | Lean 4 formal proofs | Separate repo | Deterministic `verify` layer for thresholds & 4-law cross-references | In use as a data source; called live for the date of certificates, see [below](#sister-project-lean4austrianlaw) |
 
 ## Sister Project: lean4austrianlaw
 
@@ -76,7 +76,7 @@ RAXS takes from it:
 | Interpretations of open wording ([review-bogen.md](https://github.com/devskale/lean4austrianlaw/blob/main/docs/review-bogen.md)) | Extra sources, always marked as not reviewed by a lawyer | `corpus_builder/readings_import.py` |
 | Statements and cases | Test questions for search and answers | `benchmarks/lean_statements.json`, `benchmarks/answers_lean.json` |
 
-RAXS does not call Lean when it answers. Its amount rules (`QMD/rules.py`) are separate Python code. Agreement between the two projects shows that they read the law the same way, not that the reading is legally correct.
+RAXS can also call the program itself: with `QMD_LEAN` set, it decides whether a certificate is usable by its date, and its sentence stands above the answer unchanged (`QMD/lean.py`, see [QMD/README.md](QMD/README.md#lean-datum-von-nachweisen)). Without the variable RAXS answers without Lean. The amount rules (`QMD/rules.py`) are separate Python code. Agreement between the two projects shows that they read the law the same way, not that the reading is legally correct.
 
 ## Reports & Docs
 
