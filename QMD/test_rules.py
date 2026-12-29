@@ -40,6 +40,43 @@ class RulesTest(FrozenTestCase):
         self.assertIn("§ 14 Abs. 4", note("Ein Bauvorhaben kostet insgesamt 2 Millionen Euro, das Los Malerarbeiten 90 000 Euro."))
         self.assertEqual(note("Zwei Lose zu 90 000 Euro und 80 000 Euro."), "")
 
+    def test_several_authorities_buy_together(self):
+        def value(question):
+            return {r["value"] for r in decide(question + " Direktvergabe im Mai 2026?")}
+        self.assertEqual(value("Die Gemeinde will zwei Nachbargemeinden gemeinsam mit ihr Möbel um je 60 000 Euro einkaufen lassen."), {180_000})
+        self.assertEqual(value("Drei Gemeinden kaufen gemeinsam Möbel um je 60 000 Euro."), {180_000})
+        self.assertEqual(value("Unsere Gemeinde kauft gemeinsam mit zwei anderen Gemeinden Laptops um jeweils 40 000 Euro."), {120_000})
+        self.assertEqual(value("Zwei Gemeinden kaufen gemeinsam 100 Laptops um je 1 500 Euro."), {150_000})  # the price of one laptop
+        for open_question in ("Mehrere Gemeinden kaufen gemeinsam Möbel um je 60 000 Euro.", "Zwei Gemeinden kaufen gemeinsam 3 Jahre lang Reinigung um je 20 000 Euro pro Jahr.",
+                              "Zwei Gemeinden kaufen Möbel um je 90 000 Euro, jede für sich."):
+            self.assertEqual(value(open_question), set(), open_question)
+
+    def test_yearly_costs_after_a_purchase(self):
+        def note(question):
+            return rules.running_note(question + " Darf die Stadt im Mai 2026 direkt vergeben?")
+        for question in ("Software um 130 000 Euro, danach fallen 20 000 Euro Wartung pro Jahr an.", "Software um 130 000 Euro und jährlich 20 000 Euro Wartung."):
+            self.assertIn("= 150 000 Euro: Direktvergabe nicht zulässig, ganz gleich wie viele Jahre", note(question))
+            self.assertIn("zählen nur 130 000 Euro: Direktvergabe zulässig", note(question))
+            self.assertLessEqual({"§ 13", "§ 46"}, set(required_sections(question + " Direktvergabe?")))
+        self.assertIn("weniger als 40 000 Euro ausmachen", note("Software um 100 000 Euro, die jährliche Wartung kostet 5 000 Euro."))
+        for question, total in (("Software um 100 000 Euro mit monatlich 1 000 Euro Support für 3 Jahre.", 136_000), ("Software um 100 000 Euro und jährlich 5 000 Euro Wartung, unbefristet.", 120_000),
+                                ("Kehrmaschine um 128 000 Euro und einen fünfjährigen Servicevertrag dazu um 4 000 Euro pro Jahr.", 148_000)):
+            self.assertEqual({r["value"] for r in decide(question + " Direktvergabe im Mai 2026?")}, {total}, question)
+            self.assertEqual(note(question), "")  # the duration is known, so there is one value
+        for question in ("Software um 20 000 Euro pro Jahr und Wartung um 5 000 Euro pro Jahr.", "Möbel um 90 000 Euro.", "Wartung um 20 000 Euro pro Jahr."):
+            self.assertEqual(note(question), "", question)
+
+    def test_conflict_of_interest(self):
+        for question in ("Auftrag direkt an die Firma des Bürgermeisters vergeben?", "Auftrag an die Firma der Frau des Bürgermeisters?", "Die Tischlerei gehört dem Bruder unseres Amtsleiters.",
+                         "Der Bieter ist mit dem Bürgermeister verwandt.", "An der Firma ist ein Gemeinderat beteiligt."):
+            self.assertIn("§ 26", required_sections(question), question)
+            self.assertIn("§ 199", rules.conflict_note(question, True))
+        for question in ("Darf der Bürgermeister allein die Sanierung vergeben oder braucht er den Gemeinderat?", "Darf die Tochter der Gemeinde beauftragt werden?",
+                         "Darf ein Betrieb von der Gemeinde beauftragt werden?", "Unser Bürgermeister will ein Wirtshaus erwerben."):
+            self.assertEqual(rules.conflict_note(question), "", question)
+        for name in ("§ 26", "§ 199"):
+            self.assertIn("Vermeidung von Interessenkonflikten", rules.section(name))
+
     def test_english_words(self):
         self.assertIn("(unless, below)", ask.correction("Frage", [], "", "Nein, unless der Wert ist below 5 000 Euro.") or "")
         self.assertIsNone(ask.correction("Frage", [], "", "Die IT des AIT Austrian Institute of Technology ist also still ausgenommen, Open-House-Modell inklusive."))

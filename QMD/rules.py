@@ -160,6 +160,42 @@ def traded_in(lower: str, values: list[float]) -> tuple[float, str] | None:
     return (0, "") if len(values) == 2 else None
 
 
+OPEN_END = r"unbefristet|unbestimmte\w* (?:zeit|dauer)|ohne (?:feste\w* |bestimmte\w* )?(?:vertragsdauer|laufzeit|befristung|enddatum|ablaufdatum|ende\b)|bis auf weiteres"
+
+
+def months_in(lower: str) -> int | None:
+    """The first time span in the question, in months."""
+    for number, unit in re.findall(r"\b(\d+|[a-zäöüß]+)[\s-]*(monate?n?|jahre?n?)\b", lower):
+        count = int(number) if number.isdigit() else SMALL.get(number) or SMALL.get(re.sub(r"e[nrsm]?$", "", number))
+        if count and count < 100:  # not "2026 Jahr"
+            return count * (12 if unit.startswith("jahr") else 1)
+    adjective = re.search(r"\b(\d+|[a-zäöüß]+?)-?jährig", lower)  # "fünfjährigen Servicevertrag"
+    count = adjective and (int(adjective[1]) if adjective[1].isdigit() else SMALL.get(adjective[1]))
+    return count * 12 if count and count < 100 else None
+
+
+BUYERS = r"(?:nachbar)?(?:gemeinden?|städten?|stadt|gemeindeverbände[n]?|bezirken?|ländern?|schulen?|universitäten?|krankenhäusern?|spitälern?)"
+
+
+def bought_together(lower: str, values: list[float]) -> tuple[float, str] | None:
+    """Value if several authorities buy together for the same amount each, (0, "") if their number is open, None if the question is about something else.
+
+    "zwei Nachbargemeinden gemeinsam mit ihr Möbel um je 60 000 Euro" -> three buyers. That the total counts is an interpretation of § 13 Abs. 1."""
+    each = re.search(r"\b(?:je|jeweils|jede[rs]?)\b[^.?!]*?\d euro", lower)
+    if not each or not re.search(r"\bgemeinsam|\bzusammen\b", lower) or not re.search(rf"\b{BUYERS}\b", lower):
+        return None
+    quantity = re.search(r"\b(\d+|[a-zäöüß]+)\s+([\w-]+)\s+(?:(?:zu|um|für|von)\s+)?(?:je|jeweils|à)\s+\d", lower)
+    if quantity and (quantity[1].isdigit() or quantity[1] in SMALL) and not re.fullmatch(BUYERS, quantity[2]):
+        return None  # "gemeinsam 100 Laptops um je 1 500 Euro": the price of one laptop
+    found = list(re.finditer(rf"\b(?:(\d+|[a-zäöüß]+)\s+)?((?:andere|weitere|benachbarte)[nr]?\s+)?({BUYERS})\b", lower))
+    counted = [(int(m[1]) if m[1].isdigit() else SMALL[m[1]], m) for m in found if m[1] and (m[1].isdigit() or m[1] in SMALL and not m[1].startswith("ein"))]
+    if len(values) != 1 or len(counted) != 1 or re.search(r"jährlich|monatlich|(?:pro|je|im)\s+(?:jahr|monat)\b(?!\s+\d)", lower):
+        return 0, ""
+    count, m = counted[0]
+    count += bool(m[2] or m[3].startswith("nachbar") or re.search(r"\bmit\s*$", lower[:m.start()]))  # and the one that asks
+    return (count * values[0], f"{count} × {euro(values[0])}, gemeinsamer Einkauf von {count} Auftraggebern in einem Auftrag") if count > 1 else (0, "")
+
+
 def contract_value(question: str, services: bool | None, sectors: bool = False) -> tuple[float, str] | None:
     """Estimated contract value and how it was derived (§§ 13, 15, 16, for sectors §§ 186, 188, 189), or None if the question leaves it open."""
     question = normalised(question)
@@ -176,16 +212,17 @@ def contract_value(question: str, services: bool | None, sectors: bool = False) 
         return f"{service} {for_services}" if services else f"{goods} {for_goods}" if services is False else f"{goods} {for_goods} bzw. {service} {for_services}"
 
     lower = re.sub(r"\bim jahre? (?:19|20)\d\d", "", question.lower())
-    months = None
-    for number, unit in re.findall(r"\b(\d+|[a-zäöüß]+)[\s-]*(monate?n?|jahre?n?)\b", lower):
-        count = int(number) if number.isdigit() else SMALL.get(number) or SMALL.get(re.sub(r"e[nrsm]?$", "", number))
-        if count and count < 100:  # not "2026 Jahr"
-            months = count * (12 if unit.startswith("jahr") else 1)
-            break
+    if not lots_in(question) and (joint := bought_together(lower, values)) is not None:
+        return (joint[0], f"{joint[1]} ({general} Abs. 1)") if joint[0] else None
+    months = months_in(lower)
     if period := re.search(r"monatlich|(?:im|pro|je)\s+monat|/\s*monat|jährlich|(?:im|pro|je)\s+jahr|/\s*jahr", lower):
         yearly = "jahr" in period[0] or "jähr" in period[0]
         monthly = values[0] / (12 if yearly else 1)
-        open_end = re.search(r"unbefristet|unbestimmte\w* (?:zeit|dauer)|ohne (?:feste\w* |bestimmte\w* )?(?:vertragsdauer|laufzeit|befristung|enddatum|ablaufdatum|ende\b)|bis auf weiteres", lower)
+        open_end = re.search(OPEN_END, lower)
+        if (months or open_end) and (running := running_cost(question)):
+            once, cost, yearly, _ = running
+            count = 48 if open_end else months
+            return once + cost * count / (12 if yearly else 1), f"{euro(once)} einmalig + laufende Kosten für {count} Monate, je {euro(cost)} pro {'Jahr' if yearly else 'Monat'} ({general} Abs. 1{f' und {service} Abs. 2 Z 2' if open_end else ''})"
         if len(values) != 1 or not (months or open_end):
             return None
         if services is None and not open_end and months > 48:
@@ -448,6 +485,10 @@ def required_sections(question: str, sectors: bool | None = None, review: bool =
         names.append("§ 213" if sectors else "§ 46")
     if adds_to_earlier(question) and re.search(TOPIC, question, re.I):
         names += ["§ 186", "§ 213"] if sectors else ["§ 13", "§ 46"]
+    if running_note(question, sectors):
+        names += ["§ 186", "§ 189", "§ 213"] if sectors else ["§ 13", "§ 16", "§ 46"]
+    if conflict_of_interest(question) or re.search(r"\bbefangen|\binteressens?konflikt", question, re.I):
+        names.append("§ 199" if sectors else "§ 26")
     if re.search(r"\b(?:teil)?lose?[sn]?\b(?! (?:werden|geht))", question, re.I) and re.search(TOPIC, question, re.I):
         by_kind = {"works": "§ 187", "supplies": "§ 188", "services": "§ 189"} if sectors else {"works": "§ 14", "supplies": "§ 15", "services": "§ 16"}
         names += [by_kind[k] for k in kinds or by_kind]
@@ -498,6 +539,73 @@ def earlier_note(question: str, sectors: bool | None = None) -> str:
         return ""
     return ("Der Betrag in der Frage gehört zum früheren Kauf. Der Wert des neuen Kaufs ist nicht genannt: Nimm keinen an und sage, dass er fehlt. "
             f"Das Ergebnis ist weder ein klares Ja noch ein klares Nein, es hängt vom Gesamtwert ab ({'§ 186' if sectors else '§ 13'} Abs. 1, keine Umgehung durch Aufteilung: Abs. 5).\n" + "\n".join(lines))
+
+
+def running_cost(question: str) -> tuple[float, float, bool, str] | None:
+    """(price paid once, cost, is the cost per year?, question without the cost): "Software um 130 000 Euro, danach 20 000 Euro Wartung pro Jahr"."""
+    text = normalised(question)
+    if len(amounts_in(text)) != 2 or not re.search(r"\b\w*(?:wartung|support|pflege|service|betreuung|updates?|hosting|instandhaltung|lizenz)\w*", text, re.I):
+        return None
+    word = r"(?:\s+(?!(?:und|plus|sowie|mit|bei|zuzüglich|samt)\b)[a-zäöüß-]+){0,4}?\s+"
+    amount, span = r"(?<![\d,])(\d+(?:,\d+)?) euro\b", r"(?:(?:pro|je|im)\s+(?:jahr|monat)\b(?!\s+\d)|jährlich\w*|monatlich\w*)"
+    found = [m for pattern in (rf"{amount}{word}{span}", rf"\b{span}{word}{amount}") for m in re.finditer(pattern, text, re.I)]
+    if len({m[1] for m in found}) != 1:
+        return None  # none, or both amounts are paid again and again
+    m = found[0]
+    rest = f"{text[:m.start()]} {text[m.end():]}"
+    once = amounts_in(rest)
+    return (once[0], amounts_in(m[0])[0], bool(re.search("jahr|jähr", m[0], re.I)), rest) if len(once) == 1 and once[0] else None
+
+
+def running_note(question: str, sectors: bool | None = None) -> str:
+    """The limit for a purchase with yearly or monthly costs afterwards but no duration: once if they are part of the contract, once if not."""
+    found = running_cost(question)
+    if not found or not re.search(TOPIC, question, re.I):
+        return ""
+    once, cost, yearly, rest = found
+    sectors = bool(re.search("sektor", question, re.I)) if sectors is None else sectors
+    general = "§ 186" if sectors else "§ 13"
+    lower = re.sub(r"\bim jahre? (?:19|20)\d\d", "", question.lower())
+    if months_in(lower) or re.search(OPEN_END, lower):
+        return ""  # contract_value adds everything up
+    unit = "Jahr" if yearly else "Monat"
+    lines = []
+    with_total = rest.replace(written(once), written(once + cost), 1)
+    for alone, both in zip(decide(rest, sectors), decide(with_total, sectors)):
+        limit, up_to = both["direct_limit"], "höchstens" if "Anhang XVI" in both["contract"] else "weniger als"
+        verdict = f"{euro(once)} + {euro(cost)} (laufende Kosten für nur ein{'' if yearly else 'en'} {unit}) = {euro(once + cost)}: Direktvergabe " + (
+            f"zulässig, aber nur, wenn die laufenden Kosten über die ganze Vertragsdauer {up_to} {euro(limit - once)} ausmachen. Die Dauer ist nicht genannt" if both["direct_award"]
+            else f"nicht zulässig, ganz gleich wie viele {unit}e es sind")
+        lines.append(f"- {both['contract']}{', ' + both['condition'] if both['condition'] else ''}, Grenze {'bis' if up_to == 'höchstens' else 'unter'} {euro(limit)} ({both['direct_source']}): "
+                     f"Werden die laufenden Leistungen mit beauftragt oder als Option vorgesehen, zählen sie zum Auftragswert: {verdict}. "
+                     f"Werden sie nicht mit beauftragt, zählen nur {euro(once)}: Direktvergabe {'zulässig' if alone['direct_award'] else 'nicht zulässig'}.")
+    if not lines:
+        return ""
+    return (f"Ob die laufenden Leistungen mit beauftragt werden, ist offen. Nenne beide Fälle ({general} Abs. 1). "
+            f"Sie nur wegzulassen, um unter der Grenze zu bleiben, wäre eine verbotene Umgehung ({general} Abs. 5).\n" + "\n".join(lines))
+
+
+OFFICIAL = r"(?:(?:vize)?bürgermeister|gemeinder[aä]t|gemeindevorst[aä]nd|stadtr[aä]t|amtsleiter|landesr[aä]t|abteilungsleiter)\w*"
+RELATIVE = r"(?:ehe)?(?:frau|mann)|gatt(?:e|in)|bruders?|schwester|sohn(?:e?s)?|tochter|vaters?|mutter|schwagers?|schwägerin|cousine?|neffen?|nichte|lebensgefährt\w*|verwandte\w*|angehörige\w*|familie"
+OF = r"(?:des|der|dem|unser\w*|eine[sr]|einem|vom|von|zuständige\w*)"
+
+
+def conflict_of_interest(question: str) -> bool:
+    """Would the contract go to a company of someone who decides on it, or of a relative? "die Firma des Bürgermeisters"."""
+    company = r"\b(?:[\w-]*(?:firma|unternehmen|betrieb)s?|gmbh)"
+    person = rf"(?:{OF}\s+){{1,2}}(?:(?:{RELATIVE})\s+(?:{OF}\s+){{1,2}})?{OFFICIAL}"
+    return bool(re.search(rf"{company}\s+{person}|\b(?:{RELATIVE})\s+(?:{OF}\s+){{1,2}}{OFFICIAL}|\bgehört\s+{person}|{OFFICIAL}\s+(?:\w+\s+)?(?:beteiligt|verwandt)\b|\bverwandt\w*\s+(?:mit\s+)?{person}"
+                          rf"|\bmit\s+(?:{OF}\s+){{1,2}}{OFFICIAL}\s+(?:\w+\s+)?(?:verwandt|verheiratet)\b", question, re.I))
+
+
+def conflict_note(question: str, sectors: bool | None = None) -> str:
+    if not conflict_of_interest(question):
+        return ""
+    sectors = bool(re.search("sektor", question, re.I)) if sectors is None else sectors
+    name = "§ 199" if sectors else "§ 26"
+    return (f"Der Auftrag könnte an jemanden gehen, der dem Auftraggeber persönlich nahesteht. Behandle dazu {name}: Der Auftraggeber muss Interessenkonflikte wirksam verhindern, aufdecken und beheben (Abs. 1). "
+            "Ein Konflikt liegt jedenfalls vor, wenn jemand am Verfahren mitwirkt oder dessen Ausgang beeinflussen kann und daran ein persönliches oder wirtschaftliches Interesse hat (Abs. 2). "
+            f"{name} verbietet den Auftrag an diese Firma nicht von vornherein. Ist die Direktvergabe nach dem Betrag zulässig, sage das im Ergebnis und nenne diese Pflicht als Bedingung.")
 
 
 def single_lot(question: str) -> tuple[float, float] | None:

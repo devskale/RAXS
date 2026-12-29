@@ -12,7 +12,7 @@ from concurrent.futures import ThreadPoolExecutor
 from amounts import current, section
 from ask import law_document
 from gateway import chat
-from rules import day_of, decide, euro, one_kind
+from rules import conflict_of_interest, day_of, decide, euro, one_kind
 from words import either
 
 SURE = 0.8  # share of the two orders of the options; there are only two, so both must lead to the same choice
@@ -113,7 +113,7 @@ def quick_answer(question: str, sectors: bool | None = None) -> dict | None:
     if not any(len(decide(question, s)) == 1 for s in ((None, True) if sectors is None else (sectors,))):
         return None  # most questions end here, without any model call
     field = next((f for f, (words, _) in TOPICS.items() if re.search(words, question, re.I)), None)
-    if not field or re.search(OPEN, question, re.I) or re.search(NOT_PLAIN, question, re.I):
+    if not field or re.search(OPEN, question, re.I) or re.search(NOT_PLAIN, question, re.I) or conflict_of_interest(question):
         return None
     ask_activity = sectors is None and not re.search("sektor", question, re.I)
     try:

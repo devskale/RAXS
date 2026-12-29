@@ -30,7 +30,7 @@ from glossary import matches
 from plan import plan
 from qmd_client import search
 from period import period
-from rules import as_text, contradiction, day_of, deadline_check, decide, direct_award_note, earlier_note, limits_text, one_kind, problem, required_sections, single_lot_note
+from rules import as_text, contradiction, day_of, deadline_check, decide, direct_award_note, conflict_note, earlier_note, limits_text, one_kind, problem, required_sections, running_note, single_lot_note
 
 PROMPT = """Beantworte die Frage nur anhand der Dokumente. Nenne die Quelle als [Nummer] mit § und Absatz.
 Die Nummer in eckigen Klammern zählt nur die Dokumente. Den Paragrafen nimm aus der Überschrift des Dokuments.
@@ -287,8 +287,11 @@ def build_prompt(question: str, hits: list[dict], assumed: str | bool, *, amount
     if amounts and decided:
         context += ("\n\nErgebnis der Betragsprüfung, per Regel aus dem Gesetz berechnet und verbindlich" + (", falls das Gesetz auf diesen Auftrag anwendbar ist. " if note else ". ")
                     + "Übernimm es, soweit die Frage es betrifft, und widersprich ihm nicht. Berechne den Auftragswert nicht selbst anders:\n" + as_text(decided))
-    if amounts and (earlier := earlier_note(question, True if assumed == "sectors" else sectors) or single_lot_note(question, True if assumed == "sectors" else sectors)):
-        context += f"\n\nErgebnis der Betragsprüfung, per Regel aus dem Gesetz berechnet und verbindlich:\n{earlier}"
+    by_rule = (question, True if assumed == "sectors" else sectors)
+    if amounts and (without_value := earlier_note(*by_rule) or single_lot_note(*by_rule) or running_note(*by_rule)):
+        context += f"\n\nErgebnis der Betragsprüfung, per Regel aus dem Gesetz berechnet und verbindlich:\n{without_value}"
+    if conflict := conflict_note(*by_rule):
+        context += f"\n\nInteressenkonflikt, per Regel an der Frage erkannt:\n{conflict}"
     if amounts and (deadline := deadline_check(question, hits)):
         context += f"\n\nErgebnis der Fristprüfung, per Regel berechnet und verbindlich:\n{deadline['text']}"
     if amounts and (timed := {"text": proven["sentence"]} if proven else timespans.check(question, hits)):

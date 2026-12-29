@@ -2,7 +2,7 @@
 
 Stand: 29. Dezember 2026, Gesetzesstand: 10. Dezember 2026.
 
-Einundzwanzig Fragen brauchen ein juristisches Urteil, am dringendsten die Fragen 1 bis 4, 9 bis 11 und 21: An ihnen hängen Regeln im Code oder viele andere Antworten. RAXS beantwortet Vergabefragen aus dem Gesetzestext und aus Rechtssätzen. Seine Antworten werden an Musterlösungen gemessen, die noch kein Jurist geprüft hat.
+Zweiundzwanzig Fragen brauchen ein juristisches Urteil, am dringendsten die Fragen 1 bis 4, 9 bis 11, 21 und 22: An ihnen hängen Regeln im Code oder viele andere Antworten. RAXS beantwortet Vergabefragen aus dem Gesetzestext und aus Rechtssätzen. Seine Antworten werden an Musterlösungen gemessen, die noch kein Jurist geprüft hat.
 
 | Nr. | Testfrage | Thema | Zu klären | Ergebnis |
 | --- | --- | --- | --- | --- |
@@ -27,6 +27,7 @@ Einundzwanzig Fragen brauchen ein juristisches Urteil, am dringendsten die Frage
 | 19 | exemptions3 11 | Geförderter Verein | Ist die Musterlösung vollständig, etwa zu den Pflichten des Fördergebers? | offen |
 | 20 | keine | Zu alter Nachweis im Angebot | Welche Ansicht trägt? | offen |
 | 21 | quick 97 | Altes Gerät in Zahlung gegeben | Zählt sein Wert zum geschätzten Auftragswert? | offen |
+| 22 | quick 44 | Mehrere Gemeinden kaufen gemeinsam ein | Zählt der Gesamtwert oder der Anteil jeder Gemeinde? | offen |
 
 ## Strittige Musterlösungen
 
@@ -217,4 +218,13 @@ Diese Musterlösungen sind nur am Gesetzestext geprüft. Drei davon (9 bis 11) w
 - **Musterlösung:** Nein, zum Auftragswert zählt die gesamte Gegenleistung, also 170 000 Euro, über 140 000 Euro.
 - **RAXS:** Rechnet seit 29. Dezember 2026 per Regel genauso (`traded_in` in `QMD/rules.py`) und gibt das Ergebnis dem Sprachmodell als verbindlich vor.
 - **Zu klären:** § 13 Abs. 1 nennt den „Gesamtwert ohne Umsatzsteuer, der vom öffentlichen Auftraggeber voraussichtlich zu zahlen ist“. Zählt dazu auch eine Sache, die der Auftraggeber in Zahlung gibt, oder nur das Geld? Mit welchem Wert ist sie anzusetzen?
+- **Quellen:** [§ 13](https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40206714/NOR40206714.html), [§ 46](https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40276048/NOR40276048.html)
+
+### 22. Gemeinsamer Einkauf mehrerer Gemeinden
+
+**Frage:** Die Gemeinde will zwei Nachbargemeinden gemeinsam mit ihr Möbel um je 60 000 Euro einkaufen lassen. Direkt vergeben?
+
+- **Musterlösung:** Bei gemeinsamer Beschaffung zählt der Gesamtwert von 180 000 Euro, über der Grenze von 140 000 Euro.
+- **RAXS:** Rechnet seit 29. Dezember 2026 per Regel genauso (`bought_together` in `QMD/rules.py`) und gibt das Ergebnis dem Sprachmodell als verbindlich vor.
+- **Zu klären:** § 13 Abs. 1 stellt auf den Gesamtwert ab, der „vom öffentlichen Auftraggeber voraussichtlich zu zahlen ist“, Abs. 4 nur auf Organisationseinheiten desselben Auftraggebers. Zählt beim gemeinsamen Einkauf mehrerer Auftraggeber die Summe, und gilt das auch, wenn jede Gemeinde ihren eigenen Vertrag schließt?
 - **Quellen:** [§ 13](https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40206714/NOR40206714.html), [§ 46](https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40276048/NOR40276048.html)
