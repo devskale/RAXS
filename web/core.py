@@ -16,14 +16,17 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "QMD"))
 
 import cases  # noqa: E402
+import claims  # noqa: E402
+from gateway import Unusable, chat, events  # noqa: E402
 import land  # noqa: E402
 import readings  # noqa: E402
 from amounts import current, resolve_references, thresholds_12  # noqa: E402
 from citations import find_citations, key  # noqa: E402
 from amounts import former, former_text  # noqa: E402
 from rules import as_text, amounts_in, day_of, decide, problem  # noqa: E402
+from period import IN_FORCE, period  # noqa: E402
 from quick import quick_answer  # noqa: E402
-from ask import CLASSIC, CORPUS, LAW, MAX_TOKENS, SECTORS, TRIES, build_prompt, correction, open_chat, retrieve, retrieve_case  # noqa: E402
+from ask import CLASSIC, CORPUS, LAW, SECTORS, TRIES, build_prompt, correction, doubts, remarks, retrieve, retrieve_case  # noqa: E402
 
 RIS = "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/{0}/{0}.html"
 MAX_STEPS, MAX_DOCS, EXTRA = 5, 12, 4
@@ -80,6 +83,22 @@ def text_in_force(name: str, day: datetime.date | None = None) -> str:
     return resolve_references(current(text or law()["sections"][name]["raw"], day), {} if problem() else thresholds_12(day))
 
 
+class TooOld(ValueError):
+    """Asked for a day before the BVergG 2018 was in force."""
+
+
+def check_day(day: datetime.date | None) -> None:
+    if day and day < IN_FORCE:
+        raise TooOld(f"Das BVergG 2018 gilt erst seit {IN_FORCE.day}.{IN_FORCE.month}.{IN_FORCE.year}. Frühere Fassungen und das BVergG 2006 fehlen hier.")
+
+
+def not_that_day(since: str | None, day: datetime.date | None) -> dict:
+    """{"wording_note"} if the text shown was not yet in force on this day and no former wording is at hand."""
+    if not day or not since or since <= day.isoformat():
+        return {}
+    return {"wording_note": f"Dieser Wortlaut gilt erst seit {'.'.join(str(int(x)) for x in reversed(since.split('-')))}. Eine Fassung vom {day.day}.{day.month}.{day.year} fehlt hier."}
+
+
 def audience_of(breadcrumb: str) -> str:
     return "sectors" if SECTORS in breadcrumb else "public" if CLASSIC in breadcrumb else "all"
 
@@ -130,9 +149,14 @@ def section_citations(name: str) -> list[dict]:
 
 
 def get_section(name: str, day: datetime.date | None = None) -> dict:
-    """Full text of one section, split into Absätze, as it stood on `day` (default: today). State law: "WVRG 2020 § 19". Raises KeyError if it does not exist."""
+    """Full text of one section, split into Absätze, as it stood on `day` (default: today). State law: "WVRG 2020 § 19", in today's wording only.
+
+    `wording_note` says so if the text was not in force on `day`. Raises KeyError if the section does not exist, TooOld for a day before this law.
+    """
+    check_day(day)
     if name in land.sections():
-        return state_section(name)
+        found = state_section(name)
+        return found | not_that_day(found["in_force_since"], day)
     if name in cases.by_id():
         return case_page(name)
     if name in readings.by_id():
@@ -144,7 +168,8 @@ def get_section(name: str, day: datetime.date | None = None) -> dict:
         paragraphs.append({"absatz": m[1] if m else None, "text": part[m.end():] if m else part})
     if old := former(entry["section"], day):
         entry = entry | {"in_force_since": old["from"], "in_force_until": old["to"], "ris_url": RIS.format(old["doknr"])}
-    return {**{k: v for k, v in entry.items() if k != "raw"}, "applies_to": audience_of(entry["breadcrumb"]), "paragraphs": paragraphs}
+    return {**{k: v for k, v in entry.items() if k != "raw"}, "applies_to": audience_of(entry["breadcrumb"]), "paragraphs": paragraphs,
+            **not_that_day(entry["in_force_since"], day)}
 
 
 def get_references(name: str) -> dict:
@@ -214,8 +239,10 @@ def search_law(question: str, audience: str = "auto", limit: int = 5, day: datet
     """Texts are in the wording of `day`; without it of the day the question names, else today's.
 
     Each section says which Absätze matched, best first, and which sections it refers to. The index holds today's wording: an Absatz
-    that did not exist on `day` is left out.
+    that did not exist on `day` is left out. `wording_note` marks a text that was not in force on `day`. Raises TooOld for a day before this law.
     """
+    check_day(day)
+    too_old = day is None and period(question) is None  # the question itself names a time before this law
     day = day or day_of(question)
     hits, assumed = retrieve(question, "vec", limit, AUDIENCES[audience], library=False)
     state_hits = land.documents(question, land.wanted(question))
@@ -228,11 +255,15 @@ def search_law(question: str, audience: str = "auto", limit: int = 5, day: datet
         elif r["section"]:
             if r["section"] in land.sections():
                 r["text"] = land.text_of(r["section"])
+                r |= not_that_day(land.sections()[r["section"]]["effective_from"], day)
                 continue
             r["text"] = text_in_force(r["section"], day)
-            existing = {p["absatz"] for p in get_section(r["section"], day)["paragraphs"]}
+            page = get_section(r["section"], day)
+            existing = {p["absatz"] for p in page["paragraphs"]}
+            r |= {k: page[k] for k in ("wording_note",) if k in page}
             r |= {"absaetze": [a for a in matched.get(r["section"], []) if a in existing], "refers_to": refers_to(r["section"], r["text"])}
-    return {"question": question, "on": day.isoformat(), "assumed_public_authority": assumed, "results": results}
+    return {"question": question, "on": day.isoformat(), "assumed_public_authority": assumed, "results": results,
+            **({"wording_note": "Die Frage nennt eine Zeit vor dem BVergG 2018. Die Texte stehen in der heutigen Fassung, damals galt das BVergG 2006."} if too_old else {})}
 
 
 def check_item(citation: dict, answer: str, day: datetime.date | None = None) -> tuple[str, str | None]:
@@ -325,8 +356,10 @@ def collect(question: str, hits: list[dict], sectors: bool | None) -> Iterator[d
     documents = "\n\n".join(f"{h['file']}\n{h['body'][:6000]}" for h in hits)
     messages: list[dict] = [{"role": "user", "content": AGENT_PROMPT.format(question=question, documents=documents)}]
     for _ in range(MAX_STEPS):
-        with open_chat(messages, think=False, tools=TOOLS, max_tokens=400) as resp:
-            message = json.load(resp)["choices"][0]["message"]
+        try:
+            message = chat(messages, tools=TOOLS)
+        except Unusable:
+            return
         calls = message.get("tool_calls") or []
         if not calls or len(hits) >= MAX_DOCS:
             return
@@ -361,7 +394,7 @@ def ask_events(question: str, audience: str = "auto", agent: bool = False, detai
         yield {"type": "decision", "decision": fast["decision"], "decision_text": as_text(fast["decision"])}
         yield {"type": "sources", "sources": describe(fast["hits"], day), "assumed_scope": fast["assumed"]}
         yield {"type": "text", "text": fast["text"]}
-        yield {"type": "check", "quick": True, "complete": True, "contradicts_rule": False, **check(fast["text"], fast["hits"], as_text(fast["decision"]), day)}
+        yield {"type": "check", "quick": True, "complete": True, "contradicts_rule": False, "doubtful": [], **check(fast["text"], fast["hits"], as_text(fast["decision"]), day)}
         return
     hits, assumed, steps = retrieve_case(question, sectors=sectors, extra=EXTRA)
     decision = decide(question, True if assumed == "sectors" else sectors)
@@ -376,25 +409,35 @@ def ask_events(question: str, audience: str = "auto", agent: bool = False, detai
         who = "Sektorenauftraggeber (3. Teil BVergG 2018)" if sectors else "klassische öffentliche Auftraggeber (2. Teil BVergG 2018)"
         prompt = f"Die Frage betrifft {who}.\n{prompt}"
     messages = [{"role": "user", "content": prompt}]
+    rewritten, found = False, []
     for attempt in range(TRIES):
         text, finish = "", None
-        with open_chat(messages, think=False, stream=True, max_tokens=MAX_TOKENS) as resp:
-            for line in resp:
-                if not line.startswith(b"data: ") or line.strip() == b"data: [DONE]":
-                    continue
-                for choice in json.loads(line[6:])["choices"]:
-                    finish = choice.get("finish_reason") or finish
-                    if piece := choice["delta"].get("content"):
-                        text += piece
-                        yield {"type": "text", "text": piece}
+        try:
+            for kind, piece in events(messages):
+                if kind == "finish":
+                    finish = piece
+                elif kind == "content":
+                    text += piece
+                    yield {"type": "text", "text": piece}
+        except Unusable:
+            if attempt < TRIES - 1:
+                yield {"type": "rewrite"}
+                continue
+            finish = "length"
         follow_up = correction(question, hits, assumed, text, sectors)
+        contradicts = bool(follow_up)
+        found = []  # doubts about a text that is written again are void
+        if not follow_up:
+            found = doubts(question, hits, assumed, text, sectors)
+            if found and not rewritten:  # one rewrite for this reason is enough, what is still in doubt then is shown
+                rewritten, follow_up = True, claims.follow_up(found)
         if not follow_up or attempt == TRIES - 1:
             break
-        yield {"type": "rewrite"}  # the text so far contradicts a result computed by rule
+        yield {"type": "rewrite"}  # the text so far contradicts a result computed by rule or a provision it cites
         messages += [{"role": "assistant", "content": text}, {"role": "user", "content": follow_up}]
-    if remark := readings.note(text, hits):
+    if remark := remarks(question, hits, assumed, text, sectors):
         yield {"type": "text", "text": remark}
-    yield {"type": "check", "complete": finish == "stop", "contradicts_rule": bool(follow_up), **check(text, hits, prompt.rpartition("\nFrage:")[0], day)}
+    yield {"type": "check", "complete": finish == "stop", "contradicts_rule": contradicts, "doubtful": found, **check(text, hits, prompt.rpartition("\nFrage:")[0], day)}
 
 
 def ask_law(question: str, audience: str = "auto", agent: bool = False, detailed: bool = False) -> dict:

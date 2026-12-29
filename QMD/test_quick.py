@@ -48,6 +48,14 @@ class QuickTest(FrozenTestCase):
         for thing in ("Büroräume", "ein Grundstück", "die Dienstleistungskonzession", "ihre Tochterfirma", "drei Lose"):
             self.assertIsNone(self.text(f"Darf die Gemeinde im Mai 2026 Möbel und {thing} um 90 000 Euro direkt vergeben?"), thing)
 
+    def test_words_for_an_earlier_purchase(self):
+        for question in ("Die Gemeinde hat im Mai 2026 Laptops um 135 000 Euro direkt gekauft und will jetzt vom selben Händler noch Zubehör dazu. Darf sie das direkt vergeben?",
+                         "Die Gemeinde hat im Mai 2026 Laptops um 135 000 Euro gekauft und braucht nun Monitore. Direkt vergeben?",
+                         "Darf die Gemeinde im Mai 2026 weitere Laptops um 90 000 Euro direkt vergeben?",
+                         "Darf die Gemeinde im Mai 2026 beim gleichen Händler Laptops um 90 000 Euro direkt kaufen?"):
+            self.assertIsNone(self.text(question), question)
+        self.assertIn("zulässig", self.text("Darf die Gemeinde im Mai 2026 Laptops samt Zubehör um 90 000 Euro direkt vergeben?"))
+
     def test_no_model_no_quick_answer(self):
         with mock.patch.object(quick, "classify", side_effect=OSError):
             self.assertIsNone(quick.quick_answer("Darf eine Gemeinde im Mai 2026 Laptops um 90 000 Euro direkt vergeben?"))

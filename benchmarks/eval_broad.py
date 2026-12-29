@@ -58,7 +58,7 @@ def main() -> int:
         text = answer(q["question"], hits, assumed, think=False)
         law = "\n\n".join(f"{s} {sections[s]['title']}\n{core.text_in_force(s)[:20000]}" for s in expected)
         try:
-            verdict = chat(JUDGE.format(law=law, question=q["question"], answer=text), 900)
+            verdict = chat(JUDGE.format(law=law, question=q["question"], answer=text))
         except ValueError:
             verdict = {"verdict": "pruefung_fehlgeschlagen", "problem": "", "evidence": ""}
         found = [s for s in expected if any(core.section_of(h) == s for h in hits)]

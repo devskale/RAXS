@@ -5,18 +5,20 @@
   python3 benchmarks/generate_questions.py lean MANIFEST.json     # one per statement bound in lean4austrianlaw
   python3 benchmarks/generate_questions.py topics DIR             # private check criteria -> private/kontext.json
 
-"topics" has no expected § yet; judge_pool.py adds them. Env: QMD_OPENAI_BASE_URL, QMD_OPENAI_CHAT.
+"topics" has no expected § yet; judge_pool.py adds them. Env: as for QMD/gateway.py.
 """
 from __future__ import annotations
 
 import json
-import os
 import sys
-import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "QMD"))
+
+from gateway import chat_json, config  # noqa: E402
+
 CORPUS = ROOT / "corpus/bvergg_2018"
 SECTORS = "Vergabeverfahren für Sektorenauftraggeber"
 RULES = """Regeln:
@@ -26,14 +28,8 @@ RULES = """Regeln:
 - Die Frage muss für sich allein verständlich und konkret sein."""
 
 
-def chat(prompt: str, max_tokens: int = 400, temperature: float = 0) -> dict:
-    body = {"model": os.environ["QMD_OPENAI_CHAT"], "temperature": temperature, "max_tokens": max_tokens,
-            "response_format": {"type": "json_object"}, "chat_template_kwargs": {"enable_thinking": False},
-            "messages": [{"role": "user", "content": prompt}]}
-    req = urllib.request.Request(os.environ["QMD_OPENAI_BASE_URL"].rstrip("/") + "/chat/completions",
-                                 json.dumps(body).encode(), {"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=180) as resp:
-        return json.loads(json.load(resp)["choices"][0]["message"]["content"])
+def chat(prompt: str) -> dict:
+    return chat_json(prompt, "small")
 
 
 def documents() -> dict[str, dict]:
@@ -85,7 +81,7 @@ def save(path: Path, description: str, rows: list[dict]) -> None:
     for i, r in enumerate(kept, 1):
         r["id"] = i
     path.parent.mkdir(exist_ok=True)
-    path.write_text(json.dumps({"description": description, "generator": os.environ["QMD_OPENAI_CHAT"], "questions": kept},
+    path.write_text(json.dumps({"description": description, "generator": str(config("small").primary), "questions": kept},
                                indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"{len(kept)} of {len(rows)} questions kept -> {path.relative_to(ROOT)}")
 
@@ -106,7 +102,7 @@ Schreibe 6 verschiedene Rechtsfragen zum Bundesvergabegesetz 2018, die sich ihm 
 Anleitung:
 {text[:14000]}
 
-Antworte als JSON: {{"questions": ["...", "..."]}}""", 900)["questions"]
+Antworte als JSON: {{"questions": ["...", "..."]}}""")["questions"]
             return [{"category": name, "corpus": "bvergg_2018", "question": q, "answerable": True, "expected_sections": [],
                      "ok": "§" not in q} for q in qs]
         rows = [r for rs in run([(p.stem, p.read_text(encoding="utf-8")) for p in files], topic) for r in rs]

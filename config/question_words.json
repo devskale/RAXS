@@ -2,13 +2,13 @@
   "description": "Wörter, an denen die Regeln in QMD/ eine Frage erkennen. Einträge sind reguläre Ausdrücke ohne Unterscheidung von Groß- und Kleinschreibung (\\w* = beliebige Endung, \\b = Wortgrenze). Nach Änderungen: python3 -m unittest in QMD/ ausführen.",
   "contract_kinds": {
     "works": [
-      "\\bbau(?!m(?!eister)|er\\b|ern\\b|materi|stoff|hof|amt)\\w*",
+      "\\bbau(?!aufsicht|leitung|begleit|überwach|kontroll|m(?!eister)|er\\b|ern\\b|materi|stoff|hof|amt)\\w*",
       "\\w*(?:sanierung|neubau|umbau|zubau|bauauftr|bauarbeit|bauleistung|kanalbau|straßenbau|errichte)\\w*",
-      "\\b\\w*gebaut\\b"
+      "\\b\\w*gebaut\\b", "\\bverleg(?:en|t|ung)\\b"
     ],
     "services": [
       "\\w*dienstleistung\\w*",
-      "\\bwarte[nt]\\b",
+      "\\bwarte[nt]\\b", "\\bbetreu(?:en|t)\\b", "\\b(?!sozial|pension|kranken|unfall)\\w*versicherung\\b", "\\w*(?:bauaufsicht|bauleitung|baubegleitung|bauüberwachung|baukontrolle|projektsteuerung|gutachten)\\w*",
       "\\b\\w{3,}dienste?s?\\b",
       "\\w*(?:reinigung|beratung|betreuung|wartung|planung|bewachung|schulung)s?(?:leistung|auftrag|dienst)?\\w*\\b"
     ],
@@ -75,7 +75,21 @@
     "regelmäßig\\w*",
     "laufend\\w*",
     "immer wieder",
-    "noch einmal",
+    "noch",
+    "dazu",
+    "jetzt",
+    "nun",
+    "weitere[nrsm]?",
+    "wieder",
+    "nochmals?",
+    "erneut",
+    "zuvor",
+    "vorher",
+    "früher\\w*",
+    "(?:letzte|vorige|vergangene)[nrsm]? (?:jahr|monat|woche)",
+    "heuer",
+    "(?:vom|beim|zum) (?:selben|gleichen)",
+    "(?:von )?derselben",
     "schon",
     "bereits",
     "bisher\\w*",
@@ -116,7 +130,7 @@
     "schulung",
     "bildung",
     "hotel",
-    "verpfleg",
+    "verpfleg", "ausspeisung",
     "kantine",
     "mahlzeit",
     "mittagessen",
@@ -141,7 +155,7 @@
     "welche\\w* verfahren\\w*",
     "verfahrensart\\w*",
     "ausgenommen",
-    "ausnahme\\w*"
+    "ausnahme\\w*", "außerhalb des (?:vergabe)?gesetzes"
   ],
   "review_topic": [
     "\\bnichtig\\w*",

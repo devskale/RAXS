@@ -59,7 +59,7 @@ def build(unit: str) -> str:
         if cur.fetchone() == (key,):
             return db
         cur.execute("DELETE FROM benchmark_state")
-    vectors = embed([c["content"] for *_, c in rows], "document")
+    vectors = embed([os.environ.get("EMBED_DOC_PREFIX", "") + c["content"] for *_, c in rows])
     setup_database(db, len(vectors[0]), reset=True)
 
     def store(item):
@@ -85,7 +85,7 @@ def search(question: str, collections: list[str], mode: str) -> list[str]:
     db = _ready.get(unit) or _ready.setdefault(unit, build(unit))
     vec_w, kw_w = WEIGHTS[kind]
     filters = {"projekt_name": collections[0]} if len(collections) == 1 else None
-    vector = embed([expand(question)], "query")[0]
+    vector = embed([os.environ.get("EMBED_QUERY_PREFIX", "") + expand(question)])[0]
     hits = hybrid_search(db, vector, question, limit=60, filters=filters, vector_weight=vec_w, keyword_weight=kw_w)
     keyword_hits = [h for h in hits if h["keyword_rank"] != 9999]
     stats["questions"] += 1

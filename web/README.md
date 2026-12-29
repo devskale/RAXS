@@ -7,7 +7,7 @@ aus `QMD/ask.py`, die in `benchmarks/` gemessen wird.
 ./start.sh          # http://127.0.0.1:8090, nur auf diesem Rechner erreichbar
 ```
 
-Voraussetzungen: QMD-Index, `embed_proxy.py` und Sprachmodell laufen (siehe `QMD/README.md`).
+Voraussetzungen: QMD-Index, laufender `embed_proxy.py` und Zugang zum Gateway (`QMD_OPENAI_BASE_URL`, `QMD_OPENAI_KEY`), siehe `QMD/README.md`.
 
 | Zugang | Adresse |
 |---|---|
@@ -26,6 +26,7 @@ Claude Code verbinden: `claude mcp add --transport http raxs http://127.0.0.1:80
   Direktvergabe. Das Sprachmodell erklärt das Ergebnis nur. Was die Frage offen lässt, wird für jeden Fall angegeben.
 - **Sofortantwort:** Reine Betragsfragen beantwortet ein fester Text nach Regel (`QMD/quick.py`), mit Knopf „Ausführlich beantworten“ (API und MCP: `detailed`).
 - **Sonderfälle:** Vor den Beträgen wird geprüft, ob eine Ausnahme vom Gesetz oder ein anderes Verfahren ohne Bekanntmachung in Frage kommt (`QMD/special.py`).
+- **Aussagen:** Ein zweites Modell hält jede Aussage mit Fundstelle gegen den Wortlaut (`QMD/claims.py`). Widerspricht eine, wird die Antwort einmal neu geschrieben; was danach zweifelhaft bleibt, zeigt die Seite an.
 - **Fundstellen:** Jede Fundstelle und jedes wörtliche Zitat der Antwort wird per Regel gegen die gelieferten Paragrafen geprüft.
   Bei Ziffern wird auch geprüft, ob der danebenstehende Betrag dort steht. Ob die Stelle richtig ausgelegt ist, prüft das nicht.
 - **Landesrecht:** Geht es um die Nachprüfung bei Land, Stadt oder Gemeinde, kommen Fristen, Gebühren und Gericht aus dem Landesgesetz (`QMD/land.py`).
@@ -42,8 +43,9 @@ Claude Code verbinden: `claude mcp add --transport http raxs http://127.0.0.1:80
 Aktualisierung noch einmal aufrufen. Damit sie ohne Anmeldung laufen: `loginctl enable-linger`. Einstellungen in `~/.config/raxs/service.env`:
 
 ```sh
-QMD_OPENAI_BASE_URL=http://localhost:8000/v1
-QMD_OPENAI_CHAT=nvidia/Qwen4-35B-A3B-NVFP4
+QMD_OPENAI_BASE_URL=https://<gateway>/v1
+QMD_OPENAI_KEY=<Schlüssel>
+EMBED_UPSTREAM_MODEL=<anbieter>@nvidia/Nemotron-3.5-Embed-1B-BF16
 QMD_EMBED_URI=http://localhost:7996/v1#nvidia/Nemotron-3.5-Embed-1B-BF16
 # für andere Rechner im internen Netz
 RAXS_WEB_HOST=<Adresse>

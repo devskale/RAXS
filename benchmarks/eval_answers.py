@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Are the answers of QMD/ask.py correct? Questions with exact solutions from answers_gold.json.
 
-  python3 benchmarks/eval_answers.py [--no-amounts] [--think on|off]
+  uv run python benchmarks/eval_answers.py [--no-amounts] [--think on|off]
 
 An answer passes if every expected value appears in it AND the judge model, given the correct solution, accepts it.
 Env as for QMD/ask.py. Answers are stored in benchmarks/results/answers_*_amounts-*.json for reading.
@@ -25,13 +25,12 @@ sys.path[:0] = [str(ROOT / "QMD"), str(ROOT / "benchmarks"), str(ROOT / "web")]
 
 import core  # noqa: E402
 from amounts import facts  # noqa: E402
-from rules import LABELS, SOURCES, euro, limits, limits_text  # noqa: E402
+from rules import LABELS, SOURCES, as_text, decide, euro, limits, limits_text  # noqa: E402
 from ask import answer, retrieve, retrieve_case  # noqa: E402
-from generate_questions import chat  # noqa: E402
-import quick as quick_rules  # noqa: E402
-from quick import choose_both, quick_answer  # noqa: E402
+import gateway  # noqa: E402
+from gateway import chat_json  # noqa: E402
+from quick import quick_answer  # noqa: E402
 
-quick_rules.SLOTS = threading.BoundedSemaphore(2)  # with the 7 threads below at most 8 requests at a time
 
 JUDGE_CASE = """Prüfe eine Antwort gegen die richtige Lösung.
 
@@ -47,11 +46,19 @@ Antwort:
 correct = true nur, wenn die Antwort der Lösung in der Sache entspricht und zu dieser Frage keinen falschen Betrag,
 keine falsche Frist und keine falsche Zuordnung nennt. Richtige Zusatzangaben und Ausnahmen schaden nicht.
 Was du weder an der Lösung noch an den geltenden Beträgen prüfen kannst, ist kein Fehler.
-Sagt die Lösung, dass etwas nicht im Gesetz steht, genügt es, wenn die Antwort sagt, dass die Dokumente es nicht regeln. Widerspricht sich die Antwort beim Ergebnis, ist sie falsch."""
+Sagt die Lösung, dass etwas nicht im Gesetz steht, genügt es, wenn die Antwort sagt, dass die Dokumente es nicht regeln.
+
+Lies das Ergebnis der Antwort wörtlich, so wie jemand, der nur diesen Satz liest. correct = false auch dann, wenn
+- „Ja“ oder „Nein“ im Ergebnis nicht zur Frage oder zum Rest des Satzes passt, zum Beispiel „Nein, sie darf direkt vergeben“ auf die Frage, ob sie das darf,
+- die Lösung das Ergebnis von einer Bedingung oder Einordnung abhängig macht und die Antwort diese nirgends nennt oder nur einen der Fälle behandelt. Es genügt, wenn sie irgendwo in der Antwort steht,
+- die Lösung die Frage klar beantwortet und die Antwort sie offenlässt oder für zu ungenau erklärt."""
 JUDGE = JUDGE_CASE + """
-Antworte als JSON: {{"reason": "ein kurzer Satz", "correct": true oder false}}"""
-VERDICTS = ["correct = true", "correct = false"]
-SURELY_RIGHT = 0.9  # a quick verdict counts only from here on; everything else gets three written votes
+Halte zuerst beide Ergebnisse getrennt fest und vergleiche sie erst danach. Antworte als JSON in dieser Reihenfolge:
+{{"solution": "Ja", "Nein", "bedingt" oder "ohne Ja oder Nein", "answer": der erste Satz des Ergebnisses der Antwort, wörtlich abgeschrieben,
+"answer_word": "Ja", "Nein", "offen" oder "ohne Ja oder Nein", nur nach dem Wort, das dort steht, nicht nach dem Sinn,
+"missing": Bedingung oder Fall der Lösung, der das Ergebnis ändert und in der ganzen Antwort nirgends steht, sonst "",
+"reason": "ein kurzer Satz", "correct": true oder false}}"""
+WORKERS = 4  # questions at a time; gateway.py limits the requests themselves
 
 
 FACTS = facts() + "\n" + "\n".join(
@@ -75,11 +82,14 @@ Antwort:
 Antworte als JSON: {{"errors": ["Aussage – was der Text dazu sagt"]}}, bei keinem Fehler {{"errors": []}}"""
 
 
-def ask_json(prompt: str, field: str, max_tokens: int, temperature: float = 0) -> dict:
-    """The judge sometimes rambles until it is cut off; ask again rather than lose the whole run."""
-    for t in (temperature, 0.4, 0.8, 1.0):
+gateway.SUBSTITUTES = False
+
+
+def ask_json(prompt: str, field: str) -> dict:
+    """Asks again if the verdict cannot be read, rather than lose the whole run."""
+    for _ in range(3):
         try:
-            result = chat(prompt, max_tokens, t)
+            result = chat_json(prompt, "judge")
             if field in result:
                 return {"reason": "", **result}
         except ValueError:
@@ -90,21 +100,43 @@ def ask_json(prompt: str, field: str, max_tokens: int, temperature: float = 0) -
 def facts_for(question: str) -> str:
     """Today's amounts would mislead the judge about procedures started under a former wording."""
     former = limits_text(question)
+    if not former and (decided := decide(question)):  # the judge took amounts from memory or misread "below"
+        return f"{FACTS}\nFür den Betrag der Frage per Regel aus dem Gesetz berechnet und richtig, soweit das Gesetz auf den Auftrag anwendbar ist:\n{as_text(decided)}"
     return f"Maßgeblich ist der Tag, an dem das Verfahren eingeleitet wurde:\n{former}\nNur zum Vergleich, heute:\n{FACTS}" if former else FACTS
 
 
+def opposite(gold: str, text: str) -> str:
+    """The judge overlooks "Ergebnis: Nein, sie darf direkt vergeben", so a plain Ja or Nein is compared by rule. "" if it fits or a condition leaves room."""
+    right, said = re.match(r"(Ja|Nein)\b", gold), re.findall(r"Ergebnis:?[\s*]*(Ja|Nein)\b", text)
+    if not right or not said or right[1] == said[-1] or re.search(r"\b(?:wenn|aber|außer|sofern|nur)\b", re.split(r"\.\s", gold)[0]):
+        return ""
+    return f"Lösung {right[1]}, Ergebnis der Antwort {said[-1]}"
+
+
 def judge(fields: dict, quick: bool = True) -> dict:
-    """{"correct", "votes", "reason"}. A clearly right answer is recognised by one token in both option orders, votes is None then."""
-    if quick:
-        try:
-            choice, sure = choose_both(JUDGE_CASE.format(**fields), VERDICTS)
-        except (ValueError, KeyError, IndexError):
-            choice, sure = 1, 0.0
-        if choice == 0 and sure >= SURELY_RIGHT:
-            return {"correct": True, "votes": None, "reason": f"Kurzurteil, {sure:.0%} sicher"}
-    votes = [ask_json(JUDGE.format(**fields), "correct", 800, t) for t in (0, 0.6, 0.6)]  # one vote alone was wrong in about one of 25 verdicts
+    """{"correct", "votes", "reason"}. One clear approval or a contradiction found by rule is enough, votes is None then; everything else gets three votes."""
+    if reason := opposite(fields["gold"], fields["answer"]):
+        return {"correct": False, "votes": None, "reason": reason}
+    votes = [ask_json(JUDGE.format(**fields), "correct")]
+    if quick and votes[0]["correct"] is True and not votes[0].get("missing"):
+        return {"correct": True, "votes": None, "reason": votes[0]["reason"]}
+    votes += [ask_json(JUDGE.format(**fields), "correct") for _ in range(2)]  # one vote alone was wrong in about one of 25 verdicts
     verdict = sorted(votes, key=lambda v: v["correct"] is True)[1]  # right needs two clear votes, an unreadable one (None) does not count as one
     return {"correct": verdict["correct"], "votes": sum(v["correct"] is True for v in votes), "reason": verdict["reason"]}
+
+
+def check_judge(quick: bool) -> None:
+    """How often is the judge itself right? judge_control.json holds answers whose verdict is known."""
+    known = json.loads((ROOT / "benchmarks/judge_control.json").read_text(encoding="utf-8"))["answers"]
+    with ThreadPoolExecutor(WORKERS) as pool:
+        said = list(pool.map(lambda a: judge({"question": a["question"], "gold": a["gold"], "facts": facts_for(a["question"]), "answer": a["answer"]}, quick), known))
+    groups = collections.defaultdict(list)
+    for a, v in zip(known, said):
+        groups[a["kind"]].append((v["correct"] is True) == a["correct"])
+    print("Richter: " + ", ".join(f"{k} {sum(v)}/{len(v)}" for k, v in groups.items()))
+    for a, v in zip(known, said):
+        if (v["correct"] is True) != a["correct"]:
+            print(f"  ✗ {a['kind']}: {a['suite']} {a['id']} {a['question'][:70]} | {v['reason'][:200]}")
 
 
 def has_value(text: str, alternatives: str) -> bool:
@@ -124,8 +156,23 @@ def main() -> int:
     ap.add_argument("--repeat", type=int, default=1, help="ask every question N times")
     ap.add_argument("--quick", action="store_true", help="answer pure amount questions with the fixed text of QMD/quick.py, as the website does")
     ap.add_argument("--full-judge", action="store_true", help="three written votes for every answer, also for clearly right ones")
+    ap.add_argument("--judge-only", metavar="FILE", help="judge the stored answers of this results file again, to compare runs under the same judge; saves nothing")
+    ap.add_argument("--check-judge", action="store_true", help="test the judge on answers with a known verdict; saves nothing")
     ap.add_argument("--think", choices=["on", "off"])
     args = ap.parse_args()
+    if args.check_judge:
+        check_judge(quick=not args.full_judge)
+        return 0
+    if args.judge_only:
+        rows = json.loads(Path(args.judge_only).read_text(encoding="utf-8"))
+        with ThreadPoolExecutor(WORKERS) as pool:
+            again = list(pool.map(lambda r: judge({"question": r["question"], "gold": r["gold"], "facts": facts_for(r["question"]), "answer": r["text"]}, quick=not args.full_judge), rows))
+        right = [r["values"] and v["correct"] is True for r, v in zip(rows, again)]
+        print(f"{Path(args.judge_only).name}: {sum(right)}/{len(rows)} richtig, zuvor {sum(r['ok'] for r in rows)}")
+        for r, v, ok in zip(rows, again, right):
+            if ok != r["ok"] or not ok:
+                print(f"  {'✓' if ok else '✗'} (zuvor {'✓' if r['ok'] else '✗'}) {r['id']} {r['question'][:70]} | {v['reason'][:160]}")
+        return 0
     think = None if args.think is None else args.think == "on"
 
     def one(q: dict) -> dict:
@@ -139,7 +186,7 @@ def main() -> int:
             text = answer(q["question"], hits, assumed, amounts=not args.no_amounts, think=think)
         seconds = time.perf_counter() - t0
         verdict = judge({"question": q["question"], "gold": q["answer"], "facts": facts_for(q["question"]), "answer": text}, quick=not args.full_judge)
-        side = ask_json(SIDE.format(question=q["question"], facts=FACTS, answer=text, context="\n\n".join(f"{h['file']}\n{h.get('body') or ''}"[:9000] for h in hits)), "errors", 1500)["errors"] if args.side else []
+        side = ask_json(SIDE.format(question=q["question"], facts=FACTS, answer=text, context="\n\n".join(f"{h['file']}\n{h.get('body') or ''}"[:9000] for h in hits)), "errors")["errors"] if args.side else []
         values = all(has_value(text, v) for v in q["values"])
         return {**{k: q[k] for k in ("id", "category", "question")}, "gold": q["answer"], "text": text, "seconds": round(seconds, 1), "steps": steps, "plan": planned, **({"quick": True} if fast else {}),
                 "found": not q["section"] or any(h["file"].startswith(q["section"] + " ") or h["file"] == q["section"] or h.get("number") == q["section"] for h in hits),
@@ -153,15 +200,20 @@ def main() -> int:
     partial.write_text("", encoding="utf-8")
 
     def saved(q: dict) -> dict:
-        try:
-            row = one(q)
-        except OSError:  # one request that timed out must not cost the whole run
-            row = one(q)
+        for pause in (30, 60, 120, 240, None):
+            try:
+                row = one(q)
+                break
+            except (OSError, RuntimeError) as e:  # a model or the search was away for a moment, that must not cost the whole run
+                if pause is None:
+                    raise
+                print(f"  … {type(e).__name__}, weiter in {pause} s: {str(e)[:120]}", file=sys.stderr, flush=True)
+                time.sleep(pause)
         with lock, partial.open("a", encoding="utf-8") as f:
             f.write(json.dumps(row, ensure_ascii=False) + "\n")
         return row
 
-    with ThreadPoolExecutor(7) as pool:
+    with ThreadPoolExecutor(WORKERS) as pool:
         rows = list(pool.map(saved, questions))
     if not args.first:
         (ROOT / f"benchmarks/results/{name}.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

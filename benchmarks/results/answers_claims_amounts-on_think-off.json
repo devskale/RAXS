@@ -1,0 +1,1120 @@
+[
+ {
+  "id": 1,
+  "category": "auftragsart",
+  "question": "Die Stadt kauft drei Kehrmaschinen um zusammen 230 000 Euro. Ist das ein Bauauftrag, weil sie auf Baustellen fahren?",
+  "gold": "Nein, der Kauf von Fahrzeugen ist ein Lieferauftrag (§ 6). 230 000 Euro liegen über dem Schwellenwert von 216 000 Euro, also Oberschwellenbereich, eine Direktvergabe ist nicht zulässig.",
+  "text": "## Nein, das ist kein Bauauftrag.\n\nBauaufträge sind laut § 5 BVergG 2018 entgeltliche Verträge, deren Vertragsgegenstand die Ausführung oder gleichzeitige Ausführung und Planung von Bauleistungen im Zusammenhang mit den in Anhang I genannten Tätigkeiten ist, oder die Ausführung eines Bauvorhabens, oder die Erbringung einer Bauleistung durch Dritte gemäß den vom öffentlichen Auftraggeber genannten Erfordernissen, sofern der öffentliche Auftraggeber einen entscheidenden Einfluss auf die Art und Planung des Vorhabens hat [1] [2].\n\nDer Erwerb von Kehrmaschinen ist dagegen ein Vertrag, dessen Gegenstand der Kauf von Waren ist. Das entspricht der Definition eines Lieferauftrags nach § 6 BVergG 2018: \"Lieferaufträge sind entgeltliche Verträge, deren Vertragsgegenstand der Kauf, das Leasing, die Miete, die Pacht oder der Ratenkauf von Waren, mit oder ohne Kaufoption, einschließlich von Nebenarbeiten wie dem Verlegen und der Installation, ist\" [4].\n\nDass die Kehrmaschinen auf Baustellen eingesetzt werden, ändert nichts am Vertragsgegenstand. Ausschlaggebend ist, was der Vertrag zum Inhalt hat – hier der Kauf von Fahrzeugen – und nicht der spätere Einsatzort.\n\n**Einordnung nach Schwellenwerten:** Da die Stadt nicht in Anhang III genannt ist, gilt für Lieferaufträge der Schwellenwert von mindestens 216 000 Euro [8]. Der Gesamtwert von 230 000 Euro erreicht diesen Schwellenwert. Da es sich um die Beschaffung gleichartiger Lieferleistungen in mehreren Losen handelt (drei Kehrmaschinen, zusammen 230 000 Euro), ist gemäß § 15 Abs. 3 der geschätzte Gesamtwert aller Lose als Auftragswert anzusetzen [6]. Der Auftrag liegt damit im Oberschwellenbereich.",
+  "seconds": 52.9,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Bauauftrag Definition Lieferauftrag Abgrenzung",
+    "geschätzter Auftragswert Schwellenwerte Auftragsarten",
+    "Aufteilung Lieferauftrag in mehrere Teile",
+    "Auftragsart Bestimmung bei gemischten Leistungen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 2,
+  "category": "auftragsart",
+  "question": "Unsere Gemeinde lässt den Boden im Turnsaal neu liefern und verlegen, 145 000 Euro. Darf sie direkt vergeben?",
+  "gold": "Es kommt auf die Einordnung an: Ist es ein Lieferauftrag mit Verlegen als Nebenarbeit (§ 6), ist die Direktvergabe nicht zulässig (Grenze 140 000 Euro). Ist es ein Bauauftrag, ist sie zulässig (unter 200 000 Euro).",
+  "text": "## Einleitung\n\nDie Frage betrifft eine Gemeinde als klassische öffentliche Auftraggeberin (2. Teil BVergG 2018). Für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n## Auftragsart und Schwellenbereich\n\nDas Liefern und Verlegen von Boden im Turnsaal ist eine Bauleistung und damit ein **Bauauftrag**. Der geschätzte Auftragswert von 145 000 Euro ist kleiner als der Schwellenwert von 5 404 000 Euro [8] § 12 Abs. 1 Z 4, das Verfahren liegt somit im **Unterschwellenbereich** [8] § 12 Abs. 3.\n\n## Zulässigkeit der Direktvergabe\n\nEine Direktvergabe bei Bauaufträgen ist ausschließlich zulässig, wenn der geschätzte Auftragswert 200 000 Euro nicht erreicht [1] § 46 Abs. 2 Z 1. Der Auftragswert von 145 000 Euro liegt unter dieser Grenze.\n\n**Ergebnis: Ja, die Gemeinde darf direkt vergeben.**\n\n## Bemerkung zu Angeboten\n\nDa der geschätzte Auftragswert von 145 000 Euro 50 000 Euro übersteigt, muss sich die Gemeinde als öffentlicher Auftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern dem nicht sachliche Gründe entgegenstehen [1] § 46 Abs. 4.\n\n## Einordnung der Entscheidung\n\nDer VwGH hat klargestellt, dass eine Direktvergabe auch bei Einholung von Angeboten ein formloses Vergabeverfahren bleibt und das Gesetz weder eine Bekanntmachung noch das Einholen von Angeboten oder unverbindlichen Preisauskünften zwingend vorschreibt (OGH 06.03.2024, 13Os93/23k).",
+  "seconds": 33.9,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Direktvergabe unterhalb der Schwelle Schwellenwerte Bauaufträge",
+    "Auftragswert berechnen Bauleistungen ohne Optionen",
+    "Auftragswertaufteilung Lose zusammenrechnen gleichartige Bauleistungen",
+    "Vergabe unter dem Schwellenwert keine Pflicht Ausschreibung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": false,
+  "votes": 0,
+  "side": [],
+  "reason": "Die Antwort klassifiziert den Auftrag als Bauauftrag und verneint die Notwendigkeit einer anderen Einordnung, während die richtige Lösung zwingend auf die Abgrenzung zwischen Lieferauftrag (mit Nebenarbeit) und Bauauftrag abstellt; bei einer Einordnung als Lieferauftrag wäre die Direktvergabe unzulässig, was die Antwort fälschlicherweise ausschließt.",
+  "ok": false
+ },
+ {
+  "id": 3,
+  "category": "auftragsart",
+  "question": "Die Gemeinde beauftragt ein Büro mit der Bauaufsicht für den Schulbau um 155 000 Euro. Gilt die Grenze für Bauaufträge?",
+  "gold": "Nein, die Bauaufsicht ist eine Dienstleistung. Die Grenze der Direktvergabe ist 140 000 Euro, eine Direktvergabe daher nicht zulässig.",
+  "text": "## Einordnung des Auftrags\n\nDie Gemeinde (klassischer öffentlicher Auftraggeber, 2. Teil BVergG 2018) beauftragt ein Büro mit der **Bauaufsicht**. Bauaufsicht ist eine Planungs- bzw. Überwachungsleistung und keine Bauleistung im Sinne des § 5 Abs. 1 Z 1 bis 3 BVergG 2018, der eine „Ausführung\" oder „Erbringung\" von Bauleistungen verlangt. Der Auftrag ist daher **kein Bauauftrag**, sondern ein **Dienstleistungsauftrag** – auch wenn er in Zusammenhang mit einem Schulbau steht. [1] § 5\n\n## Schwellenwert\n\nFür Dienstleistungsaufträge gilt ein Schwellenwert von **216 000 Euro** (§ 12 Abs. 1 Z 3, da die Gemeinde nicht in Anhang III genannt ist). Der Auftragswert von 155 000 Euro liegt darunter, der Auftrag ist somit ein Unterschwellenbereichsauftrag. [2] § 12 Abs. 1 Z 3\n\n## Gilt die Grenze für Bauaufträge?\n\nDie Grenze für Bauaufträge beträgt 5 404 000 Euro (§ 12 Abs. 1 Z 4). Da es sich bei der Bauaufsicht um keinen Bauauftrag, sondern um einen Dienstleistungsauftrag handelt, ist diese Grenze **nicht** maßgeblich. Maßgeblich ist stattdessen die Grenze für Dienstleistungsaufträge (216 000 Euro).\n\n**Ergebnis: Nein, die Grenze für Bauaufträge gilt nicht, weil die Bauaufsicht kein Bauauftrag im Sinne des § 5 ist.**\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).*",
+  "seconds": 53.2,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Bauaufträge Auftragswert Schwelle Bauaufsicht Bauleitung",
+    "geschätzter Auftragswert Bauaufträge Berechnungsgrundlage Bemessungsgrundlage",
+    "Bauaufsicht Bauleitung Baubegleitung Bauüberwachung Schwellenwerte Auftragswert",
+    "Auftragswert Unterschreitung Schwelle keine Anwendung Vergabekontrollgesetz"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 4,
+  "category": "auftragswert",
+  "question": "Die Marktgemeinde mietet einen Bagger samt Zubehör für zehn Monate um 9 000 Euro im Monat. Welcher Auftragswert gilt?",
+  "gold": "90 000 Euro, die Summe der Entgelte über die Laufzeit (§ 15 Abs. 1 Z 1). Es ist ein Lieferauftrag, die Direktvergabe ist vom Betrag her zulässig.",
+  "text": "## Auftragswert bei Miete eines Baggers\n\nEs handelt sich um einen Mietevertrag (Lieferauftrag im weiteren Sinne) mit befristeter Laufzeit. Für Leasing, Miete, Pacht oder Ratenkauf gilt § 15 Abs. 1 BVergG 2018.\n\n**Berechnung:**\n\nDie Laufzeit beträgt zehn Monate und ist damit „höchstens zwölf Monate\" im Sinne des § 15 Abs. 1 Z 1 BVergG 2018. Als geschätzter Auftragswert ist daher der geschätzte Gesamtbetrag der während der Vertragsdauer voraussichtlich zu leistenden Entgelte anzusetzen:\n\n10 × 9.000 Euro = **90.000 Euro** (ohne Umsatzsteuer, vgl. § 13 Abs. 1).\n\n**Zubehör:** Da das Zubehör zum selben Mietvertrag gehört, ist gemäß § 13 Abs. 1 der geschätzte Gesamtwert aller zum Vorhaben gehörigen Leistungen zu berücksichtigen. Enthält die Miete bereits Zubehör, ist der Gesamtpreis des Mietvertrags maßgeblich.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen.\n\nQuelle: [1] § 15 Abs. 1 Z 1; [5] § 13 Abs. 1.",
+  "seconds": 34.4,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Miete Leasing Pacht Auftragswert geschätzter Auftragswert",
+    "Auftragswert Dauer Miete gesamte Laufzeit Vertragsdauer",
+    "Auftragswert Schwellenwerte Auftragswertberechnung Schwellenwertberechnung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "zusatz": false,
+    "gesamtwert": false
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 5,
+  "category": "lose",
+  "question": "Die Stadt teilt die Schulsanierung in vier Gewerke, jedes um 180 000 Euro. Darf sie jedes Gewerk direkt vergeben?",
+  "gold": "Ja, wenn es echte Lose (Gewerke) sind: Der Gesamtwert von 720 000 Euro liegt unter dem Schwellenwert, dann zählt für die Wahl des Verfahrens der Wert des einzelnen Loses, 180 000 Euro, unter 200 000 Euro (§ 14 Abs. 4).",
+  "text": "## Bauauftrag – Losvergabe oder unsachliche Aufteilung?\n\nDie Stadt ist eine klassische öffentliche Auftraggeberin (2. Teil BVergG 2018); für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).\n\n### Berechnung des geschätzten Auftragswertes\n\nDie vier Gewerke betreffen dasselbe Bauvorhaben (Schulsanierung). Bei einer Losvergabe, bei der jedes Gewerk für sich vergeben wird, ist der kumulierte Wert aller Lose von 720 000 Euro (4 × 180 000 Euro) anzusetzen [10] § 13 Abs. 1 und [4] § 14 Abs. 1. Da dieser kumulierte Wert den Schwellenwert von 5 404 000 Euro für Oberschwellen-Bauaufträge nicht erreicht, gelten die Bestimmungen für das Unterschwellenbereich für alle Lose [4] § 14 Abs. 4. Für die Wahl des Verfahrens gilt als geschätzter Auftragswert der Wert des einzelnen Loses, also 180 000 Euro [4] § 14 Abs. 4.\n\n### Direktvergabe bei echtem Losvergabe\n\nEine Direktvergabe ist bei Bauaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert 200 000 Euro nicht erreicht [1] § 46 Abs. 2 Z 1. Da 180 000 Euro unter 200 000 Euro liegt, ist die Direktvergabe für jedes einzelne Gewerk zulässig. Übersteigt der Auftragswert des einzelnen Gewerks 50 000 Euro, muss sich die Stadt um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern dem nicht sachliche Gründe entgegenstehen [1] § 46 Abs. 4.\n\n**Ergebnis:** Ja, die Stadt darf jedes Gewerk im Wege der Direktvergabe vergeben, sofern die vier Gewerke echte Lose sind, die jeweils gesondert vergeben werden. Sie muss sich dann jedoch um drei Angebote bemühen.\n\n### Unsachliche Aufteilung\n\nTeilt die Stadt die Schulsanierung dagegen nur zum Schein in vier Gewerke auf, um die Schwellenwerte zu unterschreiten, gilt als geschätzter Auftragswert der Gesamtwert von 720 000 Euro [10] § 13 Abs. 1 und Abs. 5. Dieser liegt über 200 000 Euro, sodass die Direktvergabe nicht zulässig wäre [1] § 46 Abs. 2 Z 1.\n\nDas Verbot der Aufteilung gilt für jede Form von Aufteilung, die nicht durch objektive Gründe gerechtfertigt werden kann, und ist streng zu prüfen (VwGH 25.06.2024, Ra 2021/04/0127). Die Aufteilung ist ohne sachliche Rechtfertigung nicht zulässig, nicht nur um die Anwendung der Bestimmungen des BVergG 2018 an sich zu umgehen, sondern auch um in den Genuss von Sonderverfahren mit vereinfachten Regeln zu kommen (VwGH 25.06.2024, Ra 2021/04/0127). Auch eine zeitliche Stückelung, die dazu dient, den Schwellenwert für Direktvergaben zu unterschreiten, stellt eine unzulässige Umgehung dar (LVwG 24.09.2020, LVwG 44.20-1734/2020).\n\n**Ergebnis:** Bei einer unsachlichen Aufteilung ist die Direktvergabe nicht zulässig. Direktvergabe mit vorheriger Bekanntmachung wäre bei 720 000 Euro weiterhin zulässig, da dieser Wert 2 000 000 Euro nicht erreicht [3] § 47 Abs. 2 Z 2.",
+  "seconds": 71.1,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Aufteilung eines Auftrags in mehrere Lose Auftragswert",
+    "Kunststückweise Aufteilung Bauauftrag Verbot",
+    "Auftragswert Schwellenwerte Bau- und Lieferaufträge",
+    "Aufteilung Auftrag um Schwellenwerte zu unterschreiten"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 6,
+  "category": "lose",
+  "question": "Eine Gemeinde vergibt die Reinigung ihrer Schulen in zwei Losen zu 90 000 Euro und 80 000 Euro. Darf sie beide direkt vergeben?",
+  "gold": "Ja, der Gesamtwert von 170 000 Euro liegt unter dem Schwellenwert von 216 000 Euro, also zählt für die Wahl des Verfahrens der Wert des einzelnen Loses (§ 16 Abs. 6), und beide liegen unter 140 000 Euro.",
+  "text": "## Darf die Gemeinde beide Lose direkt vergeben?\n\n**Zulässigkeit der Direktvergabe:** Eine Direktvergabe ist im Unterschwellenbereich zulässig, wenn der geschätzte Auftragswert bei Liefer- und Dienstleistungsaufträgen den Betrag von 140 000 Euro nicht erreicht [2] § 46 Abs. 2 Z 2.\n\n**Berechnung des Auftragswerts:** Die Reinigung der Schulen ist eine Dienstleistung. Da die Lose je für sich vergeben werden, gilt für die Wahl des Verfahrens der Wert des einzelnen Loses als geschätzter Auftragswert [8] § 16 Abs. 6.\n\n**Einzelne Losbeträge:**\n\n- **Los 1 (90 000 Euro):** 90 000 Euro liegt unter 140 000 Euro → Direktvergabe zulässig.\n- **Los 2 (80 000 Euro):** 80 000 Euro liegt unter 140 000 Euro → Direktvergabe zulässig.\n\n**Ergebnis: Ja, die Gemeinde darf beide Lose direkt vergeben**, sofern die Lose nicht lediglich zum Schein geteilt werden. Bei einer unsachlichen Aufteilung, die gerade darauf abzielt, die Anwendung der Vorschriften zu umgehen [10] § 13 Abs. 5, wäre der kumulierte Wert aller Lose (170 000 Euro) maßgeblich – dann läge der Auftragswert über 140 000 Euro und die Direktvergabe wäre nicht zulässig.\n\n**Bemerkung zur Bemühung um drei Angebote:** Da beide Loswerte über 50 000 Euro liegen, muss sich die Gemeinde bei jeder Direktvergabe um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern nicht sachliche Gründe entgegenstehen [2] § 46 Abs. 4.\n\n**Bemerkung zur Losvergabe:** Bei einer Losvergabe hat der Auftraggeber in der Bekanntmachung oder Aufforderung anzugeben, ob Angebote nur für ein Los, für mehrere Lose oder für alle Lose abgegeben werden können [1] § 28 Abs. 3 Z 2.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).",
+  "seconds": 64.4,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Aufteilung eines Auftrags auf mehrere Lose Schwellenwerte",
+    "geschätzter Auftragswert Berechnung mehrerer Lose",
+    "aufgeteilter Auftrag Vergabe ohne Ausschreibung",
+    "Auftragswert unter dem Schwellenwert direkte Vergabe"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 7,
+  "category": "lose",
+  "question": "Unsere Stadt beschafft Laptops in zwei Losen zu je 130 000 Euro. Reicht für jedes Los eine Direktvergabe?",
+  "gold": "Nein, der Gesamtwert von 260 000 Euro erreicht den Schwellenwert von 216 000 Euro, daher gelten für alle Lose die Regeln des Oberschwellenbereichs (§ 15 Abs. 4).",
+  "text": "## Antwort\n\n**Nein, für keines der beiden Lose ist eine Direktvergabe zulässig.**\n\n**Berechnung des geschätzten Auftragswertes:**\n\nDie Stadt beabsichtigt, Laptops in zwei Losen zu je 130 000 Euro zu beschaffen. Da es sich um eine Lieferung gleichartiger Lieferleistungen in mehreren Losen handelt, ist als geschätzter Auftragswert der geschätzte **Gesamtwert aller Lose** anzusetzen, also 260 000 Euro [6] § 15 Abs. 3.\n\n**Zulässigkeit der Direktvergabe:**\n\nEine Direktvergabe ist für öffentliche Auftraggeber ausschließlich zulässig, wenn bei Liefer- und Dienstleistungsaufträgen der geschätzte Auftragswert den Betrag von 140 000 Euro **nicht erreicht** [2] § 46 Abs. 2 Z 2.\n\nDer für die Wahl des Verfahrens maßgebliche geschätzte Auftragswert ist hier jedoch der Gesamtwert aller Lose, nämlich 260 000 Euro [6] § 15 Abs. 3. Dieser übersteigt die Grenze von 140 000 Euro deutlich.\n\n**Ergebnis: Nein**, eine Direktvergabe ist für kein der beiden Lose zulässig, weil der kumulierte Auftragswert aller Lose (260 000 Euro) die Grenze der Zulässigkeit der Direktvergabe (140 000 Euro) übersteigt. Die Aufteilung in zwei einzelne Lose zu je 130 000 Euro ändert daran nichts, weil bei der Berechnung des geschätzten Auftragswertes der Gesamtwert aller Lose heranzuziehen ist.\n\n**Ergänzend** ist festzuhalten, dass auch eine Unterteilung in Lose, die den Zweck verfolgen soll, die Anwendung der vergaberechtlichen Vorschriften zu umgehen, unzulässig ist [9] § 13 Abs. 5.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen [5] § 213.",
+  "seconds": 57.1,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Aufteilung in Lose Schwellenwertberechnung geschätzter Auftragswert",
+    "Auftragswert Lose Summe aller Lose Schwellenwert",
+    "direkte Vergabe Auftragswert Schwellenwert",
+    "direkte Vergabe unterhalb Schwellenwert Voraussetzungen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 8,
+  "category": "direktvergabe",
+  "question": "Bei einer Direktvergabe um 45 000 Euro: Muss die Gemeinde drei Angebote einholen?",
+  "gold": "Nein, die Pflicht, sich um drei Angebote oder Preisauskünfte zu bemühen, gilt erst über 50 000 Euro (§ 46 Abs. 4).",
+  "text": "**Nein.** Nach § 46 Abs. 4 BVergG 2018 besteht die Pflicht, sich um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften zu bemühen, nur, wenn der geschätzte Auftragswert 50 000 Euro übersteigt. Bei einem Auftragswert von 45 000 Euro ist diese Schwelle nicht erreicht, sodass die Pflicht zur Bemühung um drei Angebote nicht greift. [1] § 46 Abs. 4\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n**Direktvergabe:** Fällt der Auftrag unter das BVergG 2018, ist sie bei einem Auftragswert von 45 000 Euro vom Betrag her zulässig (Bauauftrag: unter 200 000 Euro, § 46 Abs. 2 Z 1; Liefer- oder Dienstleistungsauftrag: unter 140 000 Euro, § 46 Abs. 2 Z 2).",
+  "seconds": 54.9,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Direktvergabe unterhalb der Schwelle Angebote einholen",
+    "Auftragswert berechnen Schwellenwerte Schwellenwerteinkauf Vergabeordnung",
+    "Ausnahme von der Angebotseinholung Auftragswert unter Schwelle"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 9,
+  "category": "direktvergabe",
+  "question": "Bis wann muss die Eignung einer Firma feststehen, der die Gemeinde einen Auftrag um 60 000 Euro direkt gibt?",
+  "gold": "Spätestens zum Zeitpunkt des Zuschlages (§ 46 Abs. 3).",
+  "text": "Bei einer Direktvergabe durch eine Gemeinde (klassischer öffentlicher Auftraggeber) über einen Auftrag im Wert von 60 000 Euro ist die Vergabe im Unterschwellenbereich zulässig, da der geschätzte Auftragswert den Betrag von 140 000 Euro nicht erreicht (bei Liefer- und Dienstleistungsaufträgen) bzw. 200 000 Euro nicht erreicht (bei Bauaufträgen).\n\nDie Eignung des erfolgreichen Bieters muss **spätestens zum Zeitpunkt des Zuschlages** vorliegen.\n\nDies ergibt sich aus § 46 Abs. 3 BVergG 2018 [2], der für die Direktvergabe ausdrücklich vorschreibt: „Die Eignung des erfolgreichen Bieters muss spätestens zum Zeitpunkt des Zuschlages vorliegen.\"\n\nDa bei der Direktvergabe die allgemeinen Eignungsbestimmungen der §§ 78 bis 87 BVergG 2018 nicht gelten (§ 46 Abs. 1 [2], vgl. auch [16]), ist der in § 79 Abs. 1 BVergG 2018 [3] geregelte zeitliche Maßstab (etwa Angebotsöffnung oder Teilnahmeantragsfrist) nicht anwendbar. Es gilt allein der vom Gesetz für die Direktvergabe eigens festgelegte Zeitpunkt des Zuschlags.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n**Hinweis:** Diese Antwort stützt sich auch auf eine Auslegung, die nicht juristisch geprüft ist (lean4austrianlaw, L18).",
+  "seconds": 43.0,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Eignung Bieter Prüfung Voraussetzung Auftragsvergabe",
+    "direkte Vergabe Auftragswert Schwellenwert unterschritten",
+    "Eignungs nachweis Unterlagen Unternehmen Vergleichbarkeit"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 10,
+  "category": "direktvergabe",
+  "question": "Die Tischlerei ist in Liquidation. Darf ihr die Stadt trotzdem Regale um 30 000 Euro direkt abkaufen?",
+  "gold": "Ja, bei der Direktvergabe ist das möglich, wenn die Leistungsfähigkeit der Firma dafür ausreicht (§ 46 Abs. 3).",
+  "text": "Die Stadt ist eine klassische öffentliche Auftraggeberin (2. Teil BVergG 2018); für Sektorenauftraggeber gelten eigene Bestimmungen.\n\nDer geschätzte Auftragswert von 30 000 Euro liegt bei einem Lieferauftrag unter der Grenze von 140 000 Euro für die Direktvergabe [1] § 46 Abs. 2 Z 2. Die Direktvergabe ist somit nach Auftragswert zulässig.\n\nWas die Liquidation des Unternehmers betrifft, sieht § 46 Abs. 3 BVergG 2018 vor, dass die Eignung des erfolgreichen Bieters spätestens zum Zeitpunkt des Zuschlags vorliegen muss. Für Unternehmer, die sich in Liquidation befinden, kann jedoch eine Auftragsvergabe im Wege der Direktvergabe erfolgen, wenn ihre Leistungsfähigkeit dazu hinreicht [1] § 46 Abs. 3.\n\nDa 30 000 Euro zudem unter 50 000 Euro liegen, ist die Stadt auch nicht verpflichtet, sich um drei Angebote oder unverbindliche Preisauskünfte zu bemühen [1] § 46 Abs. 4.\n\n**Ergebnis: Ja, die Stadt darf der Tischlerei in Liquidation Regale um 30 000 Euro direkt abkaufen, sofern ihre Leistungsfähigkeit für die Erbringung der Lieferung hinreicht [1] § 46 Abs. 3.**",
+  "seconds": 43.8,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "direkte Vergabe Auftragswert unterhalb Schwellenwert",
+    "Auftragsvergabe ohne Ausschreibung Ausnahmen",
+    "direkte Vergabe Auftragswert untere Wertgrenze"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 11,
+  "category": "direktvergabe",
+  "question": "Muss die Gemeinde eine Direktvergabe um 70 000 Euro dokumentieren?",
+  "gold": "Ja: Gegenstand und Wert des Auftrags, Name des Auftragnehmers, eingeholte Angebote oder Preisauskünfte und, wenn der Aufwand vertretbar ist, die Prüfung der Preisangemessenheit (§ 46 Abs. 5).",
+  "text": "Ja, die Gemeinde muss die Direktvergabe dokumentieren.\n\n**Dokumentationspflichten bei der Direktvergabe:**\n\nNach § 46 Abs. 5 BVergG 2018 sind die bei der Durchführung einer Direktvergabe gegebenenfalls eingeholten Angebote oder unverbindlichen Preisauskünfte sowie das Vorgehen gemäß Abs. 4 (Bemühung um drei Angebote) entsprechend zu dokumentieren. Überdies hat der öffentliche Auftraggeber den Gegenstand und Wert des vergebenen Auftrages, den Namen des Auftragnehmers sowie, sofern der Dokumentationsaufwand wirtschaftlich vertretbar ist, die Prüfung der Preisangemessenheit zu dokumentieren [1] § 46 Abs. 5.\n\nDa der geschätzte Auftragswert von 70 000 Euro größer als 50 000 Euro ist, musste sich die Gemeinde zudem um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern dem nicht sachliche Gründe entgegenstehen. Dieses Vorgehen ist ebenfalls zu dokumentieren [1] § 46 Abs. 4 und Abs. 5.\n\n**Allgemeine Dokumentationspflicht:**\n\nZusätzlich gilt nach § 49 Abs. 1 BVergG 2018 die allgemeine Pflicht, alle wesentlichen Entscheidungen und Vorgänge im Zusammenhang mit einem Vergabeverfahren so ausreichend zu dokumentieren, dass sie nachvollzogen werden können. Die Dokumentation ist für mindestens drei Jahre ab Zuschlagserteilung aufzubewahren [6] § 49 Abs. 1.\n\n**Vergabevermerk:**\n\nIm Unterschwellenbereich kann der öffentliche Auftraggeber zwar von der Erstellung eines Vergabevermerkes Abstand nehmen, sofern die Angaben ohne großen Aufwand aus der Vergabedokumentation ersichtlich sind [8] § 147 Abs. 5. Die Dokumentationspflichten nach § 46 Abs. 5 und § 49 Abs. 1 bleiben davon jedoch unberührt.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen (§ 213 BVergG 2018).\n\n**Direktvergabe:** Fällt der Auftrag unter das BVergG 2018, ist sie bei einem Auftragswert von 70 000 Euro vom Betrag her zulässig (Bauauftrag: unter 200 000 Euro, § 46 Abs. 2 Z 1; Liefer- oder Dienstleistungsauftrag: unter 140 000 Euro, § 46 Abs. 2 Z 2).",
+  "seconds": 39.5,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftragswertberechnung bei Direktvergabe ohne Ausschreibung",
+    "Dokumentationspflicht Aufträge unterhalb Schwellenwert",
+    "Aufzeichnung Vergabeakt Auftragserteilung ohne Wettbewerb",
+    "Berichterstattung Mindestanforderungen Auftragsdokumentation"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 12,
+  "category": "zweiter teil",
+  "question": "Die Stadt schließt eine Gebäudeversicherung ab, 170 000 Euro Prämie. Ist das ein Finanzgeschäft außerhalb des Gesetzes?",
+  "gold": "Nein, eine Versicherung ist ein Dienstleistungsauftrag, Auftragswert ist die Prämie (§ 16 Abs. 1 Z 1). Die Direktvergabe ist bei 170 000 Euro nicht zulässig.",
+  "text": "## Antwort\n\nDie Frage, ob es sich um ein Finanzgeschäft handelt, das außerhalb des BVergG 2018 liegt, ist anhand der vorliegenden Dokumente nicht eindeutig klärbar. Es kommen zwei Lesarten in Betracht:\n\n**1. Versicherungsleistung als Dienstleistungsauftrag (§ 16 Abs. 1 Z 1):**\n§ 16 Abs. 1 Z 1 BVergG 2018 nennt ausdrücklich Versicherungsleistungen und setzt für deren Bewertung die Versicherungsprämie als geschätzten Auftragswert an [1] § 16 Abs. 1 Z 1]. Das Gesetz sieht also vor, Versicherungsleistungen als Dienstleistungsaufträge zu behandeln.\n\n**2. Ausgenommene Finanzdienstleistungen (§ 9 Abs. 1 Z 14):**\n§ 9 Abs. 1 Z 14 BVergG 2018 nimmt „Aufträge über Finanzdienstleistungen im Zusammenhang mit der Ausgabe, dem Verkauf, dem Ankauf oder der Übertragung von Wertpapieren oder anderen Finanzinstrumenten im Sinne des § 1 Z 5, 7 und 8 des Wertpapieraufsichtsgesetzes 2018\" vom Geltungsbereich aus [4] § 9 Abs. 1 Z 14]. Ob eine Gebäudeversicherung als „Finanzinstrument\" im Sinne dieser Bestimmung gilt, ist den Dokumenten nicht zu entnehmen.\n\n**Ergebnis:** Die Frage ist zu ungenau, weil nicht erkennbar ist, ob die Stadt eine gewöhnliche Sachversicherung (Gebäudeversicherung) oder ein Finanzinstrument im Sinne des § 9 Abs. 1 Z 14 BVergG 2018 meint. Bei einer gewöhnlichen Gebäudeversicherung wäre dies ein Dienstleistungsauftrag (Versicherungsleistung gemäß § 16 Abs. 1 Z 1). Ob § 9 Abs. 1 Z 14 eingreift, lässt sich anhand der Dokumente nicht entscheiden.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.\n\n**Direktvergabe:** Fällt der Auftrag unter das BVergG 2018, ist sie bei einem Auftragswert von 170 000 Euro vom Betrag her nicht zulässig (Liefer- oder Dienstleistungsauftrag: unter 140 000 Euro, § 46 Abs. 2 Z 2).",
+  "seconds": 55.5,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Finanzgeschäfte sind Vergaben von nicht anwendbar",
+    "Versicherungsverträge sind keine Dienstleistungsaufträge",
+    "Begriffsbestimmung Finanzgeschäfte Geldkreditversicherung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": false,
+  "votes": 0,
+  "side": [],
+  "reason": "Die Antwort widerspricht sich im Ergebnis: Sie stellt zunächst fest, dass die Frage nicht eindeutig klärbar sei und § 9 Abs. 1 Z 14 nicht auszuschließen sei, um dann aber abschließend zu behaupten, die Direktvergabe sei bei 170.000 Euro nicht zulässig. Die richtige Lösung lautet eindeutig 'Nein' (es ist kein Finanzgeschäft außerhalb des Gesetzes, sondern ein Dienstleistungsauftrag).",
+  "ok": false
+ },
+ {
+  "id": 13,
+  "category": "zweiter teil",
+  "question": "Fällt der Kauf einer gebrauchten Drehleiter um 160 000 Euro für die Gemeinde unter eine Ausnahme, weil sie gebraucht ist?",
+  "gold": "Nein, dass eine Ware gebraucht ist, ist keine Ausnahme. Es ist ein Lieferauftrag, die Direktvergabe ist bei 160 000 Euro nicht zulässig.",
+  "text": "Der Kauf einer gebrauchten Drehleiter um 160 000 Euro ist ein Lieferauftrag. Der geschätzte Auftragswert von 160 000 Euro liegt unter dem für alle übrigen Lieferaufträge (Auftraggeber nicht in Anhang III) geltenden Schwellenwert von 216 000 Euro, sodass das Verfahren im Unterschwellenbereich liegt [6] § 12 Abs. 1 Z 3 und Abs. 3. Der Umstand, dass die Ware gebraucht ist, wird in den vorliegenden Dokumenten nicht als eigener Ausnahmegrund vom Geltungsbereich des BVergG 2018 behandelt. § 9 Abs. 1 BVergG 2018 zählt die ausgenommenen Vergabeverfahren abschließend auf, und eine Ausnahme wegen Gebrauchtware ist dort nicht enthalten [1] § 9 Abs. 1. Die Ausnahmen vom Geltungsbereich sind zudem eng auszulegen (VwGH 16.12.2022, Ro 2021/04/0017).\n\nErgebnis: Nein, der Gebrauchtheitsgrad führt nicht zu einer Ausnahme vom Geltungsbereich des BVergG 2018. Das Verfahren ist als Unterschwellenvergabe durchzuführen.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).\n\n**Direktvergabe:** Fällt der Auftrag unter das BVergG 2018, ist sie bei einem Auftragswert von 160 000 Euro vom Betrag her nicht zulässig (Liefer- oder Dienstleistungsauftrag: unter 140 000 Euro, § 46 Abs. 2 Z 2).",
+  "seconds": 31.2,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftragswert Schätzung gebrauchte Waren Auftragsgegenstand",
+    "Ausnahme gebraucht herabgesetzt wiederverwendet Beschaffung",
+    "Ausnahme Auftragswert Unterschreitung Schwellenwert Gemeinde"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 14,
+  "category": "zweiter teil",
+  "question": "Die Gemeinde lässt ihre Homepage von einem Einzelunternehmer betreuen, 150 000 Euro für drei Jahre. Ist das ein Dienstvertrag und deshalb ausgenommen?",
+  "gold": "Nein, der Auftrag ist nicht ausgenommen, das BVergG 2018 gilt: Ein selbständiger Unternehmer erbringt eine Dienstleistung, das ist kein Arbeitsvertrag. Die Direktvergabe ist bei 150 000 Euro nicht zulässig.",
+  "text": "Die Gemeinde ist ein klassischer öffentlicher Auftraggeber; für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n**Auftragsart:** Die Homepagebetreuung ist ein entgeltlicher Vertrag, der keine Bau- oder Lieferaufträge sind, und damit ein Dienstleistungsauftrag [1] § 7.\n\n**Ausnahme „nichtwirtschaftliche Dienstleistungen von allgemeinem Interesse\":** § 9 Abs. 1 Z 18 BVergG 2018 nimmt Dienstleistungsaufträge über nichtwirtschaftliche Dienstleistungen von allgemeinem Interesse vom Geltungsbereich aus [3] § 9 Abs. 1 Z 18. Ob die Betreuung einer Homepage einer Gemeinde unter diese Ausnahme fällt, ist in den Dokumenten nicht geregelt. Die Ausnahme ist eng auszulegen [12] VwGH 01.02.2024, Ro 2020/04/0020. Ein Rechtssatz, der gerade die Homepagebetreuung einer Gemeinde als nichtwirtschaftliche Dienstleistung von allgemeinem Interesse einordnet, liegt nicht vor.\n\n**Ergebnis:** Nein, die Homepagebetreuung ist deshalb nicht automatisch ausgenommen. Zwar liegt ein Dienstleistungsauftrag vor, doch die Ausnahme des § 9 Abs. 1 Z 18 setzt voraus, dass es sich um eine nichtwirtschaftliche Dienstleistung von allgemeinem Interesse handelt. Ob das bei einer Homepagebetreuung zutrifft, ist in den Dokumenten nicht beantwortet. Ohne diese Qualifikation unterliegt der Auftrag dem BVergG 2018.\n\n**Einschlägig ist zudem:** Bei 150 000 Euro für drei Jahre und einer nicht in Anhang III genannten Auftraggeberin (Gemeinde) liegt ein Unterschwellenbereichsauftrag vor (150 000 Euro ist kleiner als der Schwellenwert 216 000 Euro, § 12 Abs. 1 Z 3). Die Direktvergabe ist nicht zulässig, weil der geschätzte Auftragswert von 150 000 Euro den in § 12 Abs. 1 Z 1 genannten Betrag von 140 000 Euro erreicht [10] § 46 Abs. 2 Z 2. Direktvergabe mit vorheriger Bekanntmachung ist nicht zulässig, weil der Auftragswert den Grenzbetrag von 140 000 Euro erreicht [10] § 46 Abs. 2 Z 2.",
+  "seconds": 53.5,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Diensteleistungen im Sinne dieses Bundesgesetzes",
+    "ausgenommen Dienstleistungen bestimmte Kategorien Aufträge",
+    "Auftragswert Schwellenwerte Dienstleistungen Nichtauftragswerte",
+    "geschätzter Auftragswert Dienstleistungsaufträge Berechnung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": false,
+  "votes": 0,
+  "side": [],
+  "reason": "Die Antwort verweist fälschlicherweise auf § 12 Abs. 1 Z 1 (Anhang III, 140.000 Euro) als Begründung für die Nichtzulässigkeit der Direktvergabe, obwohl für Gemeinden (nicht in Anhang III) § 12 Abs. 1 Z 3 (216.000 Euro) gilt und die Direktvergabegrenze von 140.000 Euro aus § 46 Abs. 2 Z 2 stammt.",
+  "ok": false
+ },
+ {
+  "id": 15,
+  "category": "zweiter teil",
+  "question": "Liegt ein Lieferauftrag der Stadt um 215 000 Euro noch im Unterschwellenbereich, und was heißt das für die Direktvergabe?",
+  "gold": "Ja, der Schwellenwert ist 216 000 Euro. Die Direktvergabe ist trotzdem nicht zulässig, ihre Grenze ist 140 000 Euro.",
+  "text": "## Unterschwellenbereich\n\nDer geschätzte Auftragswert von 215 000 Euro liegt für einen Lieferauftrag einer Stadt (nicht in Anhang III genannt) unter dem Schwellenwert von mindestens 216 000 Euro nach § 12 Abs. 1 Z 3 BVergG 2018. Damit wird der Oberschwellenbereich nicht erreicht, und das Verfahren erfolgt im Unterschwellenbereich (§ 12 Abs. 3 BVergG 2018) [3].\n\n## Direktvergabe\n\nEine Direktvergabe ist für öffentliche Auftraggeber bei Liefer- und Dienstleistungsaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert 140 000 Euro nicht erreicht (§ 46 Abs. 2 Z 2 BVergG 2018) [1]. Der Auftragswert von 215 000 Euro übersteigt diese Grenze deutlich.\n\n**Ergebnis: Die Direktvergabe ist für diesen Auftrag nicht zulässig.**\n\n## Direktvergabe mit vorheriger Bekanntmachung\n\nAuch die Direktvergabe mit vorheriger Bekanntmachung ist bei Liefer- und Dienstleistungsaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert 140 000 Euro nicht erreicht (§ 47 Abs. 2 Z 1 BVergG 2018) [2]. Auch hier übersteigt der Wert von 215 000 Euro diese Grenze.\n\n**Ergebnis: Die Direktvergabe mit vorheriger Bekanntmachung ist für diesen Auftrag nicht zulässig.**\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).*",
+  "seconds": 29.2,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Untergrenze Schwellenwerte für Lieferaufträge Bundesvergabegesetz",
+    "Auftragswert berechnen bei Lieferaufträgen mit Optionen",
+    "Direktvergabe ohne Ausschreibung Unterschwellenbereich Voraussetzungen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 16,
+  "category": "grenzfall",
+  "question": "Eine Direktvergabe mit vorheriger Bekanntmachung bei einem Bauauftrag um 2 Millionen Euro: Darf die Gemeinde das?",
+  "gold": "Nein, der Auftragswert darf 2 000 000 Euro nicht erreichen, genau 2 Millionen sind schon zu viel (§ 47 Abs. 2 Z 2).",
+  "text": "## Direktvergabe mit vorheriger Bekanntmachung bei einem Bauauftrag um 2 Millionen Euro – Gemeinde als öffentlicher Auftraggeber\n\n**Regel:** Nach § 47 Abs. 2 Z 2 BVergG 2018 ist eine Direktvergabe mit vorheriger Bekanntmachung bei Bauaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert **2 000 000 Euro nicht erreicht** [1 § 47 Abs. 2 Z 2].\n\n**Vergleich:** Der Auftragswert in der Frage beträgt **genau 2 000 000 Euro**. Die Formulierung „nicht erreicht\" bedeutet, dass ein gleich hoher Wert bereits **zu hoch** ist.\n\n**Ergebnis:** Nein, die Gemeinde darf eine Direktvergabe mit vorheriger Bekanntmachung bei diesem Bauauftrag nicht vergeben. Der Auftragswert von genau 2 000 000 Euro erreicht die Grenze von 2 000 000 Euro und überschreitet damit die Zulässigkeitsvoraussetzung des § 47 Abs. 2 Z 2 BVergG 2018.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen (vgl. § 214 BVergG 2018) [5].\n\n**Direktvergabe:** Fällt der Auftrag unter das BVergG 2018, ist sie bei einem Auftragswert von 2 000 000 Euro vom Betrag her nicht zulässig (Bauauftrag: unter 200 000 Euro, § 46 Abs. 2 Z 1).",
+  "seconds": 33.9,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Direktvergabe Bauaufträge Voraussetzungen",
+    "vorherige Bekanntmachung bei Direktvergabe",
+    "Schwellenwerte Bauaufträge Bundesvergabegesetz 2018",
+    "Ausnahmen Direktvergabe ohne Ausschreibung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 17,
+  "category": "grenzfall",
+  "question": "Lieferauftrag einer Gemeinde um genau 216 000 Euro: Oberschwellenbereich oder nicht?",
+  "gold": "Ja, Oberschwellenbereich, denn der Schwellenwert ist erreicht (§ 12 Abs. 1 Z 3).",
+  "text": "## Oberschwellenbereich\n\nEine Gemeinde ist kein in Anhang III genannter zentraler öffentlicher Auftraggeber. Für Lieferaufträge, die von Auftraggebern außerhalb von Anhang III vergeben werden, liegt der Oberschwellenbereich vor, wenn der geschätzte Auftragswert mindestens 216 000 Euro beträgt [1] § 12 Abs. 1 Z 3.\n\nDer Auftragswert von genau 216 000 Euro erreicht diesen Schwellenwert. Da „mindestens\" bedeutet, dass ein genau gleicher Wert genügt, liegt ein Lieferauftrag im Oberschwellenbereich vor.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).\n\n**Direktvergabe:** Fällt der Auftrag unter das BVergG 2018, ist sie bei einem Auftragswert von 216 000 Euro vom Betrag her nicht zulässig (Liefer- oder Dienstleistungsauftrag: unter 140 000 Euro, § 46 Abs. 2 Z 2).",
+  "seconds": 30.1,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Schwellenwerte Auftragswerte Lieferaufträge Gemeinde",
+    "Auftragswert Schwellenwert Berechnung Lieferaufträge",
+    "Auftragswert aufgeschlüsselt in Einzelpositionen",
+    "Auftragswert Schwellenwert Überschreitung Auftragsart"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 18,
+  "category": "grenzfall",
+  "question": "Ein Sektorenauftraggeber kauft Ersatzteile um 145 000 Euro. Darf er direkt vergeben?",
+  "gold": "Ja, für Sektorenauftraggeber liegt die Grenze bei Liefer- und Dienstleistungsaufträgen bei 150 000 Euro (§ 213 Abs. 2 Z 2).",
+  "text": "## Direktvergabe bei Ersatzteilbeschaffung über 145 000 Euro durch einen Sektorenauftraggeber\n\n**Einordnung des Auftrags:**\n\nDie Ersatzteile stellen einen Lieferauftrag dar. Der geschätzte Auftragswert von 145 000 Euro liegt unter dem Schwellenwert von 432 000 Euro für Lieferaufträge von Sektorenauftraggebern (§ 185 Abs. 1 Z 2 [1]), sodass das Verfahren in den Unterschwellenbereich fällt.\n\n**Prüfung der Direktvergabe:**\n\nDie Direktvergabe ist ausschließlich zulässig, wenn bei Liefer- und Dienstleistungsaufträgen der geschätzte Auftragswert 150 000 Euro nicht erreicht (§ 213 Abs. 2 Z 2 [1]). 145 000 Euro ist ein gleich hoher Wert wie 150 000 Euro nicht – es ist weniger. Die Wertgrenge ist damit eingehalten.\n\n**Ergebnis: Ja, der Sektorenauftraggeber darf direkt vergeben.** Der Auftragswert von 145 000 Euro erreicht die Grenze von 150 000 Euro für Lieferaufträge nicht (§ 213 Abs. 2 Z 2 [1]).\n\n**Ergänzende Pflichten bei dieser Direktvergabe:**\n\nDa der Auftragswert von 145 000 Euro den Betrag von 50 000 Euro übersteigt, muss sich der Sektorenauftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern dem nicht sachliche Gründe entgegenstehen (§ 213 Abs. 4 [1]). Die Eignung des erfolgreichen Bieters muss spätestens zum Zeitpunkt des Zuschlages vorliegen (§ 213 Abs. 3 [1]). Die eingeholten Angebote, das Vorgehen gemäß Abs. 4 sowie den Gegenstand und Wert des Auftrages und den Namen des Auftragnehmers ist zu dokumentieren (§ 213 Abs. 5 [1]).",
+  "seconds": 30.2,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Sektorenauftraggeber Direktvergabe ohne Ausschreibung",
+    "Auftragswertberechnung Schwellenwert Sektorenauftrag Ersatzteile",
+    "Auftragswerte Sektoren Berechnung geschätzter Auftragswert",
+    "Sektorenauftraggeber Auftragsvergabe unterhalb Schwellenwert conditions"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 19,
+  "category": "grenzfall",
+  "question": "Die Gemeinde hat Malerarbeiten um 195 000 Euro geschätzt, das beste Angebot lautet auf 205 000 Euro. Macht das die Direktvergabe unzulässig?",
+  "gold": "Nicht automatisch. Maßgeblich ist der sachkundig geschätzte Auftragswert bei Einleitung des Verfahrens (§ 13 Abs. 3), 195 000 Euro liegen unter 200 000 Euro.",
+  "text": "## Zulässigkeit der Direktvergabe bei Bauaufträgen\n\n**Relevante Auftragsart:** Malerarbeiten sind Bauarbeiten.\n\n**Maßgebliche Grenze:** Für die Direktvergabe bei Bauaufträgen ist der geschätzte Auftragswert maßgeblich, nicht das tatsächliche oder beste Angebot. Eine Direktvergabe ist bei Bauaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert 200 000 Euro nicht erreicht [1] § 46 Abs. 2 Z 1.\n\n**Vergleich:** Die Gemeinde hat den Auftragswert auf 195 000 Euro geschätzt. Dieser Wert liegt unter der Grenze von 200 000 Euro. Der Umstand, dass das beste Angebot auf 205 000 Euro lautet, ist für die Zulässigkeit der Direktvergabe unbeachtlich, weil § 46 Abs. 2 Z 1 ausschließlich auf den **geschätzten** Auftragswert abstellt.\n\n**Ergebnis: Nein,** das höhere Angebot macht die Direktvergabe nicht unzulässig. Maßgeblich ist allein der geschätzte Auftragswert von 195 000 Euro, der die Grenze von 200 000 Euro für Bauaufträge nicht erreicht [1] § 46 Abs. 2 Z 1.\n\n**Ergänzung:** Da der geschätzte Auftragswert 50 000 Euro übersteigt, hätte sich die Gemeinde allerdings um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften zu bemühen, sofern dem nicht sachliche Gründe entgegenstehen [1] § 46 Abs. 4. Zudem muss die Eignung des erfolgreichen Bieters spätestens zum Zeitpunkt des Zuschlages vorliegen [1] § 46 Abs. 3.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen [5] § 213.",
+  "seconds": 29.9,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Schwellenwerte für Dienstleistungen lokale Versorgungsunternehmen",
+    "geschätzter Auftragswert Bemessungsgrundlage Auftragswertberechnung",
+    "Direktvergabe Dienstleistungen bis zu welchem Auftragswert",
+    "Bindung an geschätzten Auftragswert Angebot über Schätzung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 20,
+  "category": "auftragswert",
+  "question": "Eine Stadt will den Sicherheitsdienst im Rathaus unbefristet um 3 000 Euro im Monat vergeben. Ist die Direktvergabe möglich?",
+  "gold": "Der Auftragswert ist das 48fache Monatsentgelt, 144 000 Euro (§ 16 Abs. 2 Z 2). Die Grenze von 140 000 Euro ist überschritten. Nur wenn der Sicherheitsdienst eine besondere Dienstleistung nach Anhang XVI ist, gilt die höhere Grenze von 200 000 Euro und die Direktvergabe ist zulässig.",
+  "text": "## Einordnung der Leistung\n\nBewachungsdienste sind eine der in Anhang XVI genannten Dienstleistungsarten. Der Sicherheitsdienst ist daher als besondere Dienstleistung nach Anhang XVI einzustufen, sodass die höheren Grenzen des § 151 Abs. 6 BVergG 2018 gelten und nicht die allgemeinen Grenzen der Direktvergabe [4] § 151 Abs. 6.\n\n## Geschätzter Auftragswert\n\nDer geschätzte Auftragswert beträgt 144 000 Euro, berechnet als 48 × 3 000 Euro Monatsentgelt bei einem unbefristeten Dienstleistungsauftrag [7] § 16 Abs. 2 Z 2.\n\n## Schwellenwert und Zulässigkeit der Direktvergabe\n\n144 000 Euro liegt unter dem Schwellenwert von 750 000 Euro für besondere Dienstleistungsaufträge nach Anhang XVI, daher liegt der Unterschwellenbereich vor [8] § 12 Abs. 1 Z 2.\n\nIm Unterschwellenbereich ist eine Direktvergabe bei besonderen Dienstleistungsaufträgen bis zu einem geschätzten Auftragswert von 200 000 Euro zulässig [4] § 151 Abs. 6. Der geschätzte Auftragswert von 144 000 Euro liegt unter dieser Grenze.\n\n**Ergebnis: Ja, die Direktvergabe ist möglich.** Der Auftragswert von 144 000 Euro bleibt unter der Grenze von 200 000 Euro für die Direktvergabe besonderer Dienstleistungsaufträge.\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).*",
+  "seconds": 45.0,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "direkte Vergabe Dienstleistungen ohne Ausschreibung Voraussetzungen",
+    "Auftragswert laufende Dienstleistungen monatlich multiplizieren geschätzter Auftragswert",
+    "Auftragswert unterhalb des Schwellenwerts keine Ausschreibungspflicht",
+    "Sicherheitsdienst unter dem Schwellenwert Schwellenwerte für Dienstleistungen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "anhang16": false
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": false,
+  "votes": 1,
+  "side": [],
+  "reason": "Die Antwort klassifiziert den Sicherheitsdienst pauschal als besondere Dienstleistung nach Anhang XVI und verneint damit die in der Lösung geforderte Abgrenzung (ob es sich um eine solche handelt oder nicht), was zu einer unvollständigen und bedingungslosen Bestätigung führt, während die Lösung korrekt auf die Bedingung abhebt.",
+  "ok": false
+ },
+ {
+  "id": 1,
+  "category": "auftragsart",
+  "question": "Die Stadt kauft drei Kehrmaschinen um zusammen 230 000 Euro. Ist das ein Bauauftrag, weil sie auf Baustellen fahren?",
+  "gold": "Nein, der Kauf von Fahrzeugen ist ein Lieferauftrag (§ 6). 230 000 Euro liegen über dem Schwellenwert von 216 000 Euro, also Oberschwellenbereich, eine Direktvergabe ist nicht zulässig.",
+  "text": "Nein, das ist kein Bauauftrag.\n\nBauaufträge sind entgeltliche Verträge, deren Vertragsgegenstand die Ausführung oder Planung von Bauleistungen im Zusammenhang mit den in Anhang I genannten Tätigkeiten ist, oder die Ausführung eines Bauvorhabens, oder die Erbringung einer Bauleistung durch Dritte mit entscheidendem Einfluss des öffentlichen Auftraggebers auf die Art und Planung des Vorhabens [1] § 5 Z 1 bis 3.\n\nDer Erwerb von Kehrmaschinen ist kein Erwerb von Bauleistungen im Sinne des § 5. Anhang I (bzw. Anl. 1) listet die einschlägigen Bautätigkeiten auf, etwa Hoch- und Tiefbau, Bauinstallation oder Sonstiger Ausbau [2] Anl. 1. Der Kauf von Fahrzeugen ist dort nicht aufgeführt.\n\nDer Vertragsgegenstand – der Kauf von Waren – entspricht vielmehr dem Begriff der Lieferaufträge, die laut § 6 den Kauf von Waren umfassen [4] § 6.\n\nErgebnis: Nein, der Kauf von drei Kehrmaschinen ist kein Bauauftrag, sondern ein Lieferauftrag.",
+  "seconds": 48.0,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Abgrenzung Bauleistungen und Lieferleistungen im Bundesvergabegesetz",
+    "Auftragsart Lieferauftrag Definition und Beispiele",
+    "Auftragswert Berechnung bei wiederkehrenden Lieferleistungen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 2,
+  "category": "auftragsart",
+  "question": "Unsere Gemeinde lässt den Boden im Turnsaal neu liefern und verlegen, 145 000 Euro. Darf sie direkt vergeben?",
+  "gold": "Es kommt auf die Einordnung an: Ist es ein Lieferauftrag mit Verlegen als Nebenarbeit (§ 6), ist die Direktvergabe nicht zulässig (Grenze 140 000 Euro). Ist es ein Bauauftrag, ist sie zulässig (unter 200 000 Euro).",
+  "text": "## Einordnung des Auftrags\n\nDer Auftrag – Lieferung und Verlegen eines Bodenbelags im Turnsaal – ist als **Bauauftrag** zu qualifizieren, da die Verlegearbeiten mit den zu liefernden Waren untrennbar verbunden sind. Der geschätzte Auftragswert von 145 000 Euro liegt unter dem Schwellenwert von 5 404 000 Euro für Bauaufträge [7] § 12 Abs. 1 Z 4, sodass das Vergabeverfahren im **Unterschwellenbereich** stattfindet.\n\n## Zulässigkeit der Direktvergabe\n\nIm Unterschwellenbereich ist eine Direktvergabe bei Bauaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert **200 000 Euro nicht erreicht** [1] § 46 Abs. 2 Z 1. Der Auftragswert von 145 000 Euro liegt unter dieser Grenze.\n\n**Ergebnis: Ja, die Gemeinde darf direkt vergeben.**\n\n## Weitere Pflichten\n\nDa der Auftragswert von 145 000 Euro **über 50 000 Euro** liegt, muss sich die Gemeinde als öffentlicher Auftraggeber um die Einholung von **zumindest drei Angeboten oder unverbindlichen Preisauskünften** bemühen, sofern dem nicht sachliche Gründe entgegenstehen [1] § 46 Abs. 4. Die eingeholten Angebote sowie das Vorgehen sind entsprechend zu **dokumentieren**, ebenso Gegenstand, Wert des Auftrags und Name des Auftragnehmers [1] § 46 Abs. 5.\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).*",
+  "seconds": 34.4,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Direktvergabe unteren Schwellenwert Bauaufträge Wertuntergrenze",
+    "Auftragswert berechnen Schwellenwerte unterste Schwelle Bauarbeiten",
+    "Auftragsvergabe Bauaufträge Gemeinde Schwellenwert überschritten",
+    "Auftragswert aufgeteilt Lose Loseauftrag Wertgrenze berechnen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": false,
+  "votes": 0,
+  "side": [],
+  "reason": "Die Antwort klassifiziert den Auftrag pauschal als Bauauftrag und verkennt die in der Lösung geforderte Differenzierung: Bei Einordnung als Lieferauftrag mit Verlegen als Nebenarbeit wäre die Direktvergabe wegen Überschreitung der 140.000-Euro-Grenze nicht zulässig, was die Antwort fälschlicherweise ausschließt.",
+  "ok": false
+ },
+ {
+  "id": 3,
+  "category": "auftragsart",
+  "question": "Die Gemeinde beauftragt ein Büro mit der Bauaufsicht für den Schulbau um 155 000 Euro. Gilt die Grenze für Bauaufträge?",
+  "gold": "Nein, die Bauaufsicht ist eine Dienstleistung. Die Grenze der Direktvergabe ist 140 000 Euro, eine Direktvergabe daher nicht zulässig.",
+  "text": "## Einordnung des Auftrags\n\nDie Bauaufsicht ist keine Bauleistung im Sinne des § 5 BVergG 2018. § 5 verlangt die Ausführung oder Planung von **Bauleistungen** im Zusammenhang mit einem Bauvorhaben oder die Erbringung einer **Bauleistung** durch Dritte [1] § 5. Die Bauaufsicht ist eine Aufsichts- und Kontrolltätigkeit, keine Bauleistung. Sie ist daher als **Dienstleistungsauftrag** einzuordnen.\n\n## Geltender Schwellenwert\n\nDa die Gemeinde nicht in Anhang III genannt ist (dort sind nur zentrale Bundesauftraggeber aufgeführt), gilt für den Dienstleistungsauftrag der Schwellenwert von **216 000 Euro** nach § 12 Abs. 1 Z 3 [2] § 12 Abs. 1 Z 3.\n\nDer Auftragswert von 155 000 Euro ist kleiner als 216 000 Euro, der Auftrag liegt somit im **Unterschwellenbereich** [2] § 12 Abs. 3.\n\n## Ergebnis\n\n**Ergebnis: Nein**, die Grenze für Bauaufträge (5 404 000 Euro nach § 12 Abs. 1 Z 4 [2] § 12 Abs. 1 Z 4) gilt nicht, weil die Bauaufsicht kein Bauauftrag ist. Maßgeblich ist stattdessen der Dienstleistungsschwellenwert von 216 000 Euro.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).\n\n**Direktvergabe:** Fällt der Auftrag unter das BVergG 2018, ist sie bei einem Auftragswert von 155 000 Euro vom Betrag her nicht zulässig (Liefer- oder Dienstleistungsauftrag: unter 140 000 Euro, § 46 Abs. 2 Z 2).",
+  "seconds": 23.2,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Bauaufträge Auftragswert Schwelle Bauaufsicht Bauleitung",
+    "geschätzter Auftragswert Bauauftrag Berechnung Bauleistungen",
+    "Bauaufsicht Bauoberleitung Bauleitung Baumeisterleistungen Auftragsart",
+    "Auftragswertgrenze Bauleistungen Bauaufträge Anwendungsbereich Bundesvergabegesetz"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 4,
+  "category": "auftragswert",
+  "question": "Die Marktgemeinde mietet einen Bagger samt Zubehör für zehn Monate um 9 000 Euro im Monat. Welcher Auftragswert gilt?",
+  "gold": "90 000 Euro, die Summe der Entgelte über die Laufzeit (§ 15 Abs. 1 Z 1). Es ist ein Lieferauftrag, die Direktvergabe ist vom Betrag her zulässig.",
+  "text": "## Auftragswert bei Miete eines Baggers für zehn Monate\n\nEs handelt sich um eine Miete (Lieferauftrag) mit befristeter Laufzeit. Die Marktgemeinde ist kein in Anhang III genannter Auftraggeber, für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n**Berechnung:**\n\nBei befristeten Aufträgen mit einer Laufzeit von **höchstens zwölf Monaten** ist als geschätzter Auftragswert der geschätzte Gesamtbetrag der während der Vertragsdauer voraussichtlich zu leistenden Entgelte anzusetzen [1] § 15 Abs. 1 Z 1.\n\nDie zehnvonmonatige Laufzeit liegt unter der Zwölfmonatsgrenze, daher findet Z 1 Anwendung (nicht Z 2 mit Restwert oder Z 3 mit der 48-fach-Regel).\n\n**Ergebnis:** Als geschätzter Auftragswert gilt der Gesamtbetrag der Entgelte für die gesamte Vertragsdauer, also **10 × 9 000 Euro = 90 000 Euro netto** [1] § 15 Abs. 1 Z 1, [5] § 13 Abs. 1.\n\nDa die Marktgemeinde kein in Anhang III genannter zentraler öffentlicher Auftraggeber ist, liegt der Oberschwellenbereichswert für sonstige Lieferaufträge bei mindestens 216 000 Euro [2] § 12 Abs. 1 Z 3. Der Auftragswert von 90 000 Euro erreicht diese Schwelle nicht, das Verfahren erfolgt daher im Unterschwellenbereich [2] § 12 Abs. 3.",
+  "seconds": 27.5,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Miete leases Auftragswert Gesamtwert Mietdauer",
+    "Auftragswert Schwellenwert berechnen Laufzeit Miete",
+    "geschätzter Auftragswert ohne Umsatzsteuer Schwellenwerte"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 5,
+  "category": "lose",
+  "question": "Die Stadt teilt die Schulsanierung in vier Gewerke, jedes um 180 000 Euro. Darf sie jedes Gewerk direkt vergeben?",
+  "gold": "Ja, wenn es echte Lose (Gewerke) sind: Der Gesamtwert von 720 000 Euro liegt unter dem Schwellenwert, dann zählt für die Wahl des Verfahrens der Wert des einzelnen Loses, 180 000 Euro, unter 200 000 Euro (§ 14 Abs. 4).",
+  "text": "Die Stadt als Körperschaft öffentlichen Rechts ist ein klassischer öffentlicher Auftraggeber; für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n**Voraussetzung: Sachliche Rechtfertigung der Teilung**\n\nDie Teilung eines Vergabevorhabens in mehrere Aufträge ist ohne sachliche Rechtfertigung nicht zulässig, nicht nur um die Anwendung des BVergG an sich zu umgehen, sondern auch um in den Genuss von Sonderverfahren mit vereinfachten Regeln zu kommen. Das Erfordernis der sachlichen Rechtfertigung ist streng zu prüfen, und die Prüfung erfolgt unter Berücksichtigung der Umstände des Einzelfalls (VwGH 25.06.2024, Ra 2021/04/0127). Die Wahl der Berechnungsmethode darf zudem nicht den Zweck verfolgen, die Anwendung der Vorschriften des BVergG zu umgehen (BVergG 2018 § 13 Abs. 5).\n\n**Ergebnis bei zulässiger Teilung:**\n\nBesteht das Bauvorhaben aus mehreren Losen, für die jeweils ein gesonderter Auftrag vergeben wird, so gilt für die Wahl des Verfahrens der Wert des einzelnen Loses (BVergG 2018 § 14 Abs. 4). Bei 180 000 Euro pro Los liegt der Schwellenwert für den Oberschwellenbereich bei Bauaufträgen (5 404 000 Euro, § 12 Abs. 1 Z 4) nicht vor, es liegt Unterschwellenbereich vor. Die Direktvergabe ist zulässig, wenn der geschätzte Auftragswert bei Bauaufträgen 200 000 Euro nicht erreicht (§ 46 Abs. 2 Z 1). 180 000 Euro liegt unter 200 000 Euro.\n\nErgebnis: Ja, die Stadt darf jedes Gewerk direkt vergeben, sofern die Aufteilung in vier Gewerke durch sachliche Gründe gerechtfertigt ist – etwa durch unterschiedliche Fachrichtungen der vier Gewerke. Fehlt eine solche sachliche Rechtfertigung und wird das Vorhaben stattdessen als ein einziger Auftrag mit nur scheinbarer Teilung behandelt, zählt der Gesamtwert von 720 000 Euro, und die Direktvergabe ist wegen Überschreitung der Grenze von 200 000 Euro nicht zulässig (§ 46 Abs. 2 Z 1).\n\nDie Entscheidung (Ra 2021/04/0127) ist älter als die heutige Fassung von § 20 und kann eine frühere betreffen.",
+  "seconds": 39.3,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Aufteilung eines Auftrags in mehrere Lose Schwellenwerte Bauaufträge",
+    "Zusammenrechnung mehrerer Aufträge derselben Art Schwellenwert",
+    "Auftragswert Schwellenwert Berechnung geschätzter Auftragswert Bauaufträge",
+    "Aufteilung Bauauftrag Verbot Aufteilung zur Umgehung Schwellenwert"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 6,
+  "category": "lose",
+  "question": "Eine Gemeinde vergibt die Reinigung ihrer Schulen in zwei Losen zu 90 000 Euro und 80 000 Euro. Darf sie beide direkt vergeben?",
+  "gold": "Ja, der Gesamtwert von 170 000 Euro liegt unter dem Schwellenwert von 216 000 Euro, also zählt für die Wahl des Verfahrens der Wert des einzelnen Loses (§ 16 Abs. 6), und beide liegen unter 140 000 Euro.",
+  "text": "## Darf die Gemeinde beide Lose direkt vergeben?\n\n**Zunächst zum Vorhaben:** Die zwei Lose mit 90 000 Euro und 80 000 Euro gehören zu einem Vorhaben (Reinigung der Schulen). Der geschätzte Auftragswert ist daher der Gesamtwert aller Lose, also 170 000 Euro (§ 13 Abs. 1 und § 16 Abs. 4 [6]). Da dieser kumulierte Wert die Schwellenwerte des § 12 Abs. 1 Z 3 nicht erreicht (170 000 Euro ist kleiner als 216 000 Euro), liegt Unterschwellenbereich vor, und für die Wahl des Verfahrens gilt der Wert des einzelnen Loses (§ 16 Abs. 6 [6]). Die Gemeinde ist nicht in Anhang III genannt.\n\n**Prüfung der Zulässigkeit der Direktvergabe je Los:**\n\nDie Direktvergabe ist bei Dienstleistungsaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert 140 000 Euro nicht erreicht (§ 46 Abs. 2 Z 2 [2]).\n\n- **Los 1 (90 000 Euro):** 90 000 Euro ist kleiner als 140 000 Euro – Direktvergabe zulässig.\n- **Los 2 (80 000 Euro):** 80 000 Euro ist kleiner als 140 000 Euro – Direktvergabe zulässig.\n\nDa die Lose zu einem Vorhaben gehören, muss der Auftraggeber sich bei jedem Los mit einem Wert über 50 000 Euro um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen (§ 46 Abs. 4 [2]). Beide Lose überschreiten diese Grenze.\n\n**Ergebnis: Ja, die Gemeinde darf beide Lose direkt vergeben**, sofern die Lose nicht nur zum Schein geteilt wurden. Liegen sachliche Gründe für die Aufteilung in zwei Lose vor (§ 28 Abs. 1 [1]), ist die Direktvergabe beider Lose zulässig. Ist die Aufteilung dagegen nicht sachlich gerechtfertigt, gilt der Gesamtwert von 170 000 Euro, und die Direktvergabe wäre nicht zulässig, weil 170 000 Euro die Grenze von 140 000 Euro erreicht bzw. übersteigt (§ 46 Abs. 2 Z 2 [2]). Das Verbot der unsachlichen Aufteilung ist streng zu prüfen (VwGH 25.06.2024, Ra 2021/04/0127).\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen.*",
+  "seconds": 37.8,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Aufteilung eines Auftrags in mehrere Lose Aufteilung nicht zulässig",
+    "Auftragswert Schwellenwerte Dienstleistungen Berechnung",
+    "Auftragswert Aufteilung Lose Schwellenwerte Prüfung",
+    "Auftragswert berechnen bei Aufteilung in Lose"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 7,
+  "category": "lose",
+  "question": "Unsere Stadt beschafft Laptops in zwei Losen zu je 130 000 Euro. Reicht für jedes Los eine Direktvergabe?",
+  "gold": "Nein, der Gesamtwert von 260 000 Euro erreicht den Schwellenwert von 216 000 Euro, daher gelten für alle Lose die Regeln des Oberschwellenbereichs (§ 15 Abs. 4).",
+  "text": "## Losvergabe bei Laptop-Beschaffung – Zulässigkeit der Direktvergabe\n\n### Sachverhaltsprüfung\n\nDie Stadt beabsichtigt, Laptops in zwei Losen zu je 130 000 Euro zu beschaffen. Es handelt sich um einen Lieferauftrag. Die Stadt ist kein in Anhang III genannter öffentlicher Auftraggeber.\n\n### Berechnung des geschätzten Auftragswertes\n\nBesteht eine Lieferung aus der Beschaffung gleichartiger Lieferleistungen in mehreren Losen, für die jeweils ein gesonderter Auftrag vergeben wird, ist als geschätzter Auftragswert der geschätzte **Gesamtwert aller Lose** anzusetzen [7] § 15 Abs. 3. Der kumulierte Wert der beiden Lose beträgt somit **260 000 Euro**.\n\n### Oberschwellenbereich\n\nDer geschätzte Auftragswert von 260 000 Euro übersteigt den Schwellenwert von 216 000 Euro für alle übrigen Lieferaufträge von Auftraggebern, die nicht in Anhang III genannt sind [6] § 12 Abs. 1 Z 3. Das Verfahren liegt daher im **Oberschwellenbereich** [6] § 12 Abs. 3.\n\n### Direktvergabe nicht zulässig\n\nEine Direktvergabe ist bei Liefer- und Dienstleistungsaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert den Betrag von 140 000 Euro **nicht erreicht** [2] § 46 Abs. 2 Z 2. Da der geschätzte Auftragswert für die Losvergabe nach § 15 Abs. 3 kumulativ 260 000 Euro beträgt und dieser Wert 140 000 Euro deutlich übersteigt, ist die Direktvergabe **nicht zulässig**.\n\n### Aufteilung in Lose ändert nichts\n\nDie Aufteilung in zwei Einzellose zu je 130 000 Euro verhilft nicht zur Zulässigkeit einer Direktvergabe. Der Gesetzgeber stellt bei gleichartigen Lieferleistungen in mehreren Losen ausdrücklich auf den Gesamtwert aller Lose ab [7] § 15 Abs. 3. Erreicht oder übersteigt der kumulierte Wert der Lose die Schwellenwerte, gelten die Vorschriften für den Oberschwellenbereich für die Vergabe **aller** Lose [7] § 15 Abs. 4. Die ausgenommenen Lose müssten jeweils weniger als 80 000 Euro betragen und der kumulierte Wert der ausgewählten Lose dürfte 20 % des Gesamtwertes nicht übersteigen [7] § 15 Abs. 4 – beides ist hier nicht der Fall (je 130 000 Euro, kumuliert 260 000 Euro).\n\nZudem darf ein Auftrag nicht so unterteilt werden, dass er nicht den Vorschriften für den Oberschwellenbereich unterliegt, sofern keine sachlichen Gründe vorliegen [10] § 13 Abs. 5.\n\n**Ergebnis: Nein, für keines der beiden Lose ist eine Direktvergabe zulässig.** Der Auftragswert muss kumulativ berechnet werden und übersteigt mit 260 000 Euro sowohl den Schwellenwert für den Oberschwellenbereich als auch die Grenze für die Direktvergabe.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).*",
+  "seconds": 65.3,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Aufteilung einer Leistung in mehrere Lose",
+    "Schwellenwerte für Aufträge einer Stadt",
+    "Auftragswert mehrerer Lose zusammen berechnen",
+    "Direktvergabe unterhalb des Schwellenwertes"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 8,
+  "category": "direktvergabe",
+  "question": "Bei einer Direktvergabe um 45 000 Euro: Muss die Gemeinde drei Angebote einholen?",
+  "gold": "Nein, die Pflicht, sich um drei Angebote oder Preisauskünfte zu bemühen, gilt erst über 50 000 Euro (§ 46 Abs. 4).",
+  "text": "## Drei Angebote bei einer Direktvergabe über 45 000 Euro\n\nNach § 46 Abs. 4 BVergG 2018 muss sich der öffentliche Auftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, **sofern** der geschätzte Auftragswert 50 000 Euro übersteigt, sofern dem nicht sachliche Gründe entgegenstehen.\n\n45 000 Euro ist kleiner als 50 000 Euro. Die Pflicht zur Bemühung um drei Angebote greift daher nicht.\n\n**Ergebnis: Nein**, die Gemeinde muss sich bei einer Direktvergabe über 45 000 Euro nicht um drei Angebote oder unverbindliche Preisauskünfte bemühen [1] § 46 Abs. 4.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen [5] § 213.\n\nDie Entscheidung (Ra 2019/03/0128) ist älter als die heutige Fassung von § 46 und kann eine frühere betreffen.\n\n**Direktvergabe:** Fällt der Auftrag unter das BVergG 2018, ist sie bei einem Auftragswert von 45 000 Euro vom Betrag her zulässig (Bauauftrag: unter 200 000 Euro, § 46 Abs. 2 Z 1; Liefer- oder Dienstleistungsauftrag: unter 140 000 Euro, § 46 Abs. 2 Z 2).",
+  "seconds": 31.7,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Muss der Auftraggeber bei einer Direktvergabe Angebote einholen?",
+    "Von welcher Auftragswertgrenze gilt die Pflicht zur Einholung von Angeboten?",
+    "Welche Angebote sind bei einer Direktvergabe einzuholen?",
+    "Unter welchen Voraussetzungen ist eine Direktvergabe ohne Ausschreibung zulässig?"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 9,
+  "category": "direktvergabe",
+  "question": "Bis wann muss die Eignung einer Firma feststehen, der die Gemeinde einen Auftrag um 60 000 Euro direkt gibt?",
+  "gold": "Spätestens zum Zeitpunkt des Zuschlages (§ 46 Abs. 3).",
+  "text": "Bei einer Direktvergabe muss die Eignung des erfolgreichen Bieters spätestens zum Zeitpunkt des Zuschlages vorliegen [2] § 46 Abs. 3.\n\nDer geschätzte Auftragswert von 60 000 Euro liegt unter der Grenze von 140 000 Euro für Liefer- und Dienstleistungsaufträge (bzw. unter 200 000 Euro für Bauaufträge), sodass die Direktvergabe zulässig ist [2] § 46 Abs. 2.\n\nVon dieser Regel weicht die Ausnahme ab: Bei Unternehmern, bei denen ein Restrukturierungsverfahren durchgeführt wird, über deren Vermögen ein Insolvenzverfahren eröffnet oder mangels kostendeckenden Vermögens kein Insolvenzverfahren eröffnet wurde, die sich in Liquidation befinden oder ihre gewerbliche Tätigkeit einstellen, kann der Auftrag trotzdem vergeben werden, wenn ihre Leistungsfähigkeit dazu hinreicht [2] § 46 Abs. 3.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.\n\nDie Entscheidung (Ra 2022/04/0120) ist älter als die heutige Fassung von § 80 und kann eine frühere betreffen.",
+  "seconds": 48.6,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "direkte Vergabe unterhalb der Schwelle Eignung",
+    "Eignung Unternehmen Auswahlkriterien Ausschlussgründe",
+    "Nachweis Eignung Zuverlässigkeit Geschäftsleute Auftragnehmer",
+    "direkte Vergabe Auftragswert Berechnung Schwellenwerte"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 10,
+  "category": "direktvergabe",
+  "question": "Die Tischlerei ist in Liquidation. Darf ihr die Stadt trotzdem Regale um 30 000 Euro direkt abkaufen?",
+  "gold": "Ja, bei der Direktvergabe ist das möglich, wenn die Leistungsfähigkeit der Firma dafür ausreicht (§ 46 Abs. 3).",
+  "text": "## Direktvergabe an eine Liquidationsunternehmen\n\n**1. Art des Auftrags und Schwellenbereich**\n\nRegale um 30 000 Euro stellen einen Lieferauftrag dar. Die Stadt ist keine in Anhang III genannten Auftraggeberin, daher liegt der Unterschwellenbereich vor (Auftragswert unter 216 000 Euro) [§ 12 Abs. 1 Z 3].\n\n**2. Zulässigkeit der Direktvergabe nach Auftragswert**\n\nDie Direktvergabe ist für Lieferaufträge zulässig, wenn der geschätzte Auftragswert 140 000 Euro nicht erreicht [1] (§ 46 Abs. 2 Z 2). 30 000 Euro liegt deutlich unter dieser Grenze. Die Auftragswertgrenze ist erfüllt.\n\n**3. Eignung des Bieters bei Liquidation**\n\nGrundsätzlich muss die Eignung des erfolgreichen Bieters spätestens zum Zeitpunkt des Zuschlages vorliegen [1] (§ 46 Abs. 3). Für Unternehmer, die sich in Liquidation befinden, gilt jedoch eine ausdrückliche Ausnahme: ihnen **können** Aufträge im Wege der Direktvergabe vergeben werden, **wenn ihre Leistungsfähigkeit dazu hinreicht** [1] (§ 46 Abs. 3).\n\n**4. Bemühung um drei Angebote**\n\nÜbersteigt der geschätzte Auftragswert 50 000 Euro, muss sich der Auftraggeber um mindestens drei Angebote bemühen [1] (§ 46 Abs. 4). Bei 30 000 Euro ist diese Pflicht nicht ausgelöst.\n\n**Ergebnis:** Ja, die Stadt darf der Tischlerei in Liquidation die Regale um 30 000 Euro direkt abkaufen, **wenn ihre Leistungsfähigkeit dazu hinreicht**. Die Liquidation steht der Direktvergabe nicht entgegen, sondern fällt unter die ausdrückliche Ausnahme des § 46 Abs. 3 [1]. Die Auftragswertgrenze von 140 000 Euro ist erfüllt, die Drei-Angebote-Pflicht entfällt.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 88.0,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "direkte Vergabe ohne Ausschreibung Auftragswert unter Schwelle",
+    "Auftragswert Berechnung geschätzter Auftragswert Warenkauf",
+    "Auftragserbringung an Unternehmen in Liquidation",
+    "Auftragsvergabe unterbleiben wirtschaftlich sinnlose Aussendung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 11,
+  "category": "direktvergabe",
+  "question": "Muss die Gemeinde eine Direktvergabe um 70 000 Euro dokumentieren?",
+  "gold": "Ja: Gegenstand und Wert des Auftrags, Name des Auftragnehmers, eingeholte Angebote oder Preisauskünfte und, wenn der Aufwand vertretbar ist, die Prüfung der Preisangemessenheit (§ 46 Abs. 5).",
+  "text": "## Dokumentationspflicht bei einer Direktvergabe über 70 000 Euro\n\nJa, die Gemeinde muss die Direktvergabe dokumentieren. Es gelten mehrere Dokumentationspflichten:\n\n**1. Bemühung um drei Angebote dokumentieren**\n\nDa der geschätzte Auftragswert von 70 000 Euro 50 000 Euro übersteigt, muss sich die Gemeinde gemäß § 46 Abs. 4 BVergG 2018 um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern dem nicht sachliche Gründe entgegenstehen. Dieses Vorgehen ist entsprechend zu dokumentieren [1] § 46 Abs. 5.\n\n**2. Eingeholte Angebote bzw. Preisauskünfte dokumentieren**\n\nSollte die Gemeinde tatsächlich Angebote oder unverbindliche Preisauskünfte eingeholt haben, sind diese gemäß § 46 Abs. 5 BVergG 2018 zu dokumentieren [1] § 46 Abs. 5.\n\n**3. Weitere Pflichtangaben der Direktvergabe**\n\nÜberdies hat die Gemeinde gemäß § 46 Abs. 5 BVergG 2018 zu dokumentieren:\n- den **Gegenstand und Wert** des vergebenen Auftrages,\n- den **Namen des Auftragnehmers**,\n- sofern der Dokumentationsaufwand wirtschaftlich vertretbar ist, die **Prüfung der Preisangemessenheit** [1] § 46 Abs. 5.\n\n**4. Allgemeine Dokumentationspflicht**\n\nZusätzlich gilt die allgemeine Dokumentationspflicht des § 49 Abs. 1 BVergG 2018: Die Gemeinde hat alle wesentlichen Entscheidungen und Vorgänge im Zusammenhang mit der Vergabe so zu dokumentieren, dass sie nachvollzogen werden können. Die Dokumentation ist für mindestens drei Jahre ab Zuschlagserteilung aufzubewahren [6] § 49 Abs. 1.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen (vgl. § 213 Abs. 5 BVergG 2018).\n\n**Direktvergabe:** Fällt der Auftrag unter das BVergG 2018, ist sie bei einem Auftragswert von 70 000 Euro vom Betrag her zulässig (Bauauftrag: unter 200 000 Euro, § 46 Abs. 2 Z 1; Liefer- oder Dienstleistungsauftrag: unter 140 000 Euro, § 46 Abs. 2 Z 2).",
+  "seconds": 59.6,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Dokumentation Auftragsvergabeverfahren Gemeinde",
+    "Auftragsbekanntmachung Schwellenwerte Auftragswert",
+    "Nachweis Vergabeverfahren unterhalb Schwellenwert"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 12,
+  "category": "zweiter teil",
+  "question": "Die Stadt schließt eine Gebäudeversicherung ab, 170 000 Euro Prämie. Ist das ein Finanzgeschäft außerhalb des Gesetzes?",
+  "gold": "Nein, eine Versicherung ist ein Dienstleistungsauftrag, Auftragswert ist die Prämie (§ 16 Abs. 1 Z 1). Die Direktvergabe ist bei 170 000 Euro nicht zulässig.",
+  "text": "## Prüfung, ob die Ausnahme für Finanzgeschäfte greift\n\nDas BVergG 2018 gilt laut § 9 Abs. 1 Z 14 nicht für Aufträge über Finanzdienstleistungen im Zusammenhang mit der Ausgabe, dem Verkauf, dem Ankauf oder der Übertragung von Wertpapieren oder anderen Finanzinstrumenten im Sinne des § 1 Z 5, 7 und 8 des Wertpapieraufsichtsgesetzes 2018 (WAG 2018), Dienstleistungen der Zentralbanken sowie mit der Europäischen Finanzstabilisierungsfazilität und dem Europäischen Stabilitätsmechanismus durchgeführte Transaktionen [4] § 9 Abs. 1 Z 14. Eine Gebäudeversicherung ist keine solche Transaktion; die Ausnahme greift daher nicht. Auch § 9 Abs. 1 Z 15 (Kredite und Darlehen) ist nicht einschlägig [4] § 9 Abs. 1 Z 15.\n\n## Einordnung als Dienstleistungsauftrag\n\nEine Versicherungsleistung ist kein Bau- oder Lieferauftrag, sondern ein Dienstleistungsauftrag [7] § 7. Die Prämie ist als geschätzter Auftragswert anzusetzen [3] § 16 Abs. 1 Z 1.\n\n## Ergebnis\n\nNein, eine Gebäudeversicherung ist kein Finanzgeschäft außerhalb des Gesetzes. Das BVergG 2018 ist auf diesen Auftrag anwendbar.\n\nDa die Stadt nicht in Anhang III genannt ist, liegt ein Unterschwellenauftrag vor (170 000 Euro ist kleiner als der Schwellenwert 216 000 Euro für alle übrigen Dienstleistungsaufträge, § 12 Abs. 1 Z 3). Eine Direktvergabe ist nicht zulässig, weil der geschätzte Auftragswert den Betrag von 140 000 Euro übersteigt [9] § 46 Abs. 2 Z 2. Die Stadt muss daher ein Vergabeverfahren im Unterschwellenbereich durchführen.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).*",
+  "seconds": 89.6,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Finanzgeschäfte sind Verträge über Geld oder Kapital",
+    "Versicherungsverträge sind keine Finanzgeschäfte",
+    "Anwendungsbereich des Bundesvergabegesetzes Ausnahmen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "kredit": false
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 13,
+  "category": "zweiter teil",
+  "question": "Fällt der Kauf einer gebrauchten Drehleiter um 160 000 Euro für die Gemeinde unter eine Ausnahme, weil sie gebraucht ist?",
+  "gold": "Nein, dass eine Ware gebraucht ist, ist keine Ausnahme. Es ist ein Lieferauftrag, die Direktvergabe ist bei 160 000 Euro nicht zulässig.",
+  "text": "## Antwort\n\nDer Umstand, dass eine Ware **gebraucht** ist, regelt das BVergG 2018 nicht als eigenständigen Ausnahmetatbestand. In § 9 Abs. 1 BVergG 2018 sind die ausgenommenen Vergabeverfahren abschließend aufgezählt, und eine Ausnahme wegen des Gebraucht-Zustands kommt dort nicht vor. Auch § 10 BVergG 2018 (ausgenommene öffentlich-öffentliche Verhältnisse) ist auf den geschilderten Sachverhalt nicht anwendbar. Die Ausnahmen vom Geltungsbereich des BVergG sind zudem eng auszulegen (VwGH 16.12.2022, Ro 2021/04/0017).\n\n**Zum Schwellenwert:** Der Kauf einer Drehleiter ist ein Lieferauftrag. Der geschätzte Auftragswert von 160 000 Euro liegt unter dem Schwellenwert von 216 000 Euro für Lieferaufträge von Auftraggebern, die nicht in Anhang III genannt sind (§ 12 Abs. 1 Z 3). Die Gemeinde ist nicht in Anhang III genannt. Der Auftrag liegt somit im **Unterschwellenbereich**. Das BVergG 2018 gilt für ihn grundsätzlich weiter; es ist nicht deshalb unvergaberechtlich, weil er unter dem Schwellenwert liegt.\n\n**Ergebnis:** Nein, der Kauf einer gebrauchten Drehleiter fällt nicht deshalb unter eine Ausnahme vom BVergG 2018, weil sie gebraucht ist. Eine solche Ausnahme existiert im Gesetz nicht. Der Auftrag liegt bei 160 000 Euro im Unterschwellenbereich, unterliegt aber den Vergabevorschriften des BVergG 2018.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).*\n\n**Direktvergabe:** Fällt der Auftrag unter das BVergG 2018, ist sie bei einem Auftragswert von 160 000 Euro vom Betrag her nicht zulässig (Liefer- oder Dienstleistungsauftrag: unter 140 000 Euro, § 46 Abs. 2 Z 2).",
+  "seconds": 64.7,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftragswert Schwellenwerte Waren Beschaffungsschwellenwert berechnen",
+    "Auftrag darf direkt vergeben werden Ausnahme conditions",
+    "Auftragswert Schwellenwerte überschritten Vergabepflicht Waren",
+    "Auftragsbekanntmachung Pflicht Schwelle überschritten"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 14,
+  "category": "zweiter teil",
+  "question": "Die Gemeinde lässt ihre Homepage von einem Einzelunternehmer betreuen, 150 000 Euro für drei Jahre. Ist das ein Dienstvertrag und deshalb ausgenommen?",
+  "gold": "Nein, der Auftrag ist nicht ausgenommen, das BVergG 2018 gilt: Ein selbständiger Unternehmer erbringt eine Dienstleistung, das ist kein Arbeitsvertrag. Die Direktvergabe ist bei 150 000 Euro nicht zulässig.",
+  "text": "## Einordnung des Auftrags\n\n**Auftragsart:** Die Betreuung einer Homepage ist eine entgeltliche Leistung, die keine Bauleistung und keine Lieferung ist. Sie ist daher ein Dienstleistungsauftrag im Sinne des § 7 [1 § 7].\n\n**Keine Ausnahme wegen Auftragsart:** Die Ausnahmebestimmung des § 9 Abs. 1 BVergG 2018 zählt bestimmte Aufträge auf, die vom Anwendungsbereich des BVergG 2018 gar nicht erfasst sind – etwa Arbeitsverträge (Z 16), Verträge über Grundstücke (Z 10), Rechtsdienstleistungen (Z 9) oder nichtwirtschaftliche Dienstleistungen von allgemeinem Interesse (Z 18). Eine Homepage-Betreuung fällt unter keine dieser Ausnahmen. Daraus folgt nicht, dass ein Auftrag allein deshalb, weil er ein Dienstleistungsauftrag ist, ausgenommen wäre.\n\n**Schwellenwertprüfung:** Die Gemeinde ist kein in Anhang III genannter zentraler öffentlicher Auftraggeber, daher gilt der Schwellenwert für „alle übrigen\" Dienstleistungsaufträge. 150.000 Euro ist kleiner als 216.000 Euro, der Auftrag liegt somit im Unterschwellenbereich [7 § 12 Abs. 1 Z 3].\n\n**Direktvergabe:** Die Direktvergabe ist bei Dienstleistungsaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert den in § 12 Abs. 1 Z 1 genannten Betrag von 140.000 Euro nicht erreicht [9 § 46 Abs. 2 Z 2]. 150.000 Euro ist nicht kleiner als 140.000 Euro, erreicht diesen also. **Ergebnis: Nein, eine Direktvergabe ist nicht zulässig.** Der Auftraggeber muss stattdessen ein ordnungsgemäßes Unterschwellenverfahren wählen.\n\n**Zusammenfassend:** Es handelt sich zwar um einen Dienstleistungsauftrag, aber daraus folgt keine Ausnahme vom BVergG 2018. Der Auftrag muss im Unterschwellenbereich nach den einschlägigen Verfahrensregeln vergeben werden.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 87.9,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Dienstverträge Ausnahmen Auftragsarten Definition",
+    "Ausnahme Dienstleistungen Auftragswert Schwellenwert Überschreitung",
+    "geschätzter Auftragswert Dienstleistung Laufzeit Gesamtsumme berechnen",
+    "Ausnahme Dienstverträge Vergleichbarkeit Verträge Auftragsgeber"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": false,
+  "votes": 0,
+  "side": [],
+  "reason": "Die Antwort widerspricht der richtigen Lösung, da sie fälschlicherweise behauptet, die Direktvergabe sei nicht zulässig, obwohl die richtige Lösung explizit feststellt, dass bei 150.000 Euro eine Direktvergabe zulässig ist (unter der Schwelle von 200.000 Euro für Dienstleistungen unter Anhang III).",
+  "ok": false
+ },
+ {
+  "id": 15,
+  "category": "zweiter teil",
+  "question": "Liegt ein Lieferauftrag der Stadt um 215 000 Euro noch im Unterschwellenbereich, und was heißt das für die Direktvergabe?",
+  "gold": "Ja, der Schwellenwert ist 216 000 Euro. Die Direktvergabe ist trotzdem nicht zulässig, ihre Grenze ist 140 000 Euro.",
+  "text": "Die Stadt ist kein in Anhang III genannter öffentlicher Auftraggeber. Für sie liegt der Oberschwellenbereich bei Lieferaufträgen erst ab mindestens 216 000 Euro (§ 12 Abs. 1 Z 3). Der Auftragswert von 215 000 Euro erreicht diesen Schwellenwert nicht, das Verfahren liegt somit im Unterschwellenbereich (§ 12 Abs. 3).\n\nFür die Direktvergabe bedeutet das: Diese ist ausschließlich zulässig, wenn der geschätzte Auftragswert bei Liefer- und Dienstleistungsaufträgen den Betrag von 140 000 Euro nicht erreicht (§ 46 Abs. 2 Z 2). 215 000 Euro übersteigen diese Grenze.\n\n**Ergebnis: Die Direktvergabe ist für diesen Auftrag nicht zulässig.**\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen, hier etwa § 213 Abs. 2 BVergG 2018.",
+  "seconds": 34.6,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Unterschwellenbereich Auftragswert Schwellenwerte Lieferaufträge",
+    "Auftragswert berechnen bei Lieferaufträgen wiederkehrende Consideration",
+    "Auftragswert aufteilen Lose Aufteilung mehrteilige Aufträge",
+    "Direktvergabe Unterschwellenbereich Vergabeconditions"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 16,
+  "category": "grenzfall",
+  "question": "Eine Direktvergabe mit vorheriger Bekanntmachung bei einem Bauauftrag um 2 Millionen Euro: Darf die Gemeinde das?",
+  "gold": "Nein, der Auftragswert darf 2 000 000 Euro nicht erreichen, genau 2 Millionen sind schon zu viel (§ 47 Abs. 2 Z 2).",
+  "text": "Die Direktvergabe mit vorheriger Bekanntmachung ist bei Bauaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert 2 000 000 Euro **nicht erreicht** [2] § 47 Abs. 2 Z 2.\n\nDer geschätzte Auftragswert beträgt laut Frage genau 2 000 000 Euro. Da „nicht erreicht\" bedeutet, dass ein gleich hoher Wert schon zu hoch ist, ist die Grenze mit genau 2 000 000 Euro überschritten.\n\n**Ergebnis: Nein, die Gemeinde darf bei einem Bauauftrag um 2 Millionen Euro keine Direktvergabe mit vorheriger Bekanntmachung vergeben.**\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (hier § 214 BVergG 2018).\n\n**Direktvergabe:** Fällt der Auftrag unter das BVergG 2018, ist sie bei einem Auftragswert von 2 000 000 Euro vom Betrag her nicht zulässig (Bauauftrag: unter 200 000 Euro, § 46 Abs. 2 Z 1).",
+  "seconds": 34.5,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Direktvergabe mit vorheriger Bekanntmachung Bauauftrag Voraussetzungen",
+    "vergebungsfreie Direktvergabe Bauaufträge Ausnahmen",
+    "Auftragswertberechnung Bauauftrag geschätzter Auftragswert",
+    "Vergabe von Bauaufträgen unterhalb der Schwelle"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 17,
+  "category": "grenzfall",
+  "question": "Lieferauftrag einer Gemeinde um genau 216 000 Euro: Oberschwellenbereich oder nicht?",
+  "gold": "Ja, Oberschwellenbereich, denn der Schwellenwert ist erreicht (§ 12 Abs. 1 Z 3).",
+  "text": "## Oberschwellenbereich bei Lieferauftrag über 216 000 Euro (Gemeinde)\n\nEine Gemeinde ist kein in Anhang III genannter öffentlicher Auftraggeber (die Aufzählung in Anhang III umfasst nur zentrale Bundesauftraggeber, keine Länder, Städte oder Gemeinden). Für Lieferaufträge, die von Auftraggebern außerhalb von Anhang III vergeben werden, gilt daher § 12 Abs. 1 Z 3 BVergG 2018 [1]. Danach liegt der Oberschwellenbereich vor, wenn der geschätzte Auftragswert **mindestens 216 000 Euro** beträgt.\n\nBei einem Auftragswert von **genau 216 000 Euro** ist die Schwelle erreicht, da „mindestens“ einen gleich hohen Wert als ausreichend aufführt.\n\n**Ergebnis: Der Lieferauftrag einer Gemeinde um genau 216 000 Euro liegt im Oberschwellenbereich** gemäß § 12 Abs. 1 Z 3 BVergG 2018 [1].\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018), hier nicht anwendbar.\n\n**Direktvergabe:** Fällt der Auftrag unter das BVergG 2018, ist sie bei einem Auftragswert von 216 000 Euro vom Betrag her nicht zulässig (Liefer- oder Dienstleistungsauftrag: unter 140 000 Euro, § 46 Abs. 2 Z 2).",
+  "seconds": 51.6,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Schwellenwerte für Lieferaufträge Oberschwellenbereich",
+    "Auftragswert Schwellenwert Lieferauftrag Gemeinde berechnen",
+    "Gegenstand Lieferauftrag Gemeinde 216000 Euro Einordnung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 18,
+  "category": "grenzfall",
+  "question": "Ein Sektorenauftraggeber kauft Ersatzteile um 145 000 Euro. Darf er direkt vergeben?",
+  "gold": "Ja, für Sektorenauftraggeber liegt die Grenze bei Liefer- und Dienstleistungsaufträgen bei 150 000 Euro (§ 213 Abs. 2 Z 2).",
+  "text": "## Direktvergabe bei Ersatzteilen (Lieferauftrag) über 145 000 Euro\n\n**1. Einordnung als Unterschwellenbereich**\n\nDer geschätzte Auftragswert von 145 000 Euro liegt bei einem Lieferauftrag eines Sektorenauftraggebers unter dem Schwellenwert von 432 000 Euro, sodass das Verfahren im Unterschwellenbereich erfolgt [6] § 185 Abs. 1 Z 2 und Abs. 3.\n\n**2. Voraussetzungen der Direktvergabe**\n\nDie Direktvergabe ist für Sektorenauftraggeber ausschließlich zulässig, wenn bei Liefer- und Dienstleistungsaufträgen der geschätzte Auftragswert 150 000 Euro **nicht erreicht** [1] § 213 Abs. 2 Z 2.\n\n145 000 Euro liegt unter 150 000 Euro. Die Wertgrenze ist erfüllt.\n\n**Ergebnis: Ja, der Sektorenauftraggeber darf direkt vergeben.**\n\n**3. Zusätzliche Pflichten**\n\nDa der Auftragswert von 145 000 Euro 50 000 Euro übersteigt, muss sich der Sektorenauftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern keine sachlichen Gründe entgegenstehen [1] § 213 Abs. 4.\n\nDie eingeholten Angebote bzw. Preisauskünfte sowie das Vorgehen sind zu dokumentieren. Überdies hat der Sektorenauftraggeber den Gegenstand und Wert des Auftrags, den Namen des Auftragnehmers sowie – sofern wirtschaftlich vertretbar – die Prüfung der Preisangemessenheit zu dokumentieren [1] § 213 Abs. 5.\n\nDie Eignung des erfolgreichen Bieters muss spätestens zum Zeitpunkt des Zuschlages vorliegen [1] § 213 Abs. 3.",
+  "seconds": 49.3,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "geschätzter Auftragswert Schwellenwerte Sektorenaufträge",
+    "Sektorenauftraggeber Direkter Vergleich Vergabe ohne Ausschreibung",
+    "Ausnahmen von der Ausschreibungspflicht Sektorenaufträge",
+    "Auftragswertberechnung Ersatzteile wiederkehrende Bezüge"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 19,
+  "category": "grenzfall",
+  "question": "Die Gemeinde hat Malerarbeiten um 195 000 Euro geschätzt, das beste Angebot lautet auf 205 000 Euro. Macht das die Direktvergabe unzulässig?",
+  "gold": "Nicht automatisch. Maßgeblich ist der sachkundig geschätzte Auftragswert bei Einleitung des Verfahrens (§ 13 Abs. 3), 195 000 Euro liegen unter 200 000 Euro.",
+  "text": "## Zulässigkeit der Direktvergabe\n\n**Regel:** Für die Direktvergabe bei Bauaufträgen ist ausschließlich zulässig, dass der geschätzte Auftragswert 200 000 Euro nicht erreicht [1] § 46 Abs. 2 Z 1. Der geschätzte Auftragswert ist der Gesamtwert ohne Umsatzsteuer, der vom öffentlichen Auftraggeber voraussichtlich zu zahlen ist [8] § 13 Abs. 1.\n\n**Vergleich:** Die Gemeinde hat die Malerarbeiten auf 195 000 Euro geschätzt. Dieser Wert liegt unter der Grenze von 200 000 Euro. Maßgeblich ist die Schätzung des Auftraggebers zum Zeitpunkt der Einleitung des Vergabeverfahrens [8] § 13 Abs. 3, nicht das tatsächlich günstigste Angebot.\n\n**Ergebnis:** Nein, die Direktvergabe wird durch das höhere Angebot nicht unzulässig. Der geschätzte Auftragswert von 195 000 Euro erreicht die Grenze von 200 000 Euro für Bauaufträge nicht.\n\n**Ergänzend:** Da der geschätzte Auftragswert 50 000 Euro übersteigt, hätte sich die Gemeinde allerdings um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften zu bemühen, sofern dem nicht sachliche Gründe entgegenstehen [1] § 46 Abs. 4.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen [5] § 213 Abs. 2.\n\nDie Entscheidung des VwGH 12.05.2025, Ra 2022/04/0131, ist älter als die heutige Fassung von § 46 und kann eine frühere betreffen.",
+  "seconds": 43.7,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Wann ist eine Direktvergabe im Bauauftrag zulässig?",
+    "Ab welcher Auftragsschwelle ist ein Bauauftrag zu vergeben?",
+    "Wievon ist der geschätzte Auftragswert bei Bauaufträgen zu berechnen?",
+    "Welche Auftragsschwellen gelten für Bau- und Lieferaufträge?"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 20,
+  "category": "auftragswert",
+  "question": "Eine Stadt will den Sicherheitsdienst im Rathaus unbefristet um 3 000 Euro im Monat vergeben. Ist die Direktvergabe möglich?",
+  "gold": "Der Auftragswert ist das 48fache Monatsentgelt, 144 000 Euro (§ 16 Abs. 2 Z 2). Die Grenze von 140 000 Euro ist überschritten. Nur wenn der Sicherheitsdienst eine besondere Dienstleistung nach Anhang XVI ist, gilt die höhere Grenze von 200 000 Euro und die Direktvergabe ist zulässig.",
+  "text": "## Prüfung der Sonderbestimmungen\n\n**Bewachung als Anhang-XVI-Leistung:** Sicherheitsdienstleistungen können unter die CPV-Position 79100000-5 („Bewachungsdienstleistungen\") fallen und damit eine besondere Dienstleistung nach Anhang XVI darstellen. Trifft das zu, gelten für die Direktvergabe die höheren Grenzen des § 151 Abs. 6 (bis 200 000 Euro) [4]. Ob der Sicherheitsdienst im Rathaus tatsächlich unter Anhang XVI fällt, ist aus dem Sachverhalt nicht eindeutig erkennbar.\n\n**Verteidigung/Sicherheit:** Der Auftrag betrifft die Bewachung eines Rathauses und keinen Auftrag im Verteidigungs- und Sicherheitsbereich iSd § 9 Abs. 1 Z 1 BVergG 2018. Die Ausnahme greift nicht [8].\n\n## Betragsprüfung\n\nDer geschätzte Auftragswert beträgt 144 000 Euro (48 × 3 000 Euro Monatsentgelt bei unbefristetem Dienstleistungsauftrag) [9 § 16 Abs. 2 Z 2].\n\n**Regelfall (allgemeiner Dienstleistungsauftrag, Stadt nicht in Anhang III genannt):** Die Direktvergabe ist ausschließlich zulässig, wenn der geschätzte Auftragswert den Betrag von 140 000 Euro nicht erreicht [2 § 46 Abs. 2 Z 2]. 144 000 Euro ist gleich hoch und übersteigt damit 140 000 Euro.\n\n**Ergebnis:** Nein, die Direktvergabe ist im Regelfall nicht möglich, weil der geschätzte Auftragswert mit 144 000 Euro die Grenze von 140 000 Euro übersteigt [2 § 46 Abs. 2 Z 2].\n\n**Wenn** der Sicherheitsdienst allerdings als besondere Dienstleistung nach Anhang XVI einzustufen ist, wäre die Direktvergabe nach § 151 Abs. 6 zulässig, weil 144 000 Euro die dort geltende Grenze von 200 000 Euro nicht übersteigt [4 § 151 Abs. 6].\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).",
+  "seconds": 33.6,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "geschätzter Auftragswert unbefristete Verträge Laufzeit",
+    "Auftragswert Schwellenwert unterhalb Schwellenwertwerte",
+    "Auftragsvergabe ohne Ausschreibung Ausnahmen",
+    "Direktvergabe Dienstleistungen Voraussetzungen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "anhang16": false,
+    "sicherheit": false
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ }
+]

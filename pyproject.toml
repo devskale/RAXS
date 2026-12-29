@@ -1,0 +1,12 @@
+[project]
+name = "raxs"
+version = "0.1.0"
+description = "Fragen zum österreichischen Vergaberecht: Suche, Antworten und Messungen"
+requires-python = ">=3.12"
+dependencies = ["llminvoke", "openai>=1.50"]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+llminvoke = { git = "https://github.com/devskale/python-openutils.git", subdirectory = "packages/llminvoke", rev = "ddc86555932bd2747b230c955b7d5bdcc4c2af3a" }

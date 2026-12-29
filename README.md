@@ -26,6 +26,7 @@ RAXS/
 │   └── eval_broad.py           # Gap search: one answer per question, judged against the law text
 ├── web/                        # Local website, JSON API and MCP server on the same core
 ├── config/                     # Word lists, editable without programming
+│   ├── models.yml              # Which language model does what
 │   ├── search_glossary.json    # Everyday procurement terms -> statute wording (used by search and prompt)
 │   ├── question_words.json     # Words by which the rules recognise contract type, authority and topic
 │   ├── threshold_regulations.json # Regulations that replaced amounts of the law for a time
@@ -34,7 +35,7 @@ RAXS/
 └── RAX/                        # Python Hybrid RAG baseline + docs/review & SOTA reports
 ```
 
-Needs Python 3.10+ (`web/`: 3.12+, `RAX/` also Postgres). Tests: `python3 -m unittest discover` in `QMD/`, `corpus_builder/` and `web/` (there with `uv run`); GitHub Actions runs them on every push.
+Needs Python 3.12+ and [uv](https://docs.astral.sh/uv/) (`RAX/` also Postgres). Whatever talks to a model runs with `uv run`. Tests: `python3 -m unittest discover` in `corpus_builder/`, `uv run python -m unittest discover` in `QMD/` and `web/`; GitHub Actions runs them on every push.
 
 ## Step 0 — Build the Shared Corpus (for both QMD and RAX)
 

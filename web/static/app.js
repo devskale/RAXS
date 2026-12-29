@@ -130,6 +130,7 @@ function showCheck(result, text) {
   const wrong = result.citations.filter((c) => c.status === "missing").map((c) => c.text);
   const quotes = result.quotes.filter((q) => q.status === "missing").length;
   const notes = [];
+  if (result.doubtful?.length) notes.push(`Nicht gesichert, bitte am Wortlaut prüfen: ${result.doubtful.map((c) => `„${c}“`).join(" ")}`);
   if (result.contradicts_rule) notes.push("Die Antwort widerspricht der Berechnung nach festen Regeln. Es gilt die Berechnung.");
   if (!result.complete) notes.push("Die Antwort ist unvollständig abgebrochen.");
   if (wrong.length) notes.push(`Nicht in den verwendeten Bestimmungen: ${wrong.join(", ")}. Bitte im Gesetz nachsehen.`);
@@ -189,7 +190,7 @@ async function ask(question, detailed = false) {
     } else if (e.type === "rewrite") {
       text = "";
       $("answer").replaceChildren();
-      $("progress").textContent = "Die Antwort passte nicht zur Berechnung und wird neu geschrieben …";
+      $("progress").textContent = "Die Antwort hielt der Prüfung nicht stand und wird neu geschrieben …";
     } else if (e.type === "check") {
       finished = true;
       $("progress").textContent = "";

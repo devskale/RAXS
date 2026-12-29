@@ -5,10 +5,9 @@ but shares no idea with its text. A small model call names the legal questions b
 """
 from __future__ import annotations
 
-import json
 import os
-import urllib.request
 
+from gateway import chat_json
 from words import WORDS
 
 # §§ 170 to 175
@@ -42,16 +41,9 @@ def plan(question: str) -> dict:
     empty = {"queries": [], "sector": False, "review": False}
     if not os.environ.get("QMD_OPENAI_BASE_URL"):
         return empty
-    body = {"model": os.environ["QMD_OPENAI_CHAT"], "temperature": 0, "max_tokens": 300, "response_format": {"type": "json_object"},
-            "chat_template_kwargs": {"enable_thinking": False}, "messages": [{"role": "user", "content": PROMPT.format(question=question)}]}
-    headers = {"Content-Type": "application/json"}
-    if key := os.environ.get("QMD_OPENAI_KEY"):
-        headers["Authorization"] = f"Bearer {key}"
-    request = urllib.request.Request(os.environ["QMD_OPENAI_BASE_URL"].rstrip("/") + "/chat/completions", json.dumps(body).encode(), headers)
     for _ in range(2):
         try:
-            with urllib.request.urlopen(request, timeout=60) as resp:
-                result = json.loads(json.load(resp)["choices"][0]["message"]["content"])
+            result = chat_json(PROMPT.format(question=question))
             queries = [q.strip()[:200] for q in result["queries"] if isinstance(q, str) and q.strip()][:4]
             return {"queries": queries, "sector": result.get("activity") in ACTIVITIES, "activity_section": ACTIVITIES.get(result.get("activity")), "review": result.get("review") == "ja"}
         except (OSError, ValueError, KeyError, TypeError):

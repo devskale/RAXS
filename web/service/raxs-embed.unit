@@ -5,7 +5,7 @@ After=network-online.target
 [Service]
 WorkingDirectory=__ROOT__/QMD
 EnvironmentFile=%h/.config/raxs/service.env
-ExecStart=/usr/bin/env python3 embed_proxy.py
+ExecStart=__ROOT__/web/.venv/bin/python embed_proxy.py
 Restart=always
 RestartSec=10
 

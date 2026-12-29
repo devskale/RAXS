@@ -17,7 +17,6 @@ import secrets
 import subprocess
 import sys
 import threading
-import urllib.request
 from pathlib import Path
 from typing import Literal
 
@@ -32,6 +31,7 @@ from pydantic import BaseModel, Field
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
 import core
+from gateway import reachable
 
 HERE = Path(__file__).resolve().parent
 DATA = HERE / "data"  # gitignored
@@ -91,17 +91,24 @@ def search_law(question: str, audience: Audience = "auto", limit: int = 5, on: d
     """Find the sections of the BVergG 2018 that answer a German question. Returns full texts with date and RIS link, the Absätze that matched
     (best first) and the sections each one refers to.
 
-    `on` (YYYY-MM-DD) returns the wording of that day: procedures keep the law of the day they were started."""
-    return core.search_law(question[:1000], audience, max(1, min(limit, 10)), on)
+    `on` (YYYY-MM-DD) returns the wording of that day: procedures keep the law of the day they were started.
+    State law is held in today's wording only; `wording_note` marks a text that was not in force on that day."""
+    try:
+        return core.search_law(question[:1000], audience, max(1, min(limit, 10)), on)
+    except core.TooOld as e:
+        raise ToolError(str(e)) from None
 
 
 @mcp.tool(annotations=READ_ONLY)
 def get_section(section: str, on: datetime.date | None = None) -> dict:
     """`on` (YYYY-MM-DD) returns the wording of that day: procedures keep the law of the day they were started.
 
-    Read one section or annex, e.g. "§ 144" or "Anhang XVI", for state law with its short name, e.g. "WVRG 2020 § 19", split into Absätze."""
+    Read one section or annex, e.g. "§ 144" or "Anhang XVI", for state law with its short name, e.g. "WVRG 2020 § 19", split into Absätze.
+    State law is held in today's wording only; `wording_note` marks a text that was not in force on that day."""
     try:
         return core.get_section(section, on)
+    except core.TooOld as e:
+        raise ToolError(str(e)) from None
     except KeyError:
         raise ToolError(f"No such section in the BVergG 2018: {section[:40]}") from None
 
@@ -193,13 +200,18 @@ class Feedback(BaseModel):
 
 @app.post("/api/search")
 def api_search(body: SearchRequest) -> dict:
-    return core.search_law(body.question, body.audience, body.limit, body.on)
+    try:
+        return core.search_law(body.question, body.audience, body.limit, body.on)
+    except core.TooOld as e:
+        raise HTTPException(422, str(e)) from None
 
 
 @app.get("/api/section/{section}")
 def api_section(section: str, on: datetime.date | None = None) -> dict:
     try:
         result = core.get_section(section, on)
+    except core.TooOld as e:
+        raise HTTPException(422, str(e)) from None
     except KeyError:
         raise HTTPException(404, "Diesen Paragrafen gibt es hier nicht.") from None
     return {**result, "citations": core.section_citations(section if section in core.cases.by_id() else result["section"]), "references": core.get_references(section)}
@@ -242,14 +254,8 @@ def api_feedback(body: Feedback) -> None:
 
 @app.get("/api/health")
 def api_health() -> dict:
-    def reachable(variable: str) -> bool:
-        try:
-            with urllib.request.urlopen(os.environ[variable].partition("#")[0].rstrip("/") + "/models", timeout=4) as r:
-                return r.status == 200
-        except (OSError, KeyError):
-            return False
     return {"law": core.law()["name"], "as_of": core.law()["as_of"], "attribution": core.law()["attribution"], "ris_check": currency(),
-            "model": reachable("QMD_OPENAI_BASE_URL")}
+            "model": reachable()}
 
 
 @app.get("/llms.txt", response_class=PlainTextResponse)
@@ -261,7 +267,7 @@ def llms_txt() -> str:
 - MCP (streamable HTTP, read-only): /mcp/ with search_law, get_section, get_references, ask_law
 - OpenAPI: /openapi.json
 - POST /api/search {{"question": "...", "audience": "auto|public|sectors", "on": "YYYY-MM-DD"}}: matching sections with text, date and RIS link, matching Absätze and references
-- GET /api/section/144 or /api/section/Anhang XVI, state law /api/section/WVRG 2020 § 19, a court decision or interpretation (`L30`, not reviewed by a lawyer) by the `section` of a search result: one section, split into Absätze, with references; `?on=2025-06-30` returns the wording of that day
+- GET /api/section/144 or /api/section/Anhang XVI, state law /api/section/WVRG 2020 § 19, a court decision or interpretation (`L30`, not reviewed by a lawyer) by the `section` of a search result: one section, split into Absätze, with references; `?on=2025-06-30` returns the wording of that day (BVergG only, from 2018-08-21); `wording_note` marks a text that was not in force then
 - POST /api/ask {{"question": "..."}}: generated answer; `citations[].status` is ok, mentioned, wrong_item, wrong_source or missing; `decision` is computed by rule
 
 Prefer search and section, and cite section, Absatz and ris_url. Generated answers are not legal advice.

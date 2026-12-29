@@ -33,7 +33,7 @@ Frage: {question}
 {section} {d['title']} (gilt {scope})
 {d['body'][:9000]}
 
-Antworte als JSON: {{"grade": 0, 1 oder 2}}""", 60)
+Antworte als JSON: {{"grade": 0, 1 oder 2}}""")
         return qid, section, answer["grade"]
 
     items = [(q["id"], q["question"], s) for q in data["questions"]

@@ -98,6 +98,55 @@ def ends_of_range(question: str) -> list[tuple[str, str]]:
     return [(question, "")]
 
 
+ALL_PARTS = "Gesamtwert aller Teile, wenn sie zu einem Vorhaben gehören"
+LOTS = {False: {"works": "§ 14 Abs. 4", "goods": "§ 15 Abs. 5 bzw. § 16 Abs. 6", "annex16": "§ 16 Abs. 6"},
+        True: {"works": "§ 187 Abs. 4", "goods": "§ 188 Abs. 5 bzw. § 189 Abs. 6", "annex16": "§ 189 Abs. 6"}}
+
+
+def lots_in(question: str) -> list[float]:
+    """The values of all parts if the question splits one purchase into parts, [] otherwise: "zwei Lose zu je ...", "zwei Aufträge zu 90 000 und 80 000 Euro"."""
+    lower = normalised(question).lower()
+    m = re.search(r"\b(\d+|zwei|drei|vier|fünf|sechs)\s+(?:gleich\w*\s+)?(?:aufträge|teile|tranchen|bestellungen|pakete|teillose|lose|gewerke)\w*,?\s*(?:zu|von|à|um|jede\w*)?\s*(?:um|zu)?\s*(?:je|jeweils)?", lower)
+    values = amounts_in(lower)
+    if not m or not values:
+        return []
+    parts = int(m[1]) if m[1].isdigit() else SMALL[m[1]]
+    if len(values) == 1 and re.search(r"los|gewerk", m[0]) and not re.search(r"\bje\b|jeweils|\bjede", m[0]):
+        return []  # one amount, but whether it is the total or the value of a part is open
+    if len(values) == 1 or len(values) == 2 and abs(min(values) * parts - max(values)) < 1:
+        return [min(values)] * parts
+    return values if len(values) == parts else []
+
+
+def quantity_before_price(lower: str) -> bool:
+    """ "200 Laptops zu 1500 Euro", but not "drei Laptops um insgesamt 1500 Euro" or "im Mai 2026 Möbel um 1500 Euro"."""
+    for m in re.finditer(r"(?<![\d.,§] )(?<![\w.,])(\d+|[a-zäöüß]+)\s+(?!(?:monat|jahr|tag|woche|stunde|prozent|euro)\w*\b)[a-zäöüß][\w-]*\s+(?:zu|um|für|à)\s+(?=\d[\d,]* euro)", lower):
+        count = int(m[1]) if m[1].isdigit() else SMALL.get(m[1])
+        if count and count > 1 and not re.fullmatch(r"(?:19|20)\d\d", m[1]):
+            return True
+    return False
+
+
+def adds_to_earlier(question: str) -> str:
+    """The part about the earlier purchase, "" if there is none. "hat Laptops um 135 000 Euro gekauft und will jetzt noch Zubehör": the only amount belongs to the earlier purchase, the new one has none."""
+    done = re.search(r"\b(?:hat|habe|haben|hatten?)\b[^.?!]*?\d euro\b[^.?!]*?\b(?:gekauft|vergeben|beauftragt|beschafft|bestellt|angeschafft)\b(?P<rest>.*)", normalised(question).lower(), re.S)
+    if not done or amounts_in(done["rest"]):
+        return ""
+    new = (re.search(r"\b(?:brauch|benötig)\w*\b.*\b(?:jetzt|nun|noch|dazu|weitere\w*|zusätzlich\w*)\b|\b(?:jetzt|nun|noch|dazu)\b.*\b(?:brauch|benötig)\w*"
+                          r"|\b(?:will|wollen|möchten?|sollen?|dürfen|darf|können|kann)\b.*(?:\bnoch\b.*\bdazu\b|\bweitere\w*\b|\bzusätzlich\w*\b|\bnach(?:kauf|bestell)\w*|\b(?:jetzt|nun|noch)\b.*\b(?:kaufen|bestellen|beschaffen|anschaffen)\b)",
+                          done["rest"], re.S))
+    return normalised(question)[:done.start("rest")] if new else ""
+
+
+VAT = r"(?:umsatzsteuer|ust|mwst|mehrwertsteuer)\b"
+
+
+def vat_rate(lower: str) -> int | None:
+    """The percentage that belongs to the VAT, not to a discount next to it."""
+    found = re.search(rf"(\d+)\s*(?:%|prozent)(?:iger)?\s+(?:\w+\s+)?{VAT}", lower) or re.search(rf"(?:{VAT}|\bbrutto)\.?\s*(?:\(|von\s+|:\s*)?(\d+)\s*(?:%|prozent)(?!\s+(?:skonto|rabatt|nachlass))", lower)
+    return int(found[1]) if found else None
+
+
 def contract_value(question: str, services: bool | None, sectors: bool = False) -> tuple[float, str] | None:
     """Estimated contract value and how it was derived (§§ 13, 15, 16, for sectors §§ 186, 188, 189), or None if the question leaves it open."""
     question = normalised(question)
@@ -106,6 +155,8 @@ def contract_value(question: str, services: bool | None, sectors: bool = False) 
         return None
     if re.search(r"\b(?:unter|weniger als|mehr als)\s+\d[\d,]* Euro", question, re.I):
         return None  # only a bound ("über 150 000 Euro" also means "worth", so it counts)
+    if adds_to_earlier(question):
+        return None  # both may count together (§ 13), and the value of the new purchase is unknown
     general, goods, service = ("§ 186", "§ 188", "§ 189") if sectors else ("§ 13", "§ 15", "§ 16")
 
     def source(for_goods: str, for_services: str) -> str:
@@ -130,29 +181,27 @@ def contract_value(question: str, services: bool | None, sectors: bool = False) 
             return monthly * 48, f"48 × {euro(monthly)} Monatsentgelt ({source('Abs. 1 Z 3', 'Abs. 2 Z 2')})"
         rest = " ohne Restwert, der bei Miete oder Leasing über zwölf Monate dazukommt" if not services and months > 12 else ""
         return monthly * months, f"{months} × {euro(monthly)} Monatsentgelt{rest} ({source('Abs. 1', 'Abs. 2 Z 1')})"
+    if lots := lots_in(question):
+        return sum(lots), f"{ALL_PARTS} ({general} Abs. 1 und 5)"
     if re.search(r"\blose?s?\b|teillos", lower):
         return None  # §§ 14 to 16 need all lots
     if re.search(r"\boption|verlänger", lower):
         return (sum(values), " + ".join(map(euro, values)) + f", Optionen und Verlängerungen zählen mit ({general} Abs. 1)") if len(values) == 2 else None
-    if m := re.search(r"\b(\d+|zwei|drei|vier|fünf)\s+(?:gleich\w*\s+)?(?:aufträge|teile|tranchen|bestellungen|pakete)\w*\s+(?:zu|von|à|um)?\s*(?:je|jeweils)?", lower):
-        parts = int(m[1]) if m[1].isdigit() else SMALL[m[1]]
-        total = max(values)
-        if len(values) == 1 or len(values) == 2 and abs(min(values) * parts - total) < 1:
-            return (values[0] * parts if len(values) == 1 else total), f"Gesamtwert aller Teile, wenn sie zu einem Vorhaben gehören ({general} Abs. 1 und 5)"
-        return None
     if len(values) == 1 and (m := re.search(r"\b(\d+|[a-zäöüß]+)\s+[\w-]+\s+(?:(?:zu|um|für|von)\s+)?(?:je|jeweils|à)\s+[\d ]", lower)):
         count = int(m[1]) if m[1].isdigit() else SMALL.get(m[1])
         return (values[0] * count, f"{count} × {euro(values[0])} ({general} Abs. 1)") if count else None
     if re.search(r"\b(?:je|pro|per)\s+(?!jahr|monat|direkt)[a-zäöüß]+|\b(?:je|jeweils|à)\s+\d|stückpreis|einzelpreis|stundensatz|tagsatz", lower):
         return None  # a unit price without a quantity
+    if len(values) == 1 and quantity_before_price(lower):
+        return None  # "200 Laptops zu 1 500 Euro": the price of one or of all
     if len(values) == 2 and (net := re.search(r"\d\s*(?:euro|eur|€)\s+(?:netto|exkl\w*|ohne (?:ust|umsatzsteuer|mwst))", lower)):
         before = amounts_in(lower[:net.end()])
         return (before[-1], f"ohne Umsatzsteuer ({general} Abs. 1)") if before else None
     if len(values) != 1:
         return None
-    if re.search(r"(?:inkl\w*|einschließlich|mit)\.?\s+(?:\d+\s*(?:%|prozent)\s+)?(?:umsatzsteuer|ust|mwst|mehrwertsteuer)|\bbrutto\b", lower):
-        rate = re.search(r"(\d+)\s*(?:%|prozent)", lower)
-        return (values[0] / (1 + int(rate[1]) / 100), f"ohne {rate[1]} % Umsatzsteuer ({general} Abs. 1)") if rate else None
+    if re.search(r"(?:inkl\w*|einschließlich|mit)\.?\s+(?:\d+\s*(?:%|prozent)(?:iger)?\s+)?(?:umsatzsteuer|ust|mwst|mehrwertsteuer)|\bbrutto\b", lower):
+        rate = vat_rate(lower)
+        return (values[0] / (1 + rate / 100), f"ohne {rate} % Umsatzsteuer ({general} Abs. 1)") if rate else None
     return values[0], ""
 
 
@@ -298,6 +347,7 @@ def decide_value(question: str, sectors: bool | None) -> list[dict]:
     if not estimate:
         return []
     (value, derivation), asked = estimate, period(question)
+    lot = max(lots_in(question)) if derivation.startswith(ALL_PARTS) else None
     value = round(value, 2)
     if not asked:  # before this law
         return []
@@ -339,7 +389,24 @@ def decide_value(question: str, sectors: bool | None) -> list[dict]:
                 results[-1] |= {"offers_above": offers[0], "offers_source": offers[1]}
             if not sectors and re.search(r"nicht[ -]offen|welche\w* verfahren|verfahrensart", question, re.I):
                 results[-1] |= {"closed_works_only": True} if group == "goods" and group not in limit["closed"] else {} if group == "annex16" else {"closed_award": value < limit["closed"][group], "closed_limit": limit["closed"][group], "closed_source": "§ 43"}
-    return results
+    if lot is None:
+        return results
+    both = []
+    for r in results:  # below the threshold, the value of the single lot decides on the procedure, not the total
+        if r["above_threshold"]:
+            both.append(r)
+            continue
+        group = next(g for g in groups if LABELS[g] == r["contract"])
+        below = (lambda a, b: a <= b) if group == "annex16" else (lambda a, b: a < b)
+        single = {k: v for k, v in r.items() if not k.startswith("offers")} | {
+            "lot": lot, "direct_award": below(lot, r["direct_limit"]), "announced_award": below(lot, r["announced_limit"]),
+            "condition": ", ".join(filter(None, (r["condition"], f"falls es Lose sind, die je für sich vergeben werden: Für die Wahl des Verfahrens zählt dann das einzelne Los mit {'höchstens ' if len(set(lots_in(question))) > 1 else ''}{euro(lot)}, {LOTS[sectors][group]}")))}
+        if "closed_award" in r:
+            single["closed_award"] = lot < r["closed_limit"]
+        if group != "annex16" and single["direct_award"] and (offers := three_offers(sectors, asked[1])):
+            single |= {"offers_above": offers[0], "offers_source": offers[1]}
+        both += [single, r | {"condition": ", ".join(filter(None, (r["condition"], "falls es ein einziger Auftrag ist, der nur zum Schein geteilt wird")))}]
+    return both
 
 
 def three_offers(sectors: bool, day: datetime.date) -> tuple[float, str] | None:
@@ -355,10 +422,12 @@ def required_sections(question: str, sectors: bool | None = None, review: bool =
     kinds = [k for k, pattern in KINDS.items() if re.search(pattern, question, re.I)]
     names = []
     if decided := decide(question, sectors):  # where the contract value comes from
-        names += re.findall(r"§ \d+", decided[0]["derivation"])
+        names += re.findall(r"§ \d+", decided[0]["derivation"] + " ".join(r["condition"] for r in decided if "lot" in r))
         names += dict.fromkeys(r["direct_source"].split(" Abs.")[0] for r in decided)
         if not decided[0]["sectors"] and re.search(r"welche\w* verfahren|verfahrensart", question, re.I):
             names += ["§ 43", "§ 44"]
+    if adds_to_earlier(question) and re.search(TOPIC, question, re.I):
+        names += ["§ 186", "§ 213"] if sectors else ["§ 13", "§ 46"]
     if re.search(r"\b(?:teil)?lose?[sn]?\b(?! (?:werden|geht))", question, re.I) and re.search(TOPIC, question, re.I):
         by_kind = {"works": "§ 187", "supplies": "§ 188", "services": "§ 189"} if sectors else {"works": "§ 14", "supplies": "§ 15", "services": "§ 16"}
         names += [by_kind[k] for k in kinds or by_kind]
@@ -386,11 +455,29 @@ def as_text(results: list[dict]) -> str:
             + (f" Nicht offenes Verfahren ohne vorherige Bekanntmachung {'zulässig' if r['closed_award'] else 'nicht zulässig'} "
                f"(unter {euro(r['closed_limit'])}, § 43)." if "closed_award" in r else
                " Nicht offenes Verfahren ohne vorherige Bekanntmachung nicht zulässig (nur für Bauaufträge, § 43)." if "closed_works_only" in r else "")
-            + (f" Um drei Angebote oder Preisauskünfte muss sich der Auftraggeber bei der Direktvergabe {'bemühen' if r['value'] > r['offers_above'] else 'nicht bemühen'} "
-               f"({euro(r['value'])} ist {compare(r['value'], r['offers_above'])} {euro(r['offers_above'])}, nötig nur über diesem Betrag, {r['offers_source']})." if "offers_above" in r else ""))
+            + (f" Um drei Angebote oder Preisauskünfte muss sich der Auftraggeber bei der Direktvergabe {'bemühen' if r.get('lot', r['value']) > r['offers_above'] else 'nicht bemühen'} "
+               f"({euro(r.get('lot', r['value']))} ist {compare(r.get('lot', r['value']), r['offers_above'])} {euro(r['offers_above'])}, nötig nur über diesem Betrag, {r['offers_source']})." if "offers_above" in r else ""))
     derived = dict.fromkeys(f"Geschätzter Auftragswert: {euro(r['value'])}, nämlich {r['derivation']}." for r in results if r["derivation"])
     lines = [*derived, *lines]
     return "\n".join(lines)
+
+
+def earlier_note(question: str, sectors: bool | None = None) -> str:
+    """What is certain if only the value of an earlier purchase is known: how much is left below the limit if both count together."""
+    earlier = adds_to_earlier(question)
+    if not earlier or not re.search(TOPIC, question, re.I):
+        return ""
+    sectors = bool(re.search("sektor", question, re.I)) if sectors is None else sectors
+    lines = []
+    for r in decide(f"{earlier}. Direktvergabe?", sectors):
+        up_to, left = "höchstens" if "Anhang XVI" in r["contract"] else "weniger als", r["direct_limit"] - r["value"]
+        together = f"Direktvergabe nur, wenn der neue Kauf {up_to} {euro(left)} kostet ({euro(r['direct_limit'])} minus {euro(r['value'])}{'' if up_to == 'höchstens' else f'; genau {euro(left)} sind schon zu viel'})" if left > 0 else "Direktvergabe nicht zulässig, die Grenze ist schon ohne den neuen Kauf erreicht"
+        lines.append(f"- {r['contract']}{', ' + r['condition'] if r['condition'] else ''}: Gehören beide Käufe zum selben Vorhaben, zählen sie zusammen: {together}. "
+                     f"Ist der neue Kauf ein eigenes Vorhaben, zählt nur sein Wert: Direktvergabe, wenn er {up_to} {euro(r['direct_limit'])} beträgt ({r['direct_source']}).")
+    if not lines:
+        return ""
+    return ("Der Betrag in der Frage gehört zum früheren Kauf. Der Wert des neuen Kaufs ist nicht genannt: Nimm keinen an und sage, dass er fehlt. "
+            f"Das Ergebnis ist weder ein klares Ja noch ein klares Nein, es hängt vom Gesamtwert ab ({'§ 186' if sectors else '§ 13'} Abs. 1, keine Umgehung durch Aufteilung: Abs. 5).\n" + "\n".join(lines))
 
 
 UNITS = {"tag": 1, "woche": 7, "monat": 30}
@@ -437,6 +524,26 @@ def one_kind(decided: list[dict]) -> str | None:
     """The kind of contract if the question leaves no doubt about it."""
     kinds = {r["contract"] for r in decided}
     return kinds.pop() if len(kinds) == 1 else None
+
+
+def direct_award_note(text: str, decided: list[dict]) -> str:
+    """Closing sentence on the direct award if the answer names no limit for it although the contract value settles it, "" otherwise."""
+    result = re.split(r"Ergebnis:?", text.replace("*", ""))[-1]
+    works, other = (bool(re.search(p, result)) for p in (r"(?<!kein )(?<!nicht )\bBauauftrag", r"(?<!kein )\b(?:Dienstleistung|Lieferauftrag|Lieferung)"))
+    if works != other:  # the answer settles the kind of contract, which the words of the question may leave open or suggest wrongly
+        decided = [r for r in decided if (r["contract"] == LABELS["works"]) == works]
+    if not decided or len({r["direct_award"] for r in decided}) > 1:
+        return ""
+    if re.search(r"Anhang XVI|besondere\w* Dienstleistung|§ (?:151|312)\b", result) and not any("Anhang XVI" in r["contract"] for r in decided):
+        return ""  # the answer relies on other limits, which the words of the question did not suggest
+    written = {round(a) for a in amounts_in(text.replace("*", ""))}
+    limits = {(r["contract"], r["direct_limit"], r["direct_source"]): "bis" if "Anhang XVI" in r["contract"] else "unter" for r in decided}
+    if any(round(limit) in written for _, limit, _ in limits) and re.search(r"direkt", text, re.I):
+        return ""
+    named = "; ".join(f"{contract}: {up_to} {euro(limit)}, {source}" for (contract, limit, source), up_to in limits.items())
+    values = " oder ".join(dict.fromkeys(euro(r["value"]) for r in decided))
+    return (f"\n\n**Direktvergabe:** Fällt der Auftrag unter das BVergG 2018, ist sie bei einem Auftragswert von {values} vom Betrag her "
+            f"{'zulässig' if decided[0]['direct_award'] else 'nicht zulässig'} ({named}).")
 
 
 def contradiction(text: str, decided: list[dict], deadline: dict | None) -> str | None:

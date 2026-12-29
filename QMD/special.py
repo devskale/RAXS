@@ -13,6 +13,7 @@ import re
 from concurrent.futures import ThreadPoolExecutor
 
 from amounts import current, documents, section
+from gateway import chat_json
 from words import CONFIG
 
 CASES = {c["key"]: c for c in json.loads((CONFIG / "special_cases.json").read_text(encoding="utf-8"))["cases"]}
@@ -32,13 +33,10 @@ Antworte als JSON: {{"umstaende": ["Schlüssel aus der Liste"], "auftragsart": "
 
 def pick(question: str, keys: list[str]) -> tuple[list[str], str | None] | None:
     """The model's choice from the catalogue shown in this order, None if it fails twice."""
-    from ask import open_chat  # ask.py imports this module
-
     prompt = PROMPT.format(question=question, cases="\n".join(f"{k}: {CASES[k]['when']}" for k in keys))
     for _ in range(2):
         try:
-            with open_chat([{"role": "user", "content": prompt}], think=False, temperature=0, max_tokens=100, response_format={"type": "json_object"}) as resp:
-                found = json.loads(json.load(resp)["choices"][0]["message"]["content"])
+            found = chat_json(prompt)
             return [k for k in dict.fromkeys(found["umstaende"]) if k in CASES], KINDS.get(found.get("auftragsart"))
         except (OSError, ValueError, KeyError, TypeError):
             continue

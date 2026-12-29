@@ -18,6 +18,8 @@ build/
 
 # Data, indexes & local outputs (never commit raw/private documents or generated RIS dumps)
 *.sqlite
+*.sqlite-shm
+*.sqlite-wal
 *.sqlite3
 *.db
 corpus/
@@ -37,3 +39,6 @@ benchmarks/.cache/
 # Private Fragen/Ergebnisse (kontext.one) und lokale Verknüpfungen
 benchmarks/private/
 .links/
+
+# Lokale Issues, wie in lean4austrianlaw
+.work/

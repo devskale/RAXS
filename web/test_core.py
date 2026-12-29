@@ -60,6 +60,37 @@ class QuickAnswerTest(unittest.TestCase):
 
 
 class LawTest(unittest.TestCase):
+    def test_unusable_answer_is_written_again(self):
+        def model(messages, _runs=[0]):  # noqa: B006
+            _runs[0] += 1
+            yield "content", "halb" if _runs[0] == 1 else "Ergebnis: ganz"
+            if _runs[0] == 1:
+                raise core.Unusable("loop")
+            yield "finish", "stop"
+        hit = {"file": "§ 2: Begriffe", "body": "Text", "section": "§ 2"}
+        with (mock.patch.object(core, "events", model), mock.patch.object(core, "retrieve_case", return_value=([hit], False, {"queries": []})),
+              mock.patch.object(core, "describe", return_value=[]), mock.patch.object(core, "check", return_value={}),
+              mock.patch.object(core, "doubts", return_value=[]), mock.patch.object(core, "correction", return_value=None)):
+            found = list(core.ask_events("Was ist ein Bieter?"))
+        kinds = [e["type"] for e in found]
+        self.assertLess(kinds.index("rewrite"), len(kinds) - 1)
+        self.assertEqual([e["text"] for e in found if e["type"] == "text"][:2], ["halb", "Ergebnis: ganz"])
+        self.assertTrue(found[-1]["complete"])
+
+    def test_doubts_about_a_discarded_text_are_not_shown(self):
+        corrections = iter([None, "falsch", "falsch"])
+        with (mock.patch.object(core, "events", lambda messages: iter([("content", "Text"), ("finish", "stop")])),
+              mock.patch.object(core, "retrieve_case", return_value=([], "", {"queries": []})), mock.patch.object(core, "check", return_value={}),
+              mock.patch.object(core, "doubts", return_value=["Satz der ersten Fassung"]), mock.patch.object(core, "correction", side_effect=lambda *a: next(corrections))):
+            self.assertEqual(core.ask_law("Was ist ein Bieter?")["doubtful"], [])
+
+    def test_day_before_this_law(self):
+        day = datetime.date(2015, 1, 1)
+        self.assertRaises(core.TooOld, core.get_section, "§ 46", day)
+        self.assertRaises(core.TooOld, core.search_law, "Direktvergabe", day=day)
+        self.assertNotIn("wording_note", core.get_section("§ 46", datetime.date(2019, 1, 1)))
+        self.assertNotIn("wording_note", core.get_section("§ 46"))
+
     def test_outline_holds_every_section_once(self):
         def leaves(node):
             return [node["section"]] if "section" in node else [s for c in node["children"] for s in leaves(c)]
@@ -136,6 +167,11 @@ class StateLawTest(unittest.TestCase):
         self.assertEqual(core.land.wanted("Nachprüfung gegen ein Bundesministerium in Wien"), [])
         self.assertEqual(len(core.land.wanted("Kann man die Entscheidung unserer Gemeinde anfechten?")), 9)
         self.assertEqual(core.land.wanted("Darf die Stadt Wien direkt vergeben?"), [])
+
+    def test_newer_state_law_says_so(self):
+        name, since = next((n, d["effective_from"]) for n, d in core.land.sections().items() if d["effective_from"] > "2019-01-01")
+        self.assertIn("gilt erst seit", core.get_section(name, datetime.date(2019, 1, 1))["wording_note"])
+        self.assertNotIn("wording_note", core.get_section(name, datetime.date.fromisoformat(since)))
 
     def test_every_state_section_opens(self):
         for name in core.land.sections():

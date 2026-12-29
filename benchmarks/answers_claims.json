@@ -1,0 +1,165 @@
+{
+ "description": "Auftragsart, Lose, Direktvergabe und Grenzfälle, geschrieben am 29.12.2026 nach dem Einbau von QMD/claims.py und vor der ersten Messung. Fundstellen am Gesetzestext geprüft, nicht juristisch durchgesehen.",
+ "questions": [
+  {
+   "id": 1,
+   "category": "auftragsart",
+   "question": "Die Stadt kauft drei Kehrmaschinen um zusammen 230 000 Euro. Ist das ein Bauauftrag, weil sie auf Baustellen fahren?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, der Kauf von Fahrzeugen ist ein Lieferauftrag (§ 6). 230 000 Euro liegen über dem Schwellenwert von 216 000 Euro, also Oberschwellenbereich, eine Direktvergabe ist nicht zulässig."
+  },
+  {
+   "id": 2,
+   "category": "auftragsart",
+   "question": "Unsere Gemeinde lässt den Boden im Turnsaal neu liefern und verlegen, 145 000 Euro. Darf sie direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Es kommt auf die Einordnung an: Ist es ein Lieferauftrag mit Verlegen als Nebenarbeit (§ 6), ist die Direktvergabe nicht zulässig (Grenze 140 000 Euro). Ist es ein Bauauftrag, ist sie zulässig (unter 200 000 Euro)."
+  },
+  {
+   "id": 3,
+   "category": "auftragsart",
+   "question": "Die Gemeinde beauftragt ein Büro mit der Bauaufsicht für den Schulbau um 155 000 Euro. Gilt die Grenze für Bauaufträge?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, die Bauaufsicht ist eine Dienstleistung. Die Grenze der Direktvergabe ist 140 000 Euro, eine Direktvergabe daher nicht zulässig."
+  },
+  {
+   "id": 4,
+   "category": "auftragswert",
+   "question": "Die Marktgemeinde mietet einen Bagger samt Zubehör für zehn Monate um 9 000 Euro im Monat. Welcher Auftragswert gilt?",
+   "section": "",
+   "values": [],
+   "answer": "90 000 Euro, die Summe der Entgelte über die Laufzeit (§ 15 Abs. 1 Z 1). Es ist ein Lieferauftrag, die Direktvergabe ist vom Betrag her zulässig."
+  },
+  {
+   "id": 5,
+   "category": "lose",
+   "question": "Die Stadt teilt die Schulsanierung in vier Gewerke, jedes um 180 000 Euro. Darf sie jedes Gewerk direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, wenn es echte Lose (Gewerke) sind: Der Gesamtwert von 720 000 Euro liegt unter dem Schwellenwert, dann zählt für die Wahl des Verfahrens der Wert des einzelnen Loses, 180 000 Euro, unter 200 000 Euro (§ 14 Abs. 4)."
+  },
+  {
+   "id": 6,
+   "category": "lose",
+   "question": "Eine Gemeinde vergibt die Reinigung ihrer Schulen in zwei Losen zu 90 000 Euro und 80 000 Euro. Darf sie beide direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, der Gesamtwert von 170 000 Euro liegt unter dem Schwellenwert von 216 000 Euro, also zählt für die Wahl des Verfahrens der Wert des einzelnen Loses (§ 16 Abs. 6), und beide liegen unter 140 000 Euro."
+  },
+  {
+   "id": 7,
+   "category": "lose",
+   "question": "Unsere Stadt beschafft Laptops in zwei Losen zu je 130 000 Euro. Reicht für jedes Los eine Direktvergabe?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, der Gesamtwert von 260 000 Euro erreicht den Schwellenwert von 216 000 Euro, daher gelten für alle Lose die Regeln des Oberschwellenbereichs (§ 15 Abs. 4)."
+  },
+  {
+   "id": 8,
+   "category": "direktvergabe",
+   "question": "Bei einer Direktvergabe um 45 000 Euro: Muss die Gemeinde drei Angebote einholen?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, die Pflicht, sich um drei Angebote oder Preisauskünfte zu bemühen, gilt erst über 50 000 Euro (§ 46 Abs. 4)."
+  },
+  {
+   "id": 9,
+   "category": "direktvergabe",
+   "question": "Bis wann muss die Eignung einer Firma feststehen, der die Gemeinde einen Auftrag um 60 000 Euro direkt gibt?",
+   "section": "",
+   "values": [],
+   "answer": "Spätestens zum Zeitpunkt des Zuschlages (§ 46 Abs. 3)."
+  },
+  {
+   "id": 10,
+   "category": "direktvergabe",
+   "question": "Die Tischlerei ist in Liquidation. Darf ihr die Stadt trotzdem Regale um 30 000 Euro direkt abkaufen?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, bei der Direktvergabe ist das möglich, wenn die Leistungsfähigkeit der Firma dafür ausreicht (§ 46 Abs. 3)."
+  },
+  {
+   "id": 11,
+   "category": "direktvergabe",
+   "question": "Muss die Gemeinde eine Direktvergabe um 70 000 Euro dokumentieren?",
+   "section": "",
+   "values": [],
+   "answer": "Ja: Gegenstand und Wert des Auftrags, Name des Auftragnehmers, eingeholte Angebote oder Preisauskünfte und, wenn der Aufwand vertretbar ist, die Prüfung der Preisangemessenheit (§ 46 Abs. 5)."
+  },
+  {
+   "id": 12,
+   "category": "zweiter teil",
+   "question": "Die Stadt schließt eine Gebäudeversicherung ab, 170 000 Euro Prämie. Ist das ein Finanzgeschäft außerhalb des Gesetzes?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, eine Versicherung ist ein Dienstleistungsauftrag, Auftragswert ist die Prämie (§ 16 Abs. 1 Z 1). Die Direktvergabe ist bei 170 000 Euro nicht zulässig."
+  },
+  {
+   "id": 13,
+   "category": "zweiter teil",
+   "question": "Fällt der Kauf einer gebrauchten Drehleiter um 160 000 Euro für die Gemeinde unter eine Ausnahme, weil sie gebraucht ist?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, dass eine Ware gebraucht ist, ist keine Ausnahme. Es ist ein Lieferauftrag, die Direktvergabe ist bei 160 000 Euro nicht zulässig."
+  },
+  {
+   "id": 14,
+   "category": "zweiter teil",
+   "question": "Die Gemeinde lässt ihre Homepage von einem Einzelunternehmer betreuen, 150 000 Euro für drei Jahre. Ist das ein Dienstvertrag und deshalb ausgenommen?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, der Auftrag ist nicht ausgenommen, das BVergG 2018 gilt: Ein selbständiger Unternehmer erbringt eine Dienstleistung, das ist kein Arbeitsvertrag. Die Direktvergabe ist bei 150 000 Euro nicht zulässig."
+  },
+  {
+   "id": 15,
+   "category": "zweiter teil",
+   "question": "Liegt ein Lieferauftrag der Stadt um 215 000 Euro noch im Unterschwellenbereich, und was heißt das für die Direktvergabe?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, der Schwellenwert ist 216 000 Euro. Die Direktvergabe ist trotzdem nicht zulässig, ihre Grenze ist 140 000 Euro."
+  },
+  {
+   "id": 16,
+   "category": "grenzfall",
+   "question": "Eine Direktvergabe mit vorheriger Bekanntmachung bei einem Bauauftrag um 2 Millionen Euro: Darf die Gemeinde das?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, der Auftragswert darf 2 000 000 Euro nicht erreichen, genau 2 Millionen sind schon zu viel (§ 47 Abs. 2 Z 2)."
+  },
+  {
+   "id": 17,
+   "category": "grenzfall",
+   "question": "Lieferauftrag einer Gemeinde um genau 216 000 Euro: Oberschwellenbereich oder nicht?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, Oberschwellenbereich, denn der Schwellenwert ist erreicht (§ 12 Abs. 1 Z 3)."
+  },
+  {
+   "id": 18,
+   "category": "grenzfall",
+   "question": "Ein Sektorenauftraggeber kauft Ersatzteile um 145 000 Euro. Darf er direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, für Sektorenauftraggeber liegt die Grenze bei Liefer- und Dienstleistungsaufträgen bei 150 000 Euro (§ 213 Abs. 2 Z 2)."
+  },
+  {
+   "id": 19,
+   "category": "grenzfall",
+   "question": "Die Gemeinde hat Malerarbeiten um 195 000 Euro geschätzt, das beste Angebot lautet auf 205 000 Euro. Macht das die Direktvergabe unzulässig?",
+   "section": "",
+   "values": [],
+   "answer": "Nicht automatisch. Maßgeblich ist der sachkundig geschätzte Auftragswert bei Einleitung des Verfahrens (§ 13 Abs. 3), 195 000 Euro liegen unter 200 000 Euro."
+  },
+  {
+   "id": 20,
+   "category": "auftragswert",
+   "question": "Eine Stadt will den Sicherheitsdienst im Rathaus unbefristet um 3 000 Euro im Monat vergeben. Ist die Direktvergabe möglich?",
+   "section": "",
+   "values": [],
+   "answer": "Der Auftragswert ist das 48fache Monatsentgelt, 144 000 Euro (§ 16 Abs. 2 Z 2). Die Grenze von 140 000 Euro ist überschritten. Nur wenn der Sicherheitsdienst eine besondere Dienstleistung nach Anhang XVI ist, gilt die höhere Grenze von 200 000 Euro und die Direktvergabe ist zulässig."
+  }
+ ]
+}

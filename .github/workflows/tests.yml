@@ -27,7 +27,7 @@ jobs:
         run: python corpus_builder/lean_import.py
       - run: python -m unittest discover
         working-directory: corpus_builder
-      - run: python -m unittest discover
+      - run: uv run --locked python -m unittest discover
         working-directory: QMD
       - run: uv run python -m unittest discover
         working-directory: web

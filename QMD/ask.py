@@ -3,7 +3,7 @@
 
   python3 QMD/ask.py "Was gilt als Bauauftrag?" [-c bvergg_2018] [--mode vec|keywords|search|vsearch|query]
 
-Env: QMD_OPENAI_BASE_URL, QMD_OPENAI_CHAT (both required), QMD_OPENAI_KEY (optional).
+Run it with `uv run`. Env: QMD_OPENAI_BASE_URL for an answer, the rest as in gateway.py.
 """
 from __future__ import annotations
 
@@ -13,23 +13,24 @@ import json
 import os
 import re
 import sys
-import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from amounts import current, documents as law_files, facts, former, former_text, resolve_references, thresholds_12
 import cases
+import claims
 import functools
 import land
 import readings
 import special
 import timespans
 from citations import find_citations
+from gateway import chat
 from glossary import matches
 from plan import plan
 from qmd_client import search
 from period import period
-from rules import as_text, contradiction, day_of, deadline_check, decide, limits_text, one_kind, problem, required_sections
+from rules import as_text, contradiction, day_of, deadline_check, decide, direct_award_note, earlier_note, limits_text, one_kind, problem, required_sections
 
 PROMPT = """Beantworte die Frage nur anhand der Dokumente. Nenne die Quelle als [Nummer] mit § und Absatz.
 Die Nummer in eckigen Klammern zählt nur die Dokumente. Den Paragrafen nimm aus der Überschrift des Dokuments.
@@ -226,6 +227,27 @@ Hinweis, dass sie nicht geprüft sind und im RIS nachgesehen werden müssen.
 """
 
 
+def wordings(question: str, hits: list[dict]) -> list[str]:
+    """The texts of the documents on the day the question is about, with the amounts in force then."""
+    texts = [(h.get("body") or h.get("snippet") or "")[:30000] for h in hits]
+    if problem():
+        return texts
+    day = day_of(question)
+    return [resolve_references(current(in_wording_of(h, t, day), day), thresholds_12(day)) for h, t in zip(hits, texts)]
+
+
+def doubts(question: str, hits: list[dict], assumed: str | bool, text: str, sectors: bool | None = None) -> list[str]:
+    """Statements of the answer that contradict the provision they cite (claims.py)."""
+    return claims.doubtful(question, text, hits, wordings(question, hits), as_text(decide(question, True if assumed == "sectors" else sectors)))
+
+
+def remarks(question: str, hits: list[dict], assumed: str | bool, text: str, sectors: bool | None = None) -> str:
+    """What is added to a finished answer by rule, not left to the model."""
+    exempt = any(s.get("fits") and special.CASES[s["key"]]["effect"] == "exempt" for h in hits for s in h.get("special") or [])
+    direct = "" if exempt else direct_award_note(text, decide(question, True if assumed == "sectors" else sectors))
+    return direct + readings.note(text, hits)
+
+
 def build_prompt(question: str, hits: list[dict], assumed: str | bool, *, amounts: bool = True, sectors: bool | None = None) -> str:
     """Question and retrieved documents. `amounts` adds the thresholds in force and, for a contract value, the result by rule."""
     texts = [(h.get("body") or h.get("snippet") or "")[:30000] for h in hits]
@@ -234,11 +256,10 @@ def build_prompt(question: str, hits: list[dict], assumed: str | bool, *, amount
     if amounts:
         needed = any(re.search(r"§ 12\b|§ 185\b|Anm\. 1:", f"{h['file']} {t}") for h, t in zip(hits, texts))
         day, asked = day_of(question), period(question)
-        texts = [in_wording_of(h, t, day) for h, t in zip(hits, texts)]
         if asked and day != datetime.date.today():  # a decision is not outdated for a question about the same former wording
             hits = [h | {"changed": [s for s in h["changed"] if not former(s, day)]} if h.get("case") else h for h in hits]
         decided = decide(question, True if assumed == "sectors" else sectors)
-        texts = [resolve_references(current(t, day), thresholds_12(day)) for t in texts]
+        texts = wordings(question, hits)
     context = "\n\n".join(f"[{i}] {h['file']}{scope_of(h['file'])}{cases.heading_note(h)}\n{t}" for i, (h, t) in enumerate(zip(hits, texts), 1))
     if amounts and needed:
         context += (f"\n\nGeltende Schwellenwerte im Jahr {day.year}, auch dort maßgeblich, wo andere Paragrafen darauf verweisen:\n"
@@ -255,6 +276,8 @@ def build_prompt(question: str, hits: list[dict], assumed: str | bool, *, amount
     if amounts and decided:
         context += ("\n\nErgebnis der Betragsprüfung, per Regel aus dem Gesetz berechnet und verbindlich" + (", falls das Gesetz auf diesen Auftrag anwendbar ist. " if note else ". ")
                     + "Übernimm es, soweit die Frage es betrifft, und widersprich ihm nicht. Berechne den Auftragswert nicht selbst anders:\n" + as_text(decided))
+    if amounts and (earlier := earlier_note(question, True if assumed == "sectors" else sectors)):
+        context += f"\n\nErgebnis der Betragsprüfung, per Regel aus dem Gesetz berechnet und verbindlich:\n{earlier}"
     if amounts and (deadline := deadline_check(question, hits)):
         context += f"\n\nErgebnis der Fristprüfung, per Regel berechnet und verbindlich:\n{deadline['text']}"
     if amounts and (timed := timespans.check(question, hits)):
@@ -288,7 +311,6 @@ def wrong_numbers(text: str, hits: list[dict]) -> list[str]:
 
 
 TRIES = 3  # the first answer and at most two corrections
-MAX_TOKENS = 3000  # stops an answer that repeats itself; thinking needs more
 
 
 def correction(question: str, hits: list[dict], assumed: str | bool, text: str, sectors: bool | None = None) -> str | None:
@@ -324,28 +346,20 @@ def correction(question: str, hits: list[dict], assumed: str | bool, text: str, 
                         "Schreibe die ganze Antwort neu, sodass Begründung und Ergebnis dazu passen. Erwähne weder diese Korrektur noch die erste Fassung.")
 
 
-def open_chat(messages: list[dict], *, think: bool | None = None, **options):
-    """POST to the chat endpoint, returns the open HTTP response (pass stream=True to read it line by line)."""
-    payload = {"model": os.environ["QMD_OPENAI_CHAT"], "temperature": 0.1, "messages": messages, **options}
-    if think is not None:
-        payload["chat_template_kwargs"] = {"enable_thinking": think}
-    headers = {"Content-Type": "application/json"}
-    if key := os.environ.get("QMD_OPENAI_KEY"):
-        headers["Authorization"] = f"Bearer {key}"
-    url = f"{os.environ['QMD_OPENAI_BASE_URL'].rstrip('/')}/chat/completions"
-    return urllib.request.urlopen(urllib.request.Request(url, json.dumps(payload).encode(), headers), timeout=300)
-
-
 def answer(question: str, hits: list[dict], assumed: str | bool, *, amounts: bool = True, think: bool | None = None) -> str:
     messages = [{"role": "user", "content": build_prompt(question, hits, assumed, amounts=amounts)}]
-    for _ in range(TRIES):
-        with open_chat(messages, think=think, **({} if think else {"max_tokens": MAX_TOKENS})) as resp:
-            text = json.load(resp)["choices"][0]["message"]["content"] or ""
+    checked = not amounts
+    for attempt in range(TRIES):
+        text = chat(messages, think)["content"]
         follow_up = correction(question, hits, assumed, text) if amounts else None
+        if not follow_up and not checked and attempt < TRIES - 1:
+            checked = True  # one rewrite for this reason is enough
+            if found := doubts(question, hits, assumed, text):
+                follow_up = claims.follow_up(found)
         if not follow_up:
             break
         messages += [{"role": "assistant", "content": text}, {"role": "user", "content": follow_up}]
-    return text + readings.note(text, hits)
+    return text + (remarks(question, hits, assumed, text) if amounts else readings.note(text, hits))
 
 
 def main() -> int:
@@ -365,8 +379,8 @@ def main() -> int:
         return 1
     print("Quellen:", *(f"  [{i}] {h['file']}" for i, h in enumerate(hits, 1)), sep="\n")
 
-    if not os.environ.get("QMD_OPENAI_BASE_URL") or not os.environ.get("QMD_OPENAI_CHAT"):
-        print("Keine Antwortsynthese: QMD_OPENAI_BASE_URL und QMD_OPENAI_CHAT setzen.", file=sys.stderr)
+    if not os.environ.get("QMD_OPENAI_BASE_URL"):
+        print("Keine Antwortsynthese: QMD_OPENAI_BASE_URL setzen.", file=sys.stderr)
         return 0
     print("\n" + answer(args.question, hits, assumed))
     return 0

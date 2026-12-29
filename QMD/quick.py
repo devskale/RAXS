@@ -5,22 +5,18 @@ between given options: one token, whose probability says how sure the model is. 
 """
 from __future__ import annotations
 
-import collections
 import datetime
-import json
-import math
 import re
-import threading
 from concurrent.futures import ThreadPoolExecutor
 
 from amounts import current, section
-from ask import law_document, open_chat
+from ask import law_document
+from gateway import chat
 from rules import day_of, decide, euro, one_kind
 from words import either
 
 SURE = 0.8  # probability needed for every choice
 LETTERS = "ABCDEFGHIJKL"
-SLOTS = threading.BoundedSemaphore(6)  # requests at the same time; the model server is shared
 
 # result field of rules.py: words that ask for it, how the option shown to the model describes it. The first match counts.
 TOPICS = {
@@ -29,7 +25,7 @@ TOPICS = {
     "above_threshold": (r"schwelle", "ob der Auftrag im Oberschwellenbereich oder im Unterschwellenbereich liegt"),
     "direct_award": (r"\bdirekt|ohne (?:\w+ )?(?:ausschreib|verfahren)|ausschreib|freihändig|einfach", "ob direkt vergeben, direkt gekauft oder ohne Ausschreibung vergeben werden darf")}
 OPEN = r"\b(?:welche\w*|wie (?:viele?|lange|hoch|oft)|wann|warum|wieso|wer|was)\b"  # not a question with two possible answers
-# exemptions of §§ 9 and 10, other ways to award without a notice (§§ 35 to 37), several purchases, "obwohl", "wenn": the model alone overlooked some
+# exemptions of §§ 9 and 10, other ways to award without a notice (§§ 35 to 37), several or earlier purchases, "obwohl", "wenn": the model alone overlooked some
 NOT_PLAIN = either("not_plain", whole=True)
 ONLY = "Nur, {}"
 MORE = ("Etwas anderes oder zusätzlich noch etwas anderes, zum Beispiel wie viele Angebote nötig sind, welche Verfahren es gibt, Fristen, Meldepflichten, Eignung, "
@@ -47,17 +43,11 @@ ACTIVITY_TASK = "Wofür wird die gekaufte Leistung gebraucht? Es zählt der Zwec
 
 
 def choose(prompt: str, options: list[str]) -> list[float]:
-    """The probability of every option. One token, about 0.3 s."""
+    """1 for the option the model picks, 0 for the others; nothing but zeros if it answers something else."""
     letters = LETTERS[:len(options)]
     text = prompt + "\n\n" + "\n".join(f"{x}: {o}" for x, o in zip(letters, options)) + "\n\nAntworte nur mit dem Buchstaben."
-    with SLOTS, open_chat([{"role": "user", "content": text}], think=False, max_tokens=1, temperature=0, logprobs=True, top_logprobs=20) as resp:
-        top = json.load(resp)["choices"][0]["logprobs"]["content"][0]["top_logprobs"]
-    found: collections.Counter = collections.Counter()
-    for t in top:
-        if (letter := t["token"].strip()) and letter in letters:
-            found[letter] += math.exp(t["logprob"])
-    total = sum(found.values()) or 1
-    return [found[x] / total for x in letters]
+    said = (chat([{"role": "user", "content": text}], task="small")["content"]).strip(" .:*\n")[:1]
+    return [float(x == said) for x in letters]
 
 
 def choose_both(prompt: str, options: list[str]) -> tuple[int, float]:

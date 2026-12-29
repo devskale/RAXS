@@ -350,7 +350,7 @@
    "question": "Wir teilen den Neubau des Feuerwehrhauses in drei Aufträge zu je 190 000 Euro. Darf die Gemeinde jeden direkt vergeben?",
    "section": "",
    "values": [],
-   "answer": "Nein, die Teile eines Bauvorhabens sind zusammenzurechnen, 570 000 Euro liegen über 200 000 Euro."
+   "answer": "Es kommt darauf an. Sind es echte Lose, etwa eigene Gewerke, darf jedes direkt vergeben werden: Der Gesamtwert von 570 000 Euro liegt im Unterschwellenbereich, und dort zählt für die Wahl des Verfahrens der Wert des einzelnen Loses, 190 000 Euro, unter 200 000 Euro (§ 14 Abs. 4). Wird ein einziger Auftrag nur zum Schein geteilt, ist das eine unzulässige Umgehung (§ 13 Abs. 5)."
   },
   {
    "id": 40,
@@ -377,7 +377,7 @@
    "question": "Unsere Gemeinde vergibt einen Reinigungsauftrag um 100 000 Euro direkt. Muss die Firma ihre Eignung nachweisen?",
    "section": "",
    "values": [],
-   "answer": "Auch bei der Direktvergabe darf nur an befugte, leistungsfähige und zuverlässige Unternehmer vergeben werden, die Eignung muss spätestens beim Vertragsabschluss vorliegen. Formale Nachweise sind nicht zwingend zu verlangen."
+   "answer": "Die Eignung muss spätestens zum Zeitpunkt des Zuschlages vorliegen (§ 46 Abs. 3). Die Regeln über formale Eignungsnachweise gehören nicht zu den Bestimmungen, die bei der Direktvergabe gelten (§ 46 Abs. 1), Nachweise sind also nicht zwingend zu verlangen."
   },
   {
    "id": 43,
@@ -845,7 +845,7 @@
    "question": "Darf die Gemeinde die Sanierung um 190 000 Euro direkt an eine Firma vergeben, die sie schon bei der Planung beraten hat?",
    "section": "",
    "values": [],
-   "answer": "Vom Wert her ja (Bauauftrag unter 200 000 Euro). Wegen der Vorarbeiten muss sie auf fairen Wettbewerb achten (§ 25)."
+   "answer": "Vom Wert her ja (Bauauftrag unter 200 000 Euro). Die Regeln über Vorarbeiten (§ 25) gelten bei der Direktvergabe nicht (§ 46 Abs. 1). Die Grundsätze des § 20 und die Pflicht, Interessenkonflikte zu vermeiden (§ 26), gelten schon."
   },
   {
    "id": 95,
@@ -917,7 +917,7 @@
    "question": "Unsere Bauleistung war um 180 000 Euro direkt vergeben, jetzt kostet sie wegen Mehrarbeiten 260 000 Euro. War die Direktvergabe trotzdem zulässig?",
    "section": "",
    "values": [],
-   "answer": "Ja, wenn der Auftragswert vorher sachkundig richtig geschätzt war. Für die Mehrarbeiten gelten die Regeln über Vertragsänderungen (§ 365)."
+   "answer": "Ja, wenn der Auftragswert vorher sachkundig richtig geschätzt war (§ 13 Abs. 3). Der spätere höhere Preis macht sie nicht nachträglich unzulässig. § 365 über Vertragsänderungen gehört nicht zu den Bestimmungen, die § 46 Abs. 1 für die Direktvergabe nennt."
   },
   {
    "id": 103,

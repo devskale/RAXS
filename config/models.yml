@@ -1,0 +1,13 @@
+# Which model does what. Read by llminvoke on top of its own catalogue, which holds the endpoints, the switch for thinking and the
+# sampling values recommended by the maker of each model. Roles (`rolle`) are defined there too.
+default:
+  max_tokens: 32768            # the most the models allow: answers are kept short by the prompt, not by cutting them off
+  overtake: {providers: []}    # no second request for a slow one, it would exceed the limit in QMD/gateway.py
+packages:
+  raxs:
+    thinking: off
+    tasks:
+      answer: {rolle: text}    # writes the answers, searches, sorts questions
+      small: {rolle: klein}    # one-word choices, generated test questions, reads finished answers against the law
+      judge: {model: tu@deepseek-v4-vision-exp-284b, backups: []}    # benchmarks: neither the model that wrote the answer nor the one that checks it (small)
+      decision: {rolle: entscheidung}

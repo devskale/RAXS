@@ -3,7 +3,10 @@ name = "raxs-web"
 version = "0.1.0"
 description = "Vergaberecht fragen: Webseite, JSON-API und MCP auf Basis von QMD/ask.py"
 requires-python = ">=3.12"
-dependencies = ["fastapi>=0.115", "uvicorn>=0.30", "mcp>=2.4", "certifi>=2025.1.1"]
+dependencies = ["fastapi>=0.115", "uvicorn>=0.30", "mcp>=2.4", "certifi>=2025.1.1", "llminvoke", "openai>=1.50"]
 
 [dependency-groups]
 dev = ["httpx>=0.27"]
+
+[tool.uv.sources]
+llminvoke = { git = "https://github.com/devskale/python-openutils.git", subdirectory = "packages/llminvoke", rev = "ddc86555932bd2747b230c955b7d5bdcc4c2af3a" }

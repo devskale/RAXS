@@ -1,30 +1,26 @@
 #!/usr/bin/env python3
-"""Local adapter: QMD's /v1/embeddings -> vLLM's /v2/embed with query/document roles.
+"""Local adapter: QMD's /v1/embeddings -> the same path of the gateway, with the prefixes and the key added.
 
 QMD sends raw text without the "query: " / "passage: " prefixes that Nemotron needs. It always sends
 documents as "title\\nbody", while `vec:` queries are single-line by grammar. The newline therefore
-identifies the role (formatDocForEmbedding in QMD, dist/llm.js: check it after every QMD update), and vLLM applies the checkpoint's own prefix.
+identifies the role (formatDocForEmbedding in QMD, dist/llm.js: check it after every QMD update).
 
-  EMBED_UPSTREAM=http://localhost:7998 python3 QMD/embed_proxy.py     # listens on 127.0.0.1:7996
+Env: as in gateway.py, plus EMBED_UPSTREAM_MODEL if the gateway knows the model under another name than QMD_EMBED_URI.
+Listens on 127.0.0.1:7996.
 """
 from __future__ import annotations
 
+import contextlib
 import json
 import os
-import urllib.error
-import urllib.request
+import sys
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-UPSTREAM = os.environ.get("EMBED_UPSTREAM", "http://localhost:7998").rstrip("/")
+from gateway import embeddings
+from openai import OpenAIError
+
+UPSTREAM_MODEL = os.environ.get("EMBED_UPSTREAM_MODEL")
 PORT = int(os.environ.get("EMBED_PROXY_PORT", "7996"))
-
-
-def embed(model: str, texts: list[str], role: str) -> list[list[float]]:
-    body = {"model": model, "input_type": role, "embedding_types": ["float"], "truncate": "NONE",
-            "inputs": [{"content": [{"type": "text", "text": t}]} for t in texts]}
-    req = urllib.request.Request(f"{UPSTREAM}/v2/embed", json.dumps(body).encode(), {"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        return json.load(resp)["embeddings"]["float"]
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -35,12 +31,13 @@ class Handler(BaseHTTPRequestHandler):
             req = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))))
             texts, model = req["input"], req["model"]
             vectors: list[list[float] | None] = [None] * len(texts)
-            for role in ("query", "document"):
-                idx = [i for i, t in enumerate(texts) if ("\n" in t) == (role == "document")]
+            for role in ("query", "passage"):
+                idx = [i for i, t in enumerate(texts) if ("\n" in t) == (role == "passage")]
                 if idx:
-                    for i, v in zip(idx, embed(model, [texts[i] for i in idx], role), strict=True):
+                    for i, v in zip(idx, embeddings(UPSTREAM_MODEL or model, [texts[i] for i in idx], role), strict=True):
                         vectors[i] = v
-        except urllib.error.URLError as e:
+        except (OpenAIError, OSError) as e:
+            print(f"upstream: {type(e).__name__} {str(e)[:300]}", file=sys.stderr, flush=True)  # QMD hides the reason
             return self.reply(502, {"error": f"upstream: {e}"})
         except (KeyError, TypeError, ValueError) as e:
             return self.reply(400, {"error": f"bad request or upstream response: {e}"})
@@ -55,10 +52,14 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(data)
 
+    def handle(self) -> None:
+        with contextlib.suppress(ConnectionError):  # QMD gave up waiting
+            super().handle()
+
     def log_message(self, *args) -> None:
         pass
 
 
 if __name__ == "__main__":
-    print(f"127.0.0.1:{PORT} -> {UPSTREAM}", flush=True)
+    print(f"127.0.0.1:{PORT} -> gateway", flush=True)
     ThreadingHTTPServer(("127.0.0.1", PORT), Handler).serve_forever()

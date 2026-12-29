@@ -19,6 +19,22 @@ def result(question, sectors=None):
 class RulesTest(FrozenTestCase):
     """2026 amounts, so every question names the year."""
 
+    def test_amount_of_an_earlier_purchase(self):
+        for question in ("Die Gemeinde hat Laptops um 135 000 Euro direkt gekauft und will jetzt vom selben Händler noch Zubehör dazu. Darf sie das direkt vergeben?",
+                         "Wir haben Laptops um 135 000 Euro gekauft. Jetzt brauchen wir Monitore. Direkt vergeben?",
+                         "Die Stadt hat Möbel um 100 000 Euro beschafft und möchte weitere Möbel kaufen. Direktvergabe?"):
+            self.assertEqual(rules.decide(question), [], question)
+            self.assertLessEqual({"§ 13", "§ 46"}, set(rules.required_sections(question)), question)
+        note = rules.earlier_note("Die Gemeinde hat im Mai 2026 Laptops um 135 000 Euro gekauft und braucht jetzt noch Zubehör. Direkt vergeben?")
+        self.assertIn("weniger als 5 000 Euro", note)
+        self.assertIn("genau 5 000 Euro sind schon zu viel", note)
+        self.assertIn("weniger als 140 000 Euro", note)
+        self.assertIn("schon ohne den neuen Kauf", rules.earlier_note("Die Gemeinde hat im Mai 2026 Laptops um 150 000 Euro gekauft und braucht jetzt noch Zubehör. Direkt vergeben?"))
+        for question in ("Eine Stadt hat im Mai 2026 einen Bauauftrag um 150 000 Euro direkt vergeben. War das zulässig?",
+                         "Die Stadt hat im Mai 2026 Möbel um 150 000 Euro direkt vergeben. Können wir jetzt noch etwas dagegen tun?"):
+            self.assertEqual({r["value"] for r in rules.decide(question)}, {150000}, question)
+            self.assertEqual(rules.earlier_note(question), "", question)
+
     def test_authority_decides_threshold_not_direct_award(self):
         self.assertEqual(result("Ministerium, Dienstleistungsauftrag über 150 000 Euro ausschreiben, Mai 2026"), [("Auftraggeber in Anhang III g", True, False, False)])
         self.assertEqual(result("Eine Stadt vergibt im Mai 2026 Reinigung um 150.000 €"), [("Auftraggeber nicht in Anhang", False, False, False)])
@@ -42,16 +58,37 @@ class RulesTest(FrozenTestCase):
                          "Wie lange ist die Stillhaltefrist?", "Ist 100 000 Euro oder 200 000 Euro die Grenze der Direktvergabe?"):
             self.assertEqual(decide(question), [])
 
+    def test_single_lot_decides_below_the_threshold(self):
+        lots, one = decide("Der Neubau wird in drei Aufträge zu je 190 000 Euro geteilt. Darf die Gemeinde jeden direkt vergeben?")
+        self.assertEqual((lots["direct_award"], one["direct_award"], lots["value"]), (True, False, 570_000))
+        self.assertIn("§ 14 Abs. 4", lots["condition"])
+        self.assertIn("190 000 Euro ist größer als 50 000 Euro", as_text([lots]))
+        above, = decide("Möbel um 240 000 Euro in zwei Aufträge zu je 120 000 Euro teilen und die Gemeinde vergibt direkt?")
+        self.assertFalse(above["direct_award"])  # from the threshold on, the total counts for every lot
+        for text, expected in (("Reinigung in zwei Losen zu 90 000 Euro und 80 000 Euro", [90_000, 80_000]), ("vier Gewerke, jedes um 180 000 Euro", [180_000] * 4),
+                               ("Laptops in zwei Losen zu je 130 000 Euro", [130_000] * 2), ("drei Lose um 300 000 Euro", []), ("Möbel um 90 000 Euro", [])):
+            self.assertEqual(rules.lots_in(text), expected, text)
+        for name in ("§ 14", "§ 15", "§ 16", "§ 187", "§ 188", "§ 189"):
+            self.assertIn("im Unterschwellenbereich gilt als geschätzter Auftragswert der Wert des einzelnen Loses", rules.section(name))
+
+    def test_kind_of_contract(self):
+        kinds = lambda q: {r["contract"] for r in decide(q)}  # noqa: E731
+        self.assertEqual(kinds("Bauaufsicht für den Schulbau der Gemeinde um 155 000 Euro direkt vergeben?"), {"Liefer- oder Dienstleistungsauftrag"})
+        self.assertEqual(len(kinds("Die Gemeinde lässt einen Boden liefern und verlegen, 145 000 Euro, direkt vergeben?")), 2)
+        self.assertEqual(kinds("Bauarbeiten der Gemeinde um 155 000 Euro direkt vergeben?"), {"Bauauftrag"})
+
     def test_contract_value(self):
         for question, services, expected in (
                 ("4 000 Euro im Monat, unbefristet", True, 192_000), ("2 500 Euro monatlich auf 36 Monate", False, 90_000),
                 ("3 000 Euro pro Monat für fünf Jahre", True, 144_000), ("30 000 Euro pro Jahr, Laufzeit 3 Jahre", True, 90_000),
-                ("160 000 Euro inklusive 20 Prozent Umsatzsteuer", False, 133_333), ("100 000 Euro mit Option auf weitere 60 000 Euro", True, 160_000),
+                ("160 000 Euro inklusive 20 Prozent Umsatzsteuer", False, 133_333), ("Im Mai 2026 Möbel um 90 000 Euro", False, 90_000),
+                ("drei Laptops um insgesamt 4 000 Euro", False, 4_000), ("120 000 Euro abzüglich 3 % Skonto inkl. 20 % USt", False, 100_000),
+                ("120 000 Euro inkl. 20%iger USt", False, 100_000), ("120 000 Euro brutto (20 %)", False, 100_000), ("100 000 Euro mit Option auf weitere 60 000 Euro", True, 160_000),
                 ("240 000 Euro in zwei Aufträge zu je 120 000 Euro", False, 240_000), ("drei Aufträge zu je 50 000 Euro", False, 150_000),
                 ("20 Laptops zu je 1 500 Euro", False, 30_000), ("Möbel um 100 000 Euro netto (120 000 Euro brutto)", False, 100_000),
                 ("30 000 Euro jährlich auf 5 Jahre", True, 120_000), ("3 200 Euro im Monat ohne feste Vertragsdauer", False, 153_600)):
             self.assertEqual(int(contract_value(question, services)[0]), expected, question)
-        for question in ("Laptops um 1 500 Euro pro Stück", "Beratung, 150 Euro pro Stunde", "4 000 Euro im Monat", "160 000 Euro inkl. USt", "gesamt 6 Millionen Euro, das Los 90 000 Euro", "Budget 300 000 Euro, geschätzt 130 000 Euro"):
+        for question in ("200 Laptops zu 1 500 Euro", "zwanzig Sessel um 300 Euro", "130 000 Euro abzüglich 3 % Skonto inkl. USt", "Laptops um 1 500 Euro pro Stück", "Beratung, 150 Euro pro Stunde", "4 000 Euro im Monat", "160 000 Euro inkl. USt", "gesamt 6 Millionen Euro, das Los 90 000 Euro", "Budget 300 000 Euro, geschätzt 130 000 Euro"):
             self.assertIsNone(contract_value(question, True), question)
 
     def test_contract_value_cites_the_right_part_of_the_law(self):
