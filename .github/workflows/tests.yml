@@ -29,5 +29,5 @@ jobs:
         working-directory: corpus_builder
       - run: uv run --locked python -m unittest discover
         working-directory: QMD
-      - run: uv run python -m unittest discover
+      - run: uv run --locked python -m unittest discover
         working-directory: web

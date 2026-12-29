@@ -92,8 +92,8 @@ class RulesTest(FrozenTestCase):
         self.assertIn("190 000 Euro ist größer als 50 000 Euro", as_text([lots]))
         above, = decide("Möbel um 240 000 Euro in zwei Aufträge zu je 120 000 Euro teilen und die Gemeinde vergibt direkt?")
         self.assertFalse(above["direct_award"])  # from the threshold on, the total counts for every lot
-        for text, expected in (("Reinigung in zwei Losen zu 90 000 Euro und 80 000 Euro", [90_000, 80_000]), ("vier Gewerke, jedes um 180 000 Euro", [180_000] * 4),
-                               ("Laptops in zwei Losen zu je 130 000 Euro", [130_000] * 2), ("drei Lose um 300 000 Euro", []), ("Möbel um 90 000 Euro", [])):
+        for text, expected in (("Reinigung in zwei Losen zu 90 000 Euro und 80 000 Euro", [(90_000, 1), (80_000, 1)]), ("vier Gewerke, jedes um 180 000 Euro", [(180_000, 4)]),
+                               ("Laptops in zwei Losen zu je 130 000 Euro", [(130_000, 2)]), ("3000000 Lose zu je 5 000 Euro", [(5_000, 3_000_000)]), ("drei Lose um 300 000 Euro", []), ("Möbel um 90 000 Euro", [])):
             self.assertEqual(rules.lots_in(text), expected, text)
         for name in ("§ 14", "§ 15", "§ 16", "§ 187", "§ 188", "§ 189"):
             self.assertIn("im Unterschwellenbereich gilt als geschätzter Auftragswert der Wert des einzelnen Loses", rules.section(name))

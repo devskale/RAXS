@@ -40,7 +40,7 @@ Messen: `uv run python benchmarks/eval_retrieval.py --engine qmd --mode ask`
   Hängt ein Sonderfall an einem einzigen Umstand, entscheidet das Modell vorab mit Ja oder Nein, und die Antwort muss dem folgen. Das gilt nur, wenn es sich sicher ist.
   Der Katalog enthält nicht jede Ausnahme des Gesetzes und ist nicht juristisch geprüft
 - `quick.py`: Sofortantwort auf reine Betragsfragen („Darf die Gemeinde Laptops um 90 000 Euro direkt vergeben?“): `rules.py` entscheidet, der Text ist fest, das Sprachmodell
-  ordnet nur die Frage ein (ein Token, Wahrscheinlichkeit mindestens 80 %, Optionen in beiden Reihenfolgen). Im Zweifel, bei Wörtern aus `not_plain` (`config/question_words.json`) und bei
+  ordnet nur die Frage ein (ein Buchstabe; die Wahl muss in beiden Reihenfolgen der Optionen dieselbe sein). Im Zweifel, bei Wörtern aus `not_plain` (`config/question_words.json`) und bei
   „Direktvergabe nicht zulässig“ antwortet `ask.py` ausführlich, denn dann kann eine Ausnahme den Kauf doch erlauben
 - `land.py`: Landesgesetze zur Nachprüfung (Städte, Gemeinden, Länder). Das Bundesland erkennt eine Regel am Ortsnamen; ist keines genannt, werden alle neun verglichen.
   Eigener Index `land.sqlite`, damit Landesrecht nie Treffer im BVergG verdrängt: `setup_land.sh`

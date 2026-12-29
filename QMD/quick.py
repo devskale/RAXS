@@ -1,7 +1,7 @@
 """Pure amount questions answered at once: rules.py decides, the text is fixed, the language model only classifies the question.
 
 "Darf die Gemeinde Laptops um 90 000 Euro direkt vergeben?" needs no written explanation. Whether a question asks for nothing else is a choice
-between given options: one token, whose probability says how sure the model is. If anything is unsure, `quick_answer` returns None and ask.py answers.
+between given options: one letter, asked for in both orders of the options. If the two choices differ or anything is unsure, `quick_answer` returns None and ask.py answers.
 """
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ from gateway import chat
 from rules import day_of, decide, euro, one_kind
 from words import either
 
-SURE = 0.8  # probability needed for every choice
+SURE = 0.8  # share of the two orders of the options; there are only two, so both must lead to the same choice
 LETTERS = "ABCDEFGHIJKL"
 
 # result field of rules.py: words that ask for it, how the option shown to the model describes it. The first match counts.
@@ -51,7 +51,7 @@ def choose(prompt: str, options: list[str]) -> list[float]:
 
 
 def choose_both(prompt: str, options: list[str]) -> tuple[int, float]:
-    """The best option and its probability, averaged over both orders of the options, because the order alone can change the choice."""
+    """The best option and its share of the choices in both orders of the options (1, 0.5 or 0), because the order alone can change the choice."""
     with ThreadPoolExecutor(2) as pool:
         turned = pool.submit(choose, prompt, options[::-1])
         mean = [(a + b) / 2 for a, b in zip(choose(prompt, options), turned.result()[::-1])]

@@ -103,8 +103,8 @@ LOTS = {False: {"works": "§ 14 Abs. 4", "goods": "§ 15 Abs. 5 bzw. § 16 Abs. 
         True: {"works": "§ 187 Abs. 4", "goods": "§ 188 Abs. 5 bzw. § 189 Abs. 6", "annex16": "§ 189 Abs. 6"}}
 
 
-def lots_in(question: str) -> list[float]:
-    """The values of all parts if the question splits one purchase into parts, [] otherwise: "zwei Lose zu je ...", "zwei Aufträge zu 90 000 und 80 000 Euro"."""
+def lots_in(question: str) -> list[tuple[float, int]]:
+    """(value, number of parts with it) for all parts if the question splits one purchase into parts, [] otherwise: "zwei Lose zu je ...", "zwei Aufträge zu 90 000 und 80 000 Euro"."""
     lower = normalised(question).lower()
     m = re.search(r"\b(\d+|zwei|drei|vier|fünf|sechs)\s+(?:gleich\w*\s+)?(?:aufträge|teile|tranchen|bestellungen|pakete|teillose|lose|gewerke)\w*,?\s*(?:zu|von|à|um|jede\w*)?\s*(?:um|zu)?\s*(?:je|jeweils)?", lower)
     values = amounts_in(lower)
@@ -114,8 +114,8 @@ def lots_in(question: str) -> list[float]:
     if len(values) == 1 and re.search(r"los|gewerk", m[0]) and not re.search(r"\bje\b|jeweils|\bjede", m[0]):
         return []  # one amount, but whether it is the total or the value of a part is open
     if len(values) == 1 or len(values) == 2 and abs(min(values) * parts - max(values)) < 1:
-        return [min(values)] * parts
-    return values if len(values) == parts else []
+        return [(min(values), parts)] if parts else []
+    return [(value, 1) for value in values] if len(values) == parts else []
 
 
 def quantity_before_price(lower: str) -> bool:
@@ -195,7 +195,7 @@ def contract_value(question: str, services: bool | None, sectors: bool = False) 
         rest = " ohne Restwert, der bei Miete oder Leasing über zwölf Monate dazukommt" if not services and months > 12 else ""
         return monthly * months, f"{months} × {euro(monthly)} Monatsentgelt{rest} ({source('Abs. 1', 'Abs. 2 Z 1')})"
     if lots := lots_in(question):
-        return sum(lots), f"{ALL_PARTS} ({general} Abs. 1 und 5)"
+        return sum(value * count for value, count in lots), f"{ALL_PARTS} ({general} Abs. 1 und 5)"
     if (trade := traded_in(lower, values)) is not None:
         return (trade[0], f"{trade[1]} ({general} Abs. 1)") if trade[0] else None
     if re.search(r"\blose?s?\b|teillos", lower):
@@ -364,7 +364,8 @@ def decide_value(question: str, sectors: bool | None) -> list[dict]:
     if not estimate:
         return []
     (value, derivation), asked = estimate, period(question)
-    lot = max(lots_in(question)) if derivation.startswith(ALL_PARTS) else None
+    lots = {value for value, _ in lots_in(question)} if derivation.startswith(ALL_PARTS) else set()
+    lot = max(lots, default=None)
     value = round(value, 2)
     if not asked:  # before this law
         return []
@@ -417,7 +418,7 @@ def decide_value(question: str, sectors: bool | None) -> list[dict]:
         below = (lambda a, b: a <= b) if group == "annex16" else (lambda a, b: a < b)
         single = {k: v for k, v in r.items() if not k.startswith("offers")} | {
             "lot": lot, "direct_award": below(lot, r["direct_limit"]), "announced_award": below(lot, r["announced_limit"]),
-            "condition": ", ".join(filter(None, (r["condition"], f"falls es Lose sind, die je für sich vergeben werden: Für die Wahl des Verfahrens zählt dann das einzelne Los mit {'höchstens ' if len(set(lots_in(question))) > 1 else ''}{euro(lot)}, {LOTS[sectors][group]}")))}
+            "condition": ", ".join(filter(None, (r["condition"], f"falls es Lose sind, die je für sich vergeben werden: Für die Wahl des Verfahrens zählt dann das einzelne Los mit {'höchstens ' if len(lots) > 1 else ''}{euro(lot)}, {LOTS[sectors][group]}")))}
         if "closed_award" in r:
             single["closed_award"] = lot < r["closed_limit"]
         if group != "annex16" and single["direct_award"] and (offers := three_offers(sectors, asked[1])):
