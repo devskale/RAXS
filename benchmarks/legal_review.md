@@ -2,7 +2,7 @@
 
 Stand: 29. Dezember 2026, Gesetzesstand: 10. Dezember 2026.
 
-Zwanzig Fragen brauchen ein juristisches Urteil, am dringendsten die Fragen 1 bis 4 und 9 bis 11: An ihnen hängen Regeln im Code oder viele andere Antworten. RAXS beantwortet Vergabefragen aus dem Gesetzestext und aus Rechtssätzen. Seine Antworten werden an Musterlösungen gemessen, die noch kein Jurist geprüft hat.
+Einundzwanzig Fragen brauchen ein juristisches Urteil, am dringendsten die Fragen 1 bis 4, 9 bis 11 und 21: An ihnen hängen Regeln im Code oder viele andere Antworten. RAXS beantwortet Vergabefragen aus dem Gesetzestext und aus Rechtssätzen. Seine Antworten werden an Musterlösungen gemessen, die noch kein Jurist geprüft hat.
 
 | Nr. | Testfrage | Thema | Zu klären | Ergebnis |
 | --- | --- | --- | --- | --- |
@@ -26,6 +26,7 @@ Zwanzig Fragen brauchen ein juristisches Urteil, am dringendsten die Fragen 1 bi
 | 18 | exemptions4 15 | Verpflegung in der Schule | Fällt jede Schulausspeisung unter Anhang XVI? | offen |
 | 19 | exemptions3 11 | Geförderter Verein | Ist die Musterlösung vollständig, etwa zu den Pflichten des Fördergebers? | offen |
 | 20 | keine | Zu alter Nachweis im Angebot | Welche Ansicht trägt? | offen |
+| 21 | quick 97 | Altes Gerät in Zahlung gegeben | Zählt sein Wert zum geschätzten Auftragswert? | offen |
 
 ## Strittige Musterlösungen
 
@@ -208,3 +209,12 @@ Diese Musterlösungen sind nur am Gesetzestext geprüft. Drei davon (9 bis 11) w
 - **Musterlösung:** Offen: BVwG 8.8.2022, W139 2253938-1, bejaht das, LVwG Niederösterreich 25.7.2020, LVwG-VG-6/001-2020, verneint es.
 - **Zu klären:** Welche Ansicht trägt?
 - **Quellen:** [§ 80](https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40276065/NOR40276065.html)
+
+### 21. Altes Gerät in Zahlung gegeben
+
+**Frage:** Die Gemeinde tauscht ihren alten Bagger gegen einen neuen und zahlt 130 000 Euro drauf, der alte ist 40 000 Euro wert. Direktvergabe?
+
+- **Musterlösung:** Nein, zum Auftragswert zählt die gesamte Gegenleistung, also 170 000 Euro, über 140 000 Euro.
+- **RAXS:** Rechnet seit 29. Dezember 2026 per Regel genauso (`traded_in` in `QMD/rules.py`) und gibt das Ergebnis dem Sprachmodell als verbindlich vor.
+- **Zu klären:** § 13 Abs. 1 nennt den „Gesamtwert ohne Umsatzsteuer, der vom öffentlichen Auftraggeber voraussichtlich zu zahlen ist“. Zählt dazu auch eine Sache, die der Auftraggeber in Zahlung gibt, oder nur das Geld? Mit welchem Wert ist sie anzusetzen?
+- **Quellen:** [§ 13](https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40206714/NOR40206714.html), [§ 46](https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40276048/NOR40276048.html)
