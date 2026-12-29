@@ -66,6 +66,14 @@ class RulesTest(FrozenTestCase):
         for question in ("Software um 20 000 Euro pro Jahr und Wartung um 5 000 Euro pro Jahr.", "Möbel um 90 000 Euro.", "Wartung um 20 000 Euro pro Jahr."):
             self.assertEqual(note(question), "", question)
 
+    def test_other_procedures(self):
+        note = rules.other_procedures_note
+        for question in ("Darf die Stadt im Mai 2026 Möbel um 180 000 Euro direkt vergeben?", "Wir haben im Mai 2026 Möbel um 90 000 Euro gekauft und wollen jetzt noch weitere um 60 000 Euro. Direktvergabe?"):
+            self.assertIn("nur bei Bauaufträgen unter 2 000 000 Euro zulässig (§ 43), bei Liefer- und Dienstleistungsaufträgen nie", note(question), question)
+        self.assertRegex(note("Durfte die Stadt am 10. Februar 2025 Möbel um 180 000 Euro direkt vergeben?"), r"bei Bauaufträgen unter 1 000 000 Euro und bei Liefer- und Dienstleistungsaufträgen unter [\d ]+ Euro")
+        for question in ("Darf die Stadt im Mai 2026 Möbel um 90 000 Euro direkt vergeben?", "Was ist ein Bauauftrag?", "Darf ein Sektorenauftraggeber im Mai 2026 Möbel um 180 000 Euro direkt vergeben?"):
+            self.assertEqual(note(question), "", question)
+
     def test_conflict_of_interest(self):
         for question in ("Auftrag direkt an die Firma des Bürgermeisters vergeben?", "Auftrag an die Firma der Frau des Bürgermeisters?", "Die Tischlerei gehört dem Bruder unseres Amtsleiters.",
                          "Der Bieter ist mit dem Bürgermeister verwandt.", "An der Firma ist ein Gemeinderat beteiligt."):

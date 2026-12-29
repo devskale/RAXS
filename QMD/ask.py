@@ -30,7 +30,7 @@ from glossary import matches
 from plan import plan
 from qmd_client import search
 from period import period
-from rules import as_text, contradiction, day_of, deadline_check, decide, direct_award_note, conflict_note, earlier_note, limits_text, one_kind, problem, required_sections, running_note, single_lot_note
+from rules import as_text, contradiction, day_of, deadline_check, decide, direct_award_note, conflict_note, earlier_note, limits_text, one_kind, other_procedures_note, problem, required_sections, running_note, single_lot_note
 
 PROMPT = """Beantworte die Frage nur anhand der Dokumente. Nenne die Quelle als [Nummer] mit § und Absatz.
 Die Nummer in eckigen Klammern zählt nur die Dokumente. Den Paragrafen nimm aus der Überschrift des Dokuments.
@@ -290,6 +290,8 @@ def build_prompt(question: str, hits: list[dict], assumed: str | bool, *, amount
     by_rule = (question, True if assumed == "sectors" else sectors)
     if amounts and (without_value := earlier_note(*by_rule) or single_lot_note(*by_rule) or running_note(*by_rule)):
         context += f"\n\nErgebnis der Betragsprüfung, per Regel aus dem Gesetz berechnet und verbindlich:\n{without_value}"
+    if amounts and (others := other_procedures_note(*by_rule)):
+        context += f"\n\nAndere Verfahren, per Regel aus dem Gesetz gelesen und verbindlich:\n{others}"
     if conflict := conflict_note(*by_rule):
         context += f"\n\nInteressenkonflikt, per Regel an der Frage erkannt:\n{conflict}"
     if amounts and (deadline := deadline_check(question, hits)):

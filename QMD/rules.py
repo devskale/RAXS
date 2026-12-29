@@ -523,6 +523,28 @@ def as_text(results: list[dict]) -> str:
     return "\n".join(lines)
 
 
+def other_procedures_note(question: str, sectors: bool | None = None) -> str:
+    """Which procedures without a notice are left if a direct award is not or may not be allowed. Without it, answers recommend the one of § 43 for supplies too."""
+    sectors = bool(re.search("sektor", question, re.I)) if sectors is None else sectors
+    asked, decided = period(question), decide(question, sectors)
+    if sectors or not asked or problem() or not re.search(TOPIC, question, re.I) or not amounts_in(question):
+        return ""
+    if decided and all(r["direct_award"] or "Anhang XVI" in r["contract"] for r in decided):
+        return ""
+    periods = in_period(*asked, False)
+    lines = []
+    for start, end, limit in periods:
+        closed = limit["closed"]
+        named = " und ".join(f"bei {'Bauaufträgen' if kind == 'works' else 'Liefer- und Dienstleistungsaufträgen'} unter {euro(value)}" for kind, value in closed.items())
+        lines.append(("" if len(periods) == 1 else f"Verfahren eingeleitet {period_name(start, end)}: ") + f"Das nicht offene Verfahren ohne vorherige Bekanntmachung ist nur {named} zulässig (§ 43)"
+                     + ("." if "goods" in closed else ", bei Liefer- und Dienstleistungsaufträgen nie."))
+    return ("Falls die Direktvergabe nicht zulässig ist und du andere Verfahren nennst: " + " ".join(lines)
+            + " Das Verhandlungsverfahren ohne vorherige Bekanntmachung ist nur in den Sonderfällen der §§ 35 bis 37 und des § 44 Abs. 2 zulässig. "
+            "Sonst bleiben Verfahren mit vorheriger Bekanntmachung: das offene Verfahren, das nicht offene Verfahren mit vorheriger Bekanntmachung oder das Verhandlungsverfahren mit vorheriger Bekanntmachung (im Unterschwellenbereich immer, § 44 Abs. 1), "
+            "bis zu ihrer eigenen Grenze auch die Direktvergabe mit vorheriger Bekanntmachung (§ 47). "
+            "Für besondere Dienstleistungen nach Anhang XVI gilt § 151.")
+
+
 def earlier_note(question: str, sectors: bool | None = None) -> str:
     """What is certain if only the value of an earlier purchase is known: how much is left below the limit if both count together."""
     earlier = adds_to_earlier(question)
