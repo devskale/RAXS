@@ -147,6 +147,19 @@ def vat_rate(lower: str) -> int | None:
     return int(found[1]) if found else None
 
 
+def traded_in(lower: str, values: list[float]) -> tuple[float, str] | None:
+    """Value of a purchase that is partly paid with an old thing, (0, "") if its value is missing, None if nothing is traded in.
+
+    That the old thing counts as part of the price is an interpretation of "Gesamtwert" in § 13 Abs. 1, the law does not say it in these words."""
+    if not re.search(r"\b(?:ein|um)?tausch(?:t|en|e)?\b|\bin zahlung\b|\binzahlung", lower):
+        return None
+    if re.search(r"\bdrauf|\baufzahl|\bzuzahl|\bzahl\w*\b[^.?!]*\bdazu\b", lower):
+        return (sum(values), " + ".join(map(euro, values)) + ", das in Zahlung gegebene alte Stück ist Teil der Gegenleistung") if len(values) == 2 and re.search(r"\bwert\b|in zahlung", lower) else (0, "")
+    if len(values) == 2 and re.search(rf"(?:\bneue\w*\s+[\w-]+|kaufpreis|listenpreis)\s+(?:kostet|beträgt|ist|von|um|zu)\s+{max(values):g}\b".replace(".", ","), lower):
+        return max(values), f"voller Preis, ohne Abzug der {euro(min(values))} für das in Zahlung gegebene alte Stück"
+    return (0, "") if len(values) == 2 else None
+
+
 def contract_value(question: str, services: bool | None, sectors: bool = False) -> tuple[float, str] | None:
     """Estimated contract value and how it was derived (§§ 13, 15, 16, for sectors §§ 186, 188, 189), or None if the question leaves it open."""
     question = normalised(question)
@@ -183,6 +196,8 @@ def contract_value(question: str, services: bool | None, sectors: bool = False) 
         return monthly * months, f"{months} × {euro(monthly)} Monatsentgelt{rest} ({source('Abs. 1', 'Abs. 2 Z 1')})"
     if lots := lots_in(question):
         return sum(lots), f"{ALL_PARTS} ({general} Abs. 1 und 5)"
+    if (trade := traded_in(lower, values)) is not None:
+        return (trade[0], f"{trade[1]} ({general} Abs. 1)") if trade[0] else None
     if re.search(r"\blose?s?\b|teillos", lower):
         return None  # §§ 14 to 16 need all lots
     if re.search(r"\boption|verlänger", lower):
@@ -343,6 +358,8 @@ def decide_value(question: str, sectors: bool | None) -> list[dict]:
         return []
     sectors = bool(re.search(r"sektor", question, re.I)) if sectors is None else sectors
     kinds = [k for k, pattern in KINDS.items() if re.search(pattern, question, re.I)]
+    if not kinds and traded_in(normalised(question).lower(), amounts_in(question)):
+        kinds = ["supplies"]
     estimate = contract_value(question, services=True if "services" in kinds else False if kinds else None, sectors=sectors)
     if not estimate:
         return []
@@ -426,6 +443,8 @@ def required_sections(question: str, sectors: bool | None = None, review: bool =
         names += dict.fromkeys(r["direct_source"].split(" Abs.")[0] for r in decided)
         if not decided[0]["sectors"] and re.search(r"welche\w* verfahren|verfahrensart", question, re.I):
             names += ["§ 43", "§ 44"]
+    if single_lot_note(question, sectors):
+        names.append("§ 213" if sectors else "§ 46")
     if adds_to_earlier(question) and re.search(TOPIC, question, re.I):
         names += ["§ 186", "§ 213"] if sectors else ["§ 13", "§ 46"]
     if re.search(r"\b(?:teil)?lose?[sn]?\b(?! (?:werden|geht))", question, re.I) and re.search(TOPIC, question, re.I):
@@ -478,6 +497,57 @@ def earlier_note(question: str, sectors: bool | None = None) -> str:
         return ""
     return ("Der Betrag in der Frage gehört zum früheren Kauf. Der Wert des neuen Kaufs ist nicht genannt: Nimm keinen an und sage, dass er fehlt. "
             f"Das Ergebnis ist weder ein klares Ja noch ein klares Nein, es hängt vom Gesamtwert ab ({'§ 186' if sectors else '§ 13'} Abs. 1, keine Umgehung durch Aufteilung: Abs. 5).\n" + "\n".join(lines))
+
+
+def single_lot(question: str) -> tuple[float, float] | None:
+    """(value of everything, value of the one lot asked about): "Das Projekt kostet 1 Million Euro, das Los Möbel 70 000 Euro"."""
+    text = normalised(question).lower()
+    values = amounts_in(text)
+    if len(values) != 2 or min(values) == max(values) or lots_in(question) or not re.search(r"\blos\b", text) or re.search(r"\boption|verlänger|\bje\b", text):
+        return None
+    if not re.search(r"\bprojekt|vorhaben|\bgesamt|insgesamt|\bdavon\b|alle lose|\bneubau|\bumbau", text):
+        return None
+    return max(values), min(values)
+
+
+def single_lot_note(question: str, sectors: bool | None = None) -> str:
+    """May one small lot of a larger project be awarded directly? §§ 14 to 16, for sectors §§ 187 to 189."""
+    found, asked = single_lot(question), period(question)
+    if not found or not asked or problem() or not re.search(TOPIC, question, re.I) or re.search(MAYBE_ANNEX16, question, re.I):
+        return ""
+    (total, lot), day = found, asked[1]
+    sectors = bool(re.search("sektor", question, re.I)) if sectors is None else sectors
+    if len(in_period(*asked, sectors)) > 1:
+        return ""  # the amounts changed within this time
+    limit, source = limits(sectors, day), sources(sectors, day)
+    kinds = [k for k, pattern in KINDS.items() if re.search(pattern, question, re.I)]
+    works, supplies, services = (("§ 187", "3", "4"), ("§ 188", "4", "5"), ("§ 189", "5", "6")) if sectors else (("§ 14", "3", "4"), ("§ 15", "4", "5"), ("§ 16", "5", "6"))
+    rules = {"works": works} if "works" in kinds else {"goods": services if kinds == ["services"] else supplies} if kinds else {"works": works, "goods": supplies}
+    lines = []
+    for group, (name, above, under) in rules.items():
+        case = "central" if group == "goods" and not sectors and re.search(CENTRAL, question, re.I) else group
+        threshold, direct = limit["threshold"][case], limit["direct"][group]
+        verdict = f"Direktvergabe {'zulässig' if lot < direct else 'nicht zulässig'}: {euro(lot)}, die Grenze ist unter {euro(direct)} ({source['direct'][group]})"
+        head = f"- {LABELS[group]}: Alle Lose zusammen {euro(total)}, Schwellenwert {euro(threshold)} ({source['threshold'][case]})"
+        if total < threshold:
+            lines.append(f"{head}, also Unterschwellenbereich. Für die Wahl des Verfahrens zählt nur das einzelne Los ({name} Abs. {under}). {verdict}.")
+            continue
+        text = paragraph(name, above, day)
+        small = next((v for v in amounts_in(text) if v), 0)
+        share = re.search(r"(\d+) ?% des kumulierten", text)
+        if not small or not share:
+            return ""
+        most = total * int(share[1]) / 100
+        if lot >= small or lot > most:
+            why = f"das Los ist nicht kleiner als {euro(small)}" if lot >= small else f"das Los allein ist mehr als {share[1]} % von {euro(total)}"
+            lines.append(f"{head}, also Oberschwellenbereich für alle Lose. Die Ausnahme für kleine Lose gilt nicht, {why} ({name} Abs. {above}). Direktvergabe nicht zulässig.")
+        else:
+            lines.append(f"{head}, also grundsätzlich Oberschwellenbereich. Ausnahme für kleine Lose ({name} Abs. {above}): Das Los liegt unter {euro(small)}. Machen alle Lose, für die der Auftraggeber diese Ausnahme "
+                         f"nutzt, zusammen höchstens {euro(most)} aus ({share[1]} % von {euro(total)}), gelten für sie die Regeln des Unterschwellenbereichs, und es zählt nur das einzelne Los. "
+                         f"Unter dieser Bedingung {verdict}. Ist die Bedingung nicht erfüllt, ist die Direktvergabe nicht zulässig.")
+        if group == "goods":
+            lines[-1] += f" Liegen die Lose, die zusammenzurechnen sind, unter dem Schwellenwert, zählt ohnehin nur das einzelne Los ({name} Abs. {under})."
+    return "\n".join(lines)
 
 
 UNITS = {"tag": 1, "woche": 7, "monat": 30}

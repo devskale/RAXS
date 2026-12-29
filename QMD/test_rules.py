@@ -19,6 +19,27 @@ def result(question, sectors=None):
 class RulesTest(FrozenTestCase):
     """2026 amounts, so every question names the year."""
 
+    def test_old_thing_traded_in(self):
+        def value(question):
+            return {r["value"] for r in rules.decide(question + " Direktvergabe durch die Gemeinde im Mai 2026?")}
+        self.assertEqual(value("Wir tauschen den alten Bagger gegen einen neuen und zahlen 130 000 Euro drauf, der alte ist 40 000 Euro wert."), {170000})
+        self.assertFalse(any(r["direct_award"] for r in rules.decide("Die Gemeinde tauscht im Mai 2026 den alten Bagger und zahlt 130 000 Euro drauf, der alte ist 40 000 Euro wert. Direktvergabe?")))
+        self.assertEqual(value("Der neue Bagger kostet 150 000 Euro, der alte wird um 40 000 Euro in Zahlung genommen."), {150000})
+        self.assertEqual(value("Wir tauschen den alten Bagger gegen einen neuen und zahlen 130 000 Euro drauf."), set())  # value of the old one unknown
+        self.assertEqual(value("Der Austausch der Computer kostet 90 000 Euro."), {90000})
+
+    def test_one_small_lot(self):
+        def note(question):
+            return rules.single_lot_note(question + " Darf die Stadt es im Mai 2026 direkt vergeben?")
+        goods = note("Das Projekt kostet 1 Million Euro, davon ist ein Los für Möbel 70 000 Euro wert.")
+        for part in ("höchstens 200 000 Euro", "unter 80 000 Euro", "§ 15 Abs. 4", "Unter dieser Bedingung Direktvergabe zulässig"):
+            self.assertIn(part, goods)
+        self.assertIn("nicht kleiner als 80 000 Euro", note("Das Projekt kostet 1 Million Euro, davon ist ein Los für Möbel 80 000 Euro wert."))
+        self.assertIn("mehr als 20 %", note("Das Projekt kostet 300 000 Euro, davon ist ein Los für Möbel 70 000 Euro wert."))
+        self.assertIn("1 200 000 Euro", note("Ein Bauvorhaben kostet insgesamt 6 Millionen Euro, das Los Malerarbeiten 90 000 Euro."))
+        self.assertIn("§ 14 Abs. 4", note("Ein Bauvorhaben kostet insgesamt 2 Millionen Euro, das Los Malerarbeiten 90 000 Euro."))
+        self.assertEqual(note("Zwei Lose zu 90 000 Euro und 80 000 Euro."), "")
+
     def test_english_words(self):
         self.assertIn("(unless, below)", ask.correction("Frage", [], "", "Nein, unless der Wert ist below 5 000 Euro.") or "")
         self.assertIsNone(ask.correction("Frage", [], "", "Die IT des AIT Austrian Institute of Technology ist also still ausgenommen, Open-House-Modell inklusive."))
