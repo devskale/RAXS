@@ -9,7 +9,7 @@ import rules
 
 from citations import find_citations
 from frozen import TODAY, FrozenTestCase
-from rules import amounts_in, contract_value, day_of, decide, limits, required_sections
+from rules import amounts_in, as_text, contract_value, day_of, decide, limits, required_sections
 
 
 def result(question, sectors=None):
@@ -72,9 +72,23 @@ class RulesTest(FrozenTestCase):
             self.assertEqual(decide(f"Bauauftrag um {value} Euro im nicht offenen Verfahren ohne vorherige Bekanntmachung?")[0]["closed_award"], expected)
         self.assertEqual(decide("Wir verkaufen ein Auto um 160 000 Euro, ausschreiben?"), [])
 
+    def test_three_offers(self):
+        for value, wanted in (("45 000", "nicht bemühen (45 000 Euro ist kleiner als 50 000 Euro"), ("50 000", "nicht bemühen (50 000 Euro ist gleich"), ("50 001", "Direktvergabe bemühen (50 001 Euro ist größer als")):
+            self.assertIn(wanted, as_text(decide(f"Darf die Gemeinde Möbel um {value} Euro direkt vergeben?")))
+        self.assertNotIn("Um drei Angebote", as_text(decide("Darf die Gemeinde Möbel um 150 000 Euro direkt vergeben?")))
+
+    def test_annex16_limits_when_the_kind_is_open(self):
+        found = decide("Darf die Gemeinde die Verpflegung der Schüler um 280 000 Euro mit Bekanntmachung direkt vergeben?")
+        self.assertEqual([r["announced_award"] for r in found if "Anhang XVI" in r["contract"]], [True])
+        self.assertTrue(any("nicht in Anhang XVI" in r["condition"] for r in found))
+
+    def test_procedure_for_works_only(self):
+        self.assertIn("nur für Bauaufträge, § 43", as_text(decide("Welche Verfahren kommen für eine Dienstleistung der Stadt um 180 000 Euro in Betracht?")))
+        self.assertNotIn("nur für Bauaufträge", as_text(decide("Welche Verfahren kommen für einen Bauauftrag der Stadt um 180 000 Euro in Betracht?")))
+
     def test_required_sections(self):
         for question, sectors, expected in (
-                ("Reinigung um 20 000 Euro pro Jahr auf sechs Jahre direkt vergeben?", False, ["§ 16"]), ("Bauvorhaben, Los Malerarbeiten direkt vergeben?", False, ["§ 14"]),
+                ("Reinigung um 20 000 Euro pro Jahr auf sechs Jahre direkt vergeben?", False, ["§ 16", "§ 46"]), ("Bauvorhaben, Los Malerarbeiten direkt vergeben?", False, ["§ 14"]),
                 ("Bauvorhaben, Los Malerarbeiten direkt vergeben?", True, ["§ 187"]), ("Gebühr für einen Nachprüfungsantrag?", False, ["§ 327", "§ 343"]),
                 ("Wie lange ist die Stillhaltefrist?", False, [])):
             self.assertEqual(required_sections(question, sectors), expected, question)

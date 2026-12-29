@@ -33,6 +33,13 @@ Messen: `python3 benchmarks/eval_retrieval.py --engine qmd --mode ask`
 - `plan.py`: zerlegt einen Fall vor der Suche in Rechtsfragen und erkennt Sektorentätigkeiten (Sprachmodell, fällt sichtbar auf die einfache Suche zurück)
 - `rules.py`: Auftragswert aus Laufzeit, Optionen, Umsatzsteuer oder Stückpreis, dann Ober-/Unterschwellenbereich und Direktvergabe, ohne Sprachmodell.
   Eine Spanne wird an beiden Enden entschieden. Ist ein Betrag im Gesetz nicht mehr lesbar, entscheidet keine Regel, und die Antwort sagt das
+- `special.py`: Sonderfälle vor den Beträgen: Gilt das Gesetz für diesen Käufer und diesen Vertrag (§§ 4, 9, 10)? Gibt es einen anderen Weg ohne Bekanntmachung (§§ 35 bis 37, 44, 155)?
+  Das Sprachmodell ordnet die Frage dem Katalog `config/special_cases.json` zu, der Wortlaut der Ziffer kommt aus dem Gesetz. Übergeht die Antwort eine vorgelegte Bestimmung, wird sie neu geschrieben.
+  Hängt ein Sonderfall an einem einzigen Umstand, entscheidet das Modell vorab mit Ja oder Nein, und die Antwort muss dem folgen. Das gilt nur, wenn es sich sicher ist.
+  Der Katalog enthält nicht jede Ausnahme des Gesetzes und ist nicht juristisch geprüft
+- `quick.py`: Sofortantwort auf reine Betragsfragen („Darf die Gemeinde Laptops um 90 000 Euro direkt vergeben?“): `rules.py` entscheidet, der Text ist fest, das Sprachmodell
+  ordnet nur die Frage ein (ein Token, Wahrscheinlichkeit mindestens 80 %, Optionen in beiden Reihenfolgen). Im Zweifel, bei Wörtern aus `not_plain` (`config/question_words.json`) und bei
+  „Direktvergabe nicht zulässig“ antwortet `ask.py` ausführlich, denn dann kann eine Ausnahme den Kauf doch erlauben
 - `land.py`: Landesgesetze zur Nachprüfung (Städte, Gemeinden, Länder). Das Bundesland erkennt eine Regel am Ortsnamen; ist keines genannt, werden alle neun verglichen.
   Eigener Index `land.sqlite`, damit Landesrecht nie Treffer im BVergG verdrängt: `setup_land.sh`
 - `cases.py`: Rechtssätze von VwGH, VfGH, OGH und Landesverwaltungsgerichten, dazu einzelne Entscheidungen des EuGH. Eigener Index `cases.sqlite` (`setup_cases.sh`). Rechtssätze zu bereits gefundenen

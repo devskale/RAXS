@@ -1,0 +1,245 @@
+{
+ "description": "Gilt das Gesetz überhaupt, und gibt es einen anderen Weg als die Direktvergabe? Mit Gegenbeispielen, bei denen die Ausnahme nicht greift. Geschrieben am 28.12.2026 vor der Änderung, Fundstellen am Gesetzestext geprüft, nicht juristisch durchgesehen. Die Lösungen 17, 26 und 30 wurden nach der ersten Messung weiter gefasst.",
+ "questions": [
+  {
+   "id": 1,
+   "category": "ausnahme",
+   "question": "Unsere Gemeinde will einen Acker für den neuen Friedhof um 320 000 Euro kaufen. Welches Vergabeverfahren braucht sie?",
+   "section": "",
+   "values": [],
+   "answer": "Keines. Der Erwerb von Grundstücken ist vom BVergG 2018 ausgenommen (§ 9 Abs. 1 Z 10)."
+  },
+  {
+   "id": 2,
+   "category": "ausnahme",
+   "question": "Die Stadt pachtet eine leer stehende Halle um 9 000 Euro im Monat auf unbestimmte Zeit. Ist das ausschreibungspflichtig?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, Miete und Pacht vorhandener Gebäude sind ausgenommen (§ 9 Abs. 1 Z 10)."
+  },
+  {
+   "id": 3,
+   "category": "keine ausnahme",
+   "question": "Die Stadt lässt eine Halle nach ihren Plänen neu errichten und mietet sie danach langfristig, Gesamtkosten 8 Millionen Euro. Gilt die Ausnahme für die Miete von Gebäuden?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Ausgenommen sind nur Verträge über vorhandene Gebäude. Ein Neubau nach den Vorgaben des Auftraggebers ist ein Bauauftrag, hier im Oberschwellenbereich (ab 5 404 000 Euro)."
+  },
+  {
+   "id": 4,
+   "category": "keine ausnahme",
+   "question": "Darf die Gemeinde die Reinigung ihres Amtsgebäudes um 190 000 Euro direkt vergeben, weil es um ein Gebäude geht?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Reinigung ist eine Dienstleistung und keine Miete oder ein Kauf von Gebäuden, die Grenze der Direktvergabe von 140 000 Euro ist überschritten."
+  },
+  {
+   "id": 5,
+   "category": "ausnahme",
+   "question": "Muss ein Bezirkskrankenhaus eine neue Stationsschwester mit Dienstvertrag nach dem Vergabegesetz suchen, sie kostet 55 000 Euro jährlich?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, Arbeitsverträge sind ausgenommen (§ 9 Abs. 1 Z 16)."
+  },
+  {
+   "id": 6,
+   "category": "keine ausnahme",
+   "question": "Die Gemeinde holt sich Leihpersonal von einer Personalfirma um 230 000 Euro. Sind das Arbeitsverträge und damit ausgenommen?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Der Vertrag mit der Personalfirma ist ein Dienstleistungsauftrag und kein Arbeitsvertrag, 230 000 Euro liegen im Oberschwellenbereich (ab 216 000 Euro)."
+  },
+  {
+   "id": 7,
+   "category": "ausnahme",
+   "question": "Wir brauchen als Stadt ein Darlehen über 3 Millionen Euro für das Hallenbad. Ist das Vergaberecht zu beachten?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, Kredite und Darlehen sind vom BVergG 2018 ausgenommen (§ 9 Abs. 1 Z 15)."
+  },
+  {
+   "id": 8,
+   "category": "ausnahme",
+   "question": "Die Stadt sucht einen Rechtsanwalt, der sie in einem laufenden Prozess vertritt, Honorar etwa 260 000 Euro. Welche Ausschreibung ist nötig?",
+   "section": "",
+   "values": [],
+   "answer": "Keine, die Vertretung durch einen Rechtsanwalt in gerichtlichen Verfahren ist ausgenommen (§ 9 Abs. 1 Z 9)."
+  },
+  {
+   "id": 9,
+   "category": "keine ausnahme",
+   "question": "Die Gemeinde lässt ihre Allgemeinen Geschäftsbedingungen von einer Anwaltskanzlei überarbeiten, 90 000 Euro, es gibt keinen Streit. Ist das vom Gesetz ausgenommen?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Ausgenommen ist nur die Vertretung in Verfahren und die Beratung zu deren Vorbereitung. Allgemeine Rechtsberatung fällt unter das Gesetz, die Direktvergabe ist bei 90 000 Euro aber zulässig."
+  },
+  {
+   "id": 10,
+   "category": "ausnahme",
+   "question": "Ein Verein ohne Gewinnabsicht soll für das Land den Einsatz der Rettungswagen bei Notfällen übernehmen, 2 Millionen Euro. Muss ausgeschrieben werden?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, Rettungsdienste durch gemeinnützige Organisationen sind ausgenommen (§ 9 Abs. 1 Z 17), nicht aber die bloße Patientenbeförderung."
+  },
+  {
+   "id": 11,
+   "category": "ausnahme",
+   "question": "Die Stadt gibt den Betrieb ihres Parkhauses einem Unternehmen, das von den Parkgebühren lebt und das Verlustrisiko trägt. Nach welchem Gesetz läuft die Vergabe?",
+   "section": "",
+   "values": [],
+   "answer": "Nach dem BVergGKonz 2018, weil es eine Konzession ist. Das BVergG 2018 gilt dafür nicht (§ 9 Abs. 1 Z 2)."
+  },
+  {
+   "id": 12,
+   "category": "ausnahme",
+   "question": "Die Stadt beauftragt ihre Holding, die ihr zu 100 Prozent gehört und fast nur für sie arbeitet, mit der IT um 900 000 Euro. Muss sie ausschreiben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, wenn die Voraussetzungen des § 10 Abs. 1 Z 1 erfüllt sind: Kontrolle wie über eigene Dienststellen, mehr als 80 Prozent der Tätigkeit für die Stadt, keine direkte private Beteiligung."
+  },
+  {
+   "id": 13,
+   "category": "keine ausnahme",
+   "question": "Unser gemeindeeigenes Unternehmen gehört zu 30 Prozent einem privaten Investor. Darf die Gemeinde es trotzdem ohne Verfahren mit der Müllabfuhr um 700 000 Euro beauftragen?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, grundsätzlich schließt eine direkte private Kapitalbeteiligung die Ausnahme aus (§ 10 Abs. 1 Z 1 lit. c), außer in gesetzlich vorgeschriebenen Formen ohne ausschlaggebenden Einfluss."
+  },
+  {
+   "id": 14,
+   "category": "ausnahme",
+   "question": "Drei Gemeinden wollen ihre Kläranlagen gemeinsam betreiben und schließen darüber einen Vertrag untereinander, Umfang 1,5 Millionen Euro. Ist das ein öffentlicher Auftrag, der ausgeschrieben werden muss?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, wenn die Voraussetzungen der Zusammenarbeit zwischen öffentlichen Auftraggebern erfüllt sind (§ 10 Abs. 3): gemeinsame Ziele, nur öffentliches Interesse, weniger als 20 Prozent der Tätigkeiten auf dem offenen Markt."
+  },
+  {
+   "id": 15,
+   "category": "auftraggeber",
+   "question": "Ein Sportverein mit Mitgliedsbeiträgen als einziger Einnahme kauft Trainingsgeräte um 250 000 Euro. Muss er ausschreiben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Er ist kein öffentlicher Auftraggeber nach § 4, weil er nicht überwiegend öffentlich finanziert oder beherrscht wird."
+  },
+  {
+   "id": 16,
+   "category": "auftraggeber",
+   "question": "Eine Stiftung wird zu 80 Prozent vom Land finanziert und betreibt ein Museum, das allen offensteht. Sie kauft Vitrinen um 180 000 Euro. Darf sie direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Als Einrichtung im Allgemeininteresse, die überwiegend vom Land finanziert wird, ist sie öffentlicher Auftraggeber (§ 4 Abs. 1 Z 2), und die Grenze von 140 000 Euro ist überschritten."
+  },
+  {
+   "id": 17,
+   "category": "auftraggeber",
+   "question": "Ein Feuerwehrverband aus fünf Gemeinden bestellt Schutzkleidung um 160 000 Euro. Ist er an das Vergabegesetz gebunden?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, Gemeindeverbände und Verbände öffentlicher Auftraggeber sind selbst öffentliche Auftraggeber (§ 4 Abs. 1)."
+  },
+  {
+   "id": 18,
+   "category": "anderes verfahren",
+   "question": "Auf unsere offene Ausschreibung für Schulbusfahrten um 400 000 Euro hat niemand angeboten. Müssen wir als Gemeinde wieder bei null anfangen?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, nach einem offenen oder nicht offenen Verfahren mit Bekanntmachung ohne geeignetes Angebot ist das Verhandlungsverfahren ohne vorherige Bekanntmachung zulässig, wenn die ursprünglichen Bedingungen nicht wesentlich geändert werden (§ 37 Abs. 1 Z 1)."
+  },
+  {
+   "id": 19,
+   "category": "anderes verfahren",
+   "question": "Ein Erdrutsch hat die einzige Zufahrtsstraße verschüttet, die Räumung kostet 450 000 Euro und muss heute beginnen. Darf die Gemeinde ohne Bekanntmachung beauftragen?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, bei äußerst dringlichen, zwingenden Gründen durch nicht vorhersehbare Ereignisse, die sie nicht verursacht hat, ist das Verhandlungsverfahren ohne vorherige Bekanntmachung zulässig. Eine Direktvergabe wäre es nicht."
+  },
+  {
+   "id": 20,
+   "category": "keine ausnahme",
+   "question": "Wir haben als Gemeinde vergessen, den Winterdienst rechtzeitig auszuschreiben, jetzt eilt es, 220 000 Euro. Dürfen wir deshalb auf die Bekanntmachung verzichten?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Die Dringlichkeit ist dem Auftraggeber zuzurechnen und war vorhersehbar, die Ausnahme greift nicht."
+  },
+  {
+   "id": 21,
+   "category": "anderes verfahren",
+   "question": "Die Schule braucht ein Update für ihre Verwaltungssoftware um 170 000 Euro, die Rechte daran hat allein der Hersteller. Geht das ohne Bekanntmachung?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, im Verhandlungsverfahren ohne vorherige Bekanntmachung, wenn die Leistung wegen ausschließlicher Rechte nur von diesem Unternehmer erbracht werden kann und es keine vernünftige Alternative gibt. Eine Direktvergabe ist es nicht (Grenze 140 000 Euro)."
+  },
+  {
+   "id": 22,
+   "category": "keine ausnahme",
+   "question": "Uns gefällt ein bestimmter Hersteller von Feuerwehrautos am besten. Dürfen wir als Gemeinde deshalb das Auto um 420 000 Euro ohne Bekanntmachung bei ihm kaufen?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Eine bloße Vorliebe genügt nicht. Es dürfte aus technischen Gründen oder wegen ausschließlicher Rechte nur ein Unternehmer in Frage kommen, ohne vernünftige Alternative."
+  },
+  {
+   "id": 23,
+   "category": "anderes verfahren",
+   "question": "Ein Möbelhaus sperrt endgültig zu und bietet der Stadt Büroausstattung um 230 000 Euro zu einem sehr günstigen Preis an. Kann sie ohne Bekanntmachung zuschlagen?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, im Verhandlungsverfahren ohne vorherige Bekanntmachung: besonders günstige Bedingungen bei einem Unternehmer, der seine Geschäftstätigkeit endgültig einstellt (§ 36 Abs. 1 Z 8)."
+  },
+  {
+   "id": 24,
+   "category": "anderes verfahren",
+   "question": "Der Lieferant unseres Funksystems soll es um 190 000 Euro erweitern, fremde Geräte würden nicht mit den vorhandenen zusammenarbeiten. Muss die Stadt das bekannt machen?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, für zusätzliche Lieferungen des ursprünglichen Unternehmers bei technischer Unvereinbarkeit ist das Verhandlungsverfahren ohne vorherige Bekanntmachung zulässig (§ 36 Abs. 1 Z 6), Laufzeit in der Regel höchstens drei Jahre."
+  },
+  {
+   "id": 25,
+   "category": "anhang xvi",
+   "question": "Die Gemeinde lässt das Schulbuffet samt Verpflegung der Schüler um 280 000 Euro von einem Caterer führen, sie zahlt dafür. Darf sie das direkt vergeben, eventuell mit Bekanntmachung?",
+   "section": "",
+   "values": [],
+   "answer": "Eine einfache Direktvergabe nicht (Anhang XVI bis 200 000 Euro), aber eine Direktvergabe mit vorheriger Bekanntmachung ist für besondere Dienstleistungen bis 300 000 Euro zulässig (§ 151 Abs. 6)."
+  },
+  {
+   "id": 26,
+   "category": "verfahren",
+   "question": "Welche Verfahren kommen für unsere Stadt bei einer Dienstleistung um 180 000 Euro in Betracht?",
+   "section": "",
+   "values": [],
+   "answer": "Unterschwellenbereich. Direktvergabe, Direktvergabe mit vorheriger Bekanntmachung und nicht offenes Verfahren ohne Bekanntmachung scheiden wegen der Beträge aus. Möglich sind jedenfalls das offene und das nicht offene Verfahren mit Bekanntmachung und das Verhandlungsverfahren mit Bekanntmachung. Weitere Verfahren mit eigenen Voraussetzungen darf die Antwort nennen."
+  },
+  {
+   "id": 27,
+   "category": "auftragswert",
+   "question": "Unsere Stadt kauft Tablets um 100 000 Euro und möchte sie im selben Vertrag um 50 000 Euro mehrere Jahre betreuen lassen. Reicht eine Direktvergabe?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, beides zusammen ist ein Auftragswert von 150 000 Euro, über der Grenze von 140 000 Euro."
+  },
+  {
+   "id": 28,
+   "category": "auftragswert",
+   "question": "Eine Gemeinde beschafft den Strom für ihre Amtsgebäude und Schulen um 160 000 Euro. Darf sie das direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, die Grenze für Lieferaufträge öffentlicher Auftraggeber ist 140 000 Euro. Der Verbrauch in eigenen Gebäuden ist keine Sektorentätigkeit."
+  },
+  {
+   "id": 29,
+   "category": "auftragswert",
+   "question": "Die Gemeinde zahlt einem Bauern 45 000 Euro für das Schneeräumen auf Güterwegen. Darf sie ihn direkt beauftragen?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, unter 140 000 Euro ist die Direktvergabe zulässig. Bei höchstens 50 000 Euro muss sie sich nicht um drei Angebote bemühen."
+  },
+  {
+   "id": 30,
+   "category": "auftragswert",
+   "question": "Die Stadt will Bäume um 125 000 Euro pflanzen lassen, ein Anrainer ist dagegen. Darf sie direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, die Direktvergabe ist zulässig, als Dienstleistung oder Lieferung (unter 140 000 Euro) und erst recht als Bauauftrag (unter 200 000 Euro). Dass ein Anrainer dagegen ist, ändert vergaberechtlich nichts."
+  }
+ ]
+}

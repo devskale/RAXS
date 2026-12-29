@@ -1,0 +1,722 @@
+{
+ "description": "Sonderfälle, die vor den Beträgen zu prüfen sind (QMD/special.py). `when`: Beschreibung, nach der das Sprachmodell den Fall zuordnet. `public`/`sectors`: Fundstellen für öffentliche Auftraggeber und Sektorenauftraggeber als [Paragraf, Absatz, Anfang der Ziffer, Auftragsart]; der Wortlaut kommt immer aus dem Gesetz. `words` (nur wo das Modell unsicher war): Muster, das den Fall ohne Modell erkennt. `single`: hängt an einem einzigen Umstand, das Modell entscheidet vorab mit Ja oder Nein. `hint`: was bei der Anwendung oft falsch gemacht wird.",
+ "cases": [
+  {
+   "key": "grundstueck",
+   "effect": "exempt",
+   "when": "Kauf, Miete oder Pacht von Grundstücken, Hallen, Lagern, Büros, Lokalen, Wohnungen, Räumen oder Gebäuden, bestehenden oder neu zu errichtenden",
+   "public": [
+    [
+     "§ 9",
+     "1",
+     "Verträge über Erwerb, Miete"
+    ]
+   ],
+   "sectors": [
+    [
+     "§ 178",
+     "1",
+     "Verträge über Erwerb, Miete"
+    ]
+   ],
+   "hint": "Erfasst sind nur Grundstücke und schon vorhandene Gebäude. Wird erst nach den Vorgaben des Auftraggebers gebaut, ist das ein Bauauftrag. Reinigung, Wartung oder Umbau eines Gebäudes ist kein Vertrag über Erwerb, Miete oder Pacht.",
+   "single": true
+  },
+  {
+   "key": "anwalt",
+   "effect": "exempt",
+   "when": "Leistungen von Rechtsanwälten, Kanzleien oder Notaren",
+   "public": [
+    [
+     "§ 9",
+     "1",
+     "Dienstleistungsaufträge betreffend a) die Vertretung"
+    ]
+   ],
+   "sectors": [
+    [
+     "§ 178",
+     "1",
+     "Dienstleistungsaufträge betreffend a) die Vertretung"
+    ]
+   ],
+   "hint": "Allgemeine Rechtsberatung ohne laufendes oder wahrscheinliches Verfahren ist nicht ausgenommen.",
+   "single": true
+  },
+  {
+   "key": "kredit",
+   "effect": "exempt",
+   "when": "Kredit, Darlehen, Anleihe oder andere Finanzgeschäfte",
+   "public": [
+    [
+     "§ 9",
+     "1",
+     "Aufträge über Kredite"
+    ],
+    [
+     "§ 9",
+     "1",
+     "Aufträge über Finanzdienstleistungen"
+    ]
+   ],
+   "sectors": [
+    [
+     "§ 178",
+     "1",
+     "Aufträge über Kredite"
+    ],
+    [
+     "§ 178",
+     "1",
+     "Aufträge über Finanzdienstleistungen"
+    ]
+   ],
+   "hint": "",
+   "single": true
+  },
+  {
+   "key": "arbeit",
+   "effect": "exempt",
+   "when": "jemanden selbst anstellen (Arbeitsvertrag, Dienstvertrag) oder Personal über eine Firma",
+   "public": [
+    [
+     "§ 9",
+     "1",
+     "Arbeitsverträge"
+    ]
+   ],
+   "sectors": [
+    [
+     "§ 178",
+     "1",
+     "Arbeitsverträge"
+    ]
+   ],
+   "hint": "Ausgenommen ist nur der Vertrag mit der angestellten Person. Ein Vertrag mit einer Firma, die Personal überlässt oder eine Leistung erbringt, ist ein Dienstleistungsauftrag."
+  },
+  {
+   "key": "rettung",
+   "effect": "exempt",
+   "when": "Feuerwehr, Rettungsdienst, Krankenwagen, Katastrophenschutz durch einen Verein oder eine gemeinnützige Organisation",
+   "public": [
+    [
+     "§ 9",
+     "1",
+     "Dienstleistungsaufträge im Bereich des Katastrophenschutzes"
+    ]
+   ],
+   "sectors": [
+    [
+     "§ 178",
+     "1",
+     "Dienstleistungsaufträge im Bereich des Katastrophenschutzes"
+    ]
+   ],
+   "hint": "Der Rettungsdienst bei Notfällen ist erfasst. Nur die bloße Beförderung von Patienten ist es nicht.",
+   "single": true
+  },
+  {
+   "key": "konzession",
+   "effect": "exempt",
+   "when": "Ein Unternehmen betreibt etwas auf eigenes Risiko und lebt von den Einnahmen der Nutzer (Konzession)",
+   "public": [
+    [
+     "§ 9",
+     "1",
+     "Konzessionsvergabeverfahren"
+    ]
+   ],
+   "sectors": [
+    [
+     "§ 178",
+     "1",
+     "Konzessionsvergabeverfahren"
+    ]
+   ],
+   "hint": "Trägt das Unternehmen das Betriebsrisiko, ist es eine Konzession und die Vergabe richtet sich nach dem BVergGKonz 2018. Zahlt der Auftraggeber die Leistung, ist es ein gewöhnlicher Auftrag.",
+   "single": true
+  },
+  {
+   "key": "sicherheit",
+   "effect": "exempt",
+   "when": "Militär, Verteidigung oder geheime Aufträge",
+   "public": [
+    [
+     "§ 9",
+     "1",
+     "Aufträge im Verteidigungs"
+    ],
+    [
+     "§ 9",
+     "1",
+     "Vergabeverfahren, sofern der Schutz"
+    ],
+    [
+     "§ 9",
+     "1",
+     "Vergabeverfahren, deren Durchführung und Ausführung"
+    ]
+   ],
+   "sectors": [
+    [
+     "§ 178",
+     "1",
+     "Aufträge im Verteidigungs"
+    ],
+    [
+     "§ 178",
+     "1",
+     "Vergabeverfahren, sofern der Schutz"
+    ]
+   ],
+   "hint": ""
+  },
+  {
+   "key": "beschaffungsstelle",
+   "effect": "exempt",
+   "when": "Einkauf über die Bundesbeschaffung (BBG) oder eine andere zentrale Beschaffungsstelle",
+   "public": [
+    [
+     "§ 9",
+     "1",
+     "Liefer- oder Dienstleistungsaufträge eines öffentlichen Auftraggebers an eine zentrale"
+    ],
+    [
+     "§ 9",
+     "1",
+     "Dienstleistungsaufträge an eine zentrale Beschaffungsstelle"
+    ],
+    [
+     "§ 155",
+     "2",
+     ""
+    ]
+   ],
+   "sectors": [],
+   "hint": "Die Bundesbeschaffung GmbH ist eine zentrale Beschaffungsstelle. Es gibt zwei Wege: Sie verkauft die Ware selbst weiter (ausgenommen), oder der Auftraggeber ruft aus ihrer Rahmenvereinbarung ab, an der er als Partei beteiligt ist. In beiden Fällen schreibt der Auftraggeber nicht selbst aus. Sage im Ergebnis „Ja, wenn“ und nenne diese Voraussetzung."
+  },
+  {
+   "key": "tochter",
+   "effect": "exempt",
+   "when": "Eine oder mehrere Gemeinden, Städte oder andere öffentliche Auftraggeber beauftragen ein Unternehmen, das ihnen ganz oder teilweise gehört",
+   "public": [
+    [
+     "§ 10",
+     "1",
+     ""
+    ],
+    [
+     "§ 10",
+     "2",
+     ""
+    ]
+   ],
+   "sectors": [
+    [
+     "§ 179",
+     "1",
+     ""
+    ],
+    [
+     "§ 179",
+     "2",
+     ""
+    ]
+   ],
+   "hint": "Gehört das Unternehmen mehreren Auftraggebern gemeinsam, gilt Abs. 1 Z 3 mit Abs. 2, sonst Abs. 1 Z 1. Nenne im Ergebnis alle drei Voraussetzungen: Kontrolle, Anteil der Tätigkeiten, keine direkte private Kapitalbeteiligung."
+  },
+  {
+   "key": "gemeindevertrag",
+   "effect": "exempt",
+   "when": "Mehrere Gemeinden oder andere öffentliche Auftraggeber erledigen eine Aufgabe gemeinsam oder füreinander",
+   "public": [
+    [
+     "§ 10",
+     "3",
+     ""
+    ]
+   ],
+   "sectors": [
+    [
+     "§ 179",
+     "",
+     ""
+    ]
+   ],
+   "hint": "Nenne im Ergebnis alle Voraussetzungen. Kaufen die Auftraggeber gemeinsam bei einem Unternehmen ein, ist das keine solche Zusammenarbeit."
+  },
+  {
+   "key": "kaeufer",
+   "effect": "buyer",
+   "when": "Es kauft nicht eine Gebietskörperschaft oder ein Ministerium selbst, sondern ein Verein, eine Kirche, eine GmbH, eine Stiftung oder ein Verband (auch aus mehreren Gemeinden)",
+   "public": [
+    [
+     "§ 4",
+     "",
+     ""
+    ]
+   ],
+   "sectors": [
+    [
+     "§ 4",
+     "",
+     ""
+    ]
+   ],
+   "hint": "Prüfe zuerst, ob der Käufer öffentlicher Auftraggeber ist. Gemeindeverbände und Verbände, die aus öffentlichen Auftraggebern bestehen, sind es immer (Abs. 1 Z 1 und 3). Eine andere Einrichtung ist es nur, wenn alle Voraussetzungen von Abs. 1 Z 2 lit. a bis c erfüllt sind; eine Beteiligung der öffentlichen Hand unter 50 Prozent sagt das allein nicht. Ist der Käufer kein öffentlicher Auftraggeber, braucht er kein Vergabeverfahren, außer in den Fällen von Abs. 2. Fehlen Angaben dazu, lautet das Ergebnis „Nur wenn“, nicht „Ja“.",
+   "words": "\\b(?:GmbH|AG|Gesellschaft|Verein|Stiftung|Pfarre|Kirche|Genossenschaft|\\w*verband)\\b[^.?!]{0,70}\\b(?:kauft|bestellt|beschafft|baut|vergibt)\\b"
+  },
+  {
+   "key": "keinangebot",
+   "effect": "procedure",
+   "when": "Bei einer früheren Ausschreibung gab es keine oder keine brauchbaren Angebote",
+   "public": [
+    [
+     "§ 35",
+     "1",
+     "im Rahmen eines durchgeführten",
+     "works"
+    ],
+    [
+     "§ 36",
+     "1",
+     "im Rahmen eines durchgeführten",
+     "supplies"
+    ],
+    [
+     "§ 37",
+     "1",
+     "im Rahmen eines durchgeführten",
+     "services"
+    ]
+   ],
+   "sectors": [
+    [
+     "§ 206",
+     "1",
+     "im Rahmen eines durchgeführten"
+    ]
+   ],
+   "hint": "Ein offenes Verfahren ist immer bekannt gemacht, diese Voraussetzung ist dann erfüllt. Der Auftraggeber muss nicht neu bekannt machen, solange er die Bedingungen nicht wesentlich ändert.",
+   "single": true
+  },
+  {
+   "key": "nureiner",
+   "effect": "procedure",
+   "when": "Nur ein bestimmtes Unternehmen kann oder soll liefern (Patent, Schutzrecht, Technik, Hersteller, Vorliebe)",
+   "public": [
+    [
+     "§ 35",
+     "1",
+     "die Bauleistung nur von einem bestimmten Unternehmer erbracht werden kann, weil a)",
+     "works"
+    ],
+    [
+     "§ 36",
+     "1",
+     "die Lieferung nur von einem bestimmten Unternehmer erbracht werden kann, weil a)",
+     "supplies"
+    ],
+    [
+     "§ 37",
+     "1",
+     "die Dienstleistung nur von einem bestimmten Unternehmer erbracht werden kann, weil a)",
+     "services"
+    ]
+   ],
+   "sectors": [
+    [
+     "§ 206",
+     "1",
+     "die Leistung nur von einem bestimmten Unternehmer erbracht werden kann, weil a)"
+    ]
+   ],
+   "hint": "Eine bloße Vorliebe für ein Produkt oder einen Hersteller genügt nicht.",
+   "single": true
+  },
+  {
+   "key": "kunst",
+   "effect": "procedure",
+   "when": "Kunstwerk oder künstlerische Leistung",
+   "public": [
+    [
+     "§ 35",
+     "1",
+     "die Bauleistung nur von einem bestimmten Unternehmer erbracht werden kann, weil das Ziel",
+     "works"
+    ],
+    [
+     "§ 36",
+     "1",
+     "die Lieferung nur von einem bestimmten Unternehmer erbracht werden kann, weil das Ziel",
+     "supplies"
+    ],
+    [
+     "§ 37",
+     "1",
+     "die Dienstleistung nur von einem bestimmten Unternehmer erbracht werden kann, weil das Ziel",
+     "services"
+    ]
+   ],
+   "sectors": [
+    [
+     "§ 206",
+     "1",
+     "die Leistung nur von einem bestimmten Unternehmer erbracht werden kann, weil das Ziel"
+    ]
+   ],
+   "hint": "",
+   "single": true
+  },
+  {
+   "key": "dringend",
+   "effect": "procedure",
+   "when": "Es eilt: Notfall, Unwetter, Schaden, Zeitdruck",
+   "public": [
+    [
+     "§ 35",
+     "1",
+     "äußerst dringliche",
+     "works"
+    ],
+    [
+     "§ 36",
+     "1",
+     "äußerst dringliche",
+     "supplies"
+    ],
+    [
+     "§ 37",
+     "1",
+     "äußerst dringliche",
+     "services"
+    ]
+   ],
+   "sectors": [
+    [
+     "§ 206",
+     "1",
+     "äußerst dringliche"
+    ]
+   ],
+   "hint": "Ein plötzlicher Ausfall, Schaden oder ein Naturereignis ist in der Regel nicht voraussehbar. Dann müssen die Fristen nicht abgewartet werden, nenne die Voraussetzungen mit „wenn“. Dringlichkeit, die der Auftraggeber selbst verursacht hat oder voraussehen konnte, genügt nicht.",
+   "single": true
+  },
+  {
+   "key": "forschung",
+   "effect": "procedure",
+   "when": "Forschung, Entwicklung, Versuch oder Prototyp",
+   "public": [
+    [
+     "§ 36",
+     "1",
+     "es sich um Waren handelt, die ausschließlich zu Forschungs",
+     "supplies"
+    ],
+    [
+     "§ 9",
+     "1",
+     "Dienstleistungsaufträge über Forschungs",
+     "services"
+    ]
+   ],
+   "sectors": [
+    [
+     "§ 206",
+     "1",
+     "es sich um einen Auftrag handelt, der ausschließlich zu Forschungs"
+    ],
+    [
+     "§ 178",
+     "1",
+     "Dienstleistungsaufträge über Forschungs",
+     "services"
+    ]
+   ],
+   "hint": ""
+  },
+  {
+   "key": "zusatz",
+   "effect": "procedure",
+   "when": "Eine frühere Lieferung oder bestehende Anlage wird ergänzt, erweitert oder teilweise erneuert, auch wenn fremde Teile nicht dazu passen",
+   "public": [
+    [
+     "§ 36",
+     "1",
+     "für früher durchgeführte Lieferungen",
+     "supplies"
+    ],
+    [
+     "§ 13",
+     "1",
+     ""
+    ]
+   ],
+   "sectors": [
+    [
+     "§ 206",
+     "1",
+     "für früher durchgeführte Lieferungen"
+    ],
+    [
+     "§ 186",
+     "1",
+     ""
+    ]
+   ],
+   "hint": "Gehören die frühere und die neue Beschaffung zum selben Vorhaben, zählen beide zusammen zum Auftragswert, und die Grenze der Direktvergabe gilt für die Summe. Ein in der Frage genannter Betrag der früheren Lieferung ist nicht der Wert der neuen. Ist deren Wert nicht genannt, sage das."
+  },
+  {
+   "key": "wiederholung",
+   "effect": "procedure",
+   "when": "Der bisherige Auftragnehmer soll die gleiche Bau- oder Dienstleistung noch einmal erbringen",
+   "public": [
+    [
+     "§ 35",
+     "1",
+     "neue Bauleistungen in der Wiederholung",
+     "works"
+    ],
+    [
+     "§ 37",
+     "1",
+     "neue Dienstleistungen in der Wiederholung",
+     "services"
+    ]
+   ],
+   "sectors": [
+    [
+     "§ 206",
+     "1",
+     "neue Bau- oder Dienstleistungen in der Wiederholung"
+    ]
+   ],
+   "hint": ""
+  },
+  {
+   "key": "boerse",
+   "effect": "procedure",
+   "when": "Kauf an einer Börse",
+   "public": [
+    [
+     "§ 36",
+     "1",
+     "es sich um die Lieferung von Waren handelt, die an Börsen",
+     "supplies"
+    ]
+   ],
+   "sectors": [
+    [
+     "§ 206",
+     "1",
+     "es sich um die Lieferung von Waren handelt, die an Börsen"
+    ]
+   ],
+   "hint": "",
+   "single": true
+  },
+  {
+   "key": "gelegenheit",
+   "effect": "procedure",
+   "when": "Besonders günstiger Kauf: Geschäftsauflösung, Insolvenz, Konkurs, Versteigerung, Abverkauf",
+   "public": [
+    [
+     "§ 36",
+     "1",
+     "es sich um die Lieferung von Waren handelt, die zu besonders günstigen",
+     "supplies"
+    ],
+    [
+     "§ 37",
+     "1",
+     "es sich um Dienstleistungen handelt, die zu besonders günstigen",
+     "services"
+    ],
+    [
+     "§ 44",
+     "2",
+     ""
+    ]
+   ],
+   "sectors": [
+    [
+     "§ 206",
+     "1",
+     "es sich um Gelegenheitskäufe"
+    ],
+    [
+     "§ 206",
+     "1",
+     "es sich um Liefer- oder Dienstleistungen handelt, die zu besonders günstigen"
+    ]
+   ],
+   "hint": "Der Gelegenheitskauf nach § 44 Abs. 2 ist nur im Unterschwellenbereich möglich. Die Bestimmung über Geschäftsaufgabe und Insolvenz gilt auch im Oberschwellenbereich.",
+   "single": true
+  },
+  {
+   "key": "wettbewerb",
+   "effect": "procedure",
+   "when": "Auftrag an den Gewinner eines Wettbewerbes, etwa eines Architekturwettbewerbes",
+   "public": [
+    [
+     "§ 37",
+     "1",
+     "im Anschluss an einen durchgeführten Wettbewerb"
+    ]
+   ],
+   "sectors": [
+    [
+     "§ 206",
+     "1",
+     "der betreffende Dienstleistungsauftrag im Anschluss"
+    ]
+   ],
+   "hint": ""
+  },
+  {
+   "key": "abruf",
+   "effect": "procedure",
+   "when": "Abruf oder Bestellung aus einer schon bestehenden Rahmenvereinbarung (Rahmenvertrag)",
+   "public": [
+    [
+     "§ 155",
+     "1",
+     ""
+    ],
+    [
+     "§ 155",
+     "2",
+     ""
+    ],
+    [
+     "§ 155",
+     "3",
+     ""
+    ],
+    [
+     "§ 155",
+     "4",
+     ""
+    ],
+    [
+     "§ 155",
+     "5",
+     ""
+    ]
+   ],
+   "sectors": [],
+   "hint": "Ein Abruf ist keine Direktvergabe, auf deren Betragsgrenze kommt es nicht an."
+  },
+  {
+   "key": "anhang16",
+   "effect": "service",
+   "when": "Dienstleistung für Gesundheit, Soziales, Pflege, Unterricht, Hotel, Verpflegung, Kantine, Mahlzeiten, Rechtsberatung oder Bewachung",
+   "public": [
+    [
+     "§ 151",
+     "6",
+     ""
+    ]
+   ],
+   "sectors": [
+    [
+     "§ 312",
+     "6",
+     ""
+    ]
+   ],
+   "hint": "Ist es eine besondere Dienstleistung nach Anhang XVI, gelten statt der allgemeinen Grenzen der Direktvergabe diese höheren. Der bloße Kauf von Waren gehört nicht dazu."
+  },
+  {
+   "key": "gesamtwert",
+   "effect": "value",
+   "when": "Zum Kauf oder Auftrag kommt noch etwas dazu, mit oder ohne Betrag: Zubehör, Wartung, Betreuung, Verlängerung, Option, Nachbestellung",
+   "public": [
+    [
+     "§ 13",
+     "1",
+     ""
+    ]
+   ],
+   "sectors": [
+    [
+     "§ 186",
+     "1",
+     ""
+    ]
+   ],
+   "hint": "Gehört das Weitere zum selben Vorhaben, zählt es zum Auftragswert, auch Optionen und Verlängerungen. Zähle zuerst die genannten Beträge zusammen, laufende Zahlungen mindestens einmal. Erreicht schon diese Summe die Grenze, lautet das Ergebnis „Nein“. Nur wenn sie darunter liegt und ein Betrag fehlt, beginnt es mit „Ja, wenn der Gesamtwert“ samt Grenze. Die Betragsprüfung unten kennt nur den genannten Betrag."
+  },
+  {
+   "key": "laufendes_verfahren",
+   "effect": "rule",
+   "when": "Für denselben Auftrag läuft schon ein Vergabeverfahren, es soll abgebrochen oder durch einen anderen Weg ersetzt werden",
+   "public": [
+    [
+     "§ 149",
+     "",
+     ""
+    ],
+    [
+     "§ 150",
+     "5",
+     ""
+    ],
+    [
+     "§ 150",
+     "7",
+     ""
+    ],
+    [
+     "§ 150",
+     "8",
+     ""
+    ]
+   ],
+   "sectors": [
+    [
+     "§ 310",
+     "",
+     ""
+    ],
+    [
+     "§ 311",
+     "5",
+     ""
+    ],
+    [
+     "§ 311",
+     "7",
+     ""
+    ],
+    [
+     "§ 311",
+     "8",
+     ""
+    ]
+   ],
+   "hint": "Das laufende Verfahren muss zuerst widerrufen sein. Nenne das im Ergebnis als Voraussetzung."
+  },
+  {
+   "key": "bekanntgabe",
+   "effect": "rule",
+   "when": "Muss ein schon vergebener Auftrag nachträglich veröffentlicht, gemeldet oder bekannt gegeben werden",
+   "public": [
+    [
+     "§ 66",
+     "1",
+     ""
+    ]
+   ],
+   "sectors": [
+    [
+     "§ 237",
+     "1",
+     ""
+    ]
+   ],
+   "hint": "Im Unterschwellenbereich trifft diese Pflicht nur Auftraggeber im Vollziehungsbereich des Bundes. Dazu gehören auch Unternehmen des Bundes, nicht nur die in Anhang III genannten, aber nicht Länder, Gemeinden und deren Unternehmen.",
+   "words": "\\bkerndaten|\\b(?:nachher|danach|nachträglich|im nachhinein|vergeben\\w*)\\b[^.?!]{0,60}(?:bekannt ?(?:zu)?(?:ge)?geb|veröffentlich|\\bmelde)"
+  }
+ ]
+}

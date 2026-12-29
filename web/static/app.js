@@ -155,7 +155,7 @@ function showDecision(cases) {
       verdict(`Direktvergabe mit vorheriger Bekanntmachung ${c.announced_award ? "zulässig" : "nicht zulässig"}`, c.announced_limit, c.announced_source)),
   ]), el("p", { className: "note" }, "Nach festen Regeln aus dem Gesetz berechnet, wenn der Betrag der geschätzte Auftragswert ohne Umsatzsteuer ist."));
 }
-async function ask(question) {
+async function ask(question, detailed = false) {
   running?.abort();
   const control = running = new AbortController();
   const agent = $("agent").checked;
@@ -194,6 +194,8 @@ async function ask(question) {
       finished = true;
       $("progress").textContent = "";
       showCheck(e, text);
+      if (e.quick) $("check").append(" Diese Antwort ist ein fester Text nach Berechnung, das Sprachmodell hat nur die Frage eingeordnet. ",
+        el("button", { type: "button", onclick: () => ask(question, true) }, "Ausführlich beantworten"));
       feedback(question);
     } else if (e.type === "error") {
       throw new Error(e.message);
@@ -202,7 +204,7 @@ async function ask(question) {
   try {
     const response = await fetch("/api/ask", {
       method: "POST", headers: { "Content-Type": "application/json" }, signal: control.signal,
-      body: JSON.stringify({ question, audience: new FormData($("form")).get("audience"), agent, stream: true }),
+      body: JSON.stringify({ question, audience: new FormData($("form")).get("audience"), agent, detailed, stream: true }),
     });
     if (!response.ok) throw new Error("Die Frage konnte nicht verarbeitet werden.");
     const reader = response.body.pipeThrough(new TextDecoderStream()).getReader();

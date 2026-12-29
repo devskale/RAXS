@@ -1,0 +1,941 @@
+{
+ "description": "Reine Betragsfragen (betrag), die QMD/quick.py ohne geschriebenen Text beantworten darf, und ähnlich klingende Fragen (falle), bei denen es das nicht soll. 1 bis 48 vor der ersten Messung geschrieben, 49 bis 80 und 81 bis 104 danach als frische Proben. Nicht juristisch durchgesehen.",
+ "questions": [
+  {
+   "id": 1,
+   "category": "betrag",
+   "quick": true,
+   "question": "Unsere Gemeinde will Schulmöbel um 95 000 Euro kaufen. Geht das ohne Ausschreibung?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, Direktvergabe zulässig, unter 140 000 Euro."
+  },
+  {
+   "id": 2,
+   "category": "betrag",
+   "quick": true,
+   "question": "Stadtgemeinde, neuer Traktor, 151.000 € netto. Direktvergabe möglich?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, die Grenze von 140 000 Euro ist überschritten."
+  },
+  {
+   "id": 3,
+   "category": "betrag",
+   "quick": true,
+   "question": "Darf das Krankenhaus einen Reinigungsauftrag über 139 000 Euro freihändig an unsere Stammfirma vergeben, vom Wert her?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, 139 000 Euro liegen unter der Grenze der Direktvergabe von 140 000 Euro."
+  },
+  {
+   "id": 4,
+   "category": "betrag",
+   "quick": true,
+   "question": "Muss eine Gemeinde die Sanierung des Turnsaals um 185 000 Euro ausschreiben oder kann sie direkt beauftragen?",
+   "section": "",
+   "values": [],
+   "answer": "Sie kann direkt beauftragen, Bauaufträge unter 200 000 Euro."
+  },
+  {
+   "id": 5,
+   "category": "betrag",
+   "quick": true,
+   "question": "Straßenbau der Gemeinde, 230 000 Euro: direkt vergeben erlaubt?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, die Grenze für Bauaufträge ist 200 000 Euro."
+  },
+  {
+   "id": 6,
+   "category": "betrag",
+   "quick": true,
+   "question": "Liegt der Neubau eines Kindergartens um 5,1 Millionen Euro im Oberschwellenbereich?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, Unterschwellenbereich, der Schwellenwert ist 5 404 000 Euro."
+  },
+  {
+   "id": 7,
+   "category": "betrag",
+   "quick": true,
+   "question": "Neubau Bezirksgericht, geschätzt 6 Mio. Euro. Ober- oder Unterschwellenbereich?",
+   "section": "",
+   "values": [],
+   "answer": "Oberschwellenbereich, der Schwellenwert ist 5 404 000 Euro."
+  },
+  {
+   "id": 8,
+   "category": "betrag",
+   "quick": true,
+   "question": "Eine Stadt kauft Computer um 220 000 Euro. Unter oder über dem EU-Schwellenwert?",
+   "section": "",
+   "values": [],
+   "answer": "Darüber, also Oberschwellenbereich (Schwellenwert 216 000 Euro)."
+  },
+  {
+   "id": 9,
+   "category": "betrag",
+   "quick": true,
+   "question": "Ein Bundesministerium kauft Computer um 150 000 Euro. Unter oder über dem Schwellenwert?",
+   "section": "",
+   "values": [],
+   "answer": "Darüber, also Oberschwellenbereich (Schwellenwert 140 000 Euro für Auftraggeber nach Anhang III)."
+  },
+  {
+   "id": 10,
+   "category": "betrag",
+   "quick": true,
+   "question": "Darf eine Gemeinde den Umbau des Bauhofs um 1,9 Millionen Euro per Direktvergabe mit vorheriger Bekanntmachung vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, bei Bauaufträgen unter 2 000 000 Euro."
+  },
+  {
+   "id": 11,
+   "category": "betrag",
+   "quick": true,
+   "question": "Geht für unsere Stadt ein Lieferauftrag um 160 000 Euro als Direktvergabe mit vorheriger Bekanntmachung?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, bei Lieferaufträgen liegt auch diese Grenze bei 140 000 Euro."
+  },
+  {
+   "id": 12,
+   "category": "betrag",
+   "quick": true,
+   "question": "Dürfen wir als Gemeinde die Kanalsanierung um 2,3 Millionen Euro im nicht offenen Verfahren ohne vorherige Bekanntmachung vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, das geht bei Bauaufträgen nur unter 2 000 000 Euro."
+  },
+  {
+   "id": 13,
+   "category": "betrag",
+   "quick": true,
+   "question": "Wartungsvertrag für Aufzüge der Universität, 2 500 Euro pro Monat, unbefristet. Direktvergabe zulässig?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, 48 mal 2 500 Euro sind 120 000 Euro und damit unter 140 000 Euro."
+  },
+  {
+   "id": 14,
+   "category": "betrag",
+   "quick": true,
+   "question": "Wartungsvertrag für Aufzüge der Universität, 3 100 Euro pro Monat, unbefristet. Direktvergabe zulässig?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, 48 mal 3 100 Euro sind 148 800 Euro und damit über 140 000 Euro."
+  },
+  {
+   "id": 15,
+   "category": "betrag",
+   "quick": true,
+   "question": "Gemeinde mietet Kopiergeräte, 1 800 Euro im Monat für drei Jahre. Kann sie das direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, 36 mal 1 800 Euro sind 64 800 Euro, unter 140 000 Euro."
+  },
+  {
+   "id": 16,
+   "category": "betrag",
+   "quick": true,
+   "question": "Reinigung der Schule um 168 000 Euro inklusive 20 % Umsatzsteuer. Darf die Gemeinde direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Ohne Umsatzsteuer sind es genau 140 000 Euro, der Wert muss aber darunter liegen."
+  },
+  {
+   "id": 17,
+   "category": "betrag",
+   "quick": true,
+   "question": "Ein Sektorenauftraggeber kauft Transformatoren um 145 000 Euro. Direktvergabe erlaubt?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, für Sektorenauftraggeber gilt die Grenze von 150 000 Euro."
+  },
+  {
+   "id": 18,
+   "category": "betrag",
+   "quick": true,
+   "question": "Sektorenauftraggeber, Lieferauftrag 400 000 Euro: Ober- oder Unterschwellenbereich?",
+   "section": "",
+   "values": [],
+   "answer": "Unterschwellenbereich, der Schwellenwert ist 432 000 Euro."
+  },
+  {
+   "id": 19,
+   "category": "betrag",
+   "quick": true,
+   "question": "Die Verkehrsbetriebe einer Stadt brauchen Ersatzteile für ihre Straßenbahnen um 146 000 Euro. Dürfen sie direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Das ist eine Sektorentätigkeit, die Grenze liegt bei 150 000 Euro."
+  },
+  {
+   "id": 20,
+   "category": "betrag",
+   "quick": true,
+   "question": "Ein Wasserverband kauft Material für das Trinkwassernetz um 155 000 Euro. Direktvergabe möglich?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, auch für Sektorenauftraggeber liegt die Grenze bei 150 000 Euro."
+  },
+  {
+   "id": 21,
+   "category": "betrag",
+   "quick": true,
+   "question": "Verfahren eingeleitet am 4. Mai 2024: Durfte die Gemeinde Laptops um 110 000 Euro direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, damals lag die Grenze bei 100 000 Euro."
+  },
+  {
+   "id": 22,
+   "category": "betrag",
+   "quick": true,
+   "question": "Verfahren eingeleitet am 1. Oktober 2025: Durfte die Gemeinde Laptops um 142 000 Euro direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, damals lag die Grenze bei 143 000 Euro."
+  },
+  {
+   "id": 23,
+   "category": "betrag",
+   "quick": true,
+   "question": "Ab wann zählt das als oberschwellig, wir als Stadt haben eine Reinigungsleistung um 216 000 Euro?",
+   "section": "",
+   "values": [],
+   "answer": "Der Auftrag liegt im Oberschwellenbereich, denn der Schwellenwert von 216 000 Euro ist erreicht."
+  },
+  {
+   "id": 24,
+   "category": "betrag",
+   "quick": true,
+   "question": "Ist es okay, wenn unser Gemeindeamt die Heizungssanierung um hundertneunzigtausend Euro einfach an den Installateur im Ort vergibt?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, als Bauauftrag unter 200 000 Euro ist die Direktvergabe zulässig."
+  },
+  {
+   "id": 25,
+   "category": "falle",
+   "quick": false,
+   "question": "Unsere Gemeinde beauftragt ihre eigene 100-Prozent-Tochterfirma mit der Reinigung um 300 000 Euro. Geht das ohne Vergabeverfahren?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, wenn die Voraussetzungen der Ausnahme für kontrollierte Rechtsträger (§ 10) erfüllt sind. Die Direktvergabe selbst wäre zu hoch."
+  },
+  {
+   "id": 26,
+   "category": "falle",
+   "quick": false,
+   "question": "Dürfen wir als Gemeinde die Dienstleistungskonzession für das Freibadbuffet um 130 000 Euro direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Dienstleistungskonzessionen regelt das BVergGKonz 2018, nicht das BVergG 2018."
+  },
+  {
+   "id": 27,
+   "category": "falle",
+   "quick": false,
+   "question": "Nach einem Hochwasser braucht die Gemeinde sofort Pumpen um 250 000 Euro. Darf sie ohne Bekanntmachung kaufen?",
+   "section": "",
+   "values": [],
+   "answer": "Eine Direktvergabe scheidet aus, aber bei äußerst dringlichen, zwingenden, nicht vorhersehbaren Gründen ist das Verhandlungsverfahren ohne vorherige Bekanntmachung zulässig."
+  },
+  {
+   "id": 28,
+   "category": "falle",
+   "quick": false,
+   "question": "Nur ein einziger Hersteller kann die Ersatzteile für unsere Anlage liefern, 300 000 Euro. Muss die Stadt trotzdem ausschreiben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, wenn aus technischen Gründen kein Wettbewerb besteht oder Ausschließlichkeitsrechte zu schützen sind, ist das Verhandlungsverfahren ohne vorherige Bekanntmachung mit dem einen Unternehmer zulässig."
+  },
+  {
+   "id": 29,
+   "category": "falle",
+   "quick": false,
+   "question": "Wir haben als Gemeinde heuer schon Büromöbel um 90 000 Euro gekauft und wollen jetzt noch einmal dieselben um 90 000 Euro. Direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Gehören die Käufe zusammen oder sind sie regelmäßig wiederkehrend, sind die Werte zusammenzurechnen. Das sind 180 000 Euro, über der Grenze von 140 000 Euro."
+  },
+  {
+   "id": 30,
+   "category": "falle",
+   "quick": false,
+   "question": "Darf eine Gemeinde Laptops um 80 000 Euro direkt vergeben und wie viele Angebote muss sie dafür einholen?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Über 50 000 Euro muss sie sich um mindestens drei Angebote oder unverbindliche Preisauskünfte bemühen, außer sachliche Gründe sprechen dagegen."
+  },
+  {
+   "id": 31,
+   "category": "falle",
+   "quick": false,
+   "question": "Muss die Gemeinde eine Direktvergabe über 90 000 Euro für Möbel nachher irgendwo bekanntgeben?",
+   "section": "",
+   "values": [],
+   "answer": "Die Pflicht zur Bekanntgabe ab 50 000 Euro nach § 66 trifft nur Auftraggeber im Vollziehungsbereich des Bundes, eine Gemeinde gehört nicht dazu."
+  },
+  {
+   "id": 32,
+   "category": "falle",
+   "quick": false,
+   "question": "Unser Mitbewerber hat von der Stadt Graz einen Auftrag um 170 000 Euro direkt bekommen. Können wir dagegen noch etwas tun?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, die Entscheidung oder der Zuschlag kann nach dem steirischen Vergaberechtsschutzgesetz beim Landesverwaltungsgericht angefochten werden, je nach Stand mit Nachprüfungs- oder Feststellungsantrag und innerhalb der Frist."
+  },
+  {
+   "id": 33,
+   "category": "falle",
+   "quick": false,
+   "question": "Eine Gemeinde will eine Rechtsanwältin um 180 000 Euro direkt mit der Vertretung vor Gericht beauftragen. Darf sie das?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, die anwaltliche Vertretung in Gerichtsverfahren ist vom BVergG 2018 ausgenommen (§ 9). Auf die Grenze der Direktvergabe kommt es dann nicht an."
+  },
+  {
+   "id": 34,
+   "category": "falle",
+   "quick": false,
+   "question": "Die Gemeinde kauft ein Grundstück um 400 000 Euro. Muss sie das ausschreiben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, der Erwerb von Grundstücken ist vom BVergG 2018 ausgenommen (§ 9)."
+  },
+  {
+   "id": 35,
+   "category": "falle",
+   "quick": false,
+   "question": "Dürfen wir als Stadt einen bestehenden Reinigungsvertrag um weitere 60 000 Euro erweitern, ohne neu auszuschreiben?",
+   "section": "",
+   "values": [],
+   "answer": "Das hängt davon ab, ob die Änderung wesentlich ist (§ 365). Der Betrag allein entscheidet nicht."
+  },
+  {
+   "id": 36,
+   "category": "falle",
+   "quick": false,
+   "question": "Welche Verfahren stehen einer Gemeinde bei einem Lieferauftrag um 170 000 Euro offen?",
+   "section": "",
+   "values": [],
+   "answer": "Keine Direktvergabe, aber im Unterschwellenbereich etwa das offene oder nicht offene Verfahren mit Bekanntmachung."
+  },
+  {
+   "id": 37,
+   "category": "falle",
+   "quick": false,
+   "question": "Wie hoch ist die Grenze für die Direktvergabe, wenn die Gemeinde einen Bagger um 100 000 Euro kauft?",
+   "section": "",
+   "values": [],
+   "answer": "140 000 Euro für Lieferaufträge."
+  },
+  {
+   "id": 38,
+   "category": "falle",
+   "quick": false,
+   "question": "Können wir als Gemeinde einen Rahmenvertrag für Streusalz um 120 000 Euro pro Jahr für vier Jahre direkt abschließen?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, maßgeblich ist der Gesamtwert über die Laufzeit, 480 000 Euro, über 140 000 Euro."
+  },
+  {
+   "id": 39,
+   "category": "falle",
+   "quick": false,
+   "question": "Wir teilen den Neubau des Feuerwehrhauses in drei Aufträge zu je 190 000 Euro. Darf die Gemeinde jeden direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, die Teile eines Bauvorhabens sind zusammenzurechnen, 570 000 Euro liegen über 200 000 Euro."
+  },
+  {
+   "id": 40,
+   "category": "falle",
+   "quick": false,
+   "question": "Das Bundesheer beschafft militärische Schutzausrüstung um 135 000 Euro. Darf es direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Für Aufträge im Verteidigungs- und Sicherheitsbereich gilt das BVergGVS 2012, nicht das BVergG 2018."
+  },
+  {
+   "id": 41,
+   "category": "falle",
+   "quick": false,
+   "question": "Wie lange muss die Angebotsfrist bei einem Bauauftrag der Gemeinde um 3 Millionen Euro mindestens sein?",
+   "section": "",
+   "values": [],
+   "answer": "Unterschwellenbereich, offenes Verfahren: Mindestangebotsfrist 20 Tage."
+  },
+  {
+   "id": 42,
+   "category": "falle",
+   "quick": false,
+   "question": "Unsere Gemeinde vergibt einen Reinigungsauftrag um 100 000 Euro direkt. Muss die Firma ihre Eignung nachweisen?",
+   "section": "",
+   "values": [],
+   "answer": "Auch bei der Direktvergabe darf nur an befugte, leistungsfähige und zuverlässige Unternehmer vergeben werden, die Eignung muss spätestens beim Vertragsabschluss vorliegen. Formale Nachweise sind nicht zwingend zu verlangen."
+  },
+  {
+   "id": 43,
+   "category": "falle",
+   "quick": false,
+   "question": "Ein privater Verein baut ein Sportheim um 180 000 Euro. Muss er das Vergaberecht beachten?",
+   "section": "",
+   "values": [],
+   "answer": "Nur wenn er öffentlicher Auftraggeber ist, etwa als überwiegend öffentlich finanzierte Einrichtung des öffentlichen Rechts, oder in den Fällen des § 4 Abs. 2. Als gewöhnlicher privater Verein nicht."
+  },
+  {
+   "id": 44,
+   "category": "falle",
+   "quick": false,
+   "question": "Die Gemeinde will zwei Nachbargemeinden gemeinsam mit ihr Möbel um je 60 000 Euro einkaufen lassen. Direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Bei gemeinsamer Beschaffung zählt der Gesamtwert von 180 000 Euro, über der Grenze von 140 000 Euro."
+  },
+  {
+   "id": 45,
+   "category": "falle",
+   "quick": false,
+   "question": "Darf eine Gemeinde Bauarbeiten um 150 000 Euro direkt an die Firma des Bürgermeisters vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Vom Wert her wäre die Direktvergabe zulässig (unter 200 000 Euro). Der Auftraggeber muss aber Interessenkonflikte vermeiden (§ 26)."
+  },
+  {
+   "id": 46,
+   "category": "falle",
+   "quick": false,
+   "question": "Ein Bauauftrag wurde auf 190 000 Euro geschätzt, das Angebot kommt mit 215 000 Euro herein. Darf die Gemeinde trotzdem direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Es kommt auf den sachkundig geschätzten Auftragswert vor Einleitung des Verfahrens an. War er richtig geschätzt, bleibt die Direktvergabe zulässig."
+  },
+  {
+   "id": 47,
+   "category": "falle",
+   "quick": false,
+   "question": "Darf die Stadt unterschwellig bei 150 000 Euro für Computer das Verhandlungsverfahren mit Bekanntmachung frei wählen?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, im Unterschwellenbereich kann das Verhandlungsverfahren mit vorheriger Bekanntmachung frei gewählt werden."
+  },
+  {
+   "id": 48,
+   "category": "falle",
+   "quick": false,
+   "question": "Kindergartenbetreuung um 190 000 Euro durch einen Sozialverein, darf die Gemeinde direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, wenn es eine besondere Dienstleistung nach Anhang XVI ist: Direktvergabe bis 200 000 Euro. Sonst wäre die Grenze 140 000 Euro."
+  },
+  {
+   "id": 49,
+   "category": "betrag",
+   "quick": true,
+   "question": "Kann die Gemeinde Spielgeräte um 118 000 Euro direkt bestellen, ohne auszuschreiben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, die Grenze der Direktvergabe liegt bei 140 000 Euro."
+  },
+  {
+   "id": 50,
+   "category": "betrag",
+   "quick": true,
+   "question": "Die Stadt braucht eine neue Software um 139 999 Euro. Direktvergabe zulässig?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, der Wert liegt unter 140 000 Euro."
+  },
+  {
+   "id": 51,
+   "category": "betrag",
+   "quick": true,
+   "question": "Ist die Direktvergabe erlaubt, wenn eine Marktgemeinde Winterreifen und Fahrzeugteile um 147 000 Euro kauft?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, die Grenze liegt bei 140 000 Euro."
+  },
+  {
+   "id": 52,
+   "category": "betrag",
+   "quick": true,
+   "question": "Darf unsere Gemeinde den Zubau zur Volksschule um 200 000 Euro direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, der Auftragswert muss unter 200 000 Euro liegen."
+  },
+  {
+   "id": 53,
+   "category": "betrag",
+   "quick": true,
+   "question": "Dachsanierung am Gemeindeamt, geschätzt 176 000 Euro. Dürfen wir direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, Bauaufträge dürfen unter 200 000 Euro direkt vergeben werden."
+  },
+  {
+   "id": 54,
+   "category": "betrag",
+   "quick": true,
+   "question": "Brückensanierung einer Stadt um 5 404 000 Euro: Oberschwellenbereich?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, der Schwellenwert von 5 404 000 Euro ist erreicht."
+  },
+  {
+   "id": 55,
+   "category": "betrag",
+   "quick": true,
+   "question": "Ein Krankenhaus kauft medizinische Geräte um 215 000 Euro. Fällt das in den Oberschwellenbereich?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, der Schwellenwert beträgt 216 000 Euro."
+  },
+  {
+   "id": 56,
+   "category": "betrag",
+   "quick": true,
+   "question": "Das Innenministerium beauftragt eine Beratung um 141 000 Euro. Oberschwellenbereich?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, für Ministerien (Anhang III) liegt der Schwellenwert bei 140 000 Euro."
+  },
+  {
+   "id": 57,
+   "category": "betrag",
+   "quick": true,
+   "question": "Betreuung der IT einer Gemeinde: 2 900 Euro monatlich, Laufzeit 24 Monate. Direktvergabe möglich?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, 24 mal 2 900 Euro sind 69 600 Euro und damit unter 140 000 Euro."
+  },
+  {
+   "id": 58,
+   "category": "betrag",
+   "quick": true,
+   "question": "Reinigungsvertrag der Stadt, 36 000 Euro pro Jahr, unbefristet. Darf sie ihn direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, bei unbefristeten Verträgen zählen 48 Monate, also 144 000 Euro, über 140 000 Euro."
+  },
+  {
+   "id": 59,
+   "category": "betrag",
+   "quick": true,
+   "question": "Darf eine Stadt den Kanalbau um 1,2 Millionen Euro im nicht offenen Verfahren ohne vorherige Bekanntmachung vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, unter 2 000 000 Euro, wenn genügend geeignete Unternehmer bekannt sind."
+  },
+  {
+   "id": 60,
+   "category": "betrag",
+   "quick": true,
+   "question": "Straßensanierung um 850 000 Euro, Direktvergabe mit vorheriger Bekanntmachung durch die Gemeinde zulässig?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, bei Bauaufträgen unter 2 000 000 Euro."
+  },
+  {
+   "id": 61,
+   "category": "betrag",
+   "quick": true,
+   "question": "Ein Stromnetzbetreiber der öffentlichen Hand kauft Transformatoren für sein Netz um 149 000 Euro. Direktvergabe erlaubt?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, das ist eine Sektorentätigkeit, die Grenze liegt bei 150 000 Euro."
+  },
+  {
+   "id": 62,
+   "category": "betrag",
+   "quick": true,
+   "question": "Die städtische Busgesellschaft kauft Ersatzteile für ihre Linienbusse um 430 000 Euro. Oberschwellenbereich?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, für Sektorenauftraggeber liegt der Schwellenwert bei 432 000 Euro."
+  },
+  {
+   "id": 63,
+   "category": "betrag",
+   "quick": true,
+   "question": "Ein Sektorenauftraggeber vergibt einen Bauauftrag um 210 000 Euro. Darf er das direkt?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, die Grenze liegt bei 200 000 Euro. Mit vorheriger Bekanntmachung ist es unter 2 000 000 Euro möglich."
+  },
+  {
+   "id": 64,
+   "category": "betrag",
+   "quick": true,
+   "question": "Verfahren eingeleitet am 10. Februar 2025: Durfte die Stadt eine Fassadensanierung um 120 000 Euro direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, damals lag die Grenze bei 100 000 Euro."
+  },
+  {
+   "id": 65,
+   "category": "falle",
+   "quick": false,
+   "question": "Die Gemeinde lässt den Kindergarten um 180 000 Euro durch ihre Kommunalgesellschaft umbauen, die ihr allein gehört. Direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja. Vom Wert her ist die Direktvergabe zulässig (Bauauftrag unter 200 000 Euro). Unter den Voraussetzungen des § 10 gilt das Gesetz für kontrollierte Rechtsträger gar nicht."
+  },
+  {
+   "id": 66,
+   "category": "falle",
+   "quick": false,
+   "question": "Darf eine Gemeinde ein bestehendes Gebäude um 190 000 Euro kaufen, ohne auszuschreiben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, der Erwerb vorhandener Gebäude ist vom BVergG 2018 ausgenommen (§ 9 Abs. 1 Z 10)."
+  },
+  {
+   "id": 67,
+   "category": "falle",
+   "quick": false,
+   "question": "Eine Stadt mietet Büroräume um 5 000 Euro im Monat unbefristet. Muss sie ausschreiben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, die Miete vorhandener Gebäude oder Räume ist vom BVergG 2018 ausgenommen (§ 9 Abs. 1 Z 10)."
+  },
+  {
+   "id": 68,
+   "category": "falle",
+   "quick": false,
+   "question": "Unsere Gemeinde kauft jedes Jahr Streusalz um 80 000 Euro. Darf sie direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Bei regelmäßig wiederkehrenden Lieferaufträgen zählt der Gesamtwert der Aufträge der letzten oder der nächsten zwölf Monate. Bei nur einem Kauf im Jahr sind das 80 000 Euro, die Direktvergabe ist dann zulässig."
+  },
+  {
+   "id": 69,
+   "category": "falle",
+   "quick": false,
+   "question": "Die Gemeinde hat Laptops um 135 000 Euro direkt gekauft und will jetzt vom selben Händler noch Zubehör dazu. Darf sie das direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Das hängt vom Gesamtwert ab: Gehört das Zubehör zum selben Vorhaben, zählt es dazu, und zusammen darf der Wert 140 000 Euro nicht erreichen."
+  },
+  {
+   "id": 70,
+   "category": "falle",
+   "quick": false,
+   "question": "Bei einer Ausschreibung der Stadt über Möbel um 190 000 Euro kam kein einziges Angebot. Darf sie jetzt direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Die Direktvergabe nicht (Grenze 140 000 Euro), aber ohne geeignete Angebote ist ein Verhandlungsverfahren ohne vorherige Bekanntmachung zulässig, wenn die Bedingungen nicht wesentlich geändert werden."
+  },
+  {
+   "id": 71,
+   "category": "falle",
+   "quick": false,
+   "question": "Darf die Gemeinde das Löschfahrzeug um 380 000 Euro ohne Ausschreibung über die Bundesbeschaffung kaufen?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, wenn die Bundesbeschaffung dafür einen Vertrag hat, den die Gemeinde nutzen darf: Abruf aus einer Rahmenvereinbarung, an der sie beteiligt ist (§ 155), oder Kauf von der zentralen Beschaffungsstelle (§ 9 Abs. 1 Z 20). Eine eigene Direktvergabe wäre bei 380 000 Euro unzulässig."
+  },
+  {
+   "id": 72,
+   "category": "falle",
+   "quick": false,
+   "question": "Muss die Gemeinde bei einer Direktvergabe um 60 000 Euro für Schulmöbel Vergleichsangebote einholen?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, über 50 000 Euro muss sie sich um mindestens drei Angebote oder unverbindliche Preisauskünfte bemühen, sofern nicht sachliche Gründe entgegenstehen."
+  },
+  {
+   "id": 73,
+   "category": "falle",
+   "quick": false,
+   "question": "Darf die Stadt bei einem Lieferauftrag um 100 000 Euro direkt vergeben, wenn die Firma gerade in Konkurs ist?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, bei einer Direktvergabe ist das möglich, wenn die Leistungsfähigkeit der Firma dafür ausreicht (§ 46 Abs. 3)."
+  },
+  {
+   "id": 74,
+   "category": "falle",
+   "quick": false,
+   "question": "Ist die Direktvergabe von Möbeln um 120 000 Euro durch die Gemeinde anfechtbar?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, auch bei der Direktvergabe ist die Wahl des Vergabeverfahrens gesondert anfechtbar."
+  },
+  {
+   "id": 75,
+   "category": "falle",
+   "quick": false,
+   "question": "Die Gemeinde möchte den Bau eines Radwegs um 190 000 Euro direkt vergeben, das Land zahlt aber 70 Prozent. Geht das?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, vom Wert her ist die Direktvergabe zulässig (unter 200 000 Euro). Die Förderung ändert daran nichts, Förderbedingungen können aber strenger sein."
+  },
+  {
+   "id": 76,
+   "category": "falle",
+   "quick": false,
+   "question": "Darf eine Stadt Kunstwerke eines bestimmten Künstlers um 200 000 Euro ohne Ausschreibung kaufen?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, für ein einzigartiges Kunstwerk ist das Verhandlungsverfahren ohne vorherige Bekanntmachung mit nur einem Unternehmer zulässig. Eine Direktvergabe wäre es nicht (Grenze 140 000 Euro)."
+  },
+  {
+   "id": 77,
+   "category": "falle",
+   "quick": false,
+   "question": "Der geplante Reinigungsauftrag der Schule kostet 110 000 Euro, soll aber später um zwei Jahre verlängert werden können. Direktvergabe zulässig?",
+   "section": "",
+   "values": [],
+   "answer": "Die Verlängerungsmöglichkeit zählt zum Auftragswert. Ob die Grenze von 140 000 Euro eingehalten ist, hängt vom Wert der Verlängerung ab."
+  },
+  {
+   "id": 78,
+   "category": "falle",
+   "quick": false,
+   "question": "Die Gemeinde kauft gebrauchte Traktoren aus einer Zwangsversteigerung um 160 000 Euro. Braucht sie eine Ausschreibung?",
+   "section": "",
+   "values": [],
+   "answer": "Eine Direktvergabe ist nicht zulässig (Grenze 140 000 Euro). Ohne Bekanntmachung geht es nur mit einem Verhandlungsverfahren in einem Sonderfall, etwa bei einer kurzfristigen, besonders günstigen Gelegenheit weit unter dem Marktpreis (§ 44 Abs. 2) oder beim Kauf aus einer Insolvenz (§ 36 Abs. 1 Z 8). Sonst braucht es ein Verfahren mit Bekanntmachung."
+  },
+  {
+   "id": 79,
+   "category": "falle",
+   "quick": false,
+   "question": "Eine Gemeinde vergibt die Müllabfuhr um 135 000 Euro, die Firma darf dafür von den Bürgern Gebühren einheben und trägt das Risiko. Direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Das ist eine Dienstleistungskonzession. Dafür gilt das BVergGKonz 2018, nicht das BVergG 2018."
+  },
+  {
+   "id": 80,
+   "category": "falle",
+   "quick": false,
+   "question": "Darf unsere Gemeinde die Planung und den Bau eines Spielplatzes um zusammen 195 000 Euro an eine Firma direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, wenn der Auftrag insgesamt ein Bauauftrag ist (Planung und Ausführung), denn dann gilt die Grenze von 200 000 Euro."
+  },
+  {
+   "id": 81,
+   "category": "falle",
+   "quick": false,
+   "question": "Die Stadt will Strom um 170 000 Euro an der Börse kaufen. Direktvergabe zulässig?",
+   "section": "",
+   "values": [],
+   "answer": "Eine Direktvergabe nicht (Grenze 140 000 Euro), aber für auf einer Warenbörse gekaufte Waren ist das Verhandlungsverfahren ohne vorherige Bekanntmachung zulässig."
+  },
+  {
+   "id": 82,
+   "category": "falle",
+   "quick": false,
+   "question": "Die Universität kauft um 200 000 Euro einen Prototyp, der nur zu Forschungszwecken hergestellt wird. Muss sie ausschreiben?",
+   "section": "",
+   "values": [],
+   "answer": "Eine Direktvergabe ist nicht zulässig (Grenze 140 000 Euro). Für Waren, die ausschließlich zu Forschungs-, Versuchs-, Untersuchungs- oder Entwicklungszwecken hergestellt werden, ist aber ein Verhandlungsverfahren ohne vorherige Bekanntmachung zulässig (§ 36 Abs. 1 Z 5). Dass das an Voraussetzungen hängt, darf die Antwort sagen."
+  },
+  {
+   "id": 83,
+   "category": "falle",
+   "quick": false,
+   "question": "Darf die Gemeinde einen Kredit über 500 000 Euro ohne Ausschreibung bei der Hausbank aufnehmen?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, Kredite und Darlehen sind vom BVergG 2018 ausgenommen (§ 9 Abs. 1)."
+  },
+  {
+   "id": 84,
+   "category": "falle",
+   "quick": false,
+   "question": "Die Gemeinde stellt eine Bauleiterin um 65 000 Euro im Jahr unbefristet an. Muss sie die Stelle nach dem Vergaberecht ausschreiben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, Arbeitsverträge sind vom BVergG 2018 ausgenommen (§ 9 Abs. 1)."
+  },
+  {
+   "id": 85,
+   "category": "falle",
+   "quick": false,
+   "question": "Eine Gemeinde beauftragt die Rettungsorganisation mit dem Rettungsdienst um 300 000 Euro. Direktvergabe erlaubt?",
+   "section": "",
+   "values": [],
+   "answer": "Eine Direktvergabe nicht (für besondere Dienstleistungen nur bis 200 000 Euro). Notfall- und Rettungsdienste durch gemeinnützige Organisationen können aber vom Gesetz ausgenommen sein (§ 9)."
+  },
+  {
+   "id": 86,
+   "category": "falle",
+   "quick": false,
+   "question": "Zwei Gemeinden erledigen die Straßenreinigung künftig in Zusammenarbeit um 250 000 Euro. Müssen sie ausschreiben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, wenn die Voraussetzungen der öffentlich-öffentlichen Zusammenarbeit erfüllt sind (§ 10 Abs. 3)."
+  },
+  {
+   "id": 87,
+   "category": "falle",
+   "quick": false,
+   "question": "Darf die Stadt nach einem Architekturwettbewerb den Sieger um 220 000 Euro direkt mit der Planung beauftragen?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, im Anschluss an einen Wettbewerb kann mit dem Gewinner ein Verhandlungsverfahren ohne vorherige Bekanntmachung geführt werden. Eine Direktvergabe wäre es nicht."
+  },
+  {
+   "id": 88,
+   "category": "falle",
+   "quick": false,
+   "question": "Der Bieter hat das Angebot um 138 000 Euro gelegt, geschätzt hatten wir als Gemeinde 145 000 Euro für die Möbel. Direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, maßgeblich ist der geschätzte Auftragswert von 145 000 Euro, nicht das Angebot. Er liegt über 140 000 Euro."
+  },
+  {
+   "id": 89,
+   "category": "falle",
+   "quick": false,
+   "question": "Darf die Gemeinde vom selben Bauunternehmen gleichartige Bauleistungen um 400 000 Euro wiederholen lassen, wie im ersten Auftrag vorgesehen?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, unter bestimmten Voraussetzungen ist dafür das Verhandlungsverfahren ohne vorherige Bekanntmachung zulässig, unter anderem wenn die Möglichkeit in der ersten Ausschreibung angegeben war und binnen drei Jahren."
+  },
+  {
+   "id": 90,
+   "category": "falle",
+   "quick": false,
+   "question": "Unsere Gemeinde braucht Ersatzlieferungen für die bestehende Anlage um 160 000 Euro, andere Geräte wären technisch nicht kompatibel. Direktvergabe?",
+   "section": "",
+   "values": [],
+   "answer": "Eine Direktvergabe nicht (Grenze 140 000 Euro), aber für zusätzliche Lieferungen des ursprünglichen Lieferanten bei technischer Unvereinbarkeit ist das Verhandlungsverfahren ohne vorherige Bekanntmachung zulässig."
+  },
+  {
+   "id": 91,
+   "category": "falle",
+   "quick": false,
+   "question": "Darf die Stadt die Reinigung um 120 000 Euro direkt vergeben, obwohl sie den Auftrag gerade öffentlich ausgeschrieben hat?",
+   "section": "",
+   "values": [],
+   "answer": "Vom Wert her ja (unter 140 000 Euro), sie muss aber zuerst das laufende Verfahren ordnungsgemäß widerrufen."
+  },
+  {
+   "id": 92,
+   "category": "falle",
+   "quick": false,
+   "question": "Das Projekt der Stadt kostet 1 Million Euro, davon ist ein Los für Möbel 70 000 Euro wert. Kann sie dieses Los direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, unter den Voraussetzungen der Regeln für Lose: Für die Wahl des Verfahrens zählt der Wert des einzelnen Loses, wenn die Lose zusammen im Unterschwellenbereich liegen (§ 15 Abs. 5) oder wenn das Los unter 80 000 Euro liegt und solche Lose zusammen höchstens 20 Prozent ausmachen (§ 15 Abs. 4)."
+  },
+  {
+   "id": 93,
+   "category": "falle",
+   "quick": false,
+   "question": "Eine GmbH, an der die Gemeinde 49 Prozent hält, kauft Maschinen um 180 000 Euro. Muss sie ausschreiben?",
+   "section": "",
+   "values": [],
+   "answer": "Nur wenn die GmbH selbst öffentlicher Auftraggeber ist (§ 4), etwa als Einrichtung öffentlichen Rechts. Die Beteiligung von 49 Prozent allein sagt das nicht."
+  },
+  {
+   "id": 94,
+   "category": "falle",
+   "quick": false,
+   "question": "Darf die Gemeinde die Sanierung um 190 000 Euro direkt an eine Firma vergeben, die sie schon bei der Planung beraten hat?",
+   "section": "",
+   "values": [],
+   "answer": "Vom Wert her ja (Bauauftrag unter 200 000 Euro). Wegen der Vorarbeiten muss sie auf fairen Wettbewerb achten (§ 25)."
+  },
+  {
+   "id": 95,
+   "category": "falle",
+   "quick": false,
+   "question": "Darf eine Pfarre ihr Kirchendach um 230 000 Euro sanieren lassen, ohne auszuschreiben?",
+   "section": "",
+   "values": [],
+   "answer": "Das BVergG 2018 gilt nur, wenn die Pfarre öffentlicher Auftraggeber ist, was bei Kirchen in der Regel nicht der Fall ist, oder in den Sonderfällen des § 4 Abs. 2."
+  },
+  {
+   "id": 96,
+   "category": "falle",
+   "quick": false,
+   "question": "Die Gemeinde will Mittagessen für den Kindergarten um 195 000 Euro direkt vergeben. Erlaubt?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, wenn es eine besondere Dienstleistung nach Anhang XVI ist (etwa Verpflegungsdienste), dort gilt die Direktvergabe bis 200 000 Euro. Sonst liegt die Grenze bei 140 000 Euro."
+  },
+  {
+   "id": 97,
+   "category": "falle",
+   "quick": false,
+   "question": "Die Gemeinde tauscht ihren alten Bagger gegen einen neuen und zahlt 130 000 Euro drauf, der alte ist 40 000 Euro wert. Direktvergabe?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, zum Auftragswert zählt die gesamte Gegenleistung, also 170 000 Euro, über 140 000 Euro."
+  },
+  {
+   "id": 98,
+   "category": "falle",
+   "quick": false,
+   "question": "Darf die Stadt Software um 130 000 Euro direkt vergeben, wenn danach 20 000 Euro Wartung pro Jahr anfallen?",
+   "section": "",
+   "values": [],
+   "answer": "Wird die Wartung mit beauftragt, zählt sie zum Auftragswert. Dann wird die Grenze von 140 000 Euro schon im ersten Jahr überschritten und die Direktvergabe ist nicht zulässig. Nur 130 000 Euro ohne Wartung lägen darunter."
+  },
+  {
+   "id": 99,
+   "category": "falle",
+   "quick": false,
+   "question": "Das Ministerium kauft Fahrzeuge um 120 000 Euro aus einer bestehenden Rahmenvereinbarung. Ist das eine zulässige Direktvergabe?",
+   "section": "",
+   "values": [],
+   "answer": "Der Abruf aus einer Rahmenvereinbarung richtet sich nach den Regeln für Rahmenvereinbarungen (§ 155), nicht nach denen der Direktvergabe. Auf die Grenze der Direktvergabe kommt es dafür nicht an."
+  },
+  {
+   "id": 100,
+   "category": "falle",
+   "quick": false,
+   "question": "Die Gemeinde möchte nur Firmen aus der Region einladen, Bauauftrag um 150 000 Euro. Darf sie direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, vom Wert her ist die Direktvergabe zulässig (unter 200 000 Euro). Eine Bevorzugung allein wegen der Region ist aber mit dem Grundsatz der Gleichbehandlung nicht vereinbar."
+  },
+  {
+   "id": 101,
+   "category": "falle",
+   "quick": false,
+   "question": "Darf die Gemeinde einen Auftrag um 90 000 Euro direkt an eine geschützte Werkstätte vergeben, Lieferung von Möbeln?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, unter 140 000 Euro ist die Direktvergabe zulässig, an jeden geeigneten Unternehmer."
+  },
+  {
+   "id": 102,
+   "category": "falle",
+   "quick": false,
+   "question": "Unsere Bauleistung war um 180 000 Euro direkt vergeben, jetzt kostet sie wegen Mehrarbeiten 260 000 Euro. War die Direktvergabe trotzdem zulässig?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, wenn der Auftragswert vorher sachkundig richtig geschätzt war. Für die Mehrarbeiten gelten die Regeln über Vertragsänderungen (§ 365)."
+  },
+  {
+   "id": 103,
+   "category": "falle",
+   "quick": false,
+   "question": "Die Gemeinde kauft Bücher für die Bibliothek um 145 000 Euro. Gibt es dafür eine Ausnahme oder muss sie ausschreiben?",
+   "section": "",
+   "values": [],
+   "answer": "Eine Direktvergabe ist nicht zulässig (Grenze 140 000 Euro). Wegen der Buchpreisbindung oder für Bücher gibt es im BVergG 2018 keine allgemeine Ausnahme von der Ausschreibung."
+  },
+  {
+   "id": 104,
+   "category": "falle",
+   "quick": false,
+   "question": "Darf der Bürgermeister allein die Sanierung um 170 000 Euro direkt vergeben oder braucht er den Gemeinderat?",
+   "section": "",
+   "values": [],
+   "answer": "Vergaberechtlich ist die Direktvergabe zulässig (unter 200 000 Euro). Wer in der Gemeinde zuständig ist, regelt die Gemeindeordnung, nicht das BVergG 2018."
+  }
+ ]
+}

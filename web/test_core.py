@@ -50,6 +50,15 @@ class SearchTest(unittest.TestCase):
         self.assertNotIn("in_force_until", self.search(name, [])[1])
 
 
+class QuickAnswerTest(unittest.TestCase):
+    def test_fixed_text_passes_the_check(self):
+        with mock.patch("quick.classify", side_effect=lambda question, task, options: (5 if len(options) == 6 else 0, 1.0)):
+            result = core.ask_law("Darf eine Gemeinde Laptops um 90 000 Euro direkt vergeben?")
+        self.assertTrue(result["quick"])
+        self.assertTrue(result["citations"])
+        self.assertNotIn("missing", [c["status"] for c in result["citations"]])
+
+
 class LawTest(unittest.TestCase):
     def test_outline_holds_every_section_once(self):
         def leaves(node):

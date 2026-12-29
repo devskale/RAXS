@@ -24,6 +24,8 @@ Claude Code verbinden: `claude mcp add --transport http raxs http://127.0.0.1:80
 - **Beträge:** Schwellenwerte kommen per Regel aus den RIS-Anmerkungen (`QMD/amounts.py`), nicht vom Sprachmodell.
 - **Betragsprüfung:** Nennt die Frage einen Auftragswert, entscheidet eine Regel (`QMD/rules.py`) über Ober- oder Unterschwellenbereich und
   Direktvergabe. Das Sprachmodell erklärt das Ergebnis nur. Was die Frage offen lässt, wird für jeden Fall angegeben.
+- **Sofortantwort:** Reine Betragsfragen beantwortet ein fester Text nach Regel (`QMD/quick.py`), mit Knopf „Ausführlich beantworten“ (API und MCP: `detailed`).
+- **Sonderfälle:** Vor den Beträgen wird geprüft, ob eine Ausnahme vom Gesetz oder ein anderes Verfahren ohne Bekanntmachung in Frage kommt (`QMD/special.py`).
 - **Fundstellen:** Jede Fundstelle und jedes wörtliche Zitat der Antwort wird per Regel gegen die gelieferten Paragrafen geprüft.
   Bei Ziffern wird auch geprüft, ob der danebenstehende Betrag dort steht. Ob die Stelle richtig ausgelegt ist, prüft das nicht.
 - **Landesrecht:** Geht es um die Nachprüfung bei Land, Stadt oder Gemeinde, kommen Fristen, Gebühren und Gericht aus dem Landesgesetz (`QMD/land.py`).

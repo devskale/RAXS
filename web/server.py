@@ -116,11 +116,13 @@ def get_references(section: str) -> dict:
 
 
 @mcp.tool(annotations=READ_ONLY)
-def ask_law(question: str, audience: Audience = "auto") -> dict:
-    """Answer a question with a local language model. Slower than search_law; every citation carries a check result."""
+def ask_law(question: str, audience: Audience = "auto", detailed: bool = False) -> dict:
+    """Answer a question with a local language model. Slower than search_law; every citation carries a check result.
+
+    A question about one contract value only is answered at once by rule with a fixed text (`quick` is true); `detailed` asks for a written explanation."""
     try:
         with slot():
-            return core.ask_law(question[:1000], audience)
+            return core.ask_law(question[:1000], audience, detailed=detailed)
     except HTTPException:
         raise ToolError("Busy, please try again in a moment.") from None
 
@@ -179,6 +181,7 @@ class AskRequest(BaseModel):
     question: str = Field(min_length=2, max_length=1000)
     audience: Audience = Field("auto", description=AUDIENCE_HELP)
     agent: bool = Field(False, description="Let the model search in several steps first (slower)")
+    detailed: bool = Field(False, description="Always write an explanation, also for a pure amount question that a rule can answer at once")
     stream: bool = Field(False, description="One JSON event per line: decision, sources, step, text, check, error")
 
 
@@ -211,12 +214,12 @@ def api_outline(law: Literal["bund", "land"] = "bund") -> dict:
 def api_ask(body: AskRequest):
     if not body.stream:
         with slot():
-            return core.ask_law(body.question, body.audience, body.agent)
+            return core.ask_law(body.question, body.audience, body.agent, body.detailed)
 
     def events():
         try:
             with slot():
-                for event in core.ask_events(body.question, body.audience, body.agent):
+                for event in core.ask_events(body.question, body.audience, body.agent, body.detailed):
                     yield json.dumps(event, ensure_ascii=False) + "\n"
         except HTTPException as e:
             yield json.dumps({"type": "error", "message": e.detail}) + "\n"

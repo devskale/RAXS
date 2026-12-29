@@ -22,6 +22,7 @@ import cases
 import functools
 import land
 import readings
+import special
 import timespans
 from citations import find_citations
 from glossary import matches
@@ -143,7 +144,10 @@ def retrieve_case(question: str, n: int = 5, sectors: bool | None = None, extra:
 
     Returns (documents, assumed scope: "", "public" or "sectors", plan). The plain search always comes first and stays complete.
     """
-    steps = plan(question)
+    with ThreadPoolExecutor(2) as pool:
+        unusual = pool.submit(special.find, question)
+        steps = plan(question)
+        steps["special"], kind = unusual.result()
     by_activity = sectors is None and steps["sector"] and not re.search("sektor", question, re.I)
     wanted = True if by_activity else sectors
     with ThreadPoolExecutor(4) as pool:
@@ -159,6 +163,11 @@ def retrieve_case(question: str, n: int = 5, sectors: bool | None = None, extra:
     docs += [law_document(s) for s in required_sections(question, wanted, steps["review"]) if not any(f.startswith(f"{s} ") for f in known)]
     if steps.get("activity_section") and by_activity and not any(d["file"].startswith(steps["activity_section"] + " ") for d in docs):
         docs.append(law_document(steps["activity_section"]))
+    if not problem():
+        steps["special"] = special.needed(question, steps["special"], decide(question, wanted))
+    unusual_docs = special.documents_for(steps["special"], kind, bool(wanted), day_of(question))
+    special.judge(question, unusual_docs)
+    docs = special.add(docs, unusual_docs)
     if any(d["file"].startswith("§ 343 ") for d in docs) and not any(d["file"].startswith("§ 2 ") for d in docs):
         docs.append(contestable_decisions())
     if states := land.wanted(question, steps["review"]):
@@ -242,9 +251,10 @@ def build_prompt(question: str, hits: list[dict], assumed: str | bool, *, amount
         context += DATED.format(day=f"{day.day}.{day.month}.{day.year}")
         if limits_note := limits_text(question, True if assumed == "sectors" else sectors):
             context += f"Beträge je nach Tag der Einleitung, per Regel aus den Fassungen gelesen und verbindlich. Der Schwellenwert und die Grenze der Direktvergabe sind zweierlei:\n{limits_note}"
+    context += (note := special.prompt_note(hits))
     if amounts and decided:
-        context += ("\n\nErgebnis der Betragsprüfung, per Regel aus dem Gesetz berechnet und verbindlich. Übernimm es, soweit die Frage es "
-                    "betrifft, und widersprich ihm nicht. Berechne den Auftragswert nicht selbst anders:\n" + as_text(decided))
+        context += ("\n\nErgebnis der Betragsprüfung, per Regel aus dem Gesetz berechnet und verbindlich" + (", falls das Gesetz auf diesen Auftrag anwendbar ist. " if note else ". ")
+                    + "Übernimm es, soweit die Frage es betrifft, und widersprich ihm nicht. Berechne den Auftragswert nicht selbst anders:\n" + as_text(decided))
     if amounts and (deadline := deadline_check(question, hits)):
         context += f"\n\nErgebnis der Fristprüfung, per Regel berechnet und verbindlich:\n{deadline['text']}"
     if amounts and (timed := timespans.check(question, hits)):
@@ -303,7 +313,14 @@ def correction(question: str, hits: list[dict], assumed: str | bool, text: str, 
         ignored = f"Diese Geschäftszahlen stehen in keinem vorgelegten Dokument: {', '.join(unknown)}. Nenne nur Entscheidungen, die vorgelegt wurden."
     if not ignored and (dates := cases.wrong_dates(text, hits)):
         ignored = "Falsches Datum: " + "; ".join(dates) + "."
-    return ignored and (f"Deine Antwort widerspricht diesem per Regel berechneten, verbindlichen Ergebnis:\n{ignored}\n\n"
+    if not ignored and (foreign := re.search(r"[\u3040-\u30ff\u4e00-\u9fff]+", text)):
+        return f"Deine Antwort enthält fremde Schriftzeichen („{foreign[0]}“). Schreibe die ganze Antwort neu, nur auf Deutsch. Erwähne diese Korrektur nicht."
+    if not ignored and (missing := special.overlooked(text, hits)):
+        return ("Deine Antwort behandelt diese Bestimmungen nicht, die vor den Beträgen zu prüfen sind:\n" + missing + "\n\nSchreibe die ganze Antwort neu. Prüfe die Bestimmungen "
+                "am Sachverhalt der Frage und nenne ihre Fundstelle. Passt eine nicht, sage in einem Satz warum. Erwähne weder diese Korrektur noch die erste Fassung.")
+    if not ignored:
+        ignored = special.unfollowed(question, text, hits) or None
+    return ignored and (f"Deine Antwort widerspricht diesem vorab geprüften, verbindlichen Ergebnis:\n{ignored}\n\n"
                         "Schreibe die ganze Antwort neu, sodass Begründung und Ergebnis dazu passen. Erwähne weder diese Korrektur noch die erste Fassung.")
 
 

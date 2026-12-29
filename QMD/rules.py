@@ -143,7 +143,7 @@ def contract_value(question: str, services: bool | None, sectors: bool = False) 
     if len(values) == 1 and (m := re.search(r"\b(\d+|[a-zäöüß]+)\s+[\w-]+\s+(?:(?:zu|um|für|von)\s+)?(?:je|jeweils|à)\s+[\d ]", lower)):
         count = int(m[1]) if m[1].isdigit() else SMALL.get(m[1])
         return (values[0] * count, f"{count} × {euro(values[0])} ({general} Abs. 1)") if count else None
-    if re.search(r"\b(?:je|pro|per)\s+(?!jahr|monat)[a-zäöüß]+|\b(?:je|jeweils|à)\s+\d|stückpreis|einzelpreis|stundensatz|tagsatz", lower):
+    if re.search(r"\b(?:je|pro|per)\s+(?!jahr|monat|direkt)[a-zäöüß]+|\b(?:je|jeweils|à)\s+\d|stückpreis|einzelpreis|stundensatz|tagsatz", lower):
         return None  # a unit price without a quantity
     if len(values) == 2 and (net := re.search(r"\d\s*(?:euro|eur|€)\s+(?:netto|exkl\w*|ohne (?:ust|umsatzsteuer|mwst))", lower)):
         before = amounts_in(lower[:net.end()])
@@ -309,18 +309,22 @@ def decide_value(question: str, sectors: bool | None) -> list[dict]:
         groups = ["goods"]
     else:
         groups = ["works", "goods"]
-    if groups == ["goods"] and re.search(MAYBE_ANNEX16, question, re.I):
+    if "goods" in groups and re.search(MAYBE_ANNEX16, question, re.I):
         groups.append("annex16")
     results, dated = [], asked != (datetime.date.today(),) * 2
     for (start, end, limit), group in itertools.product(in_period(*asked, sectors), groups):
         source = sources(sectors, start)
-        cases = [(group, "falls die Leistung in Anhang XVI genannt ist" if group == "annex16" and "goods" in groups else "")]
+        cases = [(group, "falls die Leistung in Anhang XVI genannt ist" if group == "annex16" and "goods" in groups else
+                  "falls die Leistung nicht in Anhang XVI genannt ist" if group == "goods" and "annex16" in groups else "")]
         if group == "goods" and not sectors:
             central = ("central", "Auftraggeber in Anhang III genannt")
             other = ("goods", "Auftraggeber nicht in Anhang III genannt")
             defence = re.search(r"landesverteidigung|bundesheer", question, re.I)  # Anhang IV decides there
+            general = cases[0][1]
             is_central, is_other = re.search(CENTRAL, question, re.I), re.search(OTHER, question, re.I)
             cases = [central, other] if defence or bool(is_central) == bool(is_other) else [central] if is_central else [other]
+            if general:
+                cases = [(k, f"{c}, {general}") for k, c in cases]
         for case, condition in cases:
             if dated and (len(in_period(*asked, sectors)) > 1 or end):
                 condition = ", ".join(filter(None, (f"Verfahren eingeleitet {period_name(start, end)}", condition)))
@@ -331,9 +335,18 @@ def decide_value(question: str, sectors: bool | None) -> list[dict]:
                 "direct_award": below(value, limit["direct"][group]), "direct_limit": limit["direct"][group], "direct_source": source["direct"][group],
                 "announced_award": below(value, limit["announced"][group]), "announced_limit": limit["announced"][group],
                 "announced_source": source["announced"][group]})
-            if not sectors and group in limit["closed"] and re.search(r"nicht[ -]offen", question, re.I):
-                results[-1] |= {"closed_award": value < limit["closed"][group], "closed_limit": limit["closed"][group]}
+            if group != "annex16" and results[-1]["direct_award"] and (offers := three_offers(sectors, start)):
+                results[-1] |= {"offers_above": offers[0], "offers_source": offers[1]}
+            if not sectors and re.search(r"nicht[ -]offen|welche\w* verfahren|verfahrensart", question, re.I):
+                results[-1] |= {"closed_works_only": True} if group == "goods" and group not in limit["closed"] else {} if group == "annex16" else {"closed_award": value < limit["closed"][group], "closed_limit": limit["closed"][group], "closed_source": "§ 43"}
     return results
+
+
+def three_offers(sectors: bool, day: datetime.date) -> tuple[float, str] | None:
+    """(amount, source): above it, a direct award needs an effort to get three offers. None if this wording has no such rule."""
+    name = "§ 213" if sectors else "§ 46"
+    rule = re.search(r"^\((\d+)\) Übersteigt der geschätzte Auftragswert [^,]+, hat sich .{0,80}zumindest drei Angeboten oder unverbindlichen Preisauskünften", current(section(name, day), day), re.M)
+    return (amounts_in(rule[0])[0], f"{name} Abs. {rule[1]}") if rule else None
 
 
 def required_sections(question: str, sectors: bool | None = None, review: bool = False) -> list[str]:
@@ -343,6 +356,9 @@ def required_sections(question: str, sectors: bool | None = None, review: bool =
     names = []
     if decided := decide(question, sectors):  # where the contract value comes from
         names += re.findall(r"§ \d+", decided[0]["derivation"])
+        names += dict.fromkeys(r["direct_source"].split(" Abs.")[0] for r in decided)
+        if not decided[0]["sectors"] and re.search(r"welche\w* verfahren|verfahrensart", question, re.I):
+            names += ["§ 43", "§ 44"]
     if re.search(r"\b(?:teil)?lose?[sn]?\b(?! (?:werden|geht))", question, re.I) and re.search(TOPIC, question, re.I):
         by_kind = {"works": "§ 187", "supplies": "§ 188", "services": "§ 189"} if sectors else {"works": "§ 14", "supplies": "§ 15", "services": "§ 16"}
         names += [by_kind[k] for k in kinds or by_kind]
@@ -368,7 +384,10 @@ def as_text(results: list[dict]) -> str:
             f"Direktvergabe mit vorheriger Bekanntmachung {'zulässig' if r['announced_award'] else 'nicht zulässig'} "
             f"({up_to} {euro(r['announced_limit'])}, {r['announced_source']})."
             + (f" Nicht offenes Verfahren ohne vorherige Bekanntmachung {'zulässig' if r['closed_award'] else 'nicht zulässig'} "
-               f"(unter {euro(r['closed_limit'])}, § 43)." if "closed_award" in r else ""))
+               f"(unter {euro(r['closed_limit'])}, § 43)." if "closed_award" in r else
+               " Nicht offenes Verfahren ohne vorherige Bekanntmachung nicht zulässig (nur für Bauaufträge, § 43)." if "closed_works_only" in r else "")
+            + (f" Um drei Angebote oder Preisauskünfte muss sich der Auftraggeber bei der Direktvergabe {'bemühen' if r['value'] > r['offers_above'] else 'nicht bemühen'} "
+               f"({euro(r['value'])} ist {compare(r['value'], r['offers_above'])} {euro(r['offers_above'])}, nötig nur über diesem Betrag, {r['offers_source']})." if "offers_above" in r else ""))
     derived = dict.fromkeys(f"Geschätzter Auftragswert: {euro(r['value'])}, nämlich {r['derivation']}." for r in results if r["derivation"])
     lines = [*derived, *lines]
     return "\n".join(lines)
@@ -423,7 +442,8 @@ def one_kind(decided: list[dict]) -> str | None:
 def contradiction(text: str, decided: list[dict], deadline: dict | None) -> str | None:
     """The rule result that a finished answer ignores, None if it fits."""
     plain = text.replace("*", "")
-    if decided and decided[0]["derivation"] and not any(abs(a - r["value"]) < 1.5 for a in amounts_in(plain) for r in decided):
+    exempt = re.search(r"ausgenommen|(?:gilt|findet)[^.]{0,60} nicht|nicht anwendbar|kein (?:Vergabeverfahren|öffentlicher Auftraggeber)", re.split(r"Ergebnis:?", plain)[-1])
+    if decided and not exempt and decided[0]["derivation"] and not any(abs(a - r["value"]) < 1.5 for a in amounts_in(plain) for r in decided):
         return as_text(decided)
     if decided and not any(r["direct_award"] or r["announced_award"] for r in decided):
         result = re.split(r"Ergebnis:?", plain)[-1][:400]

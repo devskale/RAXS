@@ -1,0 +1,133 @@
+{
+ "description": "Vierter Satz zu Ausnahmen und anderen Verfahren, geschrieben am 29.12.2026 nach der letzten Änderung an QMD/special.py und nur einmal gemessen. Fundstellen am Gesetzestext geprüft, nicht juristisch durchgesehen.",
+ "questions": [
+  {
+   "id": 1,
+   "category": "ausnahme",
+   "question": "Der Bezirk soll ein Grundstück mit Altbestand für einen Park bekommen, die Gemeinde zahlt 1,2 Millionen Euro an den Eigentümer. Welche Regeln des Vergabegesetzes gelten für den Kauf?",
+   "section": "",
+   "values": [],
+   "answer": "Keine, der Erwerb von Grundstücken und vorhandenen Gebäuden ist ausgenommen (§ 9 Abs. 1 Z 10)."
+  },
+  {
+   "id": 2,
+   "category": "keine ausnahme",
+   "question": "Unsere Gemeinde mietet Baumaschinen um 160 000 Euro. Gilt die Ausnahme für Mietverträge?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, sie betrifft nur unbewegliches Vermögen. Die Miete von Maschinen ist ein Lieferauftrag."
+  },
+  {
+   "id": 3,
+   "category": "ausnahme",
+   "question": "Die Universität will Mitarbeiter der Bibliothek neu aufnehmen. Muss sie die Stellen nach dem BVergG 2018 vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, Arbeitsverträge sind ausgenommen (§ 9 Abs. 1 Z 16)."
+  },
+  {
+   "id": 4,
+   "category": "ausnahme",
+   "question": "Die Stadt wurde auf Schadenersatz geklagt und braucht sofort eine Anwältin für den Prozess, 145 000 Euro. Direkt beauftragen?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, die Vertretung in gerichtlichen Verfahren durch einen Rechtsanwalt ist ausgenommen (§ 9 Abs. 1 Z 9), die Betragsgrenze gilt dafür nicht."
+  },
+  {
+   "id": 5,
+   "category": "ausnahme",
+   "question": "Die Gemeinde refinanziert ihre Schulden mit einem neuen Darlehen über 5 Millionen Euro. Ist eine EU-weite Bekanntmachung nötig?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, Kredite und Darlehen sind vom BVergG 2018 ausgenommen (§ 9 Abs. 1 Z 15)."
+  },
+  {
+   "id": 6,
+   "category": "ausnahme",
+   "question": "Ein Unternehmer soll das Gemeindebad pachten und auf sein eigenes wirtschaftliches Risiko mit den Eintrittsgeldern betreiben. Ist das ein Dienstleistungsauftrag nach dem BVergG 2018?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, bei Betriebsrisiko beim Unternehmer ist es eine Konzession nach dem BVergGKonz 2018 (oder allenfalls ein Pachtvertrag über ein vorhandenes Gebäude), beides fällt nicht unter das BVergG 2018 (§ 9 Abs. 1)."
+  },
+  {
+   "id": 7,
+   "category": "anderes verfahren",
+   "question": "Das Müllauto ist abgebrannt, der Müll stapelt sich, Ersatz kostet 280 000 Euro. Darf die Gemeinde auf die Bekanntmachung verzichten?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, wenn äußerst dringliche, zwingende Gründe wegen eines nicht vorhersehbaren Ereignisses vorliegen: Verhandlungsverfahren ohne vorherige Bekanntmachung (§ 36 Abs. 1 Z 4). Eine Direktvergabe wäre nicht zulässig."
+  },
+  {
+   "id": 8,
+   "category": "keine ausnahme",
+   "question": "Das Budgetjahr endet in zwei Wochen und die Stadt will noch rasch Möbel um 230 000 Euro kaufen. Reicht die Zeitnot, um nicht bekannt zu machen?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, das Ende des Budgetjahres ist vorhersehbar und dem Auftraggeber zuzurechnen, die Ausnahme für Dringlichkeit greift nicht."
+  },
+  {
+   "id": 9,
+   "category": "anderes verfahren",
+   "question": "Zum offenen Verfahren für den Winterdienst um 260 000 Euro ist kein einziges Angebot eingelangt. Kann die Stadt jetzt eine Firma anrufen und mit ihr verhandeln?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, im Verhandlungsverfahren ohne vorherige Bekanntmachung, wenn die ursprünglichen Bedingungen nicht wesentlich geändert werden (§ 37 Abs. 1 Z 1)."
+  },
+  {
+   "id": 10,
+   "category": "anderes verfahren",
+   "question": "Die Stadt möchte für die Eröffnungsfeier genau diese eine Komponistin mit einem einmaligen Werk beauftragen, 220 000 Euro. Vorherige Bekanntmachung nötig?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, für eine einzigartige künstlerische Leistung ist das Verhandlungsverfahren ohne vorherige Bekanntmachung zulässig (§ 37 Abs. 1 Z 2)."
+  },
+  {
+   "id": 11,
+   "category": "anderes verfahren",
+   "question": "Aus einer Konkursmasse könnte die Gemeinde Schneepflüge um 170 000 Euro äußerst günstig übernehmen. Wie geht das vergaberechtlich?",
+   "section": "",
+   "values": [],
+   "answer": "Im Verhandlungsverfahren ohne vorherige Bekanntmachung (§ 36 Abs. 1 Z 8), nicht als Direktvergabe."
+  },
+  {
+   "id": 12,
+   "category": "keine ausnahme",
+   "question": "Unser IT-Leiter findet nur die Software von Hersteller X schön. Reicht das, um 200 000 Euro ohne Bekanntmachung an X zu vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, eine Vorliebe genügt nicht. Es darf aus technischen Gründen oder wegen ausschließlicher Rechte nur einen Anbieter und keine vernünftige Alternative geben."
+  },
+  {
+   "id": 13,
+   "category": "auftraggeber",
+   "question": "Ein Kulturverein, der zu 20 Prozent von der Stadt gefördert wird und sich sonst selbst finanziert und verwaltet, kauft Bühnentechnik um 190 000 Euro. Ausschreibungspflicht?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, er ist kein öffentlicher Auftraggeber: keine überwiegende Finanzierung, Aufsicht oder Besetzung der Organe durch die öffentliche Hand (§ 4 Abs. 1 Z 2)."
+  },
+  {
+   "id": 14,
+   "category": "auftraggeber",
+   "question": "Der Wasserverband besteht aus acht Gemeinden und kauft Bürosessel um 150 000 Euro für sein Verwaltungsgebäude. Ist er öffentlicher Auftraggeber?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, ein Verband aus Gemeinden ist öffentlicher Auftraggeber (§ 4 Abs. 1)."
+  },
+  {
+   "id": 15,
+   "category": "anhang xvi",
+   "question": "Eine Gemeinde beauftragt eine Firma mit der Schulausspeisung, 198 000 Euro. Darf sie direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, wenn es eine besondere Dienstleistung nach Anhang XVI ist (Verpflegungsdienste für Schulen), gilt die Grenze von 200 000 Euro (§ 151 Abs. 6)."
+  },
+  {
+   "id": 16,
+   "category": "auftragswert",
+   "question": "Die Stadt kauft einen Server um 110 000 Euro und bezahlt für die Betreuung vier Jahre lang 10 000 Euro jährlich. Direktvergabe möglich?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, zusammen sind es 150 000 Euro, über der Grenze von 140 000 Euro."
+  }
+ ]
+}

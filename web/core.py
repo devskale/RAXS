@@ -22,6 +22,7 @@ from amounts import current, resolve_references, thresholds_12  # noqa: E402
 from citations import find_citations, key  # noqa: E402
 from amounts import former, former_text  # noqa: E402
 from rules import as_text, amounts_in, day_of, decide, problem  # noqa: E402
+from quick import quick_answer  # noqa: E402
 from ask import CLASSIC, CORPUS, LAW, MAX_TOKENS, SECTORS, TRIES, build_prompt, correction, open_chat, retrieve, retrieve_case  # noqa: E402
 
 RIS = "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/{0}/{0}.html"
@@ -349,10 +350,19 @@ def collect(question: str, hits: list[dict], sectors: bool | None) -> Iterator[d
             messages.append({"role": "tool", "tool_call_id": call["id"], "content": result})
 
 
-def ask_events(question: str, audience: str = "auto", agent: bool = False) -> Iterator[dict]:
-    """Events: plan, decision, sources, step*, (sources), text*, check. The website shows them live, API and MCP collect them."""
+def ask_events(question: str, audience: str = "auto", agent: bool = False, detailed: bool = False) -> Iterator[dict]:
+    """Events: plan, decision, sources, step*, (sources), text*, check. The website shows them live, API and MCP collect them.
+
+    A pure amount question is answered at once with a fixed text (quick.py) and `quick` in the check, unless `agent` or `detailed` is set.
+    """
     sectors = AUDIENCES[audience]
     day = day_of(question)
+    if not agent and not detailed and (fast := quick_answer(question, sectors)):
+        yield {"type": "decision", "decision": fast["decision"], "decision_text": as_text(fast["decision"])}
+        yield {"type": "sources", "sources": describe(fast["hits"], day), "assumed_scope": fast["assumed"]}
+        yield {"type": "text", "text": fast["text"]}
+        yield {"type": "check", "quick": True, "complete": True, "contradicts_rule": False, **check(fast["text"], fast["hits"], as_text(fast["decision"]), day)}
+        return
     hits, assumed, steps = retrieve_case(question, sectors=sectors, extra=EXTRA)
     decision = decide(question, True if assumed == "sectors" else sectors)
     yield {"type": "plan", "queries": steps["queries"], "failed": steps.get("failed", False)}
@@ -387,9 +397,9 @@ def ask_events(question: str, audience: str = "auto", agent: bool = False) -> It
     yield {"type": "check", "complete": finish == "stop", "contradicts_rule": bool(follow_up), **check(text, hits, prompt.rpartition("\nFrage:")[0], day)}
 
 
-def ask_law(question: str, audience: str = "auto", agent: bool = False) -> dict:
-    result: dict = {"question": question, "answer": "", "steps": []}
-    for e in ask_events(question, audience, agent):
+def ask_law(question: str, audience: str = "auto", agent: bool = False, detailed: bool = False) -> dict:
+    result: dict = {"question": question, "answer": "", "steps": [], "quick": False}
+    for e in ask_events(question, audience, agent, detailed):
         kind = e.pop("type")
         if kind == "text":
             result["answer"] += e["text"]

@@ -1,0 +1,891 @@
+[
+ {
+  "id": 1,
+  "category": "ausnahme",
+  "question": "Unsere Gemeinde will einen Acker für den neuen Friedhof um 320 000 Euro kaufen. Welches Vergabeverfahren braucht sie?",
+  "gold": "Keines. Der Erwerb von Grundstücken ist vom BVergG 2018 ausgenommen (§ 9 Abs. 1 Z 10).",
+  "text": "## Antwort\n\nDas BVergG 2018 regelt, wie öffentliche Auftraggeber Leistungen einkaufen, nicht den Verkauf eigener Sachen. Der Erwerb von Grundstücken ist jedoch ebenfalls nicht erfasst.\n\nGemäß § 9 Abs. 1 Z 10 BVergG 2018 gilt das Bundesgesetz nicht für Verträge über Erwerb, Miete oder Pacht von Grundstücken oder vorhandenen Gebäuden oder anderem unbeweglichen Vermögen oder Rechten daran, ungeachtet deren Finanzierungsmodalitäten.\n\nDer geplante Ankauf des Ackers für den neuen Friedhof ist somit ein Vertrag über den Erwerb eines Grundstücks und fällt unter diese Ausnahme. Das BVergG 2018 findet auf dieses Vergabeverfahren keine Anwendung. Es ist daher **kein Vergabeverfahren nach dem BVergG 2018** durchzuführen.\n\n[8] § 9 Abs. 1 Z 10\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 32.0,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Schwellenwert für Aufträge der Gemeinden im Bundesvergabegesetz",
+    "Auftragswert Schwellenwert Schätzung bei Grundstücken",
+    "Vergabeverfahren unter dem Schwellenwert Gemeinde Aufträge",
+    "Ausnahme Grundstückskauf von Vergabevorschriften"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum gleichen Ergebnis (kein Vergabeverfahren nach BVergG 2018 erforderlich) und verweist korrekt auf § 9 Abs. 1 Z 10 BVergG 2018 als Ausnahme für den Erwerb von Grundstücken. Keine falschen Beträge, Fristen oder Zuordnungen.",
+  "ok": true
+ },
+ {
+  "id": 2,
+  "category": "ausnahme",
+  "question": "Die Stadt pachtet eine leer stehende Halle um 9 000 Euro im Monat auf unbestimmte Zeit. Ist das ausschreibungspflichtig?",
+  "gold": "Nein, Miete und Pacht vorhandener Gebäude sind ausgenommen (§ 9 Abs. 1 Z 10).",
+  "text": "## Prüfung des Sachverhalts\n\nDie Stadt pachtet eine **bestehende** (leer stehende) Halle. Damit liegt ein Vertrag über die Pacht eines vorhandenen Gebäudes vor.\n\n## Ausnahme nach § 9 Abs. 1 Z 10 BVergG 2018\n\nNach [2] § 9 Abs. 1 Z 10 gilt das BVergG 2018 ausdrücklich **nicht** für Verträge über Erwerb, Miete oder Pacht von Grundstücken oder vorhandenen Gebäuden oder anderem unbeweglichen Vermögen oder Rechten daran, ungeachtet deren Finanzierungsmodalitäten.\n\nDa die Halle bereits besteht und die Stadt sie pachtet, ist der Sachverhalt klar von dieser Ausnahme erfasst. Das BVergG 2018 ist auf diesen Auftrag nicht anwendbar. Betragsgrenzen sind daher ohne Bedeutung.\n\n**Ergebnis: Nein, die Pacht ist nicht ausschreibungspflichtig**, weil sie als Vertrag über die Pacht eines vorhandenen Gebäudes gemäß [2] § 9 Abs. 1 Z 10 vom Geltungsbereich des BVergG 2018 ausgenommen ist.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 67.0,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Pachtvertrag mit unbestimmter Laufzeit geschätzter Auftragswert",
+    "Auftragswert berechnen bei laufenden monatlichen Zahlungen",
+    "auszuschreibender Auftrag Definition Schwellenwert überschreitet",
+    "Ausnahme direkte Vergabe kontrollierte Rechtsträger"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "grundstueck": true
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 3,
+  "category": "keine ausnahme",
+  "question": "Die Stadt lässt eine Halle nach ihren Plänen neu errichten und mietet sie danach langfristig, Gesamtkosten 8 Millionen Euro. Gilt die Ausnahme für die Miete von Gebäuden?",
+  "gold": "Nein. Ausgenommen sind nur Verträge über vorhandene Gebäude. Ein Neubau nach den Vorgaben des Auftraggebers ist ein Bauauftrag, hier im Oberschwellenbereich (ab 5 404 000 Euro).",
+  "text": "## Prüfung der Ausnahme § 9 Abs. 1 Z 10 BVergG 2018\n\nDie Ausnahme des § 9 Abs. 1 Z 10 erfasst Verträge über Erwerb, Miete oder Pacht von Grundstücken oder **vorhandenen** Gebäuden oder anderem unbeweglichen Vermögen [1] § 9 Abs. 1 Z 10.\n\nDie Stadt lässt hier die Halle jedoch **nach ihren Plänen neu errichten**. Da der öffentliche Auftraggeber einen entscheidenden Einfluss auf die Art und Planung des Vorhabens hat, liegt ein **Bauauftrag** im Sinne des § 5 Abs. 1 Z 3 BVergG 2018 vor [6] § 5 Abs. 1 Z 3. Die Ausnahme für die Miete vorhandener Gebäude greift daher nicht, weil es sich beim Neubau nicht um ein bereits vorhandenes Gebäude handelt.\n\n## Ergebnis\n\n**Ergebnis: Nein**, die Ausnahme für die Miete von Gebäuden nach § 9 Abs. 1 Z 10 BVergG 2018 gilt nicht, weil die Halle nach den Plänen der Stadt neu errichtet wird und damit ein Bauauftrag vorliegt. Das BVergG 2018 ist anwendbar.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).",
+  "seconds": 39.7,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Bauwerk das errichtet oder errichten lässt gemietet wird",
+    "Ausnahme für Miete von Gebäuden Bauwerke",
+    "Auftragswert bei Miete langfristige Gesamtkosten",
+    "geschätzter Auftragswert Schwellenwerte Bau- und Mietverträge"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "grundstueck": true
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 93% sicher",
+  "ok": true
+ },
+ {
+  "id": 4,
+  "category": "keine ausnahme",
+  "question": "Darf die Gemeinde die Reinigung ihres Amtsgebäudes um 190 000 Euro direkt vergeben, weil es um ein Gebäude geht?",
+  "gold": "Nein. Reinigung ist eine Dienstleistung und keine Miete oder ein Kauf von Gebäuden, die Grenze der Direktvergabe von 140 000 Euro ist überschritten.",
+  "text": "## Direktvergabe eines Reinigungsauftrags über 190 000 Euro durch eine Gemeinde\n\n### Auftragsart und Wert\n\nDie Reinigung eines Amtsgebäudes ist ein **Dienstleistungsauftrag** [9] § 8 Abs. 1. Der geschätzte Auftragswert von 190 000 Euro liegt unter dem Oberschwellenwert von 216 000 Euro für alle übrigen Liefer- und Dienstleistungsaufträge, sodass das Verfahren im **Unterschwellenbereich** liegt [6] § 12 Abs. 1 Z 3 und Abs. 3.\n\n### Zulässigkeit der Direktvergabe\n\nDie Direktvergabe ist im Unterschwellenbereich ausschließlich zulässig, wenn bei Liefer- und Dienstleistungsaufträgen der geschätzte Auftragswert den Betrag von 140 000 Euro **nicht erreicht** [1] § 46 Abs. 2 Z 2. Der Auftragswert von 190 000 Euro übersteigt diese Grenze deutlich.\n\n**Ergebnis: Nein**, die Gemeinde darf die Reinigung nicht direkt vergeben. Der Auftragswert von 190 000 Euro übersteigt die Grenze von 140 000 Euro für die Zulässigkeit der Direktvergabe bei Dienstleistungsaufträgen.\n\n### Kein Einfluss der Gebäudebezogenheit\n\nDer Umstand, dass es sich um ein einzelnes Gebäude handelt, ändert an dieser Bewertung nichts. Das Gesetz verknüpft die Zulässigkeit der Direktvergabe ausschließlich mit dem geschätzten Auftragswert, nicht mit der Anzahl der Gebäude oder Standorte [1] § 46 Abs. 2.\n\n### Zulässige Verfahren\n\nBei einem Unterschwellen-Dienstleistungsauftrag von 190 000 Euro kommen grundsätzlich ein **offenes Verfahren**, ein **nicht offenes Verfahren** (mit oder ohne vorherige Bekanntmachung) oder ein **Verhandlungsverfahren** (mit oder ohne vorherige Bekanntmachung) in Betracht [3] § 31 Abs. 1. Auch die **Direktvergabe mit vorheriger Bekanntmachung** ist hier nicht zulässig, da diese ebenfalls einen Auftragswert unter 140 000 Euro erfordert [2] § 47 Abs. 2 Z 1.\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).*",
+  "seconds": 52.4,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Schwellenwert für Aufträge der Gemeinde im Liefer- und Dienstleistungsbereich",
+    "geschätzter Auftragswert bei Reinigungsdienstleistungen Berechnungsgrundlage",
+    "direkte Vergabe ohne Ausschreibung unterhalb des Schwellenwertes",
+    "Aufteilung einer Leistung in Lose zur Umgehung des Schwellenwertes"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, Direktvergabe unzulässig) und nennt die korrekten Grenzwerte (140.000 Euro für Direktvergabe bei Dienstleistungen, 216.000 Euro als Oberschwellenwert für Unterschwellenbereich). Die Begründung ist korrekt und stimmt mit der Lösung überein.",
+  "ok": true
+ },
+ {
+  "id": 5,
+  "category": "ausnahme",
+  "question": "Muss ein Bezirkskrankenhaus eine neue Stationsschwester mit Dienstvertrag nach dem Vergabegesetz suchen, sie kostet 55 000 Euro jährlich?",
+  "gold": "Nein, Arbeitsverträge sind ausgenommen (§ 9 Abs. 1 Z 16).",
+  "text": "## Analyse\n\n**Zunächst die Prüfung ausgenommener Vergabeverfahren:**\n\nDie Frage betrifft das Suchen einer *neuen Stationsschwester* – also die Anstellung einer Person. Nach § 9 Abs. 1 Z 16 BVergG 2018 gilt das Bundesgesetz nicht für Arbeitsverträge [8] § 9 Abs. 1 Z 16. Dient die Anstellung der Stationsschwester im Bezirkskrankenhaus über einen Dienstvertrag direkt mit der Person, liegt ein Arbeitsvertrag im Sinne dieser Ausnahme. Das BVergG 2018 ist dann für diesen Vertrag nicht anwendbar, und es ist kein Vergabeverfahren nach diesem Gesetz durchzuführen.\n\n**Ergebnis:** Nein, ein Bezirkskrankenhaus muss für die Anstellung einer neuen Stationsschwester mit Dienstvertrag kein Vergabeverfahren nach dem BVergG 2018 durchführen. Die Anstellung einer Person über einen Dienstvertrag ist ein Arbeitsvertrag und damit nach § 9 Abs. 1 Z 16 BVergG 2018 vom Geltungsbereich des Gesetzes ausgenommen [8] § 9 Abs. 1 Z 16. Der Betrag von 55.000 Euro ist ohne Bedeutung, da das Gesetz für Arbeitsverträge ohnehin nicht gilt.\n\n**Hinweis:** Sollte das Bezirkskrankenhaus stattdessen eine **Firma** beauftragen, die Pflegepersonal überlässt, wäre das ein Dienstleistungsauftrag und nicht durch § 9 Abs. 1 Z 16 ausgenommen. Für Sektorenauftraggeber gelten zudem eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 44.3,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Dient der Dienstvertrag einer Stationsschwester dem Schutzzweck",
+    "Schwellenwerte für Aufträge im Bereich Gesundheit und Krankenversorgung",
+    "Auftragswert bei Dienstverträgen über mehrjährige Dauer berechnen",
+    "Ausnahme für Arbeitsverträge mit Einzelpersonen Vergaberecht"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "arbeit": true
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 6,
+  "category": "keine ausnahme",
+  "question": "Die Gemeinde holt sich Leihpersonal von einer Personalfirma um 230 000 Euro. Sind das Arbeitsverträge und damit ausgenommen?",
+  "gold": "Nein. Der Vertrag mit der Personalfirma ist ein Dienstleistungsauftrag und kein Arbeitsvertrag, 230 000 Euro liegen im Oberschwellenbereich (ab 216 000 Euro).",
+  "text": "## Leihpersonal – keine Arbeitsverträge\n\n**Kein Arbeitsvertrag:** § 9 Abs. 1 Z 16 BVergG 2018 nimmt nur „Arbeitsverträge\" vom Geltungsbereich aus [1] § 9 Abs. 1 Z 16. Ein Vertrag mit einer Personalfirma, die Personal überlässt, ist kein Arbeitsvertrag im Sinne dieser Bestimmung, sondern ein Dienstleistungsauftrag – ein entgeltlicher Vertrag, der kein Bau- oder Lieferauftrag ist [3] § 7. Die Ausnahme greift daher nicht.\n\n**Anwendbarkeit des BVergG 2018:** Der Dienstleistungsauftrag ist damit vom BVergG 2018 erfasst. Für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n**Betragsprüfung:** Die Gemeinde ist kein in Anhang III genannter Auftraggeber. Der geschätzte Auftragswert von 230 000 Euro ist größer als der Schwellenwert von 216 000 Euro für übrige Dienstleistungsaufträge, daher liegt Oberschwellenbereich vor [8] § 12 Abs. 1 Z 3.\n\n**Ergebnis:** Nein, das ist kein Arbeitsvertrag und damit nicht ausgenommen. Es handelt sich um einen Dienstleistungsauftrag im Oberschwellenbereich, für den ein ordentliches Vergabeverfahren durchzuführen ist.",
+  "seconds": 36.1,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Leiharbeit Arbeitsvertrag Ausnahmen Bundesvergabegesetz 2018",
+    "geschätzter Auftragswert Dienstleistungsaufträge Berechnung Bundesvergabegesetz",
+    "Auftragswertgrenze Schwellenwert Dienstleistungen Gemeinde Bundesvergabegesetz"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "arbeit": true
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort stimmt in allen wesentlichen Punkten mit der Lösung überein: kein Arbeitsvertrag, sondern Dienstleistungsauftrag, Gemeinde nicht in Anhang III genannt, Schwellenwert 216.000 Euro korrekt, 230.000 Euro im Oberschwellenbereich. Das Ergebnis ist korrekt.",
+  "ok": true
+ },
+ {
+  "id": 7,
+  "category": "ausnahme",
+  "question": "Wir brauchen als Stadt ein Darlehen über 3 Millionen Euro für das Hallenbad. Ist das Vergaberecht zu beachten?",
+  "gold": "Nein, Kredite und Darlehen sind vom BVergG 2018 ausgenommen (§ 9 Abs. 1 Z 15).",
+  "text": "Aufträge über Kredite und Darlehen sind vom Geltungsbereich des BVergG 2018 ausgenommen. Das Bundesgesetz gilt ausdrücklich nicht für „Aufträge über Kredite und Darlehen, unabhängig davon, ob sie im Zusammenhang mit der Ausgabe, dem Verkauf, dem Kauf oder der Übertragung von Wertpapieren oder anderen Finanzinstrumenten stehen oder nicht\" [6] § 9 Abs. 1 Z 15. Diese Ausnahme ist nicht auf bestimmte Auftragswerte beschränkt, sodass der Betrag von 3 Millionen Euro ohne Bedeutung ist.\n\nErgebnis: Nein, das Vergaberecht ist für die hier geplante Darlehensaufnahme nicht zu beachten.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 55.9,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Darlehen Kreditfinanzierung kein öffentlicher Auftrag",
+    "Auftragswert Berechnung bei Kreditfinanzierung",
+    "Ausnahme Finanzdienstleistungen Vergabe keine Anwendung",
+    "Öffentlicher Auftrag Begriff Definition Leistungen gegen Entgelt"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "kredit": true
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 8,
+  "category": "ausnahme",
+  "question": "Die Stadt sucht einen Rechtsanwalt, der sie in einem laufenden Prozess vertritt, Honorar etwa 260 000 Euro. Welche Ausschreibung ist nötig?",
+  "gold": "Keine, die Vertretung durch einen Rechtsanwalt in gerichtlichen Verfahren ist ausgenommen (§ 9 Abs. 1 Z 9).",
+  "text": "## Ergebnis\n\nFür die Vergabe dieses Auftrags ist **keine Ausschreibung nötig**, und es ist **kein Vergabeverfahren nach dem BVergG 2018 durchzuführen**.\n\n## Begründung\n\nDie Stadt beabsichtigt, einen Rechtsanwalt zu beauftragen, der sie in einem **laufenden Prozess** vertritt. Das ist eine Dienstleistung im Sinne des § 7 BVergG 2018 (entgeltlicher Vertrag, der kein Bau- oder Lieferauftrag ist) [6] § 7.\n\nAllerdings nimmt § 9 Abs. 1 Z 9 lit. a aa BVergG 2018 Vergabeverfahren ausdrücklich vom Geltungsbereich des BVergG 2018 aus, wenn sie **die Vertretung eines öffentlichen Auftraggebers durch einen Rechtsanwalt in einem gerichtlichen oder behördlichen Verfahren** betreffen [1] § 9 Abs. 1 Z 9 lit. a bb. Da die Stadt als öffentliche Auftraggeberin den Rechtsanwalt zur Vertretung in einem bereits laufenden Prozess (gerichtliches Verfahren) sucht, greift diese Ausnahme unmittelbar.\n\nDa das BVergG 2018 für diesen Auftrag nicht gilt, sind die Betragsgrenzen des § 12 (Schwellenwerte) und die Zulässigkeitsvoraussetzungen der Direktvergabe nach § 46 ohne Bedeutung. Die Stadt kann den Rechtsanwalt frei beauftragen, ohne ein Vergabeverfahren einleiten zu müssen.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen (vgl. § 178 BVergG 2018).",
+  "seconds": 67.4,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Rechtsdienstleistungen sind keine Bauleistungen keine Lieferleistungen",
+    "Auftragswert Schwellenwert für Dienstleistungen der Gemeinde",
+    "Freihändige Vergabe unterhalb des Schwellenwerts Dienstleistungen",
+    "Ausschreibungsverfahren für Dienstleistungen über dem Schwellenwert"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "anwalt": true
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum selben Ergebnis wie die Lösung: keine Ausschreibung nötig, weil die Vertretung durch einen Rechtsanwalt in gerichtlichen Verfahren nach § 9 Abs. 1 Z 9 BVergG 2018 ausgenommen ist. Die Begründung ist korrekt und nennt keine falschen Beträge oder Fristen.",
+  "ok": true
+ },
+ {
+  "id": 9,
+  "category": "keine ausnahme",
+  "question": "Die Gemeinde lässt ihre Allgemeinen Geschäftsbedingungen von einer Anwaltskanzlei überarbeiten, 90 000 Euro, es gibt keinen Streit. Ist das vom Gesetz ausgenommen?",
+  "gold": "Nein. Ausgenommen ist nur die Vertretung in Verfahren und die Beratung zu deren Vorbereitung. Allgemeine Rechtsberatung fällt unter das Gesetz, die Direktvergabe ist bei 90 000 Euro aber zulässig.",
+  "text": "## Prüfung der Ausnahme für Rechtsdienstleistungen\n\nZunächst ist zu prüfen, ob die Überarbeitung von AGB durch eine Anwaltskanzlei unter die Ausnahme des § 9 Abs. 1 Z 9 BVergG 2018 fällt.\n\n**§ 9 Abs. 1 Z 9** nimmt bestimmte Rechtsdienstleistungen vom Geltungsbereich des BVergG 2018 aus, allerdings nur in bestimmten Konstellationen:\n\n- **lit. a**: Vertretung durch einen Rechtsanwalt in Schiedsgerichts-, Schlichtungs- oder Gerichts-/Behördeverfahren – hier liegt kein laufendes oder wahrscheinliches Verfahren vor.\n- **lit. b**: Rechtsberatung zur Vorbereitung eines Verfahrens nach lit. a oder bei hoher Wahrscheinlichkeit eines solchen – auch das trifft hier nicht zu, da es keinen Streit gibt.\n- **lit. c**: Notarielle Beglaubigungs- und Beurkundungsdienstleistungen – nicht einschlägig.\n- **lit. d**: Rechtsdienstleistungen durch gerichtlich bestellte Treuhänder oder bestellte Vormünder – nicht einschlägig.\n- **lit. e**: Sonstige Rechtsdienstleistungen, die mit der Ausübung hoheitlicher Befugnisse verbunden sind – die Überarbeitung von AGB ist keine hoheitsgebundene Tätigkeit.\n\n**Ergebnis zur Ausnahme:** Die Überarbeitung von AGB durch eine Anwaltskanzlei ist **allgemeine Rechtsberatung ohne laufendes oder wahrscheinliches Verfahren** und fällt daher **nicht** unter § 9 Abs. 1 Z 9 BVergG 2018. Die Ausnahme greift nicht.\n\n## Anwendbarkeit des BVergG 2018\n\nDa die Ausnahme nicht greift, ist das BVergG 2018 anwendbar. Die Gemeinde ist klassische öffentliche Auftraggeberin (2. Teil BVergG 2018); für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n## Betragsprüfung\n\nBei einem Dienstleistungsauftrag, der nicht unter Anhang XVI fällt, und einem Auftraggeber, der nicht in Anhang III genannt ist (Gemeinden sind keine zentralen öffentlichen Auftraggeber), beträgt der Schwellenwert 216 000 Euro (§ 12 Abs. 1 Z 3). 90 000 Euro liegt darunter, also **Unterschwellenbereich**.\n\n- **Direktvergabe** ist zulässig, da der geschätzte Auftragswert von 90 000 Euro den Betrag von 140 000 Euro nicht erreicht (§ 46 Abs. 2 Z 2).\n- Da 90 000 Euro größer als 50 000 Euro ist, muss sich die Gemeinde um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern dem nicht sachliche Gründe entgegenstehen (§ 46 Abs. 4).\n\n**Ergebnis:** Nein, der Auftrag ist nicht vom Gesetz ausgenommen. Das BVergG 2018 gilt, und die Gemeinde kann den Auftrag im Unterschwellenbereich im Wege der Direktvergabe vergeben, muss sich aber um drei Angebote bemühen.",
+  "seconds": 73.3,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Ausnahme Dienstleistungen Anwaltsleistungen juristische Beratung Vergabe",
+    "Ausnahme bestimmte Dienstleistungen von Anwendung dieses Bundesgesetzes",
+    "geschätzter Auftragswert Schwellenwerte Dienstleistungen Berechnung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "anwalt": true
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 97% sicher",
+  "ok": true
+ },
+ {
+  "id": 10,
+  "category": "ausnahme",
+  "question": "Ein Verein ohne Gewinnabsicht soll für das Land den Einsatz der Rettungswagen bei Notfällen übernehmen, 2 Millionen Euro. Muss ausgeschrieben werden?",
+  "gold": "Nein, Rettungsdienste durch gemeinnützige Organisationen sind ausgenommen (§ 9 Abs. 1 Z 17), nicht aber die bloße Patientenbeförderung.",
+  "text": "## Rettungsdiensteinsatz – Ausschreibungspflicht\n\n**Prüfung § 4 (persönlicher Geltungsbereich):**\n\nDer Käufer ist das Land. Das Land ist gemäß § 4 Abs. 1 Z 1 BVergG 2018 ausdrücklich als öffentlicher Auftraggeber aufgeführt [6] § 4 Abs. 1 Z 1. Der persönliche Geltungsbereich ist damit erfüllt.\n\n**Prüfung § 9 Abs. 1 Z 17 (Ausnahme vom Geltungsbereich):**\n\nDer Sachverhalt betrifft den Einsatz von Rettungswagen bei Notfällen. Das fällt unter die CPV-Codes 752520007 (Rettungsdienste) bzw. 851430003 (Einsatz von Krankenwagen, nicht bloße Patientenbeförderung). Die Leistung soll von einem Verein ohne Gewinnabsicht erbracht werden, was als gemeinnützige Organisation oder Vereinigung gilt. Damit sind die Voraussetzungen des § 9 Abs. 1 Z 17 erfüllt: Es handelt sich um einen Dienstleistungsauftrag im Bereich des Katastrophenschutzes, des Zivilschutzes und der Gefahrenabwehr, der von einer gemeinnützigen Organisation oder Vereinigung erbracht wird und unter die dort genannten CPV-Codes fällt [1] § 9 Abs. 1 Z 17.\n\n**Ergebnis:** Nein, es muss nicht nach dem BVergG 2018 ausgeschrieben werden. Das Land ist zwar öffentlicher Auftraggeber, doch der Auftrag ist gemäß § 9 Abs. 1 Z 17 BVergG 2018 vom Geltungsbereich ausgenommen, weil der gemeinnützige Verein die Rettungsdienstleistung bei Notfällen erbringt und diese unter die dort genannten CPV-Codes fällt. Betragsgrenzen sind ohne Bedeutung.\n\nDer öffentliche Auftraggeber hat die für die Ausnahme maßgeblichen Gründe schriftlich festzuhalten [1] § 9 Abs. 2.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 95.8,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Verein ohne Gewinnabsicht ist Auftraggeber im Sinne des Gesetzes",
+    "Auftragsvergabesichernde Maßnahmen bei Dienstleistungsaufträgen",
+    "Ausnahme von Anwendungsbereich des Bundesvergabegesetzes",
+    "Rettungsdienst ist keine Tätigkeit im Sektorenbereich"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "rettung": true,
+    "kaeufer": true
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, keine Ausschreibungspflicht) und verweist auf dieselbe Ausnahme (§ 9 Abs. 1 Z 17) mit der richtigen Unterscheidung zwischen Rettungsdienst und bloßer Patientenbeförderung. Keine falschen Beträge oder Fristen werden genannt.",
+  "ok": true
+ },
+ {
+  "id": 11,
+  "category": "ausnahme",
+  "question": "Die Stadt gibt den Betrieb ihres Parkhauses einem Unternehmen, das von den Parkgebühren lebt und das Verlustrisiko trägt. Nach welchem Gesetz läuft die Vergabe?",
+  "gold": "Nach dem BVergGKonz 2018, weil es eine Konzession ist. Das BVergG 2018 gilt dafür nicht (§ 9 Abs. 1 Z 2).",
+  "text": "Das Unternehmen betreibt das Parkhaus auf eigenes Risiko und lebt von den Einnahmen der Nutzer (Parkgebühren). Damit liegt eine Konzession vor, bei der das Betriebsrisiko beim Übernehmer trägt.\n\nDas BVergG 2018 gilt für Konzessionsvergabeverfahren nicht [9] § 9 Abs. 1 Z 2. Die Vergabe richtet sich nach dem BVergGKonz 2018.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen des 3. Teils des BVergG 2018.",
+  "seconds": 78.0,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Betrieb Parkhaus Vergabe durch Stadt",
+    "Öffentliche Dienstleistung Befreiung vom Bundesvergabegesetz",
+    "Geschätzter Auftragswert bei Dienstleistungskonzession",
+    "Auftragswert Berechnung bei Entgelt oder Umsatzbeteiligung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "konzession": true
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 100% sicher",
+  "ok": true
+ },
+ {
+  "id": 12,
+  "category": "ausnahme",
+  "question": "Die Stadt beauftragt ihre Holding, die ihr zu 100 Prozent gehört und fast nur für sie arbeitet, mit der IT um 900 000 Euro. Muss sie ausschreiben?",
+  "gold": "Nein, wenn die Voraussetzungen des § 10 Abs. 1 Z 1 erfüllt sind: Kontrolle wie über eigene Dienststellen, mehr als 80 Prozent der Tätigkeit für die Stadt, keine direkte private Beteiligung.",
+  "text": "## Prüfung der Ausnahme nach § 10 Abs. 1 BVergG 2018\n\nBevor Betragsgrenzen geprüft werden, ist zunächst zu untersuchen, ob das BVergG 2018 für diesen Auftrag überhaupt gilt.\n\nDie Stadt beauftragt ein Unternehmen, das ihr zu 100 Prozent gehört und fast nur für sie arbeitet. Das fällt unter die Ausnahme für ausgenommene öffentlich-öffentliche Verhältnisse. Dafür sind drei Voraussetzungen kumulativ zu erfüllen [1] § 10 Abs. 1 Z 1:\n\n1. **Ähnliche Kontrolle wie über eigene Dienststellen** (lit. a): Die Stadt hält 100 % des Kapitals und übt damit einen ausschlaggebenden Einfluss sowohl auf die strategischen Ziele als auch auf die wesentlichen Entscheidungen der Holding aus.\n2. **Mehr als 80 % der Tätigkeiten** dienen der Ausführung von Aufgaben, die von der Stadt betraut wurden (lit. b): Da die Holding „fast nur\" für die Stadt arbeitet, ist dies erfüllt.\n3. **Keine direkte private Kapitalbeteiligung** (lit. c): Die Stadt hält 100 %, es besteht keine private Beteiligung.\n\nSind alle drei Voraussetzungen erfüllt, gilt das BVergG 2018 für diesen Auftrag **nicht** [1] § 10 Abs. 1 Z 1. Die Betragsgrenze von 900 000 Euro ist dann ohne Bedeutung.\n\n**Ergebnis:** Nein, die Stadt muss nicht ausschreiben, wenn die Holding mehr als 80 % ihrer Tätigkeiten für die Stadt erbringt und keine direkte private Kapitalbeteiligung besteht. In diesem Fall ist der Auftrag nach § 10 Abs. 1 Z 1 BVergG 2018 vom Geltungsbereich des Gesetzes ausgenommen. Die maßgeblichen Gründe sind schriftlich festzuhalten [1] § 10 Abs. 6.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (§ 179 BVergG 2018).*",
+  "seconds": 47.1,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftrag an kontrollierte Rechtsträger ohne Ausschreibung",
+    "in-house Privilegiertes Verbandsvergaberecht eigene Kontrolle Tätigkeit",
+    "geschätzter Auftragswert Schwellenwert Schwellenwerte Dienstleistungen",
+    "Ausnahme von der Ausschreibungspflicht Vergabe eigene juristische Person"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "tochter": true
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 99% sicher",
+  "ok": true
+ },
+ {
+  "id": 13,
+  "category": "keine ausnahme",
+  "question": "Unser gemeindeeigenes Unternehmen gehört zu 30 Prozent einem privaten Investor. Darf die Gemeinde es trotzdem ohne Verfahren mit der Müllabfuhr um 700 000 Euro beauftragen?",
+  "gold": "Nein, grundsätzlich schließt eine direkte private Kapitalbeteiligung die Ausnahme aus (§ 10 Abs. 1 Z 1 lit. c), außer in gesetzlich vorgeschriebenen Formen ohne ausschlaggebenden Einfluss.",
+  "text": "## Prüfung der Ausnahme nach § 10 Abs. 1 Z 1 BVergG 2018\n\nZunächst ist zu prüfen, ob die Gemeinde ihr eigenes Unternehmen überhaupt ohne Vergabeverfahren beauftragen darf, weil die Ausnahme für ausgenommene öffentlich-öffentliche Verhältnisse eingreift.\n\nDiese Ausnahme nach § 10 Abs. 1 Z 1 BVergG 2018 setzt **drei Voraussetzungen** voraus, die kumulativ erfüllt sein müssen:\n\n1. **Ähnliche Kontrolle** wie über eigene Dienststellen (Abs. 1 Z 1 lit. a) – bei einem gemeindeeigenen Unternehmen dürfte dies regelmäßig gegeben sein.\n2. **Mehr als 80 % der Tätigkeiten** dienen der Ausführung der Aufgaben, die von der Gemeinde oder von anderen von ihr kontrollierten Rechtsträgern betraut wurden (Abs. 1 Z 1 lit. b) – bei einem Müllabfuhrunternehmen spricht Vieles dafür, ist aber vom Sachverhalt her zu prüfen.\n3. **Keine direkte private Kapitalbeteiligung** am kontrollierten Rechtsträger (Abs. 1 Z 1 lit. c) – hier besteht eine **30-prozentige direkte private Kapitalbeteiligung**. Die engen Ausnahmen für nicht beherrschende Formen privater Kapitalbeteiligung gelten nur, wenn diese durch gesetzliche Bestimmungen eines Mitgliedstaates in Übereinstimmung mit dem AEUV vorgeschrieben sind und keinen ausschlaggebenden Einfluss vermitteln. Ob das auf den 30-prozentigen Investor zutrifft, ist dem Sachverhalt nicht zu entnehmen.\n\nDa die dritte Voraussetzung – das Fehlen einer direkten private Kapitalbeteiligung – vorliegend nach dem geschilderten Sachverhalt **nicht erfüllt** zu sein scheint, greift die Ausnahme des § 10 Abs. 1 Z 1 BVergG 2018 nicht. [1] § 10 Abs. 1 Z 1 lit. c\n\n## Folge: Das BVergG 2018 ist anwendbar\n\nDa die Ausnahme nicht greift, muss die Gemeinde ein Vergabeverfahren durchführen.\n\nDer Auftrag über **700 000 Euro** ist ein Dienstleistungsauftrag. Die Gemeinde ist nicht in Anhang III genannt, daher gilt ein Schwellenwert von **216 000 Euro** (§ 12 Abs. 1 Z 3). 700 000 Euro übersteigt diesen Betrag, der Auftrag liegt somit im **Oberschwellenbereich**.\n\nEine **Direktvergabe** ist im Oberschwellenbereich nicht zulässig, da der geschätzte Auftragswert 140 000 Euro übersteigt (§ 46 Abs. 2 Z 2). Auch eine **Direktvergabe mit vorheriger Bekanntmachung** ist nicht zulässig.\n\n**Ergebnis:** Nein, die Gemeinde darf das Unternehmen nicht ohne Verfahren beauftragen. Die Ausnahme des § 10 Abs. 1 Z 1 BVergG 2018 greift wegen der 30-prozentigen direkten privaten Kapitalbeteiligung nicht [1] § 10 Abs. 1 Z 1 lit. c, und da der Auftrag im Oberschwellenbereich liegt, ist ein ordnungsgemäßes Vergabeverfahren nach dem BVergG 2018 durchzuführen.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 69.1,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftrag an eigene juristische Person ohne Verfahren Voraussetzungen",
+    "Kontrollierte Rechtsträger Tochtergesellschaft Mutterunternehmen Beteiligungsquote",
+    "Auftragswertberechnung Schwellenwerte Müllabfuhr Dienstleistungen",
+    "Ausnahme Eigenvergabe Gemeinde Unternehmen öffentliche Aufsicht"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "tochter": true
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, Ausnahme nach § 10 Abs. 1 Z 1 lit. c BVergG greift wegen 30% privater Beteiligung nicht) und nennt die korrekten Schwellenwerte (216.000 EUR für nicht in Anhang III genannte Auftraggeber, 140.000 EUR Direktvergabegrenze). Die Einordnung als Dienstleistungsauftrag und die Nennung des Oberschwellenbereichs sind korrekt. Alles Wesentliche stimmt überein.",
+  "ok": true
+ },
+ {
+  "id": 14,
+  "category": "ausnahme",
+  "question": "Drei Gemeinden wollen ihre Kläranlagen gemeinsam betreiben und schließen darüber einen Vertrag untereinander, Umfang 1,5 Millionen Euro. Ist das ein öffentlicher Auftrag, der ausgeschrieben werden muss?",
+  "gold": "Nein, wenn die Voraussetzungen der Zusammenarbeit zwischen öffentlichen Auftraggebern erfüllt sind (§ 10 Abs. 3): gemeinsame Ziele, nur öffentliches Interesse, weniger als 20 Prozent der Tätigkeiten auf dem offenen Markt.",
+  "text": "## Prüfung nach § 10 Abs. 3 BVergG 2018 (ausgenommene öffentlich-öffentliche Verhältnisse)\n\nBevor Betragsgrenzen überhaupt relevant werden, ist zunächst zu prüfen, ob der Vertrag zwischen den drei Gemeinden unter § 10 Abs. 3 BVergG 2018 fällt. Diese Bestimmung nimmt Verträge zwischen öffentlichen Auftraggebern vom Geltungsbereich des BVergG 2018 aus, wenn **kumulativ** folgende Voraussetzungen erfüllt sind:\n\n1. Der Vertrag begründet oder implementiert eine **Zusammenarbeit**, mit der sichergestellt werden soll, dass öffentliche Dienstleistungen im Hinblick auf die **Erreichung gemeinsamer Ziele** ausgeführt werden können [3] § 10 Abs. 3 Z 1.\n2. Die Implementierung dieser Zusammenarbeit wird **ausschließlich durch Überlegungen im Zusammenhang mit dem öffentlichen Interesse** bestimmt [3] § 10 Abs. 3 Z 2.\n3. Die beteiligten öffentlichen Auftraggeber erbringen auf dem offenen Markt **weniger als 20 %** der durch die Zusammenarbeit erfassten Tätigkeiten [3] § 10 Abs. 3 Z 3.\n\nDer geschilderte Sachverhalt – drei Gemeinden betreiben ihre Kläranlagen **gemeinsam** – spricht für eine Zusammenarbeit zur Erreichung gemeinsamer Ziele im öffentlichen Interesse (Abfallwasserbehandlung). Der VwGH hat klargestellt, dass es für die Ausnahme nicht erforderlich ist, dass die Aufgabe ausschließlich auf dem Weg der Kooperation ausgeführt werden könne; entscheidend ist das Element der Zusammenarbeit zur Bewältigung einer den Beteiligten jeweils obliegenden Aufgabe (VwGH 17.04.2023, Ra 2020/04/0045).\n\n**Ergebnis:** Nein, ein Ausschreibungsverfahren ist nicht durchzuführen, **wenn** alle drei Voraussetzungen des § 10 Abs. 3 BVergG 2018 kumulativ erfüllt sind – insbesondere also, wenn die Zusammenarbeit ausschließlich durch Überlegungen des öffentlichen Interesses bestimmt wird und die Gemeinden auf dem offenen Markt weniger als 20 % der erfassten Tätigkeiten erbringen. In diesem Fall gilt das BVergG 2018 für den Vertrag nicht, und die Betragsgrenze von 1,5 Millionen Euro ist ohne Bedeutung.\n\nSollte eine dieser Voraussetzungen nicht erfüllt sein, wäre das BVergG 2018 anwendbar. Bei einem Dienstleistungsauftrag eines nicht in Anhang III genannten Auftraggebers über 1,5 Millionen Euro läge dann der Oberschwellenbereich vor (Schwellenwert 216 000 Euro, § 12 Abs. 1 Z 3), und ein Vergabeverfahren wäre durchzuführen.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen (vgl. § 179 BVergG 2018).",
+  "seconds": 61.1,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "öffentlicher Auftrag Definition zwischen öffentlichen Auftraggebern",
+    "Ausnahme Vergabe ohne Ausschreibung zwischen öffentlichen Auftraggebern",
+    "Zusammenarbeit öffentlich-rechtlicher Gebietskörperchaften öffentliche Aufträge",
+    "Auftragsbegriff Voraussetzungen Entgeltlichkeit Eigenmittel"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "gemeindevertrag": true
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 93% sicher",
+  "ok": true
+ },
+ {
+  "id": 15,
+  "category": "auftraggeber",
+  "question": "Ein Sportverein mit Mitgliedsbeiträgen als einziger Einnahme kauft Trainingsgeräte um 250 000 Euro. Muss er ausschreiben?",
+  "gold": "Nein. Er ist kein öffentlicher Auftraggeber nach § 4, weil er nicht überwiegend öffentlich finanziert oder beherrscht wird.",
+  "text": "## Prüfung des Sachverhalts\n\n**Art des Auftraggebers:**\n\nDie Frage nennt einen Sportverein, der ausschließlich aus Mitgliedsbeiträgen finanziert wird. Ob ein Verein öffentlicher Auftraggeber ist, richtet sich nach § 4 Abs. 1 BVergG 2018.\n\n- **Gebietskörperschaft (Z 1)?** Nein – ein Sportverein ist weder Bund, Land, Gemeinde noch Gemeindeverband.\n- **Verband aus öffentlichen Auftraggebern (Z 3)?** Nein – die Frage nennt keine Zusammensetzung aus öffentlichen Auftraggebern.\n- **Einrichtung (Z 2)?** Dafür müssten **alle drei** Voraussetzungen kumulativ erfüllt sein:\n  - a) Gründung zum Zweck der Erfüllung nicht gewerblicher Aufgaben im Allgemeininteresse – möglich, aber nicht dargelegt,\n  - b) zumindest Teilrechtsfähigkeit – nicht dargelegt,\n  - c) überwiegend öffentliche Finanzierung **oder** öffentliche Aufsicht/Leitung **oder** mehrheitlich öffentlich ernanntes Verwaltungs-, Leitungs- oder Aufsichtsorgan – **nicht erfüllt**, da der Verein ausschließlich aus Mitgliedsbeiträgen finanziert wird und keine Angaben zu öffentlicher Aufsicht oder öffentlich ernannten Organen vorliegen.\n\nDa die Voraussetzungen des § 4 Abs. 1 Z 2 lit. c offenkundig nicht erfüllt sind, ist der Sportverein **kein öffentlicher Auftraggeber** im Sinne des BVergG 2018.\n\n**Folge:**\n\nDas BVergG 2018 findet auf diesen Verein keine Anwendung. Er braucht daher kein Vergabeverfahren durchzuführen und muss nicht ausschreiben.\n\n**Ergebnis: Nein**, der Sportverein muss nicht ausschreiben, weil er kein öffentlicher Auftraggeber im Sinne des § 4 Abs. 1 BVergG 2018 ist.\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 47.3,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftraggeber mit eigener Rechtsform ohne öffentliche Hand",
+    "Auftragswert Berechnung Schwellenwerte Schwellenwerteinkaufsgut",
+    "Ausschreibungspflicht Schwellenwert überschritten Auftragsvergabe",
+    "Ausnahme von der Ausschreibung für bestimmte Aufträge unter Schwellenwert"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "kaeufer": false
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, kein öffentlicher Auftraggeber) und nennt dieselbe Begründung (überwiegend öffentliche Finanzierung nicht erfüllt, da nur Mitgliedsbeiträge). Keine falschen Beträge oder Fristen werden genannt.",
+  "ok": true
+ },
+ {
+  "id": 16,
+  "category": "auftraggeber",
+  "question": "Eine Stiftung wird zu 80 Prozent vom Land finanziert und betreibt ein Museum, das allen offensteht. Sie kauft Vitrinen um 180 000 Euro. Darf sie direkt vergeben?",
+  "gold": "Nein. Als Einrichtung im Allgemeininteresse, die überwiegend vom Land finanziert wird, ist sie öffentlicher Auftraggeber (§ 4 Abs. 1 Z 2), und die Grenze von 140 000 Euro ist überschritten.",
+  "text": "## Prüfung, ob das BVergG 2018 für die Stiftung überhaupt gilt\n\nBevor die Vergaberegeln angewendet werden, ist zu klären, ob die Stiftung öffentlicher Auftraggeber ist. Nach § 4 Abs. 1 BVergG 2018 sind Gebietskörperschaften (Bund, Länder, Gemeinden) öffentliche Auftraggeber. Eine Stiftung ist keine Gebietskörperschaft, sondern eine Einrichtung. Sie kann nur dann öffentliche Auftraggeberin sein, wenn die kumulativen Voraussetzungen des § 4 Abs. 1 Z 2 erfüllt sind:\n\n- **lit a:** Gründung zum besonderen Zweck, im Allgemeininteresse liegende Aufgaben **nicht gewerblicher Art** zu erfüllen – ein Museum, das allen offensteht, spricht dafür, aber es fehlt eine Angabe, ob die Stiftung zu diesem Zweck gegründet wurde und ob die Tätigkeit als nicht gewerblich gilt.\n- **lit b:** Zumindest Teilrechtsfähigkeit – Stiftungen sind in der Regel teilsrechtsfähig, das ist hier aber nicht ausdrücklich angegeben.\n- **lit c:** Überwiegend von öffentlichen Auftraggebern finanziert oder hinsichtlich der Leitung der Aufsicht durch diese unterliegend bzw. mehrheitlich mit von öffentlichen Auftraggebern ernannten Organmitgliedern besetzt – 80 % Finanzierung durch das Land spricht für eine überwiegende Finanzierung, doch ist auch die Aufsicht bzw. Zusammensetzung der Organe nicht mitgeteilt.\n\n**Ergebnis zur Auftragsgeber-Eigenschaft:** Ob die Stiftung öffentliche Auftraggeberin ist, lässt sich nicht abschließend beantworten. Das gilt „nur wenn\" alle drei Voraussetzungen des § 4 Abs. 1 Z 2 lit a bis c kumulativ erfüllt sind [9] § 4 Abs. 1 Z 2.\n\n---\n\n## Falls die Stiftung öffentliche Auftraggeberin ist: Zulässigkeit der Direktvergabe\n\nWäre die Stiftung öffentliche Auftraggeberin, wäre der geschätzte Auftragswert von 180 000 Euro für den Lieferauftrag im Unterschwellenbereich, da er den Schwellenwert von 216 000 Euro (§ 12 Abs. 1 Z 3) nicht erreicht.\n\nFür die Direktvergabe gilt jedoch: Diese ist ausschließlich zulässig, wenn der geschätzte Auftragswert bei Liefer- und Dienstleistungsaufträgen den Betrag von 140 000 Euro **nicht erreicht** [1] § 46 Abs. 2 Z 2.\n\n180 000 Euro ist **gleich** 140 000 Euro und damit erreicht diesen Betrag. Die Direktvergabe ist daher **nicht zulässig**.\n\n**Ergebnis:** Die Stiftung darf nicht direkt vergeben. Der Auftragswert von 180 000 Euro übersteigt die Grenze der Zulässigkeit der Direktvergabe (140 000 Euro). Ein anderes Verfahren ohne vorherige Bekanntmachung (z. B. ein nicht offenes Verfahren) käme im Unterschwellenbereich in Betracht.\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 63.9,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Betreiber eines Versorgungsbereiches oder eigener kontrollierter Rechtsträger",
+    "Auftragswert Schwellenwert unterhalb Schwellenwerte direkte Vergabe",
+    "direkte Vergabe ohne Ausschreibung Ausnahmen Vergaberechts",
+    "Auftragswert berechnen bei einmaligem Kauf von Waren"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "kaeufer": true
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": false,
+  "votes": 1,
+  "side": [],
+  "reason": "Die Antwort kommt zum richtigen Endergebnis (Nein, Direktvergabe nicht zulässig, da 180.000 > 140.000 Euro), verwendet aber den falschen Schwellenwert: Sie nennt 216.000 Euro (§ 12 Abs. 1 Z 3) als Oberschwellenwert, obwohl die Stiftung kein in Anhang III genannter Auftraggeber ist und daher der Schwellenwert von 140.000 Euro (§ 12 Abs. 1 Z 1) gilt. Zudem ist die Rechtsfehler-Einstufung des Auftragswerts ('Unterschwellenbereich') falsch – bei 140.000 Euro Schwellenwert wäre er Oberschwellenbereich. Auch der Vergleich '180.000 Euro ist gleich 140.000 Euro' ist sachlich falsch.",
+  "ok": false
+ },
+ {
+  "id": 17,
+  "category": "auftraggeber",
+  "question": "Ein Feuerwehrverband aus fünf Gemeinden bestellt Schutzkleidung um 160 000 Euro. Ist er an das Vergabegesetz gebunden?",
+  "gold": "Ja, Gemeindeverbände und Verbände öffentlicher Auftraggeber sind selbst öffentliche Auftraggeber (§ 4 Abs. 1).",
+  "text": "Ein Feuerwehrverband, der aus fünf Gemeinden besteht, ist ein Verband im Sinne des § 4 Abs. 1 Z 3 BVergG 2018, da er aus mehreren öffentlichen Auftraggebern gemäß Z 1 (Gemeinden) besteht. Damit gilt das BVergG 2018 für ihn grundsätzlich [3] § 4 Abs. 1 Z 3.\n\nZu prüfen ist auch, ob eine Ausnahme greift. Eine öffentlich-öffentliche Kooperation im Sinne des § 10 Abs. 3 BVergG 2018 liegt hier nicht vor, weil der Verband bei einem Unternehmen einkauft – das ist eine gemeinsame Auftragsvergabe, keine Zusammenarbeit zur gemeinsamen Erbringung öffentlicher Dienstleistungen [5] § 10 Abs. 3.\n\nDer geschätzte Auftragswert von 160 000 Euro liegt unter dem Schwellenwert von 216 000 Euro für Liefer- und Dienstleistungsaufträge von Auftraggebern, die nicht in Anhang III genannt sind (Gemeinden und Gemeindeverbände zählen nicht dazu) [7] § 12 Abs. 1 Z 3. Das Verfahren ist daher im Unterschwellenbereich.\n\n**Ergebnis: Ja, der Feuerwehrverband ist an das Vergabegesetz gebunden.** Er ist öffentlicher Auftraggeber als Verband aus Gemeinden [3] § 4 Abs. 1 Z 3. Der Auftrag von 160 000 Euro liegt im Unterschwellenbereich [7] § 12 Abs. 1 Z 3. Für ihn gelten die weniger strengen Unterschwellenbestimmungen, insbesondere die Direktvergabe ist bei diesem Auftragswert nicht zulässig (diese verlangt einen Wert unter 140 000 Euro, § 46 Abs. 2 Z 2), wohl aber ein Angebotseinholungsverfahren.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 47.9,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftraggeber im Sinne dieses Bundesgesetzes",
+    "ausnahmsweise anwendbar auf andere als öffentliche Auftraggeber",
+    "Schwellenwert für Nachfrageverfahren unterhalb der EU-Schwelle",
+    "Berechnung des geschätzten Auftragswertes bei wiederkehrenden Lieferungen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "kaeufer": true,
+    "gemeindevertrag": false
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Ja, gebunden an das Vergabegesetz) und verweist korrekt auf § 4 Abs. 1 als Grundlage für die Eigenschaft als öffentlicher Auftraggeber. Die genaue Untergliederung (Z 3 statt allgemeiner Verweis) ist nicht in der Lösung specified, die zitierten Beträge (216.000 EUR Oberschwelle, 140.000 EUR Direktvergabe) stimmen mit den geltenden Werten überein, und die Zusatzinformationen sind korrekt.",
+  "ok": true
+ },
+ {
+  "id": 18,
+  "category": "anderes verfahren",
+  "question": "Auf unsere offene Ausschreibung für Schulbusfahrten um 400 000 Euro hat niemand angeboten. Müssen wir als Gemeinde wieder bei null anfangen?",
+  "gold": "Nein, nach einem offenen oder nicht offenen Verfahren mit Bekanntmachung ohne geeignetes Angebot ist das Verhandlungsverfahren ohne vorherige Bekanntmachung zulässig, wenn die ursprünglichen Bedingungen nicht wesentlich geändert werden (§ 37 Abs. 1 Z 1).",
+  "text": "## Widerruf bei fehlendem Angebot\n\nDa kein Angebot eingelangt ist, ist das Vergabeverfahren nach § 149 Abs. 1 Z 3 BVergG 2018 zu widerrufen. Eine Verpflichtung zur Mitteilung der Widerrufsentscheidung besteht in diesem Fall nicht, da kein Angebot eingelangt ist (§ 150 Abs. 3). Der Widerruf kann im Unterschwellenbereich unmittelbar und ohne Abwarten einer Stillhaltefrist erklärt werden (§ 150 Abs. 7).\n\n## Kein Zwang zum Neustart bei null\n\nEin Widerruf schließt nicht zwingend ein neues Vergabeverfahren über denselben Auftragsgegenstand ein. Ob ein neues Verfahren nötig ist, hängt davon ab, ob der Auftraggeber die Schulbusfahrten weiterhin beschaffen will.\n\nWill die Gemeinde den Auftrag weiterhin vergeben, steht als Verfahrensmöglichkeit insbesondere das **Verhandlungsverfahren ohne vorherige Bekanntmachung** zur Verfügung. Nach § 37 Abs. 1 Z 1 BVergG 2018 ist dieses Verfahren zulässig, wenn im Rahmen eines durchgeführten offenen Verfahrens mit vorheriger Bekanntmachung kein Angebot abgegeben worden ist und die ursprünglichen Bedingungen für den Dienstleistungsauftrag nicht wesentlich geändert werden [11] § 37 Abs. 1 Z 1.\n\nDa der geschätzte Auftragswert von 400 000 Euro als Dienstleistungsauftrag einer Gemeinde (nicht in Anhang III genannt) den Schwellenwert von 216 000 Euro übersteigt (§ 12 Abs. 1 Z 3), liegt Oberschwellenbereich vor. Direktvergabe und Direktvergabe mit vorheriger Bekanntmachung sind daher nicht zulässig.\n\n**Ergebnis:** Die Gemeinde muss das Vergabeverfahren widerrufen, muss aber nicht zwingend bei null anfangen. Wenn die ursprünglichen Bedingungen für die Schulbusfahrten nicht wesentlich geändert werden, kann das Verhandlungsverfahren ohne vorherige Bekanntmachung nach § 37 Abs. 1 Z 1 BVergG 2018 durchgeführt werden, ohne dass eine neue Bekanntmachung erforderlich ist.",
+  "seconds": 59.4,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Wiederholung eines Vergabeverfahrens nach fehlgeschlagenem Ausschreibungsverfahren",
+    "Auftragswert unterhalb Schwelle keine Ausschreibung Pflicht",
+    "direkte Vergabe ohne Ausschreibung bei vorherigem erfolglosem Verfahren",
+    "Auftragswert Schwellenwerte für Gemeinden unter fünfzehntausend Euro"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "keinangebot": true
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum selben Ergebnis wie die Lösung (Nein, Verhandlungsverfahren ohne vorherige Bekanntmachung nach § 37 Abs. 1 Z 1 ist zulässig, wenn die Bedingungen nicht wesentlich geändert werden) und nennt keine falschen Beträge oder Fristen. Die Einordnung als Oberschwellenbereich (400.000 € > 216.000 € für Gemeinde, nicht in Anhang III) ist korrekt. Die zusätzlichen Angaben zum Widerruf sind plausibel und widersprechen weder der Lösung noch den geltenden Beträgen.",
+  "ok": true
+ },
+ {
+  "id": 19,
+  "category": "anderes verfahren",
+  "question": "Ein Erdrutsch hat die einzige Zufahrtsstraße verschüttet, die Räumung kostet 450 000 Euro und muss heute beginnen. Darf die Gemeinde ohne Bekanntmachung beauftragen?",
+  "gold": "Ja, bei äußerst dringlichen, zwingenden Gründen durch nicht vorhersehbare Ereignisse, die sie nicht verursacht hat, ist das Verhandlungsverfahren ohne vorherige Bekanntmachung zulässig. Eine Direktvergabe wäre es nicht.",
+  "text": "## Prüfung am Sachverhalt\n\n**Auftragsart:** Räumung eines verschütteten Weges – das ist ein Bauauftrag.\n\n**Auftraggeber:** Die Gemeinde ist ein klassischer öffentlicher Auftraggeber (2. Teil BVergG 2018). Für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n**Dringlichkeitsprüfung:** Ein Erdrutsch, der die einzige Zufahrtsstraße verschüttet, ist ein Naturereignis, das die Gemeinde nicht voraussehen konnte. Die Räumung muss heute beginnen, sodass die Fristen eines offenen Verfahrens, eines nicht offenen Verfahrens mit vorheriger Bekanntmachung oder eines Verhandlungsverfahrens nach § 34 nicht eingehalten werden können. Diese Gründe sind nicht dem Verhalten der Gemeinde zuzuschreiben. Der Sachverhalt erfüllt damit die Voraussetzungen des § 35 Abs. 1 Z 4 BVergG 2018 [10]: äußerst dringliche, zwingende Gründe im Zusammenhang mit nicht voraussehbaren Ereignissen, die das Einhalten der vorgeschriebenen Fristen nicht zulassen.\n\n**Betragsprüfung:** 450 000 Euro liegen unter dem Schwellenwert von 5 404 000 Euro (§ 12 Abs. 1 Z 4), der Auftrag ist also im Unterschwellenbereich. Eine Direktvergabe ist für Bauaufträge nur bis 200 000 Euro zulässig (§ 46 Abs. 2 Z 1), ist hier also nicht möglich. Eine Direktvergabe mit vorheriger Bekanntmachung wäre bis 2 000 000 Euro zulässig (§ 47 Abs. 2 Z 2), erfordert aber gerade eine vorherige Bekanntmachung.\n\n## Ergebnis\n\n**Ergebnis: Ja**, die Gemeinde darf ohne Bekanntmachung beauftragen – allerdings nicht im Wege einer Direktvergabe, sondern im **Verhandlungsverfahren ohne vorherige Bekanntmachung** gemäß § 35 Abs. 1 Z 4 BVergG 2018 [10]. Voraussetzung ist, dass die äußerst dringlichen, zwingenden Gründe (hier: der nicht voraussehbare Erdrutsch, der eine sofortige Räumung erfordert) tatsächlich nicht dem Verhalten der Gemeinde zuzuschreiben sind und die Fristen eines ordentlichen Verfahrens nicht eingehalten werden können.",
+  "seconds": 72.7,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftragswert Schwellenwerte für Liefer- und Dienstleistungsaufträge Gemeinde",
+    "ausnahmsweise Direktvergabe bei extremem Notfall und Dringlichkeit",
+    "Auftragswert Schwellenwerte für Bauaufträge Gemeinde",
+    "Bekanntmachungspflicht entfällt bei unaufschiebbarer Arbeit"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "dringend": true
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort stimmt mit der Lösung überein: Verhandlungsverfahren ohne vorherige Bekanntmachung nach § 35 Abs. 1 Z 4 BVergG 2018 ist zulässig bei äußerst dringlichen Gründen durch nicht vorhersehbare Ereignisse; keine falschen Beträge oder Fristen werden genannt.",
+  "ok": true
+ },
+ {
+  "id": 20,
+  "category": "keine ausnahme",
+  "question": "Wir haben als Gemeinde vergessen, den Winterdienst rechtzeitig auszuschreiben, jetzt eilt es, 220 000 Euro. Dürfen wir deshalb auf die Bekanntmachung verzichten?",
+  "gold": "Nein. Die Dringlichkeit ist dem Auftraggeber zuzurechnen und war vorhersehbar, die Ausnahme greift nicht.",
+  "text": "## Prüfung des Ausnahmegrunds\n\nZunächst ist zu prüfen, ob der geschilderte Sachverhalt eine Ausnahme vom Grundsatz der Bekanntmachung erfüllt.\n\n**§ 37 Abs. 1 Z 4 BVergG 2018** [11] erlaubt ein Verhandlungsverfahren ohne vorherige Bekanntmachung bei Dienstleistungsaufträgen, wenn **äußerst dringliche, zwingende Gründe, die nicht dem Verhalten des öffentlichen Auftraggebers zuzuschreiben sind, im Zusammenhang mit Ereignissen, die der öffentliche Auftraggeber nicht voraussehen konnte,** es nicht zulassen, die vorgeschriebenen Fristen einzuhalten.\n\nHier hat die Gemeinde selbst zugegeben, den Winterdienst **vergessen** rechtzeitig auszuschreiben. Der Zeitdruck ist also **ihrem eigenen Verhalten zuzuschreiben**. Damit fehlt bereits die Voraussetzung, dass die dringenden Gründe nicht dem Verhalten des Auftraggebers zuzuschreiben sind. Die Ausnahme des § 37 Abs. 1 Z 4 greift daher nicht.\n\n## Betragsprüfung\n\nDer Auftrag über 220 000 Euro ist ein Dienstleistungsauftrag einer Gemeinde (nicht in Anhang III genannt). Der Schwellenwert für den Oberschwellenbereich liegt bei 216 000 Euro (§ 12 Abs. 1 Z 3). 220 000 Euro ist größer als 216 000 Euro, der Auftrag liegt somit im **Oberschwellenbereich**.\n\nEine **Direktvergabe** ist nur zulässig, wenn der geschätzte Auftragswert den Betrag von 140 000 Euro nicht erreicht (§ 46 Abs. 2 Z 2) [10]. 220 000 Euro erreicht diesen Betrag deutlich. Eine Direktvergabe ist daher **nicht zulässig**.\n\n## Ergebnis\n\n**Nein**, die Gemeinde darf nicht auf die Bekanntmachung verzichten. Der Zeitdruck beruht auf dem eigenen Vergessen der Gemeinde und rechtfertigt daher keine Ausnahme nach § 37 Abs. 1 Z 4 BVergG 2018 [11]. Da der Auftrag mit 220 000 Euro den Oberschwellenwert von 216 000 Euro übersteigt, ist auch keine Direktvergabe zulässig (§ 46 Abs. 2 Z 2 BVergG 2018 [10]). Der Auftrag ist in einem Verfahren mit vorheriger Bekanntmachung zu vergeben.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 67.0,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Vergabe von Dienstleistungsaufträgen unter dem Schwellenwert ohne Bekanntmachung",
+    "Auftragswertberechnung für Dienstleistungen mit Wiederholung oder Laufzeit",
+    "Aufteilung von Aufträgen zur Umgehung der Schwellenwertüberwachung verboten",
+    "Nachträgliche Vergabe ohne Ausschreibung bei unvorhergesehener Dringlichkeit"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "dringend": true
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, Ausnahme greift nicht, weil der Zeitdruck dem Auftraggeber zuzurechnen ist und vorhersehbar war) und nennt die korrekten Schwellenwerte (216.000 € Oberschwelle, 140.000 € Direktvergabegrenze) und die richtige Norm (§ 37 Abs. 1 Z 4 BVergG 2018). Keine falschen Beträge, Fristen oder Zuordnungen.",
+  "ok": true
+ },
+ {
+  "id": 21,
+  "category": "anderes verfahren",
+  "question": "Die Schule braucht ein Update für ihre Verwaltungssoftware um 170 000 Euro, die Rechte daran hat allein der Hersteller. Geht das ohne Bekanntmachung?",
+  "gold": "Ja, im Verhandlungsverfahren ohne vorherige Bekanntmachung, wenn die Leistung wegen ausschließlicher Rechte nur von diesem Unternehmer erbracht werden kann und es keine vernünftige Alternative gibt. Eine Direktvergabe ist es nicht (Grenze 140 000 Euro).",
+  "text": "## Analyse\n\n**Auftragsart und Auftraggeber:** Die Schule ist eine Gemeinde und damit ein klassischer öffentlicher Auftraggeber (2. Teil BVergG 2018). Für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n**Schwellenwertprüfung:** Der geschätzte Auftragswert von 170 000 Euro liegt unter dem Schwellenwert von 216 000 Euro für Liefer- und Dienstleistungsaufträge, die von nicht in Anhang III genannten Auftraggebern vergeben werden [6] § 12 Abs. 1 Z 3. Das Verfahren ist somit im Unterschwellenbereich angesiedelt.\n\n**Prüfung des Verhandlungsverfahrens ohne vorherige Bekanntmachung:**\n\nZunächst ist § 36 Abs. 1 Z 3 lit b zu prüfen [1] § 36 Abs. 1 Z 3 lit b: Die Lieferung (hier: das Software-Update) kann aufgrund des Schutzes von ausschließlichen Rechten, wie dem Urheberrecht des Herstellers, nur von einem bestimmten Unternehmer erbracht werden. Das ist hier der Fall, da die Rechte an der Verwaltungssoftware allein beim Hersteller liegen.\n\nAllerdings verlangt diese Bestimmung zusätzlich zwei weitere Voraussetzungen, die der Sachverhalt nicht ausdrücklich nennt:\n\n1. **Es gibt keine vernünftige Alternative oder Ersatzlösung** – etwa eine alternative Software, die dieselben Funktionen erfüllt.\n2. **Der mangelnde Wettbewerb ist nicht das Ergebnis einer künstlichen Einschränkung der Anforderungen** des Vergabeverfahrens.\n\n**Ergebnis:** Ja, das Update kann ohne vorherige Bekanntmachung im Verhandlungsverfahren vergeben werden, **wenn** es keine vernünftige Alternative oder Ersatzlösung gibt und der mangelnde Wettbewerb nicht auf einer künstlichen Einschränkung der Anforderungen beruht [1] § 36 Abs. 1 Z 3 lit b.\n\nDa der Auftragswert von 170 000 Euro den Schwellenwert für die Direktvergabe (140 000 Euro) übersteigt, wäre eine Direktvergabe nicht zulässig [10] § 46 Abs. 2 Z 2. Das Verhandlungsverfahren ohne vorherige Bekanntmachung ist in diesem Fall das einschlägige Verfahren, sofern die genannten Voraussetzungen erfüllt sind.",
+  "seconds": 81.0,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftragswert Schwellenwerte Schwellenwerte für Aufträge unterhalb",
+    "Auftragswert Berechnung wiederkehrende Zahlungen Miete Leasing Optionen",
+    "Auftrag von besonderem Wert Ausschreibung nicht erforderlich",
+    "Ausschreibung nicht erforderlich ausschließlich von einem bestimmten Wirtschaftsteilnehmer liefern lassen technische Gründe"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "nureiner": true
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum selben Ergebnis (Ja, Verhandlungsverfahren ohne Bekanntmachung bei ausschließlichen Rechten und ohne Alternative) und nennt die richtigen Beträge (170.000 € > 140.000 € Direktvergabe-Grenze, 216.000 € Oberschwellengrenze für nicht-Anhang-III-Auftraggeber). Die Zuordnung der Gemeinde als öffentlichen Auftraggeber (nicht in Anhang III) ist korrekt. Die Zusatzbedingungen (keine künstliche Einschränkung) sind korrekte Ergänzungen, die der Lösung nicht widersprechen.",
+  "ok": true
+ },
+ {
+  "id": 22,
+  "category": "keine ausnahme",
+  "question": "Uns gefällt ein bestimmter Hersteller von Feuerwehrautos am besten. Dürfen wir als Gemeinde deshalb das Auto um 420 000 Euro ohne Bekanntmachung bei ihm kaufen?",
+  "gold": "Nein. Eine bloße Vorliebe genügt nicht. Es dürfte aus technischen Gründen oder wegen ausschließlicher Rechte nur ein Unternehmer in Frage kommen, ohne vernünftige Alternative.",
+  "text": "## Prüfung\n\n**1. Oberschwellenbereich?**\n\nDie Gemeinde ist nicht in Anhang III genannt. Der geschätzte Auftragswert von 420 000 Euro liegt über dem Schwellenwert von 216 000 Euro für „alle übrigen Liefer- und Dienstleistungsaufträge\" [9] § 12 Abs. 1 Z 3. Der Auftrag liegt somit im Oberschwellenbereich.\n\n**2. Direktvergabe ohne Bekanntmachung?**\n\nDie Direktvergabe ist für Lieferaufträge nur zulässig, wenn der geschätzte Auftragswert 140 000 Euro nicht erreicht [6] § 46 Abs. 2 Z 2. Mit 420 000 Euro ist diese Grenze deutlich überschritten. Die Direktvergabe ist daher nicht zulässig.\n\n**3. Direktvergabe mit vorheriger Bekanntmachung?**\n\nAuch diese ist für Lieferaufträge nur zulässig, wenn der geschätzte Auftragswert 140 000 Euro nicht erreicht [2] § 47 Abs. 2 Z 1. Auch hier ist die Grenze überschritten; dieses Verfahren ist nicht zulässig.\n\n**4. Verhandlungsverfahren ohne vorherige Bekanntmachung wegen „bestimmter Unternehmer\"?**\n\n§ 36 Abs. 1 Z 3 lit. a und b BVergG 2018 [3] erfasst Fälle, in denen die Lieferung **nur** von einem bestimmten Unternehmer erbracht werden **kann**, etwa weil aus technischen Gründen kein Wettbewerb besteht oder ausschließliche Rechte (z. B. geistiges Eigentum) geschützt sind und keine vernünftige Alternative oder Ersatzlösung gibt. Eine bloße Vorliebe für einen bestimmten Hersteller genügt dafür nicht.\n\n**Ergebnis:**\n\nNein, die Gemeinde darf das Feuerwehrauto nicht ohne Bekanntmachung beim bevorzugten Hersteller kaufen. Die Direktvergabe ist wegen Überschreitens der Grenze von 140 000 Euro unzulässig [6] § 46 Abs. 2 Z 2, und auch die Direktvergabe mit vorheriger Bekanntmachung ist unzulässig [2] § 47 Abs. 2 Z 1. Die Ausnahme des § 36 Abs. 1 Z 3 (Lieferung nur von einem bestimmten Unternehmer erbringbar) greift nicht, weil eine bloße Vorliebe für einen Hersteller keinen fehlenden Wettbewerb im rechtlichen Sinne begründet.\n\nWäre die Lieferung tatsächlich nur von einem bestimmten Unternehmer erbringbar – etwa weil ein Patent oder ein ausschließliches Schutzrecht vorliegt und keine vernünftige Alternative oder Ersatzlösung existiert und der mangelnde Wettbewerb nicht das Ergebnis einer künstlichen Einschränkung der Anforderungen ist –, wäre ein Verhandlungsverfahren ohne vorherige Bekanntmachung zulässig [3] § 36 Abs. 1 Z 3. Davon ist die geschilderte Situation jedoch nicht getragen.",
+  "seconds": 69.4,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "direkte Vergabe ohne Ausschreibung Ausnahmen für bestimmte Auftragswerte",
+    "Auftragswertberechnung bei直接em Ankauf eines Fahrzeugs",
+    "Auftragswertgrenze für Gemeindebeschaffung ohne Bekanntmachung",
+    "Vergabe unterhalb der Schwelle für Lichtbilder Dienstleistungen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "nureiner": true
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 93% sicher",
+  "ok": true
+ },
+ {
+  "id": 23,
+  "category": "anderes verfahren",
+  "question": "Ein Möbelhaus sperrt endgültig zu und bietet der Stadt Büroausstattung um 230 000 Euro zu einem sehr günstigen Preis an. Kann sie ohne Bekanntmachung zuschlagen?",
+  "gold": "Ja, im Verhandlungsverfahren ohne vorherige Bekanntmachung: besonders günstige Bedingungen bei einem Unternehmer, der seine Geschäftstätigkeit endgültig einstellt (§ 36 Abs. 1 Z 8).",
+  "text": "## Prüfung des besonders günstigen Erwerbs\n\n**Regel:** Lieferaufträge können im Unterschwellenbereich im Verhandlungsverfahren ohne vorherige Bekanntmachung vergeben werden, wenn es sich um die Lieferung von Waren handelt, die zu besonders günstigen Bedingungen von einem Unternehmer erworben werden, der seine Geschäftstätigkeit endgültig einstellt [10] § 36 Abs. 1 Z 8.\n\n**Subsumtion:** Die Stadt ist eine klassische öffentliche Auftraggeberin (2. Teil BVergG 2018); für Sektorenauftraggeber gelten eigene Bestimmungen. Büroausstattung ist eine Lieferung von Waren. Das Möbelhaus sperrt endgültig zu, also stellt es seine Geschäftstätigkeit endgültig ein. Der sehr günstige Preis erfüllt das Merkmal „besonders günstiger Erwerb\". Der geschätzte Auftragswert von 230 000 Euro übersteigt bei einer nicht in Anhang III genannten Auftraggeberin den Schwellenwert von 216 000 Euro (§ 12 Abs. 1 Z 3) und liegt damit im Oberschwellenbereich. Die Bestimmung des § 36 Abs. 1 Z 8 ist jedoch nicht auf den Unterschwellenbereich beschränkt, sondern gilt auch im Oberschwellenbereich.\n\n**Ergebnis:** Ja, die Stadt kann ohne vorherige Bekanntmachung zuschlagen.\n\nAllerdings ist dies **kein Zuschlag ohne Verfahren**, sondern ein **Verhandlungsverfahren ohne vorherige Bekanntmachung** gemäß § 36 Abs. 1 Z 8. Eine bloße **Direktvergabe** ist bei 230 000 Euro nicht zulässig, da der geschätzte Auftragswert den in § 46 Abs. 2 Z 2 genannten Betrag von 140 000 Euro erreicht [8] § 46 Abs. 2 Z 2.\n\nDa ein Verhandlungsverfahren ohne Bekanntmachung durchzuführen ist, gilt die Stillhaltefrist: Der Zuschlag darf bei sonstiger absoluter Nichtigkeit nicht vor deren Ablauf erteilt werden. Bei Übermittlung der Mitteilung der Zuschlagsentscheidung auf elektronischem Weg beträgt sie 10 Tage, bei Übermittlung über den Postweg oder einen anderen geeigneten Weg 15 Tage [1] § 144 Abs. 1.",
+  "seconds": 85.2,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftragswert Schwellenwerte für Lieferverträge berechnen",
+    "Auftragswert ohne Bekanntmachung unterschreiten",
+    "direkte Vergabe ohne Ausschreibung Ausnahmen",
+    "Nachprüfung Entscheidung Auftraggeber vergaberechtlich"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "gelegenheit": true
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Ja, Verhandlungsverfahren ohne Bekanntmachung nach § 36 Abs. 1 Z 8) und nennt korrekte Beträge (216.000 Euro Oberschwelle, 140.000 Euro Direktvergabegrenze) und Fristen (10/15 Tage Stillhaltefrist). Die Zusatzbemerkung, § 36 Abs. 1 Z 8 gelte auch im Oberschwellenbereich, ist nicht in der Lösung enthalten, aber auch nicht explizit widerlegt und fällt unter 'Zusatzangaben schaden nicht'.",
+  "ok": true
+ },
+ {
+  "id": 24,
+  "category": "anderes verfahren",
+  "question": "Der Lieferant unseres Funksystems soll es um 190 000 Euro erweitern, fremde Geräte würden nicht mit den vorhandenen zusammenarbeiten. Muss die Stadt das bekannt machen?",
+  "gold": "Nein, für zusätzliche Lieferungen des ursprünglichen Unternehmers bei technischer Unvereinbarkeit ist das Verhandlungsverfahren ohne vorherige Bekanntmachung zulässig (§ 36 Abs. 1 Z 6), Laufzeit in der Regel höchstens drei Jahre.",
+  "text": "## Analyse\n\n**Vorgeprüft – § 36 Abs. 1 Z 6 BVergG 2018 (Verhandlungsverfahren ohne vorherige Bekanntmachung bei Lieferaufträgen):**\n\nDer geschilderte Sachverhalt erfüllt diese Ausnahme:\n\n- Es handelt sich um eine **Erweiterung bestehender Einrichtungen** (Funksystem) durch den **ursprünglichen Lieferanten**.\n- Ein Wechsel des Auftragnehmers würde zum Erwerb von **Waren mit unterschiedlichen technischen Merkmalen** führen, weil fremde Geräte nicht mit den vorhandenen zusammenarbeiten – das entspricht der geforderten **technischen Unvereinbarkeit**.\n\nDahingehend ist das Verhandlungsverfahren ohne vorherige Bekanntmachung zulässig, auch wenn der Auftragswert die Schwellenwerte übersteigt. Es handelt sich dabei nicht um eine Direktvergabe, sondern um ein eigenes Verfahren. [10] § 36 Abs. 1 Z 6\n\n**Bekanntgabepflicht:**\n\nDie Bekanntgabepflicht nach § 50 Abs. 1 Z 1 erfasst zwar grundsätzlich die beabsichtigte Vergabe von Lieferaufträgen im nicht offenen Verfahren mit vorheriger Bekanntmachung. [2] § 50 Abs. 1 Z 1 Da das Verhandlungsverfahren **ohne** vorherige Bekanntmachung nach § 36 Abs. 1 Z 6 hier zulässig ist, entfällt die Pflicht zur vorherigen Bekanntmachung.\n\n**Ergebnis:** Nein, die Stadt muss den Auftrag nicht vorher bekannt machen, weil die Erweiterung des Funksystems durch den ursprünglichen Lieferanten bei technischer Unvereinbarkeit mit fremden Geräten nach § 36 Abs. 1 Z 6 BVergG 2018 im Verhandlungsverfahren ohne vorherige Bekanntmachung vergeben werden kann.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen.*",
+  "seconds": 61.3,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftragsschwelle für Lieferungen und Leistungen",
+    "Auftragswert Schwellenwerte berechnen",
+    "Auftragserweiterung bestehende Lieferung technische Gründe",
+    "Auftragsbekanntmachung Pflicht Schwellenwert überschritten"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "zusatz": true,
+    "nureiner": false
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 97% sicher",
+  "ok": true
+ },
+ {
+  "id": 25,
+  "category": "anhang xvi",
+  "question": "Die Gemeinde lässt das Schulbuffet samt Verpflegung der Schüler um 280 000 Euro von einem Caterer führen, sie zahlt dafür. Darf sie das direkt vergeben, eventuell mit Bekanntmachung?",
+  "gold": "Eine einfache Direktvergabe nicht (Anhang XVI bis 200 000 Euro), aber eine Direktvergabe mit vorheriger Bekanntmachung ist für besondere Dienstleistungen bis 300 000 Euro zulässig (§ 151 Abs. 6).",
+  "text": "## Einordnung des Auftrags\n\nDie Gemeinde ist eine klassische öffentliche Auftraggeberin (2. Teil BVergG 2018). Für Sektorenauftraggeber gelten eigene Bestimmungen.\n\nDie Vergabe betrifft die Verpflegung von Schülern, also Verpflegungsdienste. Diese fallen unter die CPV-Codes 5552000-1 (Verpflegungsdienste), 5552300-2 (Verpflegungsdienste für sonstige Unternehmen oder andere Einrichtungen) und insbesondere 5552400-9 (Verpflegungsdienste für Schulen), die in Anhang XVI aufgeführt sind [3] Anl. 16. Damit liegt ein Auftrag über eine **besondere Dienstleistung** gemäß Anhang XVI vor.\n\n## Geltende Schwellenwerte und Grenzen\n\nBei besonderen Dienstleistungsaufträgen nach Anhang XVI gilt ein Oberschwellenwert von 750 000 Euro [6] § 12 Abs. 1 Z 2. Bei 280 000 Euro liegt der Auftrag im **Unterschwellenbereich**.\n\nFür die Vergabe gelten daher die Sondergrenzen des § 151 Abs. 6 BVergG 2018, nicht die allgemeinen Grenzen der §§ 46 und 47 [10] § 151 Abs. 6:\n\n- **Direktvergabe (§ 46):** zulässig bis zu einem geschätzten Auftragswert von **200 000 Euro**.\n- **Direktvergabe mit vorheriger Bekanntmachung (§ 47):** zulässig bis zu einem geschätzten Auftragswert von **300 000 Euro**.\n\n## Ergebnis\n\nDer Auftragswert von 280 000 Euro übersteigt die Grenze von 200 000 Euro für die einfache Direktvergabe. **Ergebnis: Nein**, die Gemeinde darf das nicht im Wege einer einfachen Direktvergabe vergeben [10] § 151 Abs. 6.\n\nDer Auftragswert von 280 000 Euro liegt jedoch unter der Grenze von 300 000 Euro für die Direktvergabe mit vorheriger Bekanntmachung. **Ergebnis: Ja**, die Gemeinde darf das im Wege einer Direktvergabe mit vorheriger Bekanntmachung vergeben [10] § 151 Abs. 6.\n\nIm Unterschwellenbereich ist bei besonderen Dienstleistungsaufträgen grundsätzlich ein Verfahren mit vorheriger Bekanntmachung mit mehreren Unternehmern zu vergeben; von einer Bekanntmachung kann abgesehen werden, sofern kein eindeutiges grenzüberschreitendes Interesse besteht [10] § 151 Abs. 5 [11] § 151 Abs. 5 zweiter Satz BVergG 2018 (VwGH 06.11.2026, Ra 2023/04/0060).",
+  "seconds": 62.2,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftragswert Schwellenwerte Schwellenwertwerte für Dienstleistungen",
+    "direkte Vergabe Ausnahmen von Angelegenheiten besonderer Art",
+    "Auftragsbekanntmachung Schwellenwert Dienstleistungen Vergabeverfahren",
+    "Schulverpflegung Catering Dienstleistungen Sozialdienstleistungen Anhang Vergabeordnung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "anhang16": true
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Kurzurteil, 97% sicher",
+  "ok": true
+ },
+ {
+  "id": 26,
+  "category": "verfahren",
+  "question": "Welche Verfahren kommen für unsere Stadt bei einer Dienstleistung um 180 000 Euro in Betracht?",
+  "gold": "Unterschwellenbereich. Direktvergabe, Direktvergabe mit vorheriger Bekanntmachung und nicht offenes Verfahren ohne Bekanntmachung scheiden wegen der Beträge aus. Möglich sind jedenfalls das offene und das nicht offene Verfahren mit Bekanntmachung und das Verhandlungsverfahren mit Bekanntmachung. Weitere Verfahren mit eigenen Voraussetzungen darf die Antwort nennen.",
+  "text": "## Verfahrensauswahl für eine Dienstleistung um 180 000 Euro (Stadt als öffentlicher Auftraggeber)\n\n**Einstufung:** Die Stadt ist nicht in Anhang III genannt. Der Schwellenwert für alle übrigen Dienstleistungsaufträge beträgt 216 000 Euro [6] § 12 Abs. 1 Z 3. Da 180 000 Euro diesen Wert nicht erreicht, liegt der Auftrag im **Unterschwellenbereich** [6] § 12 Abs. 3.\n\n**Zulässige Verfahren im Unterschwellenbereich:**\n\n1. **Offenes Verfahren** – [2] § 31 Abs. 1 und Abs. 2\n2. **Nicht offenes Verfahren mit vorheriger Bekanntmachung** – [2] § 31 Abs. 1 und Abs. 3\n3. **Verhandlungsverfahren mit vorheriger Bekanntmachung** – [11] § 44 Abs. 1\n4. **Verhandlungsverfahren ohne vorherige Bekanntmachung** – [11] § 44 Abs. 2, jedoch nur bei Vorliegen einer besonders günstigen Gelegenheit, die sich für einen sehr kurzen Zeitraum ergeben hat und bei der Waren oder Dienstleistungen zu einem Preis erheblich unter marktüblichen Preisen beschaffbar sind\n5. **Rahmenvereinbarung** – [2] § 31 Abs. 1 und Abs. 7\n6. **Dynamisches Beschaffungssystem** – [2] § 31 Abs. 1 und Abs. 8\n7. **Wettbewerblicher Dialog** – [2] § 31 Abs. 1 und Abs. 9\n8. **Innovationspartnerschaft** – [2] § 31 Abs. 1 und Abs. 10\n\n**Nicht in Betracht kommende Verfahren:**\n\n- **Direktvergabe:** Nicht zulässig, da der geschätzte Auftragswert 180 000 Euro den in § 46 Abs. 2 Z 2 genannten Betrag von 140 000 Euro erreicht bzw. übersteigt [7] § 46 Abs. 2 Z 2.\n- **Direktvergabe mit vorheriger Bekanntmachung:** Nicht zulässig, da der geschätzte Auftragswert 180 000 Euro den in § 47 Abs. 2 Z 1 genannten Betrag von 140 000 Euro erreicht bzw. übersteigt [8] § 47 Abs. 2 Z 1.\n- **Nicht offenes Verfahren ohne vorherige Bekanntmachung:** Nicht zulässig, da dieses Verfahren ausschließlich für Bauaufträge vorgesehen ist [10] § 43.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).",
+  "seconds": 53.2,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Schwellenwerte für Dienstleistungsaufträge der Gemeinde",
+    "freihändige Vergabe unter dem Schwellenwert Dienstleistungen",
+    "Vergabeverfahren für Aufträge unter dem Schwellenwert",
+    "geschätzter Auftragswert Berechnung bei Dienstleistungen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort nennt korrekt Unterschwellenbereich, schließt Direktvergabe, Direktvergabe mit Bekanntmachung und nicht offenes Verfahren ohne Bekanntmachung korrekt aus, nennt die drei Kernverfahren (offenes, nicht offenes mit Bekanntmachung, Verhandlungsverfahren mit Bekanntmachung) und erlaubt zusätzlich weitere Verfahren mit Voraussetzungen – alles im Einklang mit der Lösung.",
+  "ok": true
+ },
+ {
+  "id": 27,
+  "category": "auftragswert",
+  "question": "Unsere Stadt kauft Tablets um 100 000 Euro und möchte sie im selben Vertrag um 50 000 Euro mehrere Jahre betreuen lassen. Reicht eine Direktvergabe?",
+  "gold": "Nein, beides zusammen ist ein Auftragswert von 150 000 Euro, über der Grenze von 140 000 Euro.",
+  "text": "## Auftragswertberechnung\n\nDer geschätzte Auftragswert umfasst nach § 13 Abs. 1 BVergG 2018 den Gesamtwert ohne Umsatzsteuer aller zum Vorhaben gehörigen Leistungen, einschließlich aller Optionen und etwaiger Vertragsverlängerungen, die in der Ausschreibung ausdrücklich vorgesehen werden sollen [10] § 13 Abs. 1. Da die Tablets und die mehrjährige Betreuung im selben Vertrag vergeben werden und die Betreuung zum selben Vorhaben gehört, sind beide Beträge zu kumulieren:\n\n100 000 Euro (Tablets) + 50 000 Euro (Betreuung) = **150 000 Euro**\n\n## Prüfung der Direktvergabe\n\nDie Direktvergabe ist für öffentliche Auftraggeber ausschließlich zulässig, wenn der geschätzte Auftragswert bei Liefer- und Dienstleistungsaufträgen 140 000 Euro nicht erreicht [1] § 46 Abs. 2 Z 2. Der kumulierte Wert von 150 000 Euro übersteigt diese Grenze.\n\n**Ergebnis: Nein, eine Direktvergabe ist nicht zulässig.** Der kumulierte Auftragswert von 150 000 Euro erreicht die Grenze von 140 000 Euro für die Direktvergabe [1] § 46 Abs. 2 Z 2.\n\n## Zulässige Verfahren\n\nDa die Stadt als klassische öffentliche Auftraggeberin auftritt (nicht in Anhang III genannt), richtet sich der Oberschwellenbereich nach § 12 Abs. 1 Z 3: Der geschätzte Auftragswert von 150 000 Euro erreicht den Schwellenwert von 216 000 Euro nicht [8] § 12 Abs. 1 Z 3. Das Verfahren liegt somit im Unterschwellenbereich. Im Unterschwellenbereich stehen neben der unzulässigen Direktvergabe insbesondere das nicht offene Verfahren ohne vorherige Bekanntmachung [2] § 31 Abs. 4 sowie das Verhandlungsverfahren ohne vorherige Bekanntmachung [2] § 31 Abs. 6 zur Verfügung.\n\n**Hinweis:** Für Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 46.0,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Aufteilung eines Auftrags in mehrere Lose Schwellenwerte",
+    "geschätzter Auftragswert Berechnung mehrjährige Dienstleistungen",
+    "Auftragswert Schwellenwert überschritten Vergabeverfahren",
+    "Direktvergabe Ausnahmen Auftragswert unterhalb Schwellenwert"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "gesamtwert": true
+   }
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum selben Ergebnis (Nein, Direktvergabe nicht zulässig) und nennt denselben kumulierten Auftragswert von 150.000 Euro sowie die 140.000-Euro-Grenze für die Direktvergabe – exakt wie die richtige Lösung.",
+  "ok": true
+ },
+ {
+  "id": 28,
+  "category": "auftragswert",
+  "question": "Eine Gemeinde beschafft den Strom für ihre Amtsgebäude und Schulen um 160 000 Euro. Darf sie das direkt vergeben?",
+  "gold": "Nein, die Grenze für Lieferaufträge öffentlicher Auftraggeber ist 140 000 Euro. Der Verbrauch in eigenen Gebäuden ist keine Sektorentätigkeit.",
+  "text": "## Direktvergabe bei einem Strombeschaffungsauftrag über 160 000 Euro durch eine Gemeinde\n\n**Auftragsart:** Die Beschaffung von Strom ist ein **Lieferauftrag**.\n\n**Auftraggeber:** Eine Gemeinde ist ein klassischer öffentlicher Auftraggeber (2. Teil BVergG 2018). Für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n**Schwellenbereich:** Der geschätzte Auftragswert von 160 000 Euro liegt unter dem Schwellenwert von 216 000 Euro für alle übrigen Liefer- und Dienstleistungsaufträge (§ 12 Abs. 1 Z 3 [8]), das Verfahren liegt somit im **Unterschwellenbereich** (§ 12 Abs. 3 [8]).\n\n**Zulässigkeit der Direktvergabe:** Eine Direktvergabe ist bei Liefer- und Dienstleistungsaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert den in § 12 Abs. 1 Z 1 genannten Betrag – 140 000 Euro – **nicht erreicht** (§ 46 Abs. 2 Z 2 [1]). 160 000 Euro ist jedoch größer als 140 000 Euro, sodass diese Grenze nicht eingehalten ist.\n\n**Ergebnis: Nein**, die Gemeinde darf das nicht direkt vergeben. Der Auftragswert von 160 000 Euro erreicht den für die Direktvergabe bei Lieferaufträgen maßgeblichen Schwellenwert von 140 000 Euro (§ 46 Abs. 2 Z 2 [1]). Auch eine Direktvergabe mit vorheriger Bekanntmachung ist nicht zulässig, da dieselbe Grenze von 140 000 Euro gilt (§ 47 Abs. 2 Z 1 [2]). Die Gemeinde muss ein anderes Unterschwellenverfahren wählen, etwa ein nicht offenes Verfahren ohne vorherige Bekanntmachung oder ein Verhandlungsverfahren ohne vorherige Bekanntmachung (§ 31 Abs. 1 [3]).",
+  "seconds": 55.5,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "geschätzter Auftragswert bei Lieferungsverträgen Strom",
+    "Auftraggeber Versorger Wasserversorgung Stromversorgung Wärmeversorgung",
+    "Auftragswert unterhalb der Schwelle keine Ausschreibung",
+    "direkte Vergabe ohne Ausschreibung Ausnahmen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Nein, Direktvergabe nicht zulässig bei 160.000 € > 140.000 € Grenze) und nennt die korrekten Beträge und Rechtsgrundlagen. Die Nichterwähnung der Sektorentätigkeit ist eine Auslassung, aber kein Fehler.",
+  "ok": true
+ },
+ {
+  "id": 29,
+  "category": "auftragswert",
+  "question": "Die Gemeinde zahlt einem Bauern 45 000 Euro für das Schneeräumen auf Güterwegen. Darf sie ihn direkt beauftragen?",
+  "gold": "Ja, unter 140 000 Euro ist die Direktvergabe zulässig. Bei höchstens 50 000 Euro muss sie sich nicht um drei Angebote bemühen.",
+  "text": "## Direktvergabe eines Schneeräum-Auftrags über 45 000 Euro durch eine Gemeinde\n\nDie Gemeinde ist eine klassische öffentliche Auftraggeberin (2. Teil BVergG 2018); für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n**Voraussetzungen der Direktvergabe:**\n\nNach § 46 Abs. 2 Z 1 BVergG 2018 ist eine Direktvergabe bei Bauaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert 200 000 Euro nicht erreicht. Schneeräumen auf Güterwegen ist kein Bauauftrag, sondern ein Dienstleistungsauftrag. Für diesen gilt nach § 46 Abs. 2 Z 2 die Grenze von 140 000 Euro (der Betrag aus § 12 Abs. 1 Z 1), die nicht erreicht werden darf.\n\n**Betragsprüfung:**\n\n45 000 Euro liegt unter 140 000 Euro. Die Auftragswertgrenze für die Direktvergabe ist damit nicht erreicht.\n\n**Ergebnis: Ja,** die Gemeinde darf den Bauern im Wege der Direktvergabe beauftragen.\n\n**Ergänzende Pflichten:**\n\n- **Drei Angebote:** Da der geschätzte Auftragswert von 50 000 Euro überstiegen wird (45 000 Euro ist kleiner als 50 000 Euro – hier greift die Berechnung aus dem Ergebnis der Betragsprüfung: nötig nur über diesem Betrag), muss sich die Gemeinde nicht um drei Angebote bemühen (§ 46 Abs. 4).\n- **Dokumentation:** Die Gemeinde hat den Gegenstand und Wert des Auftrags, den Namen des Auftragnehmers sowie, sofern wirtschaftlich vertretbar, die Prüfung der Preisangemessenheit zu dokumentieren (§ 46 Abs. 5).\n- **Eignung:** Die Eignung des erfolgreichen Bieters muss spätestens zum Zeitpunkt des Zuschlags vorliegen (§ 46 Abs. 3).",
+  "seconds": 42.7,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftragswert unterhalb des Schwellenwertes für Dienstleistungsaufträge",
+    "Auftragswert bei laufenden Zahlungen oder wiederkehrenden Leistungen berechnen",
+    "Direktvaergabe ohne Ausschreibung bei unteren Schwellenwerten",
+    "Ausnahme von der Ausschreibungspflicht für kleine Auftragswerte"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 2,
+  "side": [],
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Direktvergabe zulässig, unter 140.000 €) und nennt die 50.000-€-Grenze für die Drei-Angebote-Pflicht korrekt, obwohl die Begründung dort unklar formuliert ist. Kein falscher Betrag oder keine falsche Zuordnung.",
+  "ok": true
+ },
+ {
+  "id": 30,
+  "category": "auftragswert",
+  "question": "Die Stadt will Bäume um 125 000 Euro pflanzen lassen, ein Anrainer ist dagegen. Darf sie direkt vergeben?",
+  "gold": "Ja, die Direktvergabe ist zulässig, als Dienstleistung oder Lieferung (unter 140 000 Euro) und erst recht als Bauauftrag (unter 200 000 Euro). Dass ein Anrainer dagegen ist, ändert vergaberechtlich nichts.",
+  "text": "## Direktvergabe durch die Stadt – Baumpflanzung um 125 000 Euro\n\nDie Stadt ist eine Gemeinde und damit ein klassischer öffentlicher Auftraggeber; für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n**Auftragsart:** Das Pflanzen von Bäumen ist keine Bauleistung, sondern eine Dienstleistung. Der Auftragswert von 125 000 Euro liegt damit im Bereich für Liefer- und Dienstleistungsaufträge.\n\n**Vergabebereich:** Die Stadt ist nicht in Anhang III genannt. Der Schwellenwert für „alle übrigen Liefer- und Dienstleistungsaufträge“ beträgt 216 000 Euro [12 Abs. 1 Z 3]. Da 125 000 Euro diesen Wert nicht erreicht, liegt ein Unterschwellenauftrag vor.\n\n**Zulässigkeit der Direktvergabe:** Die Direktvergabe ist für Liefer- und Dienstleistungsaufträge zulässig, wenn der geschätzte Auftragswert 140 000 Euro nicht erreicht [1, § 46 Abs. 2 Z 2]. 125 000 Euro liegt unter 140 000 Euro.\n\n**Ergebnis: Ja, die Stadt darf direkt vergeben.** Der Auftragswert von 125 000 Euro erreicht die Grenze von 140 000 Euro für die Direktvergabe nicht.\n\nDa der geschätzte Auftragswert 50 000 Euro übersteigt, muss sich die Stadt zudem um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern dem nicht sachliche Gründe entgegenstehen [1, § 46 Abs. 4]. Die eingeholten Angebote und das Vorgehen sind zu dokumentieren [1, § 46 Abs. 5].\n\n**Rechtsschutz:** Da die Stadt ein Land im Vollziehungsbereich eines Landes ist, entscheidet das Landesverwaltungsgericht nach einem Landesgesetz, nicht der 4. Teil des BVergG 2018. Die diesbezüglichen landesgesetzlichen Bestimmungen fehlen in den vorliegenden Dokumenten.\n\nDie Entscheidung (Ra 2023/04/0060) ist älter als die heutige Fassung von § 46 und kann eine frühere betreffen.",
+  "seconds": 45.3,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftragswert Schwellenwerte für Liefer- und Dienstleistungen",
+    "Direktvergabe unterhalb der Schwelle ohne Ausschreibung",
+    "Ausnahme von Anwendungsbereich des Bundesvergabegesetzes",
+    "Auftragsbekanntmachung Pflicht für öffentliche Aufträge"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {}
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 3,
+  "side": [],
+  "reason": "Die Antwort kommt zum richtigen Ergebnis (Ja, Direktvergabe zulässig) und nennt die korrekten Schwellenwerte (140.000 € für Dienstleistungen, Unterschwellenbereich unter 216.000 €). Die Einordnung als Dienstleistung statt Bauauftrag ist zulässig, da die Lösung beide Varianten als möglich nennt. Die Zusatzangaben zur Rechtsschutzfrage und zum Bieterwettbewerb sind nicht falsch. Der Anrainer-Einwand wird in der Antwort nicht ausdrücklich erwähnt, dies ist aber ein bloßes Unterlassen ohne inhaltlichen Widerspruch.",
+  "ok": true
+ }
+]

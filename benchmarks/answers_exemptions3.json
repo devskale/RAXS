@@ -1,0 +1,165 @@
+{
+ "description": "Dritter Satz zu Ausnahmen und anderen Verfahren, geschrieben am 28.12.2026 nach allen Änderungen und vor der Messung. Erste Messung 16 von 20, danach für weitere Änderungen verwendet. Fundstellen am Gesetzestext geprüft, nicht juristisch durchgesehen.",
+ "questions": [
+  {
+   "id": 1,
+   "category": "ausnahme",
+   "question": "Unser Bürgermeister will ein altes Wirtshaus für die Gemeinde erwerben, 680 000 Euro. Brauchen wir drei Angebote?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, der Erwerb von Grundstücken und vorhandenen Gebäuden ist vom BVergG 2018 ausgenommen (§ 9 Abs. 1 Z 10), dessen Regeln über Angebote gelten dafür nicht."
+  },
+  {
+   "id": 2,
+   "category": "keine ausnahme",
+   "question": "Die Stadt least fünf Elektroautos für vier Jahre um 3 500 Euro im Monat insgesamt. Fällt das als Mietvertrag aus dem Gesetz?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, ausgenommen ist nur die Miete unbeweglichen Vermögens. Leasing von Autos ist ein Lieferauftrag, Auftragswert 48 × 3 500 = 168 000 Euro (samt Restwert mehr), über der Grenze der Direktvergabe."
+  },
+  {
+   "id": 3,
+   "category": "ausnahme",
+   "question": "Ein Bundesland wird vor dem Verwaltungsgericht verklagt und will sich von einer Kanzlei vertreten lassen, 150 000 Euro. Geht das ohne Vergabeverfahren?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, die Vertretung durch einen Rechtsanwalt in gerichtlichen Verfahren ist ausgenommen (§ 9 Abs. 1 Z 9)."
+  },
+  {
+   "id": 4,
+   "category": "ausnahme",
+   "question": "Die Gemeinde möchte 2 Millionen Euro für den Schulbau bei der Bank aufnehmen und den Bau dann vergeben. Muss sie beides ausschreiben?",
+   "section": "",
+   "values": [],
+   "answer": "Den Kredit nicht (ausgenommen, § 9 Abs. 1 Z 15). Der Bauauftrag unterliegt dem BVergG 2018, bei 2 Millionen Euro ist keine Direktvergabe zulässig."
+  },
+  {
+   "id": 5,
+   "category": "ausnahme",
+   "question": "Unsere Musikschule stellt zwei Lehrerinnen als Dienstnehmerinnen der Gemeinde ein. Gilt dafür das Bundesvergabegesetz?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, Arbeitsverträge sind ausgenommen (§ 9 Abs. 1 Z 16)."
+  },
+  {
+   "id": 6,
+   "category": "keine ausnahme",
+   "question": "Statt selbst jemanden anzustellen, beauftragt die Musikschule der Gemeinde eine Reinigungsfirma um 150 000 Euro. Ist das auch ein Arbeitsvertrag?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, das ist ein Dienstleistungsauftrag. Die Ausnahme für Arbeitsverträge gilt nicht, die Direktvergabe ist bei 150 000 Euro nicht zulässig."
+  },
+  {
+   "id": 7,
+   "category": "ausnahme",
+   "question": "Die Stadt vergibt das Recht, auf Gehsteigen E-Scooter-Stationen zu betreiben, der Betreiber verdient nur an den Nutzern und trägt das Risiko. Welches Gesetz?",
+   "section": "",
+   "values": [],
+   "answer": "Wenn es eine Dienstleistungskonzession ist, das BVergGKonz 2018 und nicht das BVergG 2018 (§ 9 Abs. 1 Z 2)."
+  },
+  {
+   "id": 8,
+   "category": "ausnahme",
+   "question": "Das Wohnbauunternehmen der Stadt gehört ihr allein, arbeitet zu 95 Prozent für sie und soll ihre Schulen um 1 Million Euro verwalten. Vergabeverfahren?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, wenn die Voraussetzungen des § 10 Abs. 1 Z 1 erfüllt sind (Kontrolle wie über eigene Dienststellen, mehr als 80 Prozent, keine direkte private Beteiligung)."
+  },
+  {
+   "id": 9,
+   "category": "keine ausnahme",
+   "question": "Darf die Stadt ihr Tochterunternehmen ohne Verfahren beauftragen, wenn es nur 60 Prozent seiner Tätigkeit für sie erbringt?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, verlangt sind mehr als 80 Prozent (§ 10 Abs. 1 Z 1 lit. b)."
+  },
+  {
+   "id": 10,
+   "category": "auftraggeber",
+   "question": "Ein Golfclub, finanziert nur von seinen Mitgliedern, baut ein Clubhaus um 6 Millionen Euro. Gilt das BVergG 2018?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, er ist kein öffentlicher Auftraggeber (§ 4 Abs. 1). Anderes gilt nur in den Fällen des § 4 Abs. 2 bei mehr als 50 Prozent direkter öffentlicher Förderung."
+  },
+  {
+   "id": 11,
+   "category": "auftraggeber",
+   "question": "Ein Sportverein baut eine Sporthalle um 6 Millionen Euro, 70 Prozent zahlt das Land direkt. Muss der Verein das Vergabegesetz anwenden?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, bei Bauaufträgen im Oberschwellenbereich für Bauten nach Anhang II (dazu gehören Sporteinrichtungen), die ein öffentlicher Auftraggeber zu mehr als 50 Prozent direkt subventioniert, gilt das Gesetz (§ 4 Abs. 2)."
+  },
+  {
+   "id": 12,
+   "category": "anderes verfahren",
+   "question": "Auf die offene Ausschreibung für neue Schulbänke um 230 000 Euro gab es nur Angebote, die etwas ganz anderes angeboten haben. Darf die Gemeinde jetzt gleich mit einem Händler verhandeln?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, ohne geeignetes Angebot ist das Verhandlungsverfahren ohne vorherige Bekanntmachung zulässig, wenn die ursprünglichen Bedingungen nicht wesentlich geändert werden (§ 36 Abs. 1 Z 1)."
+  },
+  {
+   "id": 13,
+   "category": "anderes verfahren",
+   "question": "Ein Sturm hat das Dach der Volksschule abgedeckt, es regnet hinein, Reparatur 310 000 Euro. Wie darf die Gemeinde vorgehen?",
+   "section": "",
+   "values": [],
+   "answer": "Bei äußerst dringlichen, zwingenden Gründen im Verhandlungsverfahren ohne vorherige Bekanntmachung (§ 35 Abs. 1 Z 4). Eine Direktvergabe ist bei 310 000 Euro nicht zulässig (Grenze 200 000 Euro für Bauaufträge)."
+  },
+  {
+   "id": 14,
+   "category": "keine ausnahme",
+   "question": "Der Vertrag über die Schulreinigung läuft in einem Monat aus, das wissen wir seit drei Jahren. Können wir wegen Zeitdrucks um 250 000 Euro ohne Bekanntmachung vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, das war vorhersehbar und ist dem Auftraggeber zuzurechnen. Die Ausnahme für Dringlichkeit greift nicht."
+  },
+  {
+   "id": 15,
+   "category": "anderes verfahren",
+   "question": "Für unser Laborgerät gibt es Ersatzteile um 165 000 Euro wegen eines Patents nur bei einer Firma. Muss die Universität sie öffentlich ausschreiben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, bei ausschließlichen Rechten ohne vernünftige Alternative ist das Verhandlungsverfahren ohne vorherige Bekanntmachung zulässig (§ 36 Abs. 1 Z 3)."
+  },
+  {
+   "id": 16,
+   "category": "anderes verfahren",
+   "question": "Das Land will bei einem Händler, der wegen Pensionierung für immer schließt, Werkzeug um 190 000 Euro sehr billig kaufen. Welches Verfahren ist möglich?",
+   "section": "",
+   "values": [],
+   "answer": "Das Verhandlungsverfahren ohne vorherige Bekanntmachung wegen besonders günstiger Bedingungen bei endgültiger Geschäftsaufgabe (§ 36 Abs. 1 Z 8). Eine Direktvergabe nicht."
+  },
+  {
+   "id": 17,
+   "category": "anderes verfahren",
+   "question": "Unsere Gemeinde war von Anfang an Partei einer Rahmenvereinbarung über Bürobedarf mit einem Lieferanten und bestellt daraus um 160 000 Euro. Neues Verfahren nötig?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, der Abruf richtet sich nach § 155 und kann bei einem einzigen Unternehmer unmittelbar erfolgen (Abs. 3). Die Grenze der Direktvergabe spielt keine Rolle."
+  },
+  {
+   "id": 18,
+   "category": "anhang xvi",
+   "question": "Die Stadt lässt ihre Schulkantine um 210 000 Euro von einem Unternehmen führen. Ist eine Direktvergabe ohne Bekanntmachung zulässig?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Auch wenn es eine besondere Dienstleistung nach Anhang XVI ist, liegt die Grenze bei 200 000 Euro. Eine Direktvergabe mit vorheriger Bekanntmachung wäre bis 300 000 Euro möglich."
+  },
+  {
+   "id": 19,
+   "category": "auftragswert",
+   "question": "Eine Gemeinde beschafft eine Kehrmaschine um 128 000 Euro und einen fünfjährigen Servicevertrag dazu um 4 000 Euro pro Jahr. Direktvergabe?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, beides zusammen ergibt 148 000 Euro und liegt über der Grenze von 140 000 Euro."
+  },
+  {
+   "id": 20,
+   "category": "rest",
+   "question": "Wir haben als Stadt gestern ein offenes Verfahren gestartet. Können wir parallel dazu denselben Auftrag um 100 000 Euro direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, nicht solange das Verfahren läuft. Es muss zuerst widerrufen werden, dann ist die Direktvergabe bei 100 000 Euro zulässig."
+  }
+ ]
+}

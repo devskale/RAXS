@@ -1,0 +1,197 @@
+{
+ "description": "Weitere Fragen zu Ausnahmen und anderen Verfahren, geschrieben am 28.12.2026 nach dem Bau von QMD/special.py und vor der ersten Messung. Fundstellen am Gesetzestext geprüft, nicht juristisch durchgesehen.",
+ "questions": [
+  {
+   "id": 1,
+   "category": "ausnahme",
+   "question": "Das Land übernimmt eine leer stehende Kaserne um 6 Millionen Euro von einem privaten Eigentümer. Wie ist das auszuschreiben?",
+   "section": "",
+   "values": [],
+   "answer": "Gar nicht, der Erwerb vorhandener Gebäude und Grundstücke ist vom BVergG 2018 ausgenommen (§ 9 Abs. 1 Z 10)."
+  },
+  {
+   "id": 2,
+   "category": "ausnahme",
+   "question": "Unser Magistrat mietet für drei Jahre ein Lager um 7 000 Euro monatlich. Reicht dafür ein Vertrag ohne Vergabeverfahren?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, die Miete vorhandener Gebäude ist ausgenommen (§ 9 Abs. 1 Z 10), der Betrag spielt keine Rolle."
+  },
+  {
+   "id": 3,
+   "category": "keine ausnahme",
+   "question": "Die Stadt mietet zehn Kopiergeräte um 5 000 Euro im Monat unbefristet. Ist Miete nicht ausgenommen?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Ausgenommen ist nur die Miete von Grundstücken, Gebäuden und anderem unbeweglichen Vermögen. Die Miete von Geräten ist ein Lieferauftrag, Auftragswert 48 × 5 000 = 240 000 Euro."
+  },
+  {
+   "id": 4,
+   "category": "ausnahme",
+   "question": "Die Gemeinde lässt den Kaufvertrag für ihr Grundstück von einer Notarin beglaubigen. Braucht es dafür ein Vergabeverfahren?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, Beglaubigungs- und Beurkundungsdienstleistungen von Notaren sind ausgenommen (§ 9 Abs. 1 Z 9 lit. c)."
+  },
+  {
+   "id": 5,
+   "category": "ausnahme",
+   "question": "Die Stadt nimmt bei einer Bank einen Überziehungsrahmen von 2 Millionen Euro auf. Gelten die Schwellenwerte?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, Aufträge über Kredite und Darlehen sind ausgenommen (§ 9 Abs. 1 Z 15)."
+  },
+  {
+   "id": 6,
+   "category": "keine ausnahme",
+   "question": "Eine Gemeinde schließt für ihre Fahrzeuge eine Versicherung um 180 000 Euro ab. Ist das wie ein Kredit ausgenommen?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, die Ausnahme erfasst Kredite, Darlehen und bestimmte Wertpapiergeschäfte, keine Versicherungen. Es ist ein Dienstleistungsauftrag, die Direktvergabe ist bei 180 000 Euro nicht zulässig (Grenze 140 000 Euro)."
+  },
+  {
+   "id": 7,
+   "category": "ausnahme",
+   "question": "Die Universität nimmt einen Professor mit Arbeitsvertrag auf, Kosten 1 Million Euro über zehn Jahre. Liegt das im Oberschwellenbereich?",
+   "section": "",
+   "values": [],
+   "answer": "Arbeitsverträge sind vom BVergG 2018 ausgenommen (§ 9 Abs. 1 Z 16), die Schwellenwerte sind dafür ohne Bedeutung."
+  },
+  {
+   "id": 8,
+   "category": "ausnahme",
+   "question": "Ein Betreiber soll das städtische Strandbad auf eigene Rechnung führen, Einnahmen nur aus Eintritten, er trägt das Risiko. Gilt die Grenze für die Direktvergabe nach dem BVergG 2018?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, das ist eine Konzession und fällt unter das BVergGKonz 2018 (§ 9 Abs. 1 Z 2)."
+  },
+  {
+   "id": 9,
+   "category": "keine ausnahme",
+   "question": "Die Stadtwerke GmbH, die ganz der Stadt gehört, soll für die Stadt Straßenlaternen betreuen. Die GmbH macht aber die Hälfte ihres Umsatzes mit Privatkunden. Ausschreibung nötig?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, die Ausnahme verlangt, dass mehr als 80 Prozent der Tätigkeiten für den kontrollierenden Auftraggeber erbracht werden (§ 10 Abs. 1 Z 1 lit. b). Das ist hier nicht erfüllt."
+  },
+  {
+   "id": 10,
+   "category": "ausnahme",
+   "question": "Fünf Gemeinden gründen eine GmbH nur für ihre Lohnverrechnung und beauftragen sie danach alle direkt. Ist das erlaubt?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, bei gemeinsamer Kontrolle (§ 10 Abs. 1 Z 3 und Abs. 2), mehr als 80 Prozent der Tätigkeit für diese Gemeinden und ohne direkte private Kapitalbeteiligung."
+  },
+  {
+   "id": 11,
+   "category": "ausnahme",
+   "question": "Die Marktgemeinde lässt ihr Abwasser von der Nachbarstadt reinigen und bezahlt nur die Kosten. Müsste das ausgeschrieben werden?",
+   "section": "",
+   "values": [],
+   "answer": "Nur wenn die Voraussetzungen der Zusammenarbeit öffentlicher Auftraggeber (§ 10 Abs. 3) nicht erfüllt sind: gemeinsame Ziele, nur öffentliches Interesse, weniger als 20 Prozent der Tätigkeiten auf dem offenen Markt. Sind sie erfüllt, muss nicht ausgeschrieben werden."
+  },
+  {
+   "id": 12,
+   "category": "auftraggeber",
+   "question": "Ein Tischler kauft für seine Werkstatt eine Maschine um 300 000 Euro. Muss er den Kauf nach dem BVergG 2018 ausschreiben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, ein privates Unternehmen ist kein öffentlicher Auftraggeber (§ 4)."
+  },
+  {
+   "id": 13,
+   "category": "auftraggeber",
+   "question": "Eine Pflegeheim-GmbH gehört zu 100 Prozent dem Land, wurde für die Versorgung alter Menschen gegründet und wird vom Land geleitet. Kann sie Betten um 200 000 Euro formlos kaufen?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Sie ist als Einrichtung nach § 4 Abs. 1 Z 2 öffentlicher Auftraggeber (sofern die Aufgabe nicht gewerblicher Art ist), die Grenze der Direktvergabe von 140 000 Euro ist überschritten."
+  },
+  {
+   "id": 14,
+   "category": "anderes verfahren",
+   "question": "Bei unserer nicht offenen Ausschreibung mit Bekanntmachung für den Schulumbau um 900 000 Euro kamen nur völlig unbrauchbare Angebote. Dürfen wir jetzt mit einem Unternehmen ohne neue Bekanntmachung verhandeln?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, im Verhandlungsverfahren ohne vorherige Bekanntmachung nach § 35 Abs. 1 Z 1, wenn kein geeignetes Angebot vorlag und die ursprünglichen Bedingungen nicht wesentlich geändert werden."
+  },
+  {
+   "id": 15,
+   "category": "keine ausnahme",
+   "question": "Bei der ersten Ausschreibung kam kein Angebot. Nun will die Stadt den Auftrag über 500 000 Euro Lieferwert verdoppeln und ohne Bekanntmachung vergeben. Geht das?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, das Verhandlungsverfahren ohne Bekanntmachung setzt voraus, dass die ursprünglichen Bedingungen nicht wesentlich geändert werden (§ 36 Abs. 1 Z 1). Eine Verdoppelung ist eine wesentliche Änderung."
+  },
+  {
+   "id": 16,
+   "category": "anderes verfahren",
+   "question": "In der Nacht ist im Spital die Heizung ausgefallen, der Ersatzkessel kostet 260 000 Euro. Müssen wir die Fristen einer Ausschreibung abwarten?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, wenn äußerst dringliche, zwingende Gründe wegen nicht vorhersehbarer, nicht selbst verursachter Ereignisse vorliegen, ist das Verhandlungsverfahren ohne vorherige Bekanntmachung zulässig (§ 36 Abs. 1 Z 4, als Bauauftrag § 35 Abs. 1 Z 4)."
+  },
+  {
+   "id": 17,
+   "category": "anderes verfahren",
+   "question": "Die Stadt beauftragt eine Bildhauerin mit einem einzigartigen Denkmal um 240 000 Euro. Muss sie den Auftrag bekannt machen?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, für ein einzigartiges Kunstwerk, das nur von einer bestimmten Person geschaffen werden kann, ist das Verhandlungsverfahren ohne vorherige Bekanntmachung zulässig. Eine Direktvergabe ist es nicht."
+  },
+  {
+   "id": 18,
+   "category": "anderes verfahren",
+   "question": "Der Masseverwalter einer insolventen Firma bietet der Gemeinde einen Kran um 210 000 Euro weit unter Wert an. Darf sie zugreifen, ohne den Kauf bekannt zu machen?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, im Verhandlungsverfahren ohne vorherige Bekanntmachung nach § 36 Abs. 1 Z 8 (besonders günstige Bedingungen, Kauf vom Verwalter im Insolvenzverfahren)."
+  },
+  {
+   "id": 19,
+   "category": "anderes verfahren",
+   "question": "Aus dem Rahmenvertrag, den das Land für sich allein mit einem Händler geschlossen hat, will jetzt auch eine Gemeinde Drucker um 150 000 Euro bestellen. Sie war dort nie genannt. Erlaubt?",
+   "section": "",
+   "values": [],
+   "answer": "Nein. Aufträge aus einer Rahmenvereinbarung sind nur zwischen den Auftraggebern und Unternehmern zulässig, die von Anfang an Partei waren (§ 155 Abs. 2). Eine Direktvergabe wäre bei 150 000 Euro ebenfalls unzulässig."
+  },
+  {
+   "id": 20,
+   "category": "anhang xvi",
+   "question": "Eine Gemeinde beauftragt Essen auf Rädern für alte Menschen um 185 000 Euro. Geht das als Direktvergabe?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, wenn es als besondere Dienstleistung nach Anhang XVI einzuordnen ist (dort genannt), gilt die Grenze von 200 000 Euro (§ 151 Abs. 6)."
+  },
+  {
+   "id": 21,
+   "category": "keine ausnahme",
+   "question": "Die Gemeinde kauft Lebensmittel für die Schulküche um 185 000 Euro. Gilt die höhere Grenze für Verpflegung?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, der Kauf von Lebensmitteln ist ein Lieferauftrag und keine Dienstleistung nach Anhang XVI. Die Direktvergabe ist nur unter 140 000 Euro zulässig, also hier nicht."
+  },
+  {
+   "id": 22,
+   "category": "auftragswert",
+   "question": "Unsere Stadt kauft einen Traktor um 120 000 Euro und dazu einen Anhänger um 30 000 Euro beim selben Händler. Direktvergabe?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, wenn beides zu einem Vorhaben gehört, beträgt der Auftragswert 150 000 Euro und liegt über der Grenze von 140 000 Euro."
+  },
+  {
+   "id": 23,
+   "category": "rest",
+   "question": "Die Bundesimmobiliengesellschaft als Auftraggeberin im Bundesbereich hat einen Auftrag über 60 000 Euro direkt vergeben. Muss sie das danach bekannt geben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, Auftraggeber im Vollziehungsbereich des Bundes müssen vergebene Aufträge ab 50 000 Euro bekannt geben (§ 66 Abs. 1)."
+  },
+  {
+   "id": 24,
+   "category": "rest",
+   "question": "Unsere Ausschreibung läuft noch, doch wir möchten den Auftrag um 80 000 Euro jetzt lieber direkt vergeben. Was muss die Gemeinde vorher tun?",
+   "section": "",
+   "values": [],
+   "answer": "Sie muss das laufende Verfahren zuerst widerrufen (§§ 148 bis 150). Im Unterschwellenbereich geht das unmittelbar ohne Stillhaltefrist, die Unternehmer sind zu verständigen. Danach ist die Direktvergabe bei 80 000 Euro zulässig."
+  }
+ ]
+}
