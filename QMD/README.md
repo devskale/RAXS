@@ -89,6 +89,8 @@ in unserem Test von 0,87 auf 0,33.
 export QMD_OPENAI_BASE_URL=https://<gateway>/v1 QMD_OPENAI_KEY=<Schlüssel>
 ```
 
+Beides ist unnötig, wenn llminvoke Gateway und Schlüssel schon aus seinem eigenen Schlüsselspeicher kennt.
+
 - **Aufrufe:** [llminvoke](https://github.com/devskale/python-openutils/tree/main/packages/llminvoke) wiederholt bei Fehlern, wechselt auf ein Ersatzmodell,
   verwirft Endlosschleifen und kennt je Modell den Schalter fürs Denken und die vom Hersteller empfohlenen Einstellungen.
 - **Welches Modell was macht:** `config/models.yml`. `QMD_OPENAI_CHAT=<anbieter>@<modell>` ersetzt nur das Modell für die Antworten.

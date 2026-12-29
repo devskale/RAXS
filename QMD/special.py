@@ -8,7 +8,6 @@ from __future__ import annotations
 import collections
 import datetime
 import json
-import os
 import re
 from concurrent.futures import ThreadPoolExecutor
 
@@ -46,11 +45,9 @@ def pick(question: str, keys: list[str]) -> tuple[list[str], str | None] | None:
 def find(question: str) -> tuple[dict[str, bool], str | None]:
     """({key of the catalogue: chosen in both orders}, kind of contract or None). The order of the catalogue alone changes some choices.
 
-    Without the model only what the patterns (`words`) find.
+    If the model fails, only what the patterns (`words`) find.
     """
     known = dict.fromkeys((k for k, c in CASES.items() if c.get("words") and re.search(c["words"], question, re.I)), True)
-    if not os.environ.get("QMD_OPENAI_BASE_URL"):
-        return known, None
     with ThreadPoolExecutor(2) as pool:
         picks = [p for p in pool.map(lambda keys: pick(question, keys), (list(CASES), list(CASES)[::-1])) if p]
     votes = collections.Counter(k for keys, _ in picks for k in keys)

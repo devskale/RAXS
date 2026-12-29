@@ -3,14 +3,13 @@
 
   python3 QMD/ask.py "Was gilt als Bauauftrag?" [-c bvergg_2018] [--mode vec|keywords|search|vsearch|query]
 
-Run it with `uv run`. Env: QMD_OPENAI_BASE_URL for an answer, the rest as in gateway.py.
+Run it with `uv run`. Env: as in gateway.py.
 """
 from __future__ import annotations
 
 import argparse
 import datetime
 import json
-import os
 import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -373,16 +372,19 @@ def main() -> int:
     if args.collection:
         hits, assumed = search(args.question, args.collection, args.mode, n=5, full=True), False
     else:
-        hits, assumed = retrieve_case(args.question)[:2] if args.mode == "vec" and not args.simple else retrieve(args.question, args.mode)
+        hits, assumed, steps = retrieve_case(args.question) if args.mode == "vec" and not args.simple else (*retrieve(args.question, args.mode), {})
+        if steps.get("failed"):
+            print("Kein Sprachmodell erreichbar: Gesucht wurde nur mit der Frage selbst, es können Bestimmungen fehlen.", file=sys.stderr)
     if not hits:
         print("Keine relevanten Dokumente gefunden.")
         return 1
     print("Quellen:", *(f"  [{i}] {h['file']}" for i, h in enumerate(hits, 1)), sep="\n")
 
-    if not os.environ.get("QMD_OPENAI_BASE_URL"):
-        print("Keine Antwortsynthese: QMD_OPENAI_BASE_URL setzen.", file=sys.stderr)
-        return 0
-    print("\n" + answer(args.question, hits, assumed))
+    try:
+        print("\n" + answer(args.question, hits, assumed))
+    except (OSError, ValueError) as e:
+        print(f"Keine Antwort vom Sprachmodell: {e}. Zugang siehe QMD/README.md.", file=sys.stderr)
+        return 1
     return 0
 
 

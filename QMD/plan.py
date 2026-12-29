@@ -5,8 +5,6 @@ but shares no idea with its text. A small model call names the legal questions b
 """
 from __future__ import annotations
 
-import os
-
 from gateway import chat_json
 from words import WORDS
 
@@ -39,8 +37,6 @@ Antworte als JSON: {{"purpose": "...", "activity": "keine", "review": "nein", "q
 def plan(question: str) -> dict:
     """{"queries": [...], "sector": bool, "review": bool}; if the model fails twice, "failed" is set and search works on the question alone."""
     empty = {"queries": [], "sector": False, "review": False}
-    if not os.environ.get("QMD_OPENAI_BASE_URL"):
-        return empty
     for _ in range(2):
         try:
             result = chat_json(PROMPT.format(question=question))

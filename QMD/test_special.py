@@ -32,9 +32,9 @@ class SpecialTest(unittest.TestCase):
         self.assertEqual(special.prompt_note([{"file": "§ 1", "body": ""}]), "")
 
     def test_choice_in_both_orders(self):
-        with mock.patch.dict("os.environ", QMD_OPENAI_BASE_URL="x"), mock.patch("special.pick", side_effect=[(["dringend"], "works"), (["dringend", "zusatz"], "works")]):
+        with mock.patch("special.pick", side_effect=[(["dringend"], "works"), (["dringend", "zusatz"], "works")]):
             self.assertEqual(special.find("Der Kessel ist kaputt."), ({"dringend": True, "zusatz": False}, "works"))
-        with mock.patch.dict("os.environ", QMD_OPENAI_BASE_URL="x"), mock.patch("special.pick", return_value=None):
+        with mock.patch("special.pick", return_value=None):
             self.assertEqual(special.find("Ein Verein kauft Bälle."), ({"kaeufer": True}, None))  # the model is down
 
     def test_direct_award_needs_no_other_procedure(self):
