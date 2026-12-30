@@ -491,6 +491,10 @@ def required_sections(question: str, sectors: bool | None = None, review: bool =
     if again_note(question, sectors):
         by_kind = {"supplies": "§ 188", "services": "§ 189"} if sectors else {"supplies": "§ 15", "services": "§ 16"}
         names += ["§ 186" if sectors else "§ 13", *(by_kind[k] for k in kinds or by_kind if k in by_kind), "§ 213" if sectors else "§ 46"]
+    if found := area_for_deadline(question, sectors):
+        offers = not re.search(r"teilnahme|bewerbung", question, re.I)  # names of the sections: test_rules.py
+        above, below = ("§ 243" if offers else "§ 242", "§ 247") if sectors else (("§ 71", "§ 76") if offers else ("§ 70", "§ 75"))
+        names += [found[0]["threshold_source"].split(" Abs.")[0], *dict.fromkeys(above if r["above_threshold"] else below for r in found)]
     if running_note(question, sectors):
         names += ["§ 186", "§ 189", "§ 213"] if sectors else ["§ 13", "§ 16", "§ 46"]
     if conflict_of_interest(question) or re.search(r"\bbefangen|\binteressens?konflikt", question, re.I):
@@ -526,6 +530,26 @@ def as_text(results: list[dict]) -> str:
                f"({euro(r.get('lot', r['value']))} ist {compare(r.get('lot', r['value']), r['offers_above'])} {euro(r['offers_above'])}, nötig nur über diesem Betrag, {r['offers_source']})." if "offers_above" in r else ""))
     derived = dict.fromkeys(f"Geschätzter Auftragswert: {euro(r['value'])}, nämlich {r['derivation']}." for r in results if r["derivation"])
     lines = [*derived, *lines]
+    return "\n".join(lines)
+
+
+DEADLINE = r"\b(?:mindest)?(?:angebots|teilnahme(?:antrags)?|bewerbungs)frist\w*|\bfrist\w* für (?:die |den )?(?:angebote?|teilnahmeantr[aä]ge?)\b"
+
+
+def area_for_deadline(question: str, sectors: bool | None = None) -> list[dict]:
+    """Above or below the threshold, for a question about the time for offers. `decide` does not see it as a question about an award."""
+    if not re.search(DEADLINE, question, re.I) or decide(question, sectors):
+        return []
+    return decide(f"{question} Welcher Schwellenbereich?", sectors)
+
+
+def area_note(question: str, sectors: bool | None = None) -> str:
+    """The minimum times differ above and below the threshold, and the model compared the amount wrongly."""
+    lines = []
+    for r in area_for_deadline(question, sectors):
+        lines.append(f"- {r['contract']}{', ' + r['condition'] if r['condition'] else ''}: {euro(r['value'])}, Schwellenwert {euro(r['threshold'])} ({r['threshold_source']}), "
+                     + ("der Schwellenwert ist erreicht, also Oberschwellenbereich. Die Fristen für den Unterschwellenbereich gelten nicht." if r["above_threshold"]
+                        else "der Schwellenwert ist nicht erreicht, also Unterschwellenbereich. Es gelten nur dessen Fristen, nicht die längeren des Oberschwellenbereichs."))
     return "\n".join(lines)
 
 
@@ -793,6 +817,24 @@ def direct_award_note(text: str, decided: list[dict]) -> str:
     values = " oder ".join(dict.fromkeys(euro(r["value"]) for r in decided))
     return (f"\n\n**Direktvergabe:** Fällt der Auftrag unter das BVergG 2018, ist sie bei einem Auftragswert von {values} vom Betrag her "
             f"{'zulässig' if decided[0]['direct_award'] else 'nicht zulässig'} ({named}).")
+
+
+MAY = r"\b(?:darf|dürfen|durften?|kann|können|zulässig|möglich|erlaubt|geht (?:das|es)|direkt\w*)\b"
+MUST = r"\b(?:muss|müssen|musste|brauch\w*|benötig\w*|nötig|notwendig|erforderlich|verpflichtet|\w*pflicht\w*|gilt|gelten)\b"
+
+
+def verdict_beside_question(question: str, text: str) -> str | None:
+    """ "Darf sie ohne Ausschreibung kaufen?" - "Nein, sie muss kein Vergabeverfahren durchführen": right in substance, but the No answers another question."""
+    asked = re.findall(r"[^.?!]+\?", question)
+    if not asked or not re.search(MAY, asked[-1], re.I) or re.search(MUST, asked[-1], re.I):
+        return None
+    for verdict in re.findall(r"(?:\bErgebnis:?|\A|\n)\W*(Nein\b[^\n]{0,160})", text.replace("*", "")):
+        first = re.split(r"(?<=[a-zß)])\.\s", verdict)[0]
+        if (re.search(r"\b(?:kein\w*|nicht)\b.*\b(?:vergabeverfahren|ausschreib\w*|ausgeschrieben|verfahren)\b", first, re.I) and re.search(r"\b(?:muss|müssen|brauch\w*|benötig\w*|nötig|notwendig|erforderlich|durchzuführen)\b", first)
+                and not re.search(r"unzulässig|\bnicht (?:zulässig|erlaubt|möglich|direkt)|\b(?:darf|dürfen|kann|können)\b[^,]*\bnicht\b", first)):
+            return (f"Gefragt ist: „{asked[-1].strip()}“ Dein „Nein“ beantwortet eine andere Frage, nämlich ob ein Vergabeverfahren nötig ist. Ist keines nötig, darf der Auftraggeber "
+                    "den Auftrag ohne Ausschreibung vergeben: Das Ergebnis lautet dann „Ja“, mit derselben Begründung und denselben Voraussetzungen.")
+    return None
 
 
 def contradiction(text: str, decided: list[dict], deadline: dict | None) -> str | None:

@@ -66,6 +66,29 @@ class RulesTest(FrozenTestCase):
         for question in ("Software um 20 000 Euro pro Jahr und Wartung um 5 000 Euro pro Jahr.", "Möbel um 90 000 Euro.", "Wartung um 20 000 Euro pro Jahr."):
             self.assertEqual(note(question), "", question)
 
+    def test_threshold_for_deadlines(self):
+        question = "Wie lange muss die Angebotsfrist bei einem Bauauftrag der Gemeinde um {} Millionen Euro im Mai 2026 mindestens sein?"
+        self.assertIn("nicht erreicht, also Unterschwellenbereich", rules.area_note(question.format(3)))
+        self.assertIn("ist erreicht, also Oberschwellenbereich", rules.area_note(question.format(6)))
+        self.assertEqual(required_sections(question.format(3)), ["§ 12", "§ 76"])
+        self.assertEqual(required_sections(question.format(6)), ["§ 12", "§ 71"])
+        self.assertIn("§ 247", required_sections(question.format(3), True))
+        for other in ("Wie lange muss die Angebotsfrist mindestens sein?", "Darf die Gemeinde Möbel um 90 000 Euro direkt vergeben?"):
+            self.assertEqual(rules.area_note(other), "", other)
+        for name, title, area in (("§ 70", "Teilnahmeantragsfrist", "Ober"), ("§ 71", "Angebotsfrist", "Ober"), ("§ 75", "Teilnahmeantragsfrist", "Unter"), ("§ 76", "Angebotsfrist", "Unter"),
+                                  ("§ 242", "Teilnahmeantragsfrist", "Ober"), ("§ 243", "Angebotsfrist", "Ober"), ("§ 247", "Fristen", "Unter")):
+            self.assertRegex(rules.section(name), rf"{title}[^>]*>[^\n]*{area}schwellenbereich", name)
+
+    def test_verdict_answers_the_question(self):
+        beside = rules.verdict_beside_question
+        may = "Darf eine Gemeinde ein bestehendes Gebäude um 190 000 Euro kaufen, ohne auszuschreiben?"
+        self.assertIn("„Ja“", beside(may, "**Ergebnis:** Nein, die Gemeinde muss kein Vergabeverfahren durchführen."))
+        self.assertIn("„Ja“", beside("Die Gemeinde lässt umbauen. Direkt vergeben?", "Ergebnis: Nein, es ist kein Vergabeverfahren durchzuführen."))
+        for question, text in ((may, "Ergebnis: Ja, sie muss kein Vergabeverfahren durchführen."), (may, "Ergebnis: Nein, die Direktvergabe ist nicht zulässig. Ein Verfahren ist nötig."),
+                               (may, "Ergebnis: Nein, sie darf nicht ohne Vergabeverfahren kaufen, eine Ausschreibung ist nötig."),
+                               ("Muss die Gemeinde ausschreiben?", "Ergebnis: Nein, sie muss kein Vergabeverfahren durchführen.")):
+            self.assertIsNone(beside(question, text), text)
+
     def test_second_purchase(self):
         question = "Wir haben als Gemeinde heuer schon Büromöbel um 90 000 Euro gekauft und wollen {} noch einmal dieselben um {} Euro. Direkt vergeben?"
         note = rules.again_note(question.format("im Mai 2026", "90 000"))

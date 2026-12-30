@@ -30,7 +30,7 @@ from glossary import matches
 from plan import plan
 from qmd_client import search
 from period import period
-from rules import again_note, as_text, contradiction, day_of, deadline_check, decide, direct_award_note, conflict_note, earlier_note, limits_text, one_kind, other_procedures_note, problem, required_sections, running_note, single_lot_note
+from rules import again_note, area_note, as_text, contradiction, day_of, deadline_check, decide, direct_award_note, conflict_note, earlier_note, limits_text, one_kind, other_procedures_note, problem, required_sections, running_note, single_lot_note, verdict_beside_question
 
 PROMPT = """Beantworte die Frage nur anhand der Dokumente. Nenne die Quelle als [Nummer] mit § und Absatz.
 Die Nummer in eckigen Klammern zählt nur die Dokumente. Den Paragrafen nimm aus der Überschrift des Dokuments.
@@ -290,6 +290,8 @@ def build_prompt(question: str, hits: list[dict], assumed: str | bool, *, amount
     by_rule = (question, True if assumed == "sectors" else sectors)
     if amounts and (without_value := earlier_note(*by_rule) or again_note(*by_rule) or single_lot_note(*by_rule) or running_note(*by_rule)):
         context += f"\n\nErgebnis der Betragsprüfung, per Regel aus dem Gesetz berechnet und verbindlich:\n{without_value}"
+    if amounts and (area := area_note(*by_rule)):
+        context += f"\n\nSchwellenbereich, per Regel aus dem Gesetz berechnet und verbindlich:\n{area}"
     if amounts and (others := other_procedures_note(*by_rule)):
         context += f"\n\nAndere Verfahren, per Regel aus dem Gesetz gelesen und verbindlich:\n{others}"
     if conflict := conflict_note(*by_rule):
@@ -373,6 +375,8 @@ def correction(question: str, hits: list[dict], assumed: str | bool, text: str, 
                 "am Sachverhalt der Frage und nenne ihre Fundstelle. Passt eine nicht, sage in einem Satz warum. Erwähne weder diese Korrektur noch die erste Fassung.")
     if not ignored:
         ignored = special.unfollowed(question, text, hits) or None
+    if not ignored:
+        ignored = verdict_beside_question(question, text)
     if not ignored and (foreign_words := english(text, question, hits)):
         return (f"Deine Antwort enthält englische Wörter ({', '.join(foreign_words)}). Schreibe die ganze Antwort neu, nur auf Deutsch und inhaltlich unverändert. "
                 "Erwähne diese Korrektur nicht.")
