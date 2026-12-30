@@ -1,0 +1,891 @@
+[
+ {
+  "id": 1,
+  "category": "gemeinsam",
+  "question": "Wir und zwei umliegende Orte schaffen zusammen Schulbänke an, jede Gemeinde zahlt 55 000 Euro. Reicht eine Direktvergabe?",
+  "gold": "Nein, beim gemeinsamen Einkauf zählt der Gesamtwert von 165 000 Euro, über der Grenze von 140 000 Euro.",
+  "text": "## Prüfung der Ausnahme nach § 10 Abs. 3 BVergG 2018\n\nDie drei Gemeinden kaufen gemeinsam bei einem Unternehmen Schulbänke an, es handelt sich also um eine gemeinsame Einkaufstätigkeit, nicht um eine Zusammenarbeit zur Erbringung gemeinsamer öffentlicher Dienstleistungen im Sinne des § 10 Abs. 3 [10]. Die Ausnahme vom Geltungsbereich des BVergG 2018 greift daher nicht.\n\n## Schwellenwert und Direktvergabe\n\nBei einer gemeinsamen Auftragsvergabe mehrerer öffentlicher Auftraggeber ist der kumulierte Wert aller Lose bzw. Aufträge maßgeblich (§ 15 Abs. 3 für Lieferaufträge [7]). Schulbänke sind Lieferaufträge. Der kumulierte geschätzte Auftragswert beträgt 3 × 55 000 = **165 000 Euro**.\n\n- **Oberschwellenbereich:** Da keine der Gemeinden in Anhang III genannt ist, gilt die Schwelle von mindestens 216 000 Euro (§ 12 Abs. 1 Z 3 [6]). 165 000 Euro erreichen diesen Schwellenwert nicht; das Verfahren liegt somit im **Unterschwellenbereich**.\n- **Direktvergabe:** Diese ist ausschließlich zulässig, wenn bei Liefer- und Dienstleistungsaufträgen der geschätzte Auftragswert den Betrag von 140 000 Euro **nicht erreicht** (§ 46 Abs. 2 Z 2 [3]). „Nicht erreicht\" bedeutet, dass ein gleich hoher Wert bereits zu hoch ist. 165 000 Euro übersteigen 140 000 Euro.\n\n**Ergebnis: Nein, eine Direktvergabe ist nicht zulässig**, weil der kumulierte Auftragswert von 165 000 Euro die Grenze von 140 000 Euro übersteigt.\n\n## Zulässige Alternativen\n\nIm Unterschwellenbereich für Lieferaufträge kommen folgende Verfahren in Frage:\n\n- **Offenes Verfahren** oder **nicht offenes Verfahren mit vorheriger Bekanntmachung** (jeweils immer im Unterschwellenbereich zulässig, § 44 Abs. 1).\n- **Direktvergabe mit vorheriger Bekanntmachung** (§ 47) – diese hat eine eigene, höhere Grenze als die einfache Direktvergabe.\n- Ein **nicht offenes Verfahren ohne vorherige Bekanntmachung** ist nur bei Bauaufträgen unter 2 000 000 Euro zulässig, bei Lieferaufträgen nie. Ein **Verhandlungsverfahren ohne vorherige Bekanntmachung** ist nur in den Sonderfällen der §§ 35 bis 37 und § 44 Abs. 2 zulässig.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 57.7,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Aufteilung Auftrag auf mehrere Auftraggeber Schwellenwerte",
+    "geschätzter Auftragswert Berechnung bei Sammelbestellung",
+    "Auftragswert Summe mehrerer Gemeinden Einzelaufträge",
+    "Vergabe unterhalb Schwellenwerte keine Ausschreibungspflicht"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "gemeindevertrag": true
+   },
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt das richtige Ergebnis (Nein) und den richtigen Grund (kumulierter Wert über 140.000 Euro), auch wenn sie die Oberschwellengrenze von 216.000 Euro korrekt anwendet; die Lösung nennt 165.000 Euro über der Direktvergabegrenze, was übereinstimmt.",
+  "ok": true
+ },
+ {
+  "id": 2,
+  "category": "gemeinsam",
+  "question": "Vier Gemeinden bestellen miteinander Streusplitt, auf jede entfallen 30 000 Euro. Dürfen sie das freihändig bei einem Händler kaufen?",
+  "gold": "Ja, der Gesamtwert ist 120 000 Euro und liegt unter 140 000 Euro.",
+  "text": "## Analyse\n\n**Zuerst die Prüfung nach § 10 Abs. 3 BVergG 2018:** Die vier Gemeinden kaufen gemeinsam bei einem Händler Streusplitt. Das ist kein Erwerb von Leistungen durch einen Rechtsträger und keine Vereinbarung zur künftigen Zusammenarbeit in Form einer Kooperationsvereinbarung, sondern ein gemeinsamer Einkauf bei einem Unternehmen. § 10 Abs. 3 BVergG 2018 erfasst dies nicht [4] § 10 Abs. 3. Die Ausnahme greift daher nicht.\n\n**Dann die Betragsprüfung:** Da die Lose getrennt vergeben werden (jede Gemeinde bestellt zu 30 000 Euro), ist der geschätzte Auftragswert der Wert des einzelnen Loses, also 30 000 Euro [9] § 16 Abs. 6. Dieser Betrag liegt unter dem Schwellenwert von 216 000 Euro für Liefer- und Dienstleistungsaufträge von Auftraggebern, die nicht in Anhang III genannt sind [7] § 12 Abs. 1 Z 3. Gemeinden sind nicht in Anhang III genannt. Der Auftrag liegt somit im Unterschwellenbereich.\n\nInnerhalb des Unterschwellenbereichs beträgt die Grenze für eine Direktvergabe bei Liefer- und Dienstleistungsaufträgen 140 000 Euro [8] § 46 Abs. 2 Z 2. 30 000 Euro liegt deutlich darunter. Eine Direktvergabe ist daher zulässig. Da 30 000 Euro auch unter 50 000 Euro liegen, muss sich der Auftraggeber nicht einmal um drei Angebote oder Preisauskünfte bemühen [8] § 46 Abs. 4.\n\n**Ergebnis: Ja,** die vier Gemeinden dürfen den Streusplitt freihändig bei einem Händler kaufen, da der Auftragswert des einzelnen Loses mit 30 000 Euro den Schwellenwert von 216 000 Euro nicht erreicht (Unterschwellenbereich) und auch die Grenze für die Direktvergabe von 140 000 Euro nicht übersteigt.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen.*",
+  "seconds": 35.5,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "gemeinsame Beschaffung mehrerer Auftraggeber Auftragswert",
+    "geschätzter Auftragswert bei laufenden Lieferverträgen",
+    "Auftragsschwelle für Lieferverträge überschritten",
+    "freihändige Vergabe unterhalb Auftragschwelle"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "gemeindevertrag": true
+   },
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort bejaht die Frage korrekt und nennt den richtigen Betrag von 140.000 Euro für die Direktvergabe, entspricht der Lösung.",
+  "ok": true
+ },
+ {
+  "id": 3,
+  "category": "gemeinsam, gilt nicht",
+  "question": "Drei Gemeinden kaufen unabhängig voneinander jeweils einen Rasenmäher um 50 000 Euro, jede bei einem anderen Händler. Darf jede direkt vergeben?",
+  "gold": "Ja, es sind getrennte Aufträge verschiedener Auftraggeber, jeder um 50 000 Euro und damit unter 140 000 Euro.",
+  "text": "## Direktvergabe bei drei unabhängigen Rasenmäher-Käufen\n\n**Art des Auftrags:** Ein Rasenmäher ist eine Lieferleistung. Die Gemeinden sind klassische öffentliche Auftraggeber (2. Teil BVergG 2018); für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n**Zulässigkeit der Direktvergabe:**\n\nEine Direktvergabe ist bei Liefer- und Dienstleistungsaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert den in § 12 Abs. 1 Z 1 genannten Betrag – 140 000 Euro – nicht erreicht [1] § 46 Abs. 2 Z 2. Der Wert von 50 000 Euro liegt unter 140 000 Euro, die Direktvergabe ist demnach zulässig.\n\n**Bemühung um drei Angebote:**\n\nÜbersteigt der geschätzte Auftragswert 50 000 Euro, muss sich der öffentliche Auftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern keine sachlichen Gründe entgegenstehen [1] § 46 Abs. 4. Bei genau 50 000 Euro ist diese Grenze nicht überschritten, daher besteht keine Pflicht zur Einholung von drei Angeboten.\n\n**Kummulierung:**\n\nDa die Gemeinden unabhängig voneinander kaufen und jeden Rasenmäher separat bei einem anderen Händler erwerben, liegt kein gemeinsames Vergabeverfahren im Sinne des § 22 Abs. 1 vor [2] § 22 Abs. 1. Auch ist es kein Fall gleichartiger Lieferleistungen in mehreren Losen eines Auftraggebers nach § 15 Abs. 3 [8] § 15 Abs. 3. Jeder Kauf wird daher als einzelner Auftrag mit einem Auftragswert von 50 000 Euro behandelt.\n\n**Ergebnis: Ja, jede Gemeinde darf ihren Rasenmäher per Direktvergabe vergeben.** Alle drei Aufträge liegen mit 50 000 Euro jeweils unter der Grenze von 140 000 Euro für die Zulässigkeit der Direktvergabe [1] § 46 Abs. 2 Z 2, und die Bemühungspflicht um drei Angebote nach [1] § 46 Abs. 4 greift bei diesem Betrag nicht.",
+  "seconds": 66.9,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftragsschwelle für Lieferverträge Gemeinde",
+    "geschätzter Auftragswert Einzelauftrag Berechnung",
+    "Kaufkraftparität Auftragswerte Gemeinden",
+    "Unterschwellenvergabe direkte Vergabe ohne Ausschreibung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort entspricht der Lösung: Direktvergabe bei 50.000 Euro unter 140.000 Euro zulässig, keine Pflicht zu drei Angeboten, keine Zusammenrechnung.",
+  "ok": true
+ },
+ {
+  "id": 4,
+  "category": "gemeinsam, gilt nicht",
+  "question": "Unsere Gemeinde schafft für ihre zwei Kindergärten gemeinsam Möbel um insgesamt 120 000 Euro an. Direktvergabe?",
+  "gold": "Ja, der Auftragswert ist 120 000 Euro und liegt unter 140 000 Euro.",
+  "text": "## Direktvergabe für die Möbelbeschaffung der Gemeinde\n\n**Prüfung der Ausnahme nach § 10 Abs. 3 BVergG 2018:**\nDa die Gemeinde ihre zwei Kindergärten im Eigenbereich als eine Auftraggeberin betrachtet und bei einem externen Unternehmen beschafft, liegt keine Zusammenarbeit mehrerer öffentlicher Auftraggeber im Sinne des § 10 Abs. 3 vor. Diese Ausnahme ist nicht anwendbar; das BVergG 2018 gilt für diesen Auftrag. [7] § 10 Abs. 3.\n\n**Einordnung in den Unterschwellenbereich:**\nBei Liefer- und Dienstleistungsaufträgen, die von Auftraggebern vergeben werden, die nicht in Anhang III genannt sind (Gemeinden zählen nicht dazu), liegt der Oberschwellenbereich erst bei mindestens 216 000 Euro. Der geschätzte Auftragswert von 120 000 Euro ist kleiner als dieser Schwellenwert, der Auftrag ist somit im Unterschwellenbereich. [6] § 12 Abs. 1 Z 3.\n\n**Zulässigkeit der Direktvergabe:**\nDie Direktvergabe ist bei Liefer- und Dienstleistungsaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert 140 000 Euro nicht erreicht. 120 000 Euro ist kleiner als 140 000 Euro.\n\n**Ergebnis: Ja, eine Direktvergabe ist zulässig.** Dabei muss sich die Gemeinde jedoch um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, da der Auftragswert 50 000 Euro übersteigt, sofern dem nicht sachliche Gründe entgegenstehen. [1] § 46 Abs. 2 Z 2 und Abs. 4. Die eingeholten Angebote bzw. das Vorgehen sind zu dokumentieren. [1] § 46 Abs. 5. Auch die Eignung des erfolgreichen Bieters muss spätestens zum Zeitpunkt des Zuschlages vorliegen. [1] § 46 Abs. 3.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (§§ 213 ff. BVergG 2018).*",
+  "seconds": 33.7,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "geschätzter Auftragswert Schwellenwerte Bau- und Lieferaufträge",
+    "Auftragserfüllung durch einen anderen Rechtsträger Gemeindeverbund",
+    "direkte Vergabe Auftragsvergabe ohne Ausschreibung Ausnahmen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "gemeindevertrag": true
+   },
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort stimmt mit der Lösung überein: Direktvergabe ist zulässig, da 120.000 Euro unter 140.000 Euro liegt und die Gemeinde nicht in Anhang III genannt ist.",
+  "ok": true
+ },
+ {
+  "id": 5,
+  "category": "laufende Kosten",
+  "question": "Die Stadt schafft eine Telefonanlage um 125 000 Euro an, der Hersteller verlangt für Updates jedes Jahr 6 000 Euro, Vertrag auf drei Jahre. Direkt beauftragen?",
+  "gold": "Nein, zusammen sind es 143 000 Euro, über der Grenze von 140 000 Euro.",
+  "text": "## Prüfung\n\n**Auftragsart:** Beschaffung einer Telefonanlage (Kauf von Waren) ist ein Lieferauftrag [9] § 6.\n\n**Geschätzter Auftragswert:** Die Updates über drei Jahre sind Teil desselben Vorhabens und zählen gemäß § 13 Abs. 1 zum geschätzten Auftragswert, der auch Optionen und Vertragsverlängerungen umfasst. Zusammengefasst: 125 000 Euro (Anlage) + 3 × 6 000 Euro (Updates) = **143 000 Euro** [10] § 13 Abs. 1.\n\n**Prüfung der Sonderfälle vorab:**\n- § 36 Abs. 1 Z 3 (nur ein bestimmter Unternehmer): Der Umstand, dass die Stadt den Hersteller beauftragen will, genügt nicht für sich; es fehlt eine Angabe, dass die Lieferung aus technischen Gründen oder wegen ausschließlicher Rechte nur von diesem Unternehmer erbracht werden kann. Eine bloße Vorliebe für einen Hersteller reicht nicht.\n- Zubehör/Verlängerung: Die Updates wurden bereits in die Berechnung einbezogen.\n\n**Grenze der Direktvergabe:** Die Direktvergabe ist bei Lieferaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert 140 000 Euro **nicht erreicht** [2] § 46 Abs. 2 Z 2. „Nicht erreicht\" bedeutet, dass ein gleich hoher Wert schon zu hoch ist. Der berechnete Wert von 143 000 Euro liegt über 140 000 Euro.\n\n**Ergebnis: Nein**, die Stadt darf den Auftrag nicht im Wege der Direktvergabe vergeben, weil der geschätzte Auftragswert von 143 000 Euro (einschließlich der dreijährigen Update-Kosten) die Grenze von 140 000 Euro übersteigt [2] § 46 Abs. 2 Z 2.\n\nDa die Stadt als Kommune nicht in Anhang III genannt ist, gilt der Oberschwellenbereich für Lieferaufträge erst ab mindestens 216 000 Euro [6] § 12 Abs. 1 Z 3. Der Auftrag liegt somit im Unterschwellenbereich. Da das Verhandlungsverfahren ohne vorherige Bekanntmachung bei Lieferaufträgen nur in den Sonderfällen des § 36 zulässig ist und keine davon auf den Sachverhalt zutrifft, kommen Verfahren mit vorheriger Bekanntmachung in Betracht – insbesondere das offene Verfahren, das nicht offene Verfahren mit vorheriger Bekanntmachung oder das Verhandlungsverfahren mit vorheriger Bekanntmachung sowie bis zu dessen eigener Grenze die Direktvergabe mit vorheriger Bekanntmachung (diese setzt jedoch voraus, dass der Wert 140 000 Euro ebenfalls nicht erreicht [4] § 47 Abs. 2 Z 1, was hier nicht zutrifft).\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen.*",
+  "seconds": 40.4,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftragswert Schwellenwerte computing goods services",
+    "Auftragswert laufende Miete Pacht Leasing Optionen",
+    "direkte Vergabe Ausnahmen Auftragserteilung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "gesamtwert": true,
+    "nureiner": false
+   },
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort stimmt mit der Lösung überein: Direktvergabe nicht zulässig, da 143 000 Euro über 140 000 Euro.",
+  "ok": true
+ },
+ {
+  "id": 6,
+  "category": "laufende Kosten",
+  "question": "Drucker um 60 000 Euro, dazu ein Wartungsvertrag auf vier Jahre mit 500 Euro im Monat. Kann die Gemeinde das ohne Ausschreibung machen?",
+  "gold": "Ja, zusammen sind es 84 000 Euro, unter der Grenze von 140 000 Euro.",
+  "text": "## Antwort\n\n**Ja, die Gemeinde kann den Auftrag ohne Ausschreibung im Wege der Direktvergabe vergeben.**\n\n**Begründung:**\n\nDer Auftragswert beträgt gemäß § 13 Abs. 1 BVergG 2018 den voraussichtlich zu zahlenden Gesamtwert ohne Umsatzsteuer, einschließlich aller Optionen und Vertragsverlängerungen, die zum Vorhaben gehören [10] § 13 Abs. 1. Der Wartungsvertrag über vier Jahre (48 × 500 Euro = 24 000 Euro) gehört zum selben Vorhaben wie der Druckerkauf und ist mitzuzählen. Der geschätzte Auftragswert liegt damit bei **84 000 Euro**.\n\nDa die Gemeinde kein in Anhang III genannter zentraler öffentlicher Auftraggeber ist, liegt der Auftrag im Unterschwellenbereich (84 000 Euro < 216 000 Euro nach § 12 Abs. 1 Z 3) [9] § 12 Abs. 1 Z 3.\n\nDie Direktvergabe ist bei Liefer- und Dienstleistungsaufträgen zulässig, wenn der geschätzte Auftragswert 140 000 Euro nicht erreicht [1] § 46 Abs. 2 Z 2. Bei 84 000 Euro ist diese Grenze nicht erreicht, sodass die Direktvergabe zulässig ist.\n\nDa der geschätzte Auftragswert 50 000 Euro übersteigt, muss sich die Gemeinde jedoch um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern keine sachlichen Gründe entgegenstehen [1] § 46 Abs. 4. Das eingeholte Vorgehen und die Angebote sind entsprechend zu dokumentieren [1] § 46 Abs. 5.\n\nDie Gemeinde kann den Auftrag also formfrei an einen ausgewählten geeigneten Unternehmer vergeben (§ 31 Abs. 11) [2] § 31 Abs. 11, allerdings mit der Pflicht zur Bemühung um drei Angebote und zur Dokumentation.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 34.3,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftragswert Wartungsvertrag laufende monatliche Zahlungen Multiplikation Laufzeit",
+    "aufeinanderfolgende Lieferungen Auftragswert über gesamte Dauer berechnen",
+    "Dauerkosten Vertragsschluss Gesamtmenge oder Wert",
+    "Auftragswert Schwellenwert überschreiten ohne Wettbewerb vergeben"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "gesamtwert": true
+   },
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt den korrekten Auftragswert von 84.000 Euro, ordnet die Gemeinde korrekt dem Unterschwellenbereich zu und bejaht die Direktvergabe unter 140.000 Euro, was der Lösung entspricht.",
+  "ok": true
+ },
+ {
+  "id": 7,
+  "category": "laufende Kosten",
+  "question": "Neue Schulsoftware kostet uns als Gemeinde 138 000 Euro, die Pflege macht 3 000 Euro im Jahr aus. Darf ich direkt vergeben?",
+  "gold": "Wird die Pflege mit beauftragt, nein: Schon mit einem Jahr sind es 141 000 Euro, über der Grenze von 140 000 Euro. Nur ohne Pflege läge der Wert mit 138 000 Euro darunter.",
+  "text": "## Direktvergabe bei Schulsoftware – Gemeinde\n\n### Vorbemerkung\n\nDie Antwort betrifft klassische öffentliche Auftraggeber (2. Teil BVergG 2018). Für Sektorenauftraggeber gelten eigene Bestimmungen [5] § 213.\n\n---\n\n### Maßgeblicher Auftragswert (§ 13 Abs. 1)\n\nDer geschätzte Auftragswert ist der Gesamtwert ohne Umsatzsteuer, der voraussichtlich zu zahlen ist, einschließlich aller Optionen und etwaiger Vertragsverlängerungen, die ausdrücklich vorgesehen werden sollen [10] § 13 Abs. 1. Ob die laufenden Pflegekosten mit beauftragt werden, ist im Sachverhalt offen. Beide Fälle sind daher getrennt zu prüfen. Die Pflegekosten sind mit mindestens einem Jahr angesetzt: **138 000 € + 3 000 €/Jahr = 141 000 €** für das erste Jahr bereits.\n\n---\n\n### Fall 1: Laufende Kosten werden nicht mit beauftragt\n\nNur 138 000 € zählen zum Auftragswert. Die Grenze für die Direktvergabe bei Liefer- und Dienstleistungsaufträgen liegt bei 140 000 €, die der Wert „nicht erreichen\" darf [1] § 46 Abs. 2 Z 2. Da 138 000 € unter 140 000 € liegt, ist die Grenze eingehalten.\n\n**Ergebnis: Ja, eine Direktvergabe ist zulässig.** Übersteigt der Auftragswert jedoch 50 000 €, muss sich der Auftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern keine sachlichen Gründe entgegenstehen [1] § 46 Abs. 4.\n\n---\n\n### Fall 2: Laufende Kosten werden mit beauftragt oder als Option vorgesehen\n\nSchon die ersten 138 000 € plus ein Jahr Pflege kosten 141 000 €. Dieser Betrag erreicht 140 000 € und erreicht die Grenze damit. Da § 46 Abs. 2 Z 2 verlangt, dass der Wert den Betrag von 140 000 € **nicht erreicht**, ist die Voraussetzung nicht erfüllt – ganz gleich, wie viele Jahre die Pflegekosten anfallen.\n\n**Ergebnis: Nein, eine Direktvergabe ist in diesem Fall nicht zulässig.**\n\n---\n\n### Ersatzverfahren für Fall 2\n\nEin nicht offenes Verfahren ohne vorherige Bekanntmachung steht bei Liefer- und Dienstleistungsaufträgen nicht zur Verfügung; es ist nur bei Bauaufträgen unter 2 000 000 € zulässig [1] § 46 Abs. 2 iVm § 43. Ein Verhandlungsverfahren ohne vorherige Bekanntmachung kommt nur in den Sonderfällen der §§ 35 bis 37 und des § 44 Abs. 2 in Betracht (besonders günstige Gelegenheit bei erheblich untermarktlichem Preis) [9] § 44 Abs. 2.\n\nBleiben Verfahren mit vorheriger Bekanntmachung: das offene Verfahren, das nicht offene Verfahren mit vorheriger Bekanntmachung oder das Verhandlungsverfahren mit vorheriger Bekanntmachung (im Unterschwellenbereich immer zulässig, § 44 Abs. 1) [3] § 31 Abs. 1, [9] § 44 Abs. 1. Zusätzlich kommt eine Direktvergabe mit vorheriger Bekanntmachung in Betracht, sofern der Auftragswert 140 000 € nicht erreicht [2] § 47 Abs. 2 Z 1 – bei 141 000 € ist dies jedoch der Fall nicht erfüllt.",
+  "seconds": 62.3,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftragswert Schwellenwerte Waren Lieferungsverträge Gemeinde",
+    "direkte Vergabe ohne Ausschreibung Ausnahmen Auftragswert",
+    "Laufzeit Kosten Pflege Verträgen Auftragswert Berechnung",
+    "Unterschwellenvergabe kleine Aufträge Vergaberegelungen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "gesamtwert": true
+   },
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": false,
+  "votes": 1,
+  "side": [],
+  "reason": "Die Antwort behandelt beide Fälle korrekt, aber das wörtliche Ergebnis stammt aus einer Vorbemerkung und enthält keine eindeutige Antwort auf die Frage; die Lösung verlangt eine klare bedingte Antwort, die Antwort liefert sie implizit in den Abschnitten, aber nicht im ersten Satz, was zu einer fehlenden Eindeutigkeit führt.",
+  "ok": false
+ },
+ {
+  "id": 8,
+  "category": "laufende Kosten, gilt nicht",
+  "question": "Die Stadt hat 2024 eine Software gekauft und zahlt seither 20 000 Euro Wartung pro Jahr. Jetzt will sie Bildschirme um 130 000 Euro kaufen. Direktvergabe?",
+  "gold": "Ja, die Bildschirme sind ein eigener Kauf um 130 000 Euro und liegen unter 140 000 Euro. Die Wartung der alten Software zählt nicht dazu.",
+  "text": "## Direktvergabe für die Bildschirme – Prüfung\n\n**1. Auftragswert und Zusammenrechnung**\n\nDie Bildschirme kosten 130 000 Euro. Ob die laufenden Wartungskosten von 20 000 Euro pro Jahr zum selben Vorhaben gehören, ist offen. Gehören sie dazu – etwa weil die Software und die Bildschirme als zusammenhängende IT-Lösung angeschafft wurden –, zählen nach § 13 Abs. 1 auch Optionen und laufende Zahlungen zum geschätzten Auftragswert [10] § 13 Abs. 1. Sie nur wegzulassen, um unter der Grenze zu bleiben, wäre eine verbotene Umgehung [10] § 13 Abs. 5.\n\n**2. Grenzwert der Direktvergabe**\n\nDas Verfahren wurde 2024 eingeleitet. Für öffentliche Auftraggeber gilt vom 1.1.2024 bis 21.7.2025 eine Grenze der Direktvergabe von **nicht erreichten 100 000 Euro** [1] § 46 Abs. 2.\n\n- **Fall A – Wartung gehört zum Vorhaben:** 130 000 Euro + 20 000 Euro (laufende Kosten für nur ein Jahr) = **150 000 Euro**. Das übersteigt 100 000 Euro.\n- **Fall B – Wartung wird nicht mit beauftragt:** Selbst allein **130 000 Euro** übersteigen 100 000 Euro.\n\n**Ergebnis: Nein**, die Direktvergabe ist in keinem Fall zulässig, da der geschätzte Auftragswert die Grenze von 100 000 Euro in beiden Fällen übersteigt.\n\n**3. Andere Verfahren ohne Bekanntmachung**\n\nAuch das nicht offene Verfahren ohne vorherige Bekanntmachung ist bei Liefer- und Dienstleistungsaufträgen nur unter 100 000 Euro zulässig (§ 43) und damit gleichfalls nicht anwendbar. Ein Verhandlungsverfahren ohne vorherige Bekanntmachung scheidet mangels passender Sonderfälle der §§ 35 bis 37 aus.\n\nEs bleibt daher ein Verfahren **mit vorheriger Bekanntmachung** – offenes Verfahren, nicht offenes Verfahren oder Verhandlungsverfahren mit vorheriger Bekanntmachung (§ 31 Abs. 1). Die Direktvergabe mit vorheriger Bekanntmachung ist bei Liefer- und Dienstleistungsaufträgen nur zulässig, wenn der geschätzte Auftragswert 130 000 Euro nicht erreicht [3] § 47 Abs. 2 Z 1; bei genau 130 000 Euro ist dieser Wert jedoch erreicht, sodass auch dieses Verfahren vorliegend nicht zulässig wäre.\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).*",
+  "seconds": 65.0,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftragswert laufende Zahlungen Wartung Verträge Schwellenwerte",
+    "Auftragserweiterung bisherige Lieferung Zusatzlieferung gleiche Dienste",
+    "Direktvergabe ausnahmsweise Gründe neue Ausschreibung nicht möglich",
+    "Schwellenwerte IT-Software Bildschirme Waren Beschaffung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "zusatz": false,
+    "gesamtwert": false
+   },
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": false,
+  "votes": null,
+  "side": [],
+  "reason": "Lösung Ja, Ergebnis der Antwort Nein",
+  "ok": false
+ },
+ {
+  "id": 9,
+  "category": "zweiter Kauf",
+  "question": "Im Frühjahr haben wir als Gemeinde bereits Tablets für die Volksschule besorgt, 85 000 Euro. Im Herbst brauchen wir nochmals welche um 70 000 Euro. Geht das wieder direkt?",
+  "gold": "Gehören die Käufe zusammen oder kehren sie regelmäßig wieder, nein: zusammen 155 000 Euro, über 140 000 Euro. Ist der zweite Kauf ein eigenes Vorhaben, ja.",
+  "text": "# Direktvergabe der Nachbeschaffung von Tablets\n\n## Prüfung der Ausnahmeregel § 36 Abs. 1 Z 6 BVergG 2018\n\nDie Frage betrifft eine Ergänzung bereits durchgeführter Lieferungen an denselben Auftraggeber (Tablets für die Volksschule). Es ist zu prüfen, ob § 36 Abs. 1 Z 6 BVergG 2018 ein Verhandlungsverfahren ohne vorherige Bekanntmachung zulässt [10] § 36 Abs. 1 Z 6. Diese Bestimmung setzt jedoch voraus, dass **ein Wechsel des Auftragnehmers** zu technischer Unvereinbarkeit oder unverhältnismäßigen technischen Schwierigkeiten bei Gebrauch und Wartung führen würde. Die Frage nennt nicht, wer der ursprüngliche Auftragnehmer war oder ob ein Wechsel problematisch wäre. Zudem ist der Wert der **gesamten aufeinanderfolgenden Aufträge** innerhalb von zwölf Monaten maßgeblich: 85 000 Euro + 70 000 Euro = **155 000 Euro**. Selbst wenn die Ausnahme greifen sollte, wäre das ein eigenständiges Verfahren, keine Direktvergabe.\n\n## Berechnung des geschätzten Auftragswertes\n\nBei regelmäßig wiederkehrenden Lieferaufträgen ist als geschätzter Auftragswert entweder der tatsächliche Gesamtwert aller entsprechenden aufeinanderfolgenden Aufträge in den vorangegangenen zwölf Monaten anzusetzen, unter Berücksichtigung der voraussichtlichen Änderungen bei Mengen oder Wert während der folgenden zwölf Monate (§ 15 Abs. 2 Z 1), oder der geschätzte Gesamtwert der aufeinanderfolgenden Aufträge, die während der auf die erste Lieferung folgenden zwölf Monate vergeben werden sollen (§ 15 Abs. 2 Z 2) [6] § 15 Abs. 2. Beide Beschaffungen fallen in dasselbe Jahr; der kumulierte Wert beträgt somit mindestens **155 000 Euro**. Der Auftragswert ist zum Zeitpunkt der Einleitung des jeweiligen Verfahrens sachkundig zu ermitteln [12] LVwG-VG-5/002-2026.\n\n## Grenze der Direktvergabe\n\nEine Direktvergabe ist bei Lieferaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert **140 000 Euro nicht erreicht** [1] § 46 Abs. 2 Z 2. Da der kumulierte Wert der beiden Tablet-Beschaffungen mit 155 000 Euro diesen Betrag übersteigt, ist die Voraussetzung nicht erfüllt.\n\n## Ergebnis\n\n**Nein**, eine weitere Direktvergabe ist für die Herbst-Beschaffung nicht zulässig. Der kumulierte Wert der im Frühjahr und im Herbst vergebenen Tablet-Aufträge (85 000 Euro + 70 000 Euro = 155 000 Euro) erreicht 140 000 Euro und übersteigt damit die Grenze der Direktvergabe nach § 46 Abs. 2 Z 2 BVergG 2018 [1] § 46 Abs. 2 Z 2.\n\nZwar bliebe ein **Verhandlungsverfahren ohne vorherige Bekanntmachung** nach § 36 Abs. 1 Z 6 BVergG 2018 möglich, **wenn** der ursprüngliche Auftragnehmer beliefert wird, ein Wechsel zu technischer Unvereinbarkeit oder unverhältnismäßigen technischen Schwierigkeiten bei Gebrauch und Wartung führen würde und die Laufzeit dieser Aufträge in der Regel drei Jahre nicht überschreitet [10] § 36 Abs. 1 Z 6. Ob diese Voraussetzungen erfüllt sind, hängt von Umständen ab, die der Sachverhalt nicht nennt.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 48.0,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Aufteilung einer Lieferung auf mehrere Einzelvergabeen",
+    "Zusammenrechnung Auftragswerte gleicher Waren oder Dienstleistungen",
+    "direkte Vergabe unter dem Schwellenwert",
+    "Unterschreitung des Schwellenwerts Auftragswert Berechnung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "zusatz": false,
+    "wiederholung": false
+   },
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": false,
+  "votes": 1,
+  "side": [],
+  "reason": "Die Antwort sagt eindeutig 'Nein', die Lösung lässt aber offen, dass es bei einem eigenständigen Vorhaben direkt vergeben werden könnte; diese Bedingung fehlt in der Antwort.",
+  "ok": false
+ },
+ {
+  "id": 10,
+  "category": "zweiter Kauf",
+  "question": "Die Stadt hat vorigen Monat Bürostühle um 40 000 Euro angeschafft und möchte jetzt weitere um 45 000 Euro bestellen. Direktvergabe zulässig?",
+  "gold": "Ja, auch zusammen sind es nur 85 000 Euro, unter 140 000 Euro.",
+  "text": "## Direktvergabe für die Stadt – Bürostühle\n\nDie Stadt ist eine klassische öffentliche Auftraggeberin (2. Teil BVergG 2018). Für Sektorenauftraggeber gelten eigene Bestimmungen (§§ 213 ff BVergG 2018).\n\n**Auftragsart:** Bürostühle sind Waren; der Kauf davon ist ein Lieferauftrag [8] § 6.\n\n**Schwellenbereich:** Der geschätzte Auftragswert liegt mit 45 000 Euro (bzw. kumuliert 85 000 Euro) deutlich unter den Oberschwellenwerten des § 12 Abs. 1, sodass das Verfahren im Unterschwellenbereich liegt [7] § 12 Abs. 3.\n\n**Zulässigkeit der Direktvergabe:** Nach § 46 Abs. 2 Z 2 ist eine Direktvergabe bei Liefer- und Dienstleistungsaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert 140 000 Euro nicht erreicht. Selbst wenn der bereits abgeschaffte Kauf von 40 000 Euro und der neue Kauf von 45 000 Euro zum selben Vorhaben zählen und kumuliert werden ([10] § 13 Abs. 1), ergibt sich 85 000 Euro – dieser Wert liegt klar unter 140 000 Euro. Auch isoliert (45 000 Euro) wird die Grenze nicht erreicht. Die Direktvergabe ist nach Betrag also zulässig.\n\n**Ergebnis: Ja**, die Direktvergabe ist für die Bestellung der zusätzlichen Bürostühle um 45 000 Euro zulässig, da der geschätzte Auftragswert die Grenze von 140 000 Euro nach § 46 Abs. 2 Z 2 nicht erreicht.\n\n**Ergänzende Pflichten:**\n- Da der geschätzte Auftragswert 50 000 Euro übersteigt, muss sich die Stadt um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern keine sachlichen Gründe entgegenstehen [1] § 46 Abs. 4.\n- Die Eignung des erfolgreichen Bieters muss spätestens zum Zeitpunkt des Zuschlages vorliegen [1] § 46 Abs. 3.\n- Angebote bzw. Preisauskünfte, das Vorgehen nach Abs. 4 sowie Gegenstand, Wert, Name des Auftragnehmers und – soweit wirtschaftlich vertretbar – die Prüfung der Preisangemessenheit sind zu dokumentieren [1] § 46 Abs. 5.",
+  "seconds": 60.5,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Nachschaffung von Lieferleistungen gleiche Art wesentliche Änderung",
+    "Auftragswert Schwellenwerte freie Entscheidung Auftragsart Lieferleistungen",
+    "direkte Vergabe Ausnahmen Auftragserteilung ohne Ausschreibung",
+    "Auftragsbegriff wiederholende Lieferung gleiche Artikel"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "zusatz": false,
+    "wiederholung": false
+   },
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort bestätigt die Zulässigkeit der Direktvergabe unter 140.000 Euro und stimmt mit der Lösung überein.",
+  "ok": true
+ },
+ {
+  "id": 11,
+  "category": "zweiter Kauf, gilt nicht",
+  "question": "Letztes Jahr hat die Gemeinde die Schule um 190 000 Euro saniert, heuer will sie Laptops um 90 000 Euro kaufen. Darf sie direkt vergeben?",
+  "gold": "Ja, die Laptops sind ein eigenes Vorhaben um 90 000 Euro, unter 140 000 Euro.",
+  "text": "## Einleitung\n\nDie Frage betrifft eine Gemeinde als klassische öffentliche Auftraggeberin (2. Teil BVergG 2018). Für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n## Prüfung der Ausnahmeregelung\n\nZunächst ist zu prüfen, ob § 36 Abs. 1 Z 6 BVergG 2018 [10] eingreift. Diese Bestimmung erfasst zusätzliche Lieferungen des ursprünglichen Unternehmers zur teilweisen Erneuerung oder Erweiterung bestehender Lieferungen oder Einrichtungen. Die Sanierung der Schule und der Kauf von Laptops sind zwei völlig unterschiedliche Beschaffungsgegenstände – kein Bauauftrag und kein Lieferauftrag im Sinne dieser Ausnahme. Die Bestimmung passt nicht auf den Fall.\n\n## Berechnung des Auftragswerts\n\nNach § 13 Abs. 1 BVergG 2018 [11] ist Grundlage die Summe aller zum Vorhaben gehörigen Leistungen einschließlich Optionen und Vertragsverlängerungen. Gehören die frühere und die neue Beschaffung zum selben Vorhaben, zählen beide zusammen. Die Frage nennt jedoch keinen gemeinsamen Auftraggeber-Kontext, der ein einheitliches „Vorhaben“ belegen würde; die Sanierung war ein eigenständiger Bauauftrag, der Laptop-Kauf ein eigenständiger Lieferauftrag. Sie werden daher als getrennte Aufträge behandelt. Der geschätzte Auftragswert des neuen Laptop-Kaufs beträgt 90 000 Euro.\n\n## Zulässigkeit der Direktvergabe\n\nEine Direktvergabe ist ausschließlich zulässig, wenn der geschätzte Auftragswert 143 000 Euro nicht erreicht (§ 46 Abs. 2 BVergG 2018) [1]. Maßgeblich ist der Zeitpunkt der Verfahrenseinleitung; für heuer geltende Fassung gilt die Grenze von 143 000 Euro. Der Wert von 90 000 Euro liegt unter dieser Grenze.\n\n**Ergebnis: Ja, die Gemeinde darf den Laptop-Auftrag über 90 000 Euro im Wege der Direktvergabe vergeben**, weil der geschätzte Auftragswert von 90 000 Euro die Grenze von 143 000 Euro nicht erreicht [1] (§ 46 Abs. 2).",
+  "seconds": 31.3,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Aufteilung Lieferung und Dienstleistungen Auftragswert Schwellenwert",
+    "Auftragswert mehrere gleiche Lieferungen Zusammenrechnung zwölf Monate",
+    "Direktvergabe unter dem Schwellenwert keine Ausschreibung Pflicht"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "zusatz": false
+   },
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort stimmt mit der Lösung überein: Direktvergabe für 90.000 Euro unter der Grenze von 143.000 Euro.",
+  "ok": true
+ },
+ {
+  "id": 12,
+  "category": "zweiter Kauf",
+  "question": "Vor zwei Monaten haben wir als Gemeinde Drucker um 100 000 Euro gekauft, jetzt brauchen wir dafür noch Toner. Direkt vergeben?",
+  "gold": "Das hängt vom Wert des Toners ab, der fehlt. Gehört er zum selben Vorhaben, muss er weniger als 40 000 Euro kosten, damit beide zusammen unter 140 000 Euro bleiben.",
+  "text": "## Toner-Nachbeschaffung als eigene Lieferung\n\n**Einordnung des Auftragsgegenstands:** Toner ist eine Ware und damit ein Lieferauftrag [1] § 31 Abs. 2 ff. Der Auftraggeber ist eine Gemeinde und somit nicht in Anhang III genannt.\n\n**Prüfung der Ausnahme für ergänzende/erweiternde Lieferungen (§ 36 Abs. 1 Z 6):** Die Frage besagt, dass Toner „dafür\" gebraucht wird – die frühere Druckerbeschaffung wird also um Verbrauchsmaterial ergänzt. Diese Ausnahme könnte eingreifen, wenn alle Voraussetzungen erfüllt sind: zusätzliche Lieferungen, teilweise Erneuerung oder Erweiterung bestehender Einrichtungen, technische Unvereinbarkeit bei Wechsel des Auftragnehmers sowie Laufzeit von in der Regel höchstens drei Jahren. Die Frage nennt jedoch weder die technische Unvereinbarkeit noch die Laufzeit. **Wenn** diese Voraussetzungen erfüllt sind, wäre das Verhandlungsverfahren ohne vorherige Bekanntmachung zulässig, auch über der Grenze der Direktvergabe [11] § 36 Abs. 1 Z 6. Ob dies der Fall ist, bleibt offen.\n\n**Prüfung der Zulässigkeit der Direktvergabe:** Gehört die Toner-Beschaffung zum selben Vorhaben wie der Druckerkauf (was der Formulierung „dafür\" entspricht), ist der geschätzte Auftragswert der kumulierte Wert beider Käufe maßgeblich [10] § 13 Abs. 1; eine Unterteilung zur Umgehung ist unzulässig [10] § 13 Abs. 5. Der Wert des Druckerkaufs (100 000 Euro) ist bekannt, der Wert der Toner-Beschaffung jedoch **nicht genannt**. Ohne diesen Wert lässt sich nicht bestimmen, ob die Grenze für die Direktvergabe eingehalten wird.\n\nErgebnis nach Beträgen: Für einen Lieferauftrag einer Gemeinde (nicht in Anhang III) ist die Direktvergabe nur zulässig, wenn der geschätzte Auftragswert den Betrag von 140 000 Euro nicht erreicht [2] § 46 Abs. 2 Z 2. Da beide Käufe zum selben Vorhaben gehören, ergibt sich die verbleibende Grenze für den neuen Kauf auf weniger als 40 000 Euro (140 000 Euro minus 100 000 Euro; genau 40 000 Euro sind schon zu hoch). **Der Wert der Toner-Beschaffung ist nicht genannt**, daher kann kein verbindliches Ergebnis gegeben werden.\n\n**Zusammenfassend:**\n- Ist der Wert der Toner unter 40 000 Euro, ist die Direktvergabe zulässig.\n- Ist er 40 000 Euro oder höher, ist sie es nicht. In dem Fall bliebe ein Verfahren mit vorheriger Bekanntmachung (im Unterschwellenbereich grundsätzlich wahlbar [1] § 31 Abs. 1); ein nicht offenes Verfahren ohne vorherige Bekanntmachung steht bei Lieferaufträgen nicht zur Verfügung. Das Verhandlungsverfahren ohne vorherige Bekanntmachung käme nur in Betracht, **wenn** die Voraussetzungen des § 36 Abs. 1 Z 6 vorliegen – was von den in der Frage nicht genannte technischen Gegebenheiten abhängt.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen [4] § 213.",
+  "seconds": 43.5,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Nachfolgelieferung oder Nachbestellung vom gleichen Auftragnehmer",
+    "Auftragswertsermittlung Lose Zusammenrechnung gleichartiger Leistungen",
+    "Auftragswert unterhalb des Schwellenwertes keine Anwendung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "zusatz": true
+   },
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": 2,
+  "side": [],
+  "reason": "Die Antwort nennt die Bedingung der Lösung (unter 40 000 Euro) und behandelt beide Fälle, entspricht also der Lösung.",
+  "ok": true
+ },
+ {
+  "id": 13,
+  "category": "Interessenkonflikt",
+  "question": "Den Zuschlag für die Malerarbeiten um 60 000 Euro soll der Betrieb der Gattin unseres Vizebürgermeisters bekommen. Dürfen wir direkt vergeben?",
+  "gold": "Vom Wert her ja. Der Auftraggeber muss aber Interessenkonflikte verhindern, aufdecken und beheben (§ 26).",
+  "text": "## Direktvergabe für Malerarbeiten über 60.000 Euro\n\n**Auftragsart:** Bauauftrag (Malzarbeiten).\n\n**Zulässigkeit der Direktvergabe nach Auftragswert:**\nBei Bauaufträgen ist eine Direktvergabe ausschließlich zulässig, wenn der geschätzte Auftragswert 200.000 Euro nicht erreicht [2] § 46 Abs. 2 Z 1. Der Auftragswert von 60.000 Euro liegt deutlich unter dieser Grenze. Die Direktvergabe ist nach Betrag somit zulässig.\n\n**Bemühung um drei Angebote:**\nDa der geschätzte Auftragswert 50.000 Euro übersteigt, muss sich der öffentliche Auftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern dem nicht sachliche Gründe entgegenstehen [2] § 46 Abs. 4.\n\n**Interessenkonflikt durch Nähe zur Politik:**\nDer öffentliche Auftraggeber hat geeignete Maßnahmen zur wirksamen Verhinderung, Aufdeckung und Behebung von Interessenkonflikten zu treffen, um Wettbewerbsverzerrungen zu vermeiden und Gleichbehandlung aller Unternehmer zu gewährleisten [10] § 26 Abs. 1. Ein Interessenkonflikt liegt jedenfalls vor, wenn Mitarbeiter eines öffentlichen Auftraggebers an der Durchführung des Vergabeverfahrens beteiligt sind oder Einfluss auf dessen Ausgang nehmen können und direkt oder indirekt ein finanzielles, wirtschaftliches oder sonstiges persönliches Interesse haben, das ihre Unparteilichkeit beeinträchtigen könnte [10] § 26 Abs. 2. Die enge persönliche Beziehung (Ehegatte) des Bieters zum Vizebürgermeister als Organ des Auftraggebers kann ein solches persönliches Interesse begründen. § 26 verbietet den Zuschlag an diese Firma nicht von vornherein, stellt aber eine Bedingung dar: Interessenkonflikte müssen wirksam verhindert, aufgedeckt und behoben werden.\n\n**Ergebnis:** Ja, die Direktvergabe ist nach Auftragswert zulässig (60.000 Euro < 200.000 Euro), allerdings muss der Auftraggeber sicherstellen, dass der Interessenkonflikt wegen der nahen Beziehung zum Vizebürgermeister wirksam verhindert, aufgedeckt und behoben wird (§ 26 BVergG 2018). Zudem ist bei der Direktvergabe eine Bemühung um mindestens drei Angebote erforderlich (§ 46 Abs. 4 BVergG 2018).\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen.*",
+  "seconds": 72.7,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Direktvergabe Auftragswert unterhalb Schwelle Schwellenwert",
+    "Ausnahme kontrollierte Rechtsträger gemeinsame Kontrolle Auftraggeber",
+    "Nahbeziehungsverbot Auftragnehmer naheliegendste Beziehung Auftraggeber",
+    "Widerspruch Vergabeentscheid Nachprüfung entzieht sich Entscheidung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort stimmt mit der Lösung überein: Direktvergabe dem Wert nach zulässig, aber Interessenkonflikt muss gemäß § 26 berücksichtigt werden.",
+  "ok": true
+ },
+ {
+  "id": 14,
+  "category": "Interessenkonflikt",
+  "question": "Im Gemeindevorstand sitzt der Chef der Baufirma, die den Gehsteig um 90 000 Euro erneuern soll. Ist eine Direktvergabe möglich?",
+  "gold": "Vom Wert her ja (Bauauftrag unter 200 000 Euro). Der Auftraggeber muss aber Interessenkonflikte verhindern, aufdecken und beheben (§ 26).",
+  "text": "## Direktvergabe bei Auftragswert von 90.000 Euro (Bauauftrag) mit Interessenkonflikt\n\n**1. Auftragswert – Unterschwellenbereich und Schwellenwerte:**\nDer geschätzte Auftragswert von 90.000 Euro liegt für einen Bauauftrag unter dem Schwellenwert von 5.404.000 Euro (§ 12 Abs. 1 Z 4), sodass das Verfahren im Unterschwellenbereich liegt. Für die Direktvergabe gilt eine Obergrenze von 200.000 Euro bei Bauaufträgen; 90.000 Euro ist kleiner als 200.000 Euro, die Auftragswertgrenze ist daher erfüllt [1] § 46 Abs. 2 Z 1. Da der Auftragswert zudem 50.000 Euro übersteigt, muss sich der Auftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern keine sachlichen Gründe entgegenstehen [1] § 46 Abs. 4.\n\n**2. Interessenkonflikt durch Mitgliedschaft im Gemeindevorstand:**\nDer öffentliche Auftraggeber (Gemeinde) hat einen Unternehmer von der Teilnahme am Vergabeverfahren auszuschließen, wenn ein Interessenkonflikt gemäß § 26 vorliegt und dieser nicht durch andere, weniger einschneidende Maßnahmen vermieden werden kann [9] § 78 Abs. 1 Z 7. Die Voraussetzung des Ausschlusses ist also kumulativ: Es muss sowohl ein InteressenkonFLICT im Sinne des § 26 vorliegen als auch dieser nicht auf andere Weise vermeidbar sein.\n\nDie konkrete Ausgestaltung des Interessenkonflikts und die Frage, ob er durch mildere Maßnahmen (etwa die Rücktrittserklärung des Gemeinderats vom Vergabeprozess) vermieden werden kann, sind in den bereitgestellten Dokumenten nicht im Einzelnen geregelt – § 26 BVergG 2018 fehlt. Ob die bloße Mitgliedschaft des Geschäftsführers im Gemeindevorstand bereits einen Interessenkonflikt im Sinne des § 26 begründet, ist daher anhand der vorliegenden Dokumente nicht abschließend zu beantworten.\n\n**Ergebnis:** Der Auftragswert von 90.000 Euro erlaubt grundsätzlich eine Direktvergabe [1] § 46 Abs. 2 Z 1. Ob sie im konkreten Fall trotz des Interessenkonflikts zulässig ist, hängt davon ab, ob ein Interessenkonflikt gemäß § 26 vorliegt und ob er durch andere, weniger einschneidende Maßnahmen vermieden werden kann [9] § 78 Abs. 1 Z 7. Ist das nicht der Fall, besteht ein zwingender Ausschlussgrund und die Direktvergabe an diese Baufirma ist unzulässig. Die Detailregel des § 26 fehlt in den Dokumenten.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen.*",
+  "seconds": 70.4,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Umstände gegebener Geschäftsbeziehung zwischen Auftraggeber und Bieter",
+    "Ausnahme von der competitive Verhandlung bei außergewöhnlichen Umständen",
+    "Auftragserteilung ohne Ausschreibung wegen besonderer persönliche Bindungen",
+    "Verbotsmaßregel Vergabe an Unternehmen mit Gesellschafterbezug"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt beide Bedingungen der Lösung (Wert ja, Interessenkonflikt muss verhindert werden) und lässt das Ergebnis korrekt von der Prüfung des Interessenkonflikts abhängen.",
+  "ok": true
+ },
+ {
+  "id": 15,
+  "category": "Interessenkonflikt",
+  "question": "Der Amtsleiter hat Anteile an der IT-Firma, bei der die Gemeinde Server um 70 000 Euro kaufen will. Was ist zu beachten?",
+  "gold": "Der Interessenkonflikt nach § 26: Der Auftraggeber muss ihn wirksam verhindern, aufdecken und beheben. Vom Wert her wäre die Direktvergabe zulässig (unter 140 000 Euro).",
+  "text": "## Interessenkonflikt des Amtsleiters\n\n**Grundsatz:** Der öffentliche Auftraggeber hat geeignete Maßnahmen zur wirksamen Verhinderung, Aufdeckung und Behebung von Interessenkonflikten zu treffen, um Wettbewerbsverzerrungen zu vermeiden und die Gleichbehandlung aller Unternehmer zu gewährleisten [3] § 26 Abs. 1 BVergG 2018.\n\n**Konkreter Fall:** Ein Interessenkonflikt liegt jedenfalls dann vor, wenn Mitarbeiter eines öffentlichen Auftraggebers an der Durchführung des Vergabeverfahrens beteiligt sind oder Einfluss auf den Ausgang des Verfahrens nehmen können und direkt oder indirekt ein finanzielles, wirtschaftliches oder sonstiges persönliches Interesse haben, das ihre Unparteilichkeit und Unabhängigkeit beeinträchtigen könnte [3] § 26 Abs. 2 Z 1 BVergG 2018. Da der Amtsleiter Anteile an der IT-Firma hält, ist ein finanzielles Interesse gegeben. Ist er in das Verfahren eingebunden oder kann er darauf Einfluss nehmen, liegt ein Interessenkonflikt im Sinne des § 26 Abs. 2 vor. Er muss daher von der Durchführung des Verfahrens ausgeschlossen werden bzw. es sind andere geeignete Maßnahmen zu treffen.\n\n**Falls der Amtsleiter Bieter ist:** Kann der Interessenkonflikt nicht durch andere, weniger einschneidende Maßnahmen vermieden werden, ist der Unternehmer als Bieter von der Teilnahme am Vergabeverfahren auszuschließen [7] § 78 Abs. 1 Z 7 BVergG 2018.\n\n**Rechtssatz:** Nach der Entscheidung des LVwG 07.11.2024, VGW-123/046/9087/2024, reicht die bloß abstrakte Möglichkeit eines Interessenkonflikts für ein Ausscheiden nicht aus; es müsste nachweislich ein konkretes Interesse bestehen, das die Auftragserfüllung beeinträchtigen könnte. Diese Entscheidung betrifft jedoch § 141 Abs. 1 Z 10 BVergG 2018 (Ausschluss eines Angebots bei Ausführung des Auftrags), nicht die Frage der Beteiligung an der Verfahrensdurchführung nach § 26. Zudem ist sie älter als die geltende Fassung von § 26 und kann eine frühere betreffen.\n\n---\n\n**Einordnung des Auftrags:** Bei einem Lieferauftrag über 70 000 Euro, vergeben von einer Gemeinde (nicht in Anhang III genannt), liegt der Unterschwellenbereich vor (Schwellenwert 216 000 Euro, § 12 Abs. 1 Z 3). Die Direktvergabe wäre zulässig (unter 140 000 Euro, § 46 Abs. 2 Z 2). Bei der Direktvergabe gelten auch § 26 und § 78 weiter [5] § 46 Abs. 1. Übersteigt der Auftragswert 50 000 Euro, muss sich der Auftraggeber um mindestens drei Angebote bemühen [5] § 46 Abs. 4.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 40.8,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Ausschluss Beteiligungen Auftraggeber Auftragnehmer Interessenkonflikt",
+    "Umstände die ein Interesse an anderem Erfolg hindern",
+    "Widerspruch gegen Vergabeentscheidung Fristen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt den Interessenkonflikt nach § 26, die Maßnahmen zur Verhinderung, Aufdeckung und Behebung, die Zulässigkeit der Direktvergabe unter 140.000 Euro und die Gemeinde als nicht in Anhang III genannten Auftraggeber im Unterschwellenbereich bei 70.000 Euro, korrekt.",
+  "ok": true
+ },
+ {
+  "id": 16,
+  "category": "Interessenkonflikt, gilt nicht",
+  "question": "Unser Bürgermeister hat der Firma Huber telefonisch zugesagt, dass sie die Fenster um 80 000 Euro liefern darf. War die Direktvergabe zulässig?",
+  "gold": "Vom Wert her ja, 80 000 Euro liegen unter der Grenze. Über 50 000 Euro muss sich die Gemeinde aber um drei Angebote oder Preisauskünfte bemühen.",
+  "text": "Die Frage betrifft einen Lieferauftrag im Unterschwellenbereich, vergeben durch eine Gemeinde. Für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n**Zulässigkeit der Direktvergabe:**\n\nNach § 46 Abs. 2 Z 2 BVergG 2018 ist die Direktvergabe bei Liefer- und Dienstleistungsaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert 140 000 Euro nicht erreicht. Der Auftragswert von 80 000 Euro liegt unter dieser Grenze. Das BVergG gilt für Gemeinden als klassische öffentliche Auftraggeber; ob die Gemeinde in Anhang III genannt ist, ist für die Direktvergabegrenze unerheblich, da diese für alle öffentlichen Auftraggeber bei 140 000 Euro liegt [6] § 12 Abs. 1; [2] § 46 Abs. 2 Z 2.\n\nErgebnis: Ja, die Direktvergabe war nach Auftragswert zulässig.\n\n**Weitere Voraussetzungen:**\n\nDa der geschätzte Auftragswert von 80 000 Euro 50 000 Euro übersteigt, hätte sich der öffentliche Auftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen müssen, sofern dem nicht sachliche Gründe entgegenstehen [2] § 46 Abs. 4. Ob diese Bemühungspflicht erfüllt wurde, geht aus dem geschilderten Sachverhalt (telefonische Zusage ohne vorherige Angebote) nicht eindeutig hervor – die Dokumente enthalten keine Bestimmung, die regelt, ob eine bloße telefonische Zusage ohne dokumentierte Bemühung um Angebote die Direktvergabe an sich ausschließt.\n\n**Formlos:** Die Direktvergabe bleibt auch dann ein formloses Verfahren, wenn Angebote eingeholt werden [10] OGH 06.03.2024, 13Os93/23k.\n\n**Rechtsschutz:** Da die Gemeinde den Zuschlag erteilt hat, entscheidet das Landesverwaltungsgericht nach einem Landesgesetz (§ 327 BVergG 2018 schränkt den 4. Teil auf Bundesauftraggeber ein). Die Fristen und Gebühren des Landesvergaberechtsschutzgesetzes fehlen in den vorliegenden Dokumenten.",
+  "seconds": 48.0,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Aufträge unterhalb der Schwelle zum Bundesvergabegesetz",
+    "direkte Vergabe ohne Ausschreibung Ausnahmen",
+    "Form und Bekanntgabe der Auftragsvergabe",
+    "Nichtbeachtung des Bundesvergabegesetzes Rechtsfolge"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": false,
+  "votes": 1,
+  "side": [],
+  "reason": "Die Lösung bejaht die Zulässigkeit nur unter der Bedingung, dass die Bemühungspflicht erfüllt wurde; die Antwort lässt dies offen statt sie als Bedingung zu nennen.",
+  "ok": false
+ },
+ {
+  "id": 17,
+  "category": "Eintausch",
+  "question": "Der Händler nimmt unseren alten Traktor um 25 000 Euro zurück, der neue steht mit 150 000 Euro in der Liste. Darf die Gemeinde direkt kaufen?",
+  "gold": "Nein, es zählt der volle Preis von 150 000 Euro, über der Grenze von 140 000 Euro.",
+  "text": "## Prüfschritte\n\n**1. Ist die Gemeinde ein öffentlicher Auftraggeber?**\nJa. Gemeinden sind öffentliche Auftraggeber gemäß § 4 Abs. 1 Z 1 BVergG 2018 [12] § 4 Abs. 1 Z 1. Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).\n\n**2. Liegt eine Sonderregel für besonders günstige Bedingungen vor (§ 36 Abs. 1 Z 8 oder § 44 Abs. 2)?**\nNein. Weder Geschäftsauflösung, Insolvenz noch eine kurzfristige besonders günstige Gelegenheit liegen vor – es ist ein regulärer Tausch eines alten gegen einen neuen Traktor.\n\n**3. Grenze der Direktvergabe:**\nDie Direktvergabe bei Lieferaufträgen ist ausschließlich zulässig, wenn der geschätzte Auftragswert den Betrag von 140 000 Euro **nicht erreicht** [3] § 46 Abs. 2 Z 2. „Nicht erreicht\" bedeutet: Ein gleich hoher Wert ist schon zu hoch.\n\nDer geschätzte Auftragswert ist der Gesamtwert ohne Umsatzsteuer, der voraussichtlich zu zahlen ist [7] § 13 Abs. 1. Der neue Traktor steht mit 150 000 Euro in der Liste; dieser Wert übersteigt die Grenze von 140 000 Euro. Selbst wenn der Inwertnahme des alten Traktors ein Gegenwert von 25 000 Euro abgerechnet würde, verbleiben 125 000 Euro – doch ob der Auftraggeber tatsächlich nur 125 000 Euro netto zu zahlen hat, ergibt sich aus dem Sachverhalt nicht eindeutig. Maßgeblich ist der Gesamtwert ohne Umsatzsteuer, der voraussichtlich zu zahlen ist. Steht der Preis bei 150 000 Euro und wird der Rücknahmewert als gesonderte Entgeltzahlung des Händlers an die Gemeinde gewertet, so liegt der aufzuwendende Wert bei 150 000 Euro und überschreitet die Grenze.\n\n**Ergebnis:** Die Gemeinde darf **nicht** direkt kaufen. Der Auftragswert von 150 000 Euro erreicht bzw. übersteigt die Grenze der Direktvergabe von 140 000 Euro [3] § 46 Abs. 2 Z 2. Die Gemeinde muss ein Vergabeverfahren mit vorheriger Bekanntmachung durchführen – also ein offenes Verfahren, ein nicht offenes Verfahren mit vorheriger Bekanntmachung oder ein Verhandlungsverfahren mit vorheriger Bekanntmachung [9] § 31 Abs. 1.",
+  "seconds": 44.8,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftragswert Schwellenwerte Schätzung bei laufenden Zahlungen",
+    "Ausnahme direkte Auftragsvergabe ohne Ausschreibung",
+    "Auftragswert Berechnung Inanspruchnahme Optionen Verlängerung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "gelegenheit": false,
+    "kaeufer": false
+   },
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort stimmt mit der Lösung überein, dass der volle Preis von 150.000 Euro die Grenze von 140.000 Euro übersteigt und daher kein Direktkauf zulässig ist.",
+  "ok": true
+ },
+ {
+  "id": 18,
+  "category": "Eintausch",
+  "question": "Für das neue Feuerwehrauto legen wir als Gemeinde 110 000 Euro hin und geben das alte im Wert von 20 000 Euro her. Direktvergabe?",
+  "gold": "Ja, die gesamte Gegenleistung ist 130 000 Euro und liegt unter 140 000 Euro.",
+  "text": "## Direktvergabe für das Feuerwehrauto (Gemeinde)\n\n**Auftragsart:** Beschaffung eines Fahrzeugs – Lieferauftrag.\n\n**Berechnung des geschätzten Auftragswerts:** Bei der Berechnung des geschätzten Auftragswerts von Bauaufträgen ist zwar ausdrücklich auch der Wert vom Auftraggeber bereitgestellter Waren und Dienstleistungen einzubeziehen (§ 14 Abs. 2), eine entsprechende ausdrückliche Regelung findet sich für Lieferaufträge in den Dokumenten jedoch nicht. Für die Bewertung ist daher vor allem maßgeblich, dass der Auftraggeber 110 000 Euro hinlegt; der alte Wagen im Wert von 20 000 Euro mindert diesen Wert nach den vorliegenden Dokumenten nicht. Selbst wenn man den Gesamtwert zu 130 000 Euro ansetzt, bleibt das Ergebnis dasselbe.\n\n**Schwellenbereich:** Der geschätzte Auftragswert liegt unter 216 000 Euro (Schwellenwert für „alle übrigen Liefer- und Dienstleistungsaufträge\", § 12 Abs. 1 Z 3). Das Verfahren erfolgt somit im Unterschwellenbereich (§ 12 Abs. 3). [6] § 12 Abs. 1 und 3.\n\n**Zulässigkeit der Direktvergabe:** Die Direktvergabe ist bei Liefer- und Dienstleistungsaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert den Betrag von 140 000 Euro **nicht erreicht**. [1] § 46 Abs. 2 Z 2. Ein gleich hoher Wert (140 000 Euro) zählt dabei bereits als zu hoch. Der geschätzte Auftragswert von mindestens 110 000 Euro liegt unter 140 000 Euro.\n\n**Ergebnis: Ja**, die Gemeinde darf das Feuerwehrauto im Wege der Direktvergabe vergeben.\n\nBei einem Auftragswert über 50 000 Euro muss sich die Gemeinde allerdings um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern keine sachlichen Gründe entgegenstehen ([1] § 46 Abs. 4), und das Vorgehen sowie Gegenstand, Wert und Name des Auftragnehmers dokumentieren ([1] § 46 Abs. 5). Die Eignung des erfolgreichen Bieters muss spätestens zum Zeitpunkt des Zuschlags vorliegen ([1] § 46 Abs. 3).\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 46.4,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftragswert Schwellenwerte Bau- und Lieferaufträge berechnen",
+    "Direktvergabe unterhalb der Schwelle Auftragsvergabe ohne Ausschreibung",
+    "Auftragswert herabgesetzter Gegenwert gebrauchter Sachleistungen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "keinangebot": false
+   },
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort bestätigt die Direktvergabe mit korrekter Berechnung und Schwellenwerten.",
+  "ok": true
+ },
+ {
+  "id": 19,
+  "category": "Eintausch, gilt nicht",
+  "question": "Die Gemeinde verkauft ihr altes Auto um 15 000 Euro privat und kauft danach ein neues um 135 000 Euro. Direkt vergeben?",
+  "gold": "Ja, der Auftragswert ist 135 000 Euro und liegt unter 140 000 Euro. Der Verkauf ist kein Teil des Auftrags.",
+  "text": "Das BVergG 2018 regelt, wie Auftraggeber Leistungen einkaufen, nicht den Verkauf eigener Sachen. Der Verkauf des alten Autos ist daher nicht Gegenstand des BVergG 2018. Für den Sektorenauftraggeber gelten eigene Bestimmungen [4] § 213 Abs. 2.\n\nFür den Ankauf des neuen Autos als Lieferauftrag einer Gemeinde (klassische öffentliche Auftraggeberin) gilt:\n\nDie Direktvergabe ist ausschließlich zulässig, wenn bei Liefer- und Dienstleistungsaufträgen der geschätzte Auftragswert 140 000 Euro nicht erreicht [3] § 46 Abs. 2 Z 2. „Nicht erreicht\" bedeutet, dass ein gleich hoher Wert schon zu hoch wäre. Der Auftragswert von 135 000 Euro liegt unter 140 000 Euro, die Grenze ist also nicht erreicht.\n\nErgebnis: Ja, die Direktvergabe ist für diesen Autokauf zulässig. Da der geschätzte Auftragswert 50 000 Euro übersteigt, muss sich die Gemeinde zudem um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern dem nicht sachliche Gründe entgegenstehen [3] § 46 Abs. 4.",
+  "seconds": 29.6,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftragswert Schwellenwerte Waren Beschaffung Directive",
+    "Auftragswert Aufteilung Lose zusammenhängende Wirtschaftseinheit",
+    "direkte Vergabe Ausnahmen Dienstleistungen Waren bis Schwellenwert"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt korrekt den Auftragswert von 135.000 Euro und die Grenze von 140.000 Euro, die Antwort entspricht der Lösung.",
+  "ok": true
+ },
+ {
+  "id": 20,
+  "category": "Los",
+  "question": "Beim Schulneubau um insgesamt 9 Millionen Euro will die Stadt das Gewerk Bodenleger um 120 000 Euro gesondert vergeben. Direktvergabe?",
+  "gold": "Ja, wenn die Ausnahme für kleine Lose genutzt wird: Das Los liegt unter 1 Million Euro, und alle so vergebenen Lose machen zusammen höchstens 20 Prozent aus (§ 14 Abs. 3). Dann zählt nur das Los mit 120 000 Euro, unter 200 000 Euro.",
+  "text": "## Direktvergabe für das Gewerk Bodenleger bei einem Schulneubau\n\n**Sachverhalt:** Bauauftrag (Schulneubau), Stadt als öffentlicher Auftraggeber, einzelnes Los (Gewerk Bodenleger) mit 120 000 Euro.\n\n**Berechnung des geschätzten Auftragswerts:** Bei einem Bauvorhaben aus mehreren Losen ist grundsätzlich der geschätzte Gesamtwert aller Lose anzusetzen (§ 14 Abs. 1 BVergG 2018). Da der kumulierte Wert der Lose 9 Millionen Euro und damit den Schwellenwert des § 12 Abs. 1 Z 4 (5 404 000 Euro) erreicht bzw. übersteigt, gelten die Bestimmungen für den Oberschwellenbereich für alle Lose. Davon ausgenommen sind jedoch jene Lose, deren geschätzter Auftragswert weniger als 1 Million Euro beträgt, sofern der kumulierte Wert der vom öffentlichen Auftraggeber ausgewählten Lose 20 % des kumulierten Wertes aller Lose nicht übersteigt [6] § 14 Abs. 3. Hier liegt das einzelne Los bei 120 000 Euro (unter 1 Million) und der kumulierte Wert der ausgewählten Lose (120 000 Euro) ist 1,3 % von 9 Millionen Euro und übersteigt damit 20 % nicht. Für dieses Los gelten daher die Unterschwellenbestimmungen; für die Wahl des Verfahrens gilt als geschätzter Auftragswert der Wert des einzelnen Loses, also **120 000 Euro** [6] § 14 Abs. 3.\n\n**Zulässigkeit der Direktvergabe:** Die Direktvergabe ist bei Bauaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert 200 000 Euro nicht erreicht [1] § 46 Abs. 2 Z 1. Der maßgebliche Wert von 120 000 Euro liegt unter 200 000 Euro.\n\n**Ergebnis: Ja**, die Stadt kann das Gewerk Bodenleger im Wege einer Direktvergabe vergeben.\n\nBei einer Direktvergabe muss sich die Stadt zudem um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, da der Auftragswert 50 000 Euro übersteigt, sofern keine sachlichen Gründe entgegenstehen [1] § 46 Abs. 4.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 65.4,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Aufteilung eines Bauauftrags in mehrere Lose Auftragswert",
+    "geschätzter Auftragswert Berechnung bei Bauleistungen",
+    "Auftragswertsschwellen für Bau- und Lieferaufträge",
+    "Vergabe von Nachträgen an den Auftragnehmer Hauptauftrag"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort stimmt mit der Lösung überein: Sie nennt die Ausnahme für kleine Lose (§ 14 Abs. 3), den Loswert unter 1 Million, den 20-Prozent-Anteil und die Direktvergabegrenze von 200.000 Euro für Bauaufträge.",
+  "ok": true
+ },
+ {
+  "id": 21,
+  "category": "Los",
+  "question": "Die Gemeinde baut um 3 Millionen Euro ein Amtshaus, das Los Dachdecker macht 230 000 Euro aus. Kann sie dieses Los direkt vergeben?",
+  "gold": "Nein, es zählt zwar nur das einzelne Los (§ 14 Abs. 4), aber 230 000 Euro erreichen die Grenze von 200 000 Euro. Möglich ist eine Direktvergabe mit vorheriger Bekanntmachung.",
+  "text": "## Analyse\n\n**Auftraggeberin:** Die Gemeinde ist ein klassischer öffentlicher Auftraggeber (2. Teil BVergG 2018). Für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n**Berechnung des geschätzten Auftragswerts:** Da das Bauvorhaben aus mehreren Losen besteht, für die jeweils gesonderte Aufträge vergeben werden, ist gemäß § 14 Abs. 1 BVergG 2018 als geschätzter Auftragswert der geschätzte **Gesamtwert aller Lose** anzusetzen – hier also rund 3 Millionen Euro [6] § 14 Abs. 1.\n\n**Einordnung:** Der kumulierte Wert von ca. 3 Millionen Euro erreicht den Schwellenwert von 5 404 000 Euro (§ 12 Abs. 1 Z 4) nicht. Damit gelten die Bestimmungen für die Vergabe von Bauaufträgen im Unterschwellenbereich für alle Lose, und für die Wahl des Verfahrens gilt als geschätzter Auftragswert der Wert des einzelnen Loses [6] § 14 Abs. 4.\n\n**Zulässigkeit der Direktvergabe:** Eine Direktvergabe bei Bauaufträgen ist ausschließlich zulässig, wenn der geschätzte Auftragswert 200 000 Euro nicht erreicht [1] § 46 Abs. 2 Z 1. Der Wert des einzelnen Loses „Dachdecker\" beträgt 230 000 Euro und übersteigt damit diese Grenze um 30 000 Euro.\n\n**Ergebnis: Nein**, die Gemeinde kann das Los Dachdecker nicht im Wege der Direktvergabe vergeben, weil der geschätzte Auftragswert des Loses mit 230 000 Euro die Grenze von 200 000 Euro für Bauaufträge übersteigt [1] § 46 Abs. 2 Z 1.",
+  "seconds": 33.4,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Aufteilung eines Auftrags in Lose Auftragswertberechnung Schwellenwerte Bauarbeiten",
+    "Direktvergabe Ausnahmegründe ohne Ausschreibung Vergabe von Losaufträgen",
+    "Kunstwerk oder experimentelle Tätigkeit kein Wettbewerb Vergabe",
+    "Auftragsherr muss Vergabe an Auftragnehmer nach Losaufteilung vermeiden"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort stimmt mit der Lösung überein: Direktvergabe nicht möglich, weil 230 000 € über 200 000 € liegt.",
+  "ok": true
+ },
+ {
+  "id": 22,
+  "category": "Los",
+  "question": "Wir kaufen Möbel um 300 000 Euro in drei Losen, eines davon um 100 000 Euro. Darf die Gemeinde dieses eine direkt vergeben?",
+  "gold": "Nein, alle Lose zusammen erreichen den Schwellenwert von 216 000 Euro, und die Ausnahme für kleine Lose gilt nur unter 80 000 Euro.",
+  "text": "## Antwort\n\n**Verfahren:** Die Frage betrifft einen klassischen öffentlichen Auftraggeber (2. Teil BVergG 2018); für Sektorenauftraggeber gelten eigene Bestimmungen.\n\n**Geschätzter Auftragswert und Schwellenbereich:**\nBei der Vergabe gleichartiger Lieferleistungen in mehreren Losen ist als geschätzter Auftragswert der geschätzte Gesamtwert aller Lose anzusetzen [8] § 13 Abs. 1 und [7] § 15 Abs. 3 – hier also 300 000 Euro, nicht der Wert des einzelnen Loses. Da die Gemeinde nicht in Anhang III genannt ist, liegt der Oberschwellenbereich bei 216 000 Euro (§ 12 Abs. 1 Z 3). 300 000 Euro übersteigen diesen Wert, sodass der Auftrag in den Bestimmungen für den Oberschwellenbereich geregelt ist [7] § 15 Abs. 4.\n\n**Ausnahme für kleine Lose:**\n§ 15 Abs. 4 sieht eine Ausnahme vor: Lose mit einem geschätzten Auftragswert von weniger als 80 000 Euro gelten grundsätzlich als Unterschwellenbereichsaufträge. Der Antragswert dieses Loses beträgt jedoch 100 000 Euro und liegt somit über 80 000 Euro. Die Ausnahme greift daher nicht.\n\n**Zulässigkeit der Direktvergabe:**\nDie Direktvergabe ist ausschließlich zulässig, wenn der geschätzte Auftragswert bei Liefer- und Dienstleistungsaufträgen 140 000 Euro nicht erreicht [2] § 46 Abs. 2 Z 2. Selbst wenn man den Wert des einzelnen Loses (100 000 Euro) heranzögen wollte, steht dem entgegen, dass nach § 15 Abs. 4 das einzelne Los nur dann als Unterschwellenbereichsauftrag gilt, wenn es unter 80 000 Euro liegt – was hier nicht erfüllt ist. Zudem darf ein Auftrag nicht so unterteilt werden, dass er den Vorschriften für den Oberschwellenbereich entgeht, sofern keine sachlichen Gründe vorliegen [8] § 13 Abs. 5.\n\n**Ergebnis:** Nein, die Gemeinde darf das Los über 100 000 Euro nicht im Wege der Direktvergabe vergeben. Es fehlt an einer Rechtsgrundlage, weil der kumulierte Auftragswert von 300 000 Euro den Oberschwellenbereich auslöst und das einzelne Los mit 100 000 Euro weder die Ausnahme des § 15 Abs. 4 (unter 80 000 Euro) noch die Grenze der Direktvergabe (unter 140 000 Euro, § 46 Abs. 2 Z 2) erfüllt.",
+  "seconds": 57.7,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Aufteilung Auftrag in Lose Schwellenwerte überschritten",
+    "direkte Vergabe Ausnahmen Auftragsvergabe Schwellenwert"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort entspricht der Lösung in der Sache und nennt keine falschen Beträge.",
+  "ok": true
+ },
+ {
+  "id": 23,
+  "category": "Frist",
+  "question": "Wie viele Tage müssen Firmen mindestens für ihr Angebot Zeit haben, wenn die Gemeinde Fahrzeuge um 180 000 Euro im offenen Verfahren ausschreibt?",
+  "gold": "20 Tage, denn der Auftrag liegt im Unterschwellenbereich (§ 76).",
+  "text": "## Angebotsfrist im offenen Verfahren (Unterschwellenbereich)\n\n**Einordnung des Auftrags:**\nDie Gemeinde ist nicht in Anhang III genannt. Bei einem Lieferauftrag über 180 000 Euro liegt dieser Betrag unter dem Oberschwellenwert von 216 000 Euro (§ 12 Abs. 1 Z 3), das Verfahren erfolgt daher im **Unterschwellenbereich**. Eine Direktvergabe ist nicht zulässig, da der Auftragswert die Grenze von 140 000 Euro erreicht bzw. übersteigt.[8] § 46 Abs. 2 Z 2\n\n**Angebotsfrist:**\nBeim offenen Verfahren im Unterschwellenbereich beträgt die vom öffentlichen Auftraggeber festzusetzende Angebotsfrist **mindestens 20 Tage**.[2] § 76 Abs. 1\n\nDie Angebotsfrist beginnt mit der erstmaligen Verfügbarkeit der Bekanntmachung.[2] § 76 Abs. 1\n\n**Verkürzung:**\nIn besonders begründeten Fällen, insbesondere aus Gründen der Dringlichkeit, kann der öffentliche Auftraggeber die reguläre Angebotsfrist verkürzen; die Gründe sind schriftlich festzuhalten.[6] § 77\n\n**Ergebnis:** Die Firmen müssen für ihr Angebot mindestens **20 Tage** Zeit haben.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen.*",
+  "seconds": 51.1,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Mindestfrist für Angebotsfrist offene Verfahren",
+    "KurzfristAngebotsfrist Voraussetzungen kurze Frist"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt korrekt die 20 Tage für den Unterschwellenbereich und die Zuordnung zur Gemeinde als nicht in Anhang III genannten Auftraggeber.",
+  "ok": true
+ },
+ {
+  "id": 24,
+  "category": "Frist",
+  "question": "Offenes Verfahren, Straßenbau um 7 Millionen Euro durch das Land: Mindestdauer der Angebotsfrist?",
+  "gold": "30 Tage, denn der Auftrag liegt im Oberschwellenbereich (§ 71).",
+  "text": "## Mindestdauer der Angebotsfrist\n\n**Schwellenbereich:** Der geschätzte Auftragswert von 7 Millionen Euro liegt über dem Schwellenwert für Bauaufträge von 5 404 000 Euro (§ 12 Abs. 1 Z 4 [6]). Das Verfahren ist daher als Verfahren im **Oberschwellenbereich** einzustufen; die Fristen des Unterschwellenbereichs gelten nicht.\n\n**Angebotsfrist:** Für das offene Verfahren im Oberschwellenbereich beträgt die vom öffentlichen Auftraggeber festzusetzende Frist für den Eingang der Angebote mindestens **30 Tage** [1] § 71 Abs. 1. Die Angebotsfrist beginnt mit dem Tag der Absendung der Bekanntmachung an das Amt für Veröffentlichungen [1] § 71 Abs. 8.\n\n**Verlängerung:** Ist die Ausschreibung nicht gemäß § 89 Abs. 1 elektronisch zur Verfügung zu stellen, verlängert sich die Angebotsfrist um fünf Tage (also auf mindestens 35 Tage) [1] § 71 Abs. 5. Sind Angebote nicht auf elektronischem Weg zu übermitteln, ergibt sich eine weitere Verlängerung um fünf Tage [1] § 71 Abs. 6. Kann ein Angebot nur nach einer Ortsbesichtigung erstellt werden, ist die Frist zusätzlich angemessen zu verlängern [1] § 71 Abs. 7.\n\n**Ergebnis:** Die Mindestdauer der Angebotsfrist im offenen Verfahren für dieses Straßenbauprojekt beträgt **30 Tage**.\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen.*",
+  "seconds": 38.7,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Mindestdauer Angebotsfrist offenes Verfahren",
+    "Frist für Eingang Angebote offene Vergabe",
+    "Kauforganisation Mindestfrist Angebote Schwelle"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt die korrekte Frist von 30 Tagen und die richtige Zuordnung zum Oberschwellenbereich.",
+  "ok": true
+ },
+ {
+  "id": 25,
+  "category": "Frist",
+  "question": "Ein Ministerium schreibt Büromaterial um 150 000 Euro im offenen Verfahren aus. Wie lang ist die Angebotsfrist mindestens?",
+  "gold": "30 Tage: Für Ministerien beginnt der Oberschwellenbereich bei 140 000 Euro (§§ 12, 71).",
+  "text": "## Angebotsfrist beim offenen Verfahren im Oberschwellenbereich\n\n**1. Einordnung des Auftrags**\n\nDas Ministerium ist ein in Anhang III genannter öffentlicher Auftraggeber (Nr. 13: Bundesministerium für Wirtschaft, Energie und Tourismus). Büromaterial stellt einen Lieferauftrag dar. Der geschätzte Auftragswert von 150 000 Euro erreicht den Schwellenwert von mindestens 140 000 Euro nach § 12 Abs. 1 Z 1 BVergG 2018. Das Verfahren liegt somit im **Oberschwellenbereich**.\n\n**2. Mindestangebotsfrist**\n\nBeim offenen Verfahren im Oberschwellenbereich beträgt die Angebotsfrist mindestens **30 Tage** [1] § 71 Abs. 1.\n\n**3. Mögliche Verlängerungen**\n\nZusätzlich kann sich die Frist um jeweils fünf Tage verlängern, wenn:\n- die Ausschreibungsunterlagen nicht gemäß § 89 Abs. 1 elektronisch zur Verfügung gestellt werden [1] § 71 Abs. 5, oder\n- Angebote nicht auf elektronischem Weg zu übermitteln sind [1] § 71 Abs. 6.\n\nOhne diese Voraussetzungen gilt die Mindestfrist von 30 Tagen.\n\n---\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil BVergG 2018).*",
+  "seconds": 36.4,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Angebotsfrist offene Verfahren mindestens Tage",
+    "Mindestfrist Vergabeangebote offene Verfahren Festlegungen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt korrekt die Mindestfrist von 30 Tagen für das offene Verfahren im Oberschwellenbereich und ordnet den Auftrag richtig ein.",
+  "ok": true
+ },
+ {
+  "id": 26,
+  "category": "Frist, gilt nicht",
+  "question": "Wie lange muss die Angebotsfrist im offenen Verfahren im Oberschwellenbereich mindestens sein, wenn die Angebote nicht elektronisch übermittelt werden?",
+  "gold": "35 Tage: 30 Tage, verlängert um fünf Tage (§ 71 Abs. 1 und 6).",
+  "text": "## Angebotsfrist im offenen Verfahren im Oberschwellenbereich ohne elektronische Übermittlung\n\nBeim offenen Verfahren im Oberschwellenbereich beträgt die festzusetzende Angebotsfrist grundsätzlich **mindestens 30 Tage** [1] § 71 Abs. 1.\n\nIst die Kommunikation zwischen öffentlichem Auftraggeber und Unternehmer nicht elektronisch, ist die Angebotsfrist gemäß [1] § 71 Abs. 6 um **fünf Tage zu verlängern**, falls Angebote nicht auf elektronischem Weg zu übermitteln sind. Diese Verlängerung ist auch hier verpflichtend, da die Ausnahme der einvernehmlichen Festlegung gemäß Abs. 3 erster Satz beim offenen Verfahren nicht greift.\n\n**Ergebnis:** Die Angebotsfrist beträgt in diesem Fall mindestens **35 Tage**.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (vgl. [5] § 243).",
+  "seconds": 34.8,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Angebotsfrist offene Verfahren Oberschwellenbereich Mindestfrist",
+    "Angebotsfrist verkürzung elektronische Übermittlung Angebote",
+    "Fristen Angebotsfrist Fristen Kalendersendungen Auftragsbekanntmachung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt die korrekte Frist von 35 Tagen mit der richtigen Begründung (30 Tage plus 5 Tage bei nicht elektronischer Übermittlung).",
+  "ok": true
+ },
+ {
+  "id": 27,
+  "category": "anderes Verfahren",
+  "question": "Die Reinigung unserer Schule kostet 165 000 Euro. Als Gemeinde dürfen wir da wohl nicht direkt vergeben, aber können wir einfach fünf Firmen ohne Bekanntmachung einladen?",
+  "gold": "Nein, das nicht offene Verfahren ohne vorherige Bekanntmachung gibt es nur bei Bauaufträgen (§ 43).",
+  "text": "## Reinigungsauftrag der Gemeinde – 165.000 Euro\n\n### Schwellenbereich\n\nDie Gemeinde ist kein in Anhang III genannter öffentlicher Auftraggeber. Für Liefer- und Dienstleistungsaufträge nicht in Anhang III genannt liegt der Oberschwellenbereich bei mindestens 216.000 Euro [6, § 12 Abs. 1 Z 3]. Bei 165.000 Euro ist dieser Betrag nicht erreicht, das Verfahren liegt somit im Unterschwellenbereich [6, § 12 Abs. 3].\n\n### Direktvergabe\n\nDie Direktvergabe ist für Dienstleistungsaufträge nur zulässig, wenn der geschätzte Auftragswert den Betrag von 140.000 Euro nicht erreicht [2, § 46 Abs. 2 Z 2]. 165.000 Euro erreichen diesen Betrag. Ergebnis: Die Direktvergabe ist nicht zulässig.\n\n### Nicht offenes Verfahren ohne vorherige Bekanntmachung (fünf Firmen einladen)\n\nDas nicht offene Verfahren ohne vorherige Bekanntmachung ist für Bauaufträge unter 2.000.000 Euro zulässig (§ 43), für Liefer- und Dienstleistungsaufträge dagegen nie. Da es sich hier um einen Dienstleistungsauftrag handelt, kann dieses Verfahren nicht gewählt werden.\n\n### Zulässige Verfahren\n\nIm Unterschwellenbereich sind Verfahren mit vorheriger Bekanntmachung vorzusehen: das offene Verfahren, das nicht offene Verfahren mit vorherige Bekanntmachung oder das Verhandlungsverfahren mit vorheriger Bekanntmachung. Bis zu ihrer eigenen Grenze kommt auch die Direktvergabe mit vorheriger Bekanntmachung in Betracht (§ 47); bei einem Dienstleistungsauftrag über 165.000 Euro ist diese jedoch ausgeschlossen, weil sie den Wert von 140.000 Euro erreicht bzw. übersteigt [4, § 47 Abs. 2 Z 1].\n\n**Ergebnis:** Das reine Einladen von fünf Firmen ohne Bekanntmachung ist als nicht offenes Verfahren ohne vorherige Bekanntmachung bei einem Dienstleistungsauftrag nicht zulässig. Die Gemeinde muss ein Verfahren mit vorheriger Bekanntmachung wählen. Ob ein Sonderfall für das Verhandlungsverfahren ohne vorherige Bekanntmachung vorliegt (etwa nach §§ 35 bis 37), ist aus dem geschilderten Sachverhalt nicht ersichtlich; die Frage nennt keinen solchen Umstand.\n\n---\n\n*Hinweis: Diese Antwort betrifft klassische öffentliche Auftraggeber (2. Teil BVergG 2018). Für Sektorenauftraggeber gelten eigene Bestimmungen.*",
+  "seconds": 65.9,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftragswert Schwellenwerte Dienstleistungen Reinigung Schulgebäude",
+    "vergabefreie Einladungen ohne Bekanntmachung Vergleichsangebote Bedingungen",
+    "direkte Vergabe unterhalb Schwellenwert Dienstleistungsaufträge Voraussetzungen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort stimmt mit der Lösung überein und nennt keine falschen Beträge oder Zuordnungen.",
+  "ok": true
+ },
+ {
+  "id": 28,
+  "category": "anderes Verfahren",
+  "question": "Die Gemeinde saniert das Freibad um 1,4 Millionen Euro. Kann sie fünf ihr bekannte Firmen ohne Bekanntmachung zum Angebot einladen?",
+  "gold": "Ja, bei Bauaufträgen unter 2 000 000 Euro ist das nicht offene Verfahren ohne vorherige Bekanntmachung zulässig, wenn genügend geeignete Unternehmer bekannt sind (§ 43).",
+  "text": "## Bauauftrag im Unterschwellenbereich – nicht offenes Verfahren ohne vorherige Bekanntmachung\n\n**Verfahrensart und Bereich:** Die Sanierung des Freibads ist ein Bauauftrag. Der geschätzte Auftragswert von 1 400 000 Euro liegt unter dem Schwellenwert von 5 404 000 Euro für Bauaufträge (§ 12 Abs. 1 Z 4), das Verfahren erfolgt somit im Unterschwellenbereich [6] § 12 Abs. 1 Z 4.\n\n**Zulässigkeit des Verfahrens:** Bauaufträge können im Unterschwellenbereich im nicht offenen Verfahren ohne vorherige Bekanntmachung vergeben werden, sofern zwei Voraussetzungen kumulativ erfüllt sind: erstens, dass dem öffentlichen Auftraggeber genügend geeignete Unternehmer bekannt sind, um einen freien und lauteren Wettbewerb sicherzustellen, und zweitens, dass der geschätzte Auftragswert 2 000 000 Euro nicht erreicht [3] § 43. Bei 1 400 000 Euro ist diese Wertgrenze erfüllt. Ob die fünf bekannten Firmen als „genügend geeignet“ gelten, hängt von den konkreten Umständen des Einzelfalls ab.\n\n**Anzahl der einzuladenden Unternehmer:** Beim nicht offenen Verfahren ohne vorherige Bekanntmachung darf die Anzahl der aufzufordernden Unternehmer drei nicht unterschreiten, sofern nicht sachliche Gründe für eine Unterschreitung vorliegen [4] § 122 Abs. 3. Fünf eingeladene Firmen liegen über dieser Mindestanzahl von drei und genügen daher.\n\n**Eignung:** Die Aufforderung zur Angebotsabgabe hat nur an geeignete Unternehmer zu erfolgen [4] § 122 Abs. 1. Zudem muss die Auswahl in nicht diskriminierender Weise erfolgen; nach Möglichkeit sind kleine und mittlere Unternehmer zu beteiligen [4] § 122 Abs. 2. Wie der VwGH klargestellt hat, erübrigt die Bekanntheit der Unternehmer als zuverlässig die Festlegung von Eignungskriterien: Nur wenn die Auftraggeberin die Mindestanforderungen bekanntgibt, die sie an die Eignung stellt, ist die Entscheidung, ein eingeladenes Unternehmen als geeignet anzusehen, transparent und nachprüfbar (LVwG 26.03.2019, LVwG-314-1/2019-R11).\n\n**Ergebnis:** Ja, die Gemeinde kann die fünf ihr bekannten Firmen ohne Bekanntmachung zum Angebot einladen, sofern diese als genügend geeignet gelten, um einen freien und lauteren Wettbewerb sicherzustellen, und die festgelegten Eignungskriterien transparent und nachprüfbar sind.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*\n\n**Direktvergabe:** Fällt der Auftrag unter das BVergG 2018, ist sie bei einem Auftragswert von 1 400 000 Euro vom Betrag her nicht zulässig (Bauauftrag: unter 200 000 Euro, § 46 Abs. 2 Z 1; Liefer- oder Dienstleistungsauftrag: unter 140 000 Euro, § 46 Abs. 2 Z 2).",
+  "seconds": 77.9,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Vergabe von Dienst- und Lieferaufträgen über dem Schwellenwert",
+    "Auftragswertberechnung bei Bauaufträgen ohne wiederkehrende Zahlungen",
+    "Vergabe unterhalb des Schwellewerts ohne Bekanntmachung",
+    "Nichtanwendbarkeit der Auftragsvergabe rules bei reinem Bauauftrag"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "nureiner": false
+   },
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort stimmt mit der Lösung überein: Sie bejaht die Zulässigkeit des nicht offenen Verfahrens ohne Bekanntmachung bei 1,4 Mio. Euro Bauauftrag (unter 2 Mio. Euro) und nennt die Bedingung genügend geeigneter bekannter Firmen, die auch in der Lösung enthalten ist; keine falschen Beträge oder Zuordnungen.",
+  "ok": true
+ },
+ {
+  "id": 29,
+  "category": "Ja oder Nein",
+  "question": "Dürfen wir als Stadt ein Grundstück um 400 000 Euro kaufen, ohne vorher auszuschreiben?",
+  "gold": "Ja, der Erwerb von Grundstücken ist vom BVergG 2018 ausgenommen (§ 9 Abs. 1 Z 10).",
+  "text": "Das BVergG 2018 gilt nicht für Verträge über den Erwerb von Grundstücken, ungeachtet deren Finanzierungsmodalitäten [6] § 9 Abs. 1 Z 10. Da der Kauf eines Grundstücks unter diese Ausnahme fällt, ist das BVergG 2018 für diesen Auftrag nicht anwendbar. Es braucht daher kein Vergabeverfahren durchgeführt werden, und die Betragsgrenzen sind ohne Bedeutung.\n\nErgebnis: Ja, die Stadt darf das Grundstück um 400 000 Euro direkt kaufen, ohne vorher auszuschreiben.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 41.6,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Direktvergabe ohne Ausschreibung Ausnahmen beim Grundstückserwerb",
+    "Auftragswert Schwellenwerte für Aufträge von Kommunen",
+    "Ausnahme von der Anwendung des Gesetzes Grundstücke Erwerb",
+    "Öffentliche Aufträge nicht auf Gebäude und Grundstücke anwendbar"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "grundstueck": false
+   },
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort entspricht der Lösung, da der Grundstückserwerb nach § 9 Abs. 1 Z 10 BVergG 2018 ausgenommen ist und die Betragsgrenzen irrelevant sind.",
+  "ok": true
+ },
+ {
+  "id": 30,
+  "category": "Ja oder Nein",
+  "question": "Kann die Gemeinde ihrer eigenen GmbH, die ihr zu 100 Prozent gehört und fast nur für sie arbeitet, die Grünpflege um 250 000 Euro ohne Ausschreibung übertragen?",
+  "gold": "Ja, unter den Voraussetzungen des § 10 Abs. 1 (Kontrolle, mehr als 80 Prozent der Tätigkeit für die Gemeinde, keine private Beteiligung) gilt das BVergG 2018 nicht.",
+  "text": "## Prüfung der Ausnahme nach § 10 Abs. 1 BVergG 2018\n\nBevor Betragsgrenzen geprüft werden, ist zunächst festzustellen, ob das BVergG 2018 für diesen Auftrag überhaupt gilt.\n\nNach § 10 Abs. 1 Z 1 BVergG 2018 gilt das Bundesgesetz nicht für Aufträge, die ein öffentlicher Auftraggeber durch einen Rechtsträger erbringen lässt, wenn drei Voraussetzungen **kumulativ** erfüllt sind:\n\n- **a) Kontrolle:** Die Gemeinde übt über ihre GmbH eine ähnliche Kontrolle wie über ihre eigenen Dienststellen aus – sie hält 100 % des Kapitals und kann sowohl die strategischen Ziele als auch die wesentlichen Entscheidungen allein bestimmen [1] § 10 Abs. 1 Z 1 lit. a.\n- **b) Tätigkeitsanteil:** Mehr als 80 % der Tätigkeiten der GmbH dienen der Ausführung von Aufgaben, mit denen sie von der Gemeinde betraut wurde – laut Sachverhalt arbeitet die GmbH „fast nur\" für die Gemeinde [1] § 10 Abs. 1 Z 1 lit. b. Ob die 80 %-Schwelle tatsächlich überschritten wird, ist anhand des durchschnittlichen Gesamtumsatzes der letzten drei Jahre zu ermitteln [1] § 10 Abs. 4.\n- **c) Keine direkte private Kapitalbeteiligung:** Bei einer 100-prozentigen Gemeineigentümerschaft besteht keine private Kapitalbeteiligung [1] § 10 Abs. 1 Z 1 lit. c.\n\n**Ergebnis:** Wenn der Anteil der Tätigkeiten für die Gemeinde mehr als 80 % beträgt (was bei einem „fast nur\"-Sachverhalt typischerweise der Fall ist), sind alle drei Voraussetzungen erfüllt und das BVergG 2018 findet auf diesen Auftrag keine Anwendung. Die Gemeinde kann den Auftrag dann ohne Ausschreibung an ihre eigene GmbH vergeben; die Betragsgrenze von 250 000 Euro ist in diesem Fall ohne Bedeutung.\n\nDer öffentliche Auftraggeber hat die für die Ausnahme maßgeblichen Gründe schriftlich festzuhalten [1] § 10 Abs. 6.\n\nHinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.\n\n**Direktvergabe:** Fällt der Auftrag unter das BVergG 2018, ist sie bei einem Auftragswert von 250 000 Euro vom Betrag her nicht zulässig (Bauauftrag: unter 200 000 Euro, § 46 Abs. 2 Z 1; Liefer- oder Dienstleistungsauftrag: unter 140 000 Euro, § 46 Abs. 2 Z 2; besondere Dienstleistung nach Anhang XVI: bis 200 000 Euro, § 151 Abs. 6).",
+  "seconds": 40.0,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Ausnahme kontrollierte Auftragnehmer Tochtergesellschaft Gemeinde",
+    "unmittelbare Kontrolle Auftraggeber Unternehmen öffentliche Aufsicht",
+    "Auftragswert Schwellenwert Aufträge unterhalb Schwellenwerte"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "tochter": true
+   },
+   "lean": null
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort bestätigt die Lösung (Ja, unter den Voraussetzungen des § 10 Abs. 1) und nennt alle drei Bedingungen der Ausnahme korrekt; Betragsgrenzen sind nicht falsch angegeben.",
+  "ok": true
+ }
+]
