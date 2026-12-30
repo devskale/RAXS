@@ -1,0 +1,245 @@
+{
+ "description": "Frische Probe für das Herauslesen der Angaben durch das kleine Modell (QMD/details.py) vom 30.12.2026, geschrieben nach der letzten Änderung daran und vor der ersten Messung. „gilt nicht“: ähnlich klingende Fälle, in denen die Regel nicht greifen darf. Nicht juristisch durchgesehen.",
+ "questions": [
+  {
+   "id": 1,
+   "category": "gemeinsam",
+   "question": "Unser Ort und der Nachbarort legen zusammen und bestellen einen gemeinsamen Schneepflug, jeder steuert 75 000 Euro bei. Dürfen wir direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, beim gemeinsamen Einkauf zählt der Gesamtwert von 150 000 Euro, über der Grenze von 140 000 Euro."
+  },
+  {
+   "id": 2,
+   "category": "gemeinsam",
+   "question": "Fünf Gemeinden lassen sich in einem einzigen Auftrag Müllsäcke liefern, pro Gemeinde macht das 25 000 Euro aus. Geht das ohne Ausschreibung?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, der Gesamtwert ist 125 000 Euro und liegt unter 140 000 Euro."
+  },
+  {
+   "id": 3,
+   "category": "gemeinsam, gilt nicht",
+   "question": "Drei Gemeinden kaufen für ihre Feuerwehren je ein Fahrzeug um 130 000 Euro, jede schließt ihren eigenen Vertrag ab. Darf jede direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, es sind getrennte Aufträge verschiedener Auftraggeber, jeder um 130 000 Euro und damit unter 140 000 Euro."
+  },
+  {
+   "id": 4,
+   "category": "gemeinsam, gilt nicht",
+   "question": "Die Gemeinde kauft für ihre drei Volksschulen Tablets, alles zusammen 135 000 Euro. Direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, der Auftragswert ist 135 000 Euro und liegt unter 140 000 Euro."
+  },
+  {
+   "id": 5,
+   "category": "laufende Kosten",
+   "question": "Die Parkautomaten kosten die Stadt 120 000 Euro, danach schickt der Lieferant fünf Jahre lang jedes Jahr eine Rechnung über 5 000 Euro für die Fernüberwachung. Direktvergabe?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, zusammen sind es 145 000 Euro, über der Grenze von 140 000 Euro."
+  },
+  {
+   "id": 6,
+   "category": "laufende Kosten",
+   "question": "Für ein Zutrittssystem zahlt die Gemeinde 90 000 Euro und dann vier Jahre lang 600 Euro im Monat für das Einspielen neuer Versionen. Kann sie das direkt beauftragen?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, zusammen sind es 118 800 Euro, unter der Grenze von 140 000 Euro."
+  },
+  {
+   "id": 7,
+   "category": "laufende Kosten",
+   "question": "Ein Röntgengerät für unser Gemeindespital kostet 139 000 Euro, die Überprüfung durch den Hersteller jedes Jahr 1 500 Euro. Direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Wird die Überprüfung mit beauftragt, nein: Schon mit einem Jahr sind es 140 500 Euro, über der Grenze von 140 000 Euro. Nur ohne sie läge der Wert mit 139 000 Euro darunter."
+  },
+  {
+   "id": 8,
+   "category": "laufende Kosten, gilt nicht",
+   "question": "Unsere Stadt zahlt für die alte Telefonanlage noch 9 000 Euro im Jahr. Nun möchte sie Schreibtische um 135 000 Euro anschaffen. Ist eine Direktvergabe erlaubt?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, die Schreibtische sind ein eigener Kauf um 135 000 Euro und liegen unter 140 000 Euro. Die Kosten der alten Telefonanlage zählen nicht dazu."
+  },
+  {
+   "id": 9,
+   "category": "zweiter Kauf",
+   "question": "Im Mai hat sich die Gemeinde Schulsessel um 80 000 Euro liefern lassen. Nun fehlen noch welche, das macht 75 000 Euro. Wieder direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Gehören die Käufe zusammen oder kehren sie regelmäßig wieder, nein: zusammen 155 000 Euro, über 140 000 Euro. Ist der zweite Kauf ein eigenes Vorhaben, ja."
+  },
+  {
+   "id": 10,
+   "category": "zweiter Kauf",
+   "question": "Heuer im März haben wir als Stadt schon Dienstfahrräder um 60 000 Euro genommen, jetzt sollen weitere um 50 000 Euro kommen. Direktvergabe möglich?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, auch zusammen sind es nur 110 000 Euro, unter 140 000 Euro."
+  },
+  {
+   "id": 11,
+   "category": "zweiter Kauf, gilt nicht",
+   "question": "Voriges Jahr ließ die Gemeinde das Dach des Amtshauses um 170 000 Euro decken. Heuer braucht sie ein Notstromaggregat um 100 000 Euro. Direkt kaufen?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, das Notstromaggregat ist ein eigenes Vorhaben um 100 000 Euro, unter 140 000 Euro."
+  },
+  {
+   "id": 12,
+   "category": "zweiter Kauf",
+   "question": "Die Stadt hat im Jänner Drucker um 130 000 Euro bezogen und möchte jetzt noch einmal Drucker um 20 000 Euro. Darf sie direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Gehören die Käufe zusammen oder kehren sie regelmäßig wieder, nein: zusammen 150 000 Euro, über 140 000 Euro. Ist der zweite Kauf ein eigenes Vorhaben, ja."
+  },
+  {
+   "id": 13,
+   "category": "Interessenkonflikt",
+   "question": "Die Tischlerei, die unsere Schulmöbel um 45 000 Euro machen soll, führt der Sohn der Vizebürgermeisterin. Dürfen wir als Gemeinde direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Vom Wert her ja. Der Auftraggeber muss aber Interessenkonflikte verhindern, aufdecken und beheben (§ 26)."
+  },
+  {
+   "id": 14,
+   "category": "Interessenkonflikt",
+   "question": "Unser Bauamtsleiter ist still an dem Planungsbüro beteiligt, das wir als Gemeinde um 60 000 Euro direkt beauftragen wollen. Worauf müssen wir achten?",
+   "section": "",
+   "values": [],
+   "answer": "Der Interessenkonflikt nach § 26: Der Auftraggeber muss ihn wirksam verhindern, aufdecken und beheben. Vom Wert her wäre die Direktvergabe zulässig (unter 140 000 Euro)."
+  },
+  {
+   "id": 15,
+   "category": "Interessenkonflikt",
+   "question": "Die Schwester einer Stadträtin leitet die Reinigungsfirma, die das Rathaus um 90 000 Euro putzen soll. Ist eine Direktvergabe möglich?",
+   "section": "",
+   "values": [],
+   "answer": "Vom Wert her ja, 90 000 Euro liegen unter 140 000 Euro. Der Auftraggeber muss aber Interessenkonflikte verhindern, aufdecken und beheben (§ 26)."
+  },
+  {
+   "id": 16,
+   "category": "Interessenkonflikt, gilt nicht",
+   "question": "Die Bürgermeisterin hat für die Gemeinde das Angebot der Firma Berger um 30 000 Euro für neue Computer unterschrieben. Ging das ohne Ausschreibung?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, 30 000 Euro liegen unter der Grenze von 140 000 Euro."
+  },
+  {
+   "id": 17,
+   "category": "Eintausch",
+   "question": "Der neue Radlader steht mit einem Listenpreis von 148 000 Euro im Angebot, für unseren alten rechnet uns der Händler 18 000 Euro an. Darf die Gemeinde direkt kaufen?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, es zählt der volle Preis von 148 000 Euro, über der Grenze von 140 000 Euro."
+  },
+  {
+   "id": 18,
+   "category": "Eintausch",
+   "question": "Für das neue Müllfahrzeug überweist die Gemeinde 100 000 Euro und überlässt dem Händler das alte, das noch 25 000 Euro wert ist. Direktvergabe?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, die gesamte Gegenleistung ist 125 000 Euro und liegt unter 140 000 Euro."
+  },
+  {
+   "id": 19,
+   "category": "Eintausch, gilt nicht",
+   "question": "Die Stadt hat ihren alten Bus um 20 000 Euro einem Sammler verkauft und bestellt nun einen neuen um 138 000 Euro. Direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, der Auftragswert ist 138 000 Euro und liegt unter 140 000 Euro. Der Verkauf ist kein Teil des Auftrags."
+  },
+  {
+   "id": 20,
+   "category": "Los",
+   "question": "Der neue Kindergarten kostet die Gemeinde alles in allem 4 Millionen Euro, die Fliesenlegerarbeiten darin 85 000 Euro. Kann sie die Fliesen direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, wenn die Fliesenlegerarbeiten ein eigenes Los sind: Der Bau liegt im Unterschwellenbereich, es zählt nur das einzelne Los (§ 14 Abs. 4), und 85 000 Euro liegen unter 200 000 Euro."
+  },
+  {
+   "id": 21,
+   "category": "Los",
+   "question": "Die Stadt errichtet ein Hallenbad um 12 Millionen Euro. Nur die Malerarbeiten um 150 000 Euro möchte sie direkt vergeben. Zulässig?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, wenn die Ausnahme für kleine Lose genutzt wird: Das Los liegt unter 1 Million Euro, und alle so vergebenen Lose machen zusammen höchstens 20 Prozent aus (§ 14 Abs. 3). Dann zählt nur das Los mit 150 000 Euro, unter 200 000 Euro."
+  },
+  {
+   "id": 22,
+   "category": "Los",
+   "question": "Die Stadt erneuert ihre Computerausstattung um insgesamt 500 000 Euro, ein Los davon sind Bildschirme um 90 000 Euro. Darf sie die Bildschirme direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, alle Lose zusammen erreichen den Schwellenwert von 216 000 Euro, und die Ausnahme für kleine Lose gilt nur unter 80 000 Euro."
+  },
+  {
+   "id": 23,
+   "category": "Stückpreis",
+   "question": "Eine Gemeinde möchte 60 Tablets, jedes kostet 700 Euro. Direkt kaufen?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, der Auftragswert ist 42 000 Euro und liegt unter 140 000 Euro."
+  },
+  {
+   "id": 24,
+   "category": "Stückpreis",
+   "question": "Die Stadt bestellt 25 Lastenräder, das Stück kommt auf 6 000 Euro. Geht das ohne Ausschreibung?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, der Auftragswert ist 150 000 Euro, über der Grenze von 140 000 Euro."
+  },
+  {
+   "id": 25,
+   "category": "unbefristet",
+   "question": "Für die Pflege der Parkanlagen stellt uns die Firma jeden Monat 2 800 Euro in Rechnung, ein Ende ist nicht vereinbart. Durfte die Stadt das direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, bei unbefristeten Dienstleistungen zählt das 48-fache Monatsentgelt, also 134 400 Euro, unter 140 000 Euro."
+  },
+  {
+   "id": 26,
+   "category": "anderer Betrag",
+   "question": "Die Stadt kauft Software um 120 000 Euro und verlangt vom Lieferanten eine Haftpflichtversicherung über 2 Millionen Euro. Ist eine Direktvergabe möglich?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, der Auftragswert ist 120 000 Euro und liegt unter 140 000 Euro. Die Versicherungssumme zählt nicht dazu."
+  },
+  {
+   "id": 27,
+   "category": "gemeinsam",
+   "question": "Mehrere Gemeinden kaufen gemeinsam Streusalz in einem Auftrag, auf jede kommen 40 000 Euro. Direktvergabe?",
+   "section": "",
+   "values": [],
+   "answer": "Das hängt von der Zahl der Gemeinden ab, die fehlt: Es zählt der Gesamtwert, bei drei Gemeinden 120 000 Euro (zulässig), ab vier 160 000 Euro (nicht zulässig, Grenze 140 000 Euro)."
+  },
+  {
+   "id": 28,
+   "category": "gewöhnlich",
+   "question": "Die Gemeinde lässt ein Stück Gemeindestraße um 195 000 Euro neu bauen. Direktvergabe zulässig?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, es ist ein Bauauftrag um 195 000 Euro, unter der Grenze von 200 000 Euro."
+  },
+  {
+   "id": 29,
+   "category": "gemeinsam",
+   "question": "Zwei Bundesministerien beschaffen miteinander eine Software in einem Auftrag, jedes trägt 80 000 Euro. Dürfen sie direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Nein, der Gesamtwert ist 160 000 Euro, über der Grenze von 140 000 Euro."
+  },
+  {
+   "id": 30,
+   "category": "Interessenkonflikt, gilt nicht",
+   "question": "Der Chef der Möbelfirma, die uns als Gemeinde um 48 000 Euro beliefern soll, heißt zufällig wie unser Bürgermeister, verwandt sind sie nicht. Direkt vergeben?",
+   "section": "",
+   "values": [],
+   "answer": "Ja, 48 000 Euro liegen unter der Grenze von 140 000 Euro. Ein Interessenkonflikt ist nicht erkennbar."
+  }
+ ]
+}
