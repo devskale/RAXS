@@ -9,6 +9,7 @@ import functools
 import itertools
 import re
 
+import details
 from amounts import UnreadableLaw, current, facts, first, former, regulation, regulations, resolve_references, section, thresholds_12, versions
 from period import IN_FORCE, period
 from words import WORDS, either
@@ -202,9 +203,44 @@ def bought_together(lower: str, values: list[float]) -> tuple[float, str] | None
     return (count * values[0], f"{count} × {euro(values[0])}, gemeinsamer Einkauf von {count} Auftraggebern in einem Auftrag") if count > 1 else (0, "")
 
 
+def by_role(question: str, *wanted: str) -> list[float]:
+    """The amounts with these roles, in this order, if the model read the question (details.py) and these are all its amounts. [] otherwise."""
+    roles = details.known(question).get("roles", [])
+    found = {role: amount for role, amount in roles}
+    return [found[w] for w in wanted] if len(roles) == len(wanted) and set(found) == set(wanted) and all(found.values()) else []
+
+
+def without(question: str, amount: float) -> str:
+    """The question in its normalised form without the first mention of this amount, for the rules that know one amount only."""
+    return normalised(question).replace(written(amount), "", 1)
+
+
+def value_by_role(question: str, general: str) -> tuple[float, str] | None:
+    """Contract value where only the roles of the amounts tell it, (0, "") if they show that it is open, None if they say nothing more than the words."""
+    lower = normalised(question).lower()
+    if share := by_role(question, "je_auftraggeber"):
+        count = details.known(question)["buyers"]
+        if count == 1:
+            return share[0], ""
+        named = {int(w) if w.isdigit() else SMALL.get(w) for w in re.findall(r"\w+", lower)}
+        if count < 1 or count > 2 and not {count, count - 1} & named:
+            return 0, ""  # the number is not in the question
+        return count * share[0], f"{count} × {euro(share[0])}, gemeinsamer Einkauf von {count} Auftraggebern in einem Auftrag ({general} Abs. 1)"
+    if found := by_role(question, "altes_stueck", "aufzahlung"):
+        return sum(found), f"{euro(found[1])} + {euro(found[0])}, das in Zahlung gegebene alte Stück ist Teil der Gegenleistung ({general} Abs. 1)"
+    if (found := by_role(question, "altes_stueck", "preis")) and found[1] > found[0]:
+        if not re.search(r"preis|\bkostet|\bliste\b", lower):
+            return 0, ""  # the price, or what is paid on top of the old thing
+        return found[1], f"voller Preis, ohne Abzug der {euro(found[0])} für das in Zahlung gegebene alte Stück ({general} Abs. 1)"
+    for role in ("frueher", "frueher_laufend"):
+        if (found := by_role(question, role, "preis")) and not details.known(question)["similar"] and not re.search(rf"{VAT}|\bbrutto\b", lower):
+            return found[1], f"nur die neue Anschaffung, ohne die {euro(found[0])} aus dem früheren Auftrag ({general} Abs. 1)"
+    return None
+
+
 def contract_value(question: str, services: bool | None, sectors: bool = False) -> tuple[float, str] | None:
     """Estimated contract value and how it was derived (§§ 13, 15, 16, for sectors §§ 186, 188, 189), or None if the question leaves it open."""
-    question = normalised(question)
+    asked, question = question, normalised(question)
     values = amounts_in(question)
     if not values or not all(values):  # "0 Euro" is no contract value, probably misread
         return None
@@ -217,15 +253,18 @@ def contract_value(question: str, services: bool | None, sectors: bool = False) 
     def source(for_goods: str, for_services: str) -> str:
         return f"{service} {for_services}" if services else f"{goods} {for_goods}" if services is False else f"{goods} {for_goods} bzw. {service} {for_services}"
 
+    if (read := value_by_role(asked, general)) is not None:
+        return read if read[0] else None
     lower = re.sub(r"\bim jahre? (?:19|20)\d\d", "", question.lower())
     if not lots_in(question) and (joint := bought_together(lower, values)) is not None:
         return (joint[0], f"{joint[1]} ({general} Abs. 1)") if joint[0] else None
     months = months_in(lower)
-    if period := re.search(r"monatlich|(?:im|pro|je)\s+monat|/\s*monat|jährlich|(?:im|pro|je)\s+jahr|/\s*jahr", lower):
-        yearly = "jahr" in period[0] or "jähr" in period[0]
+    running = running_cost(asked)
+    if (period := re.search(r"monatlich|(?:im|pro|je)\s+monat|/\s*monat|jährlich|(?:im|pro|je)\s+jahr|/\s*jahr", lower)) or running:
+        yearly = bool(period) and ("jahr" in period[0] or "jähr" in period[0])
         monthly = values[0] / (12 if yearly else 1)
         open_end = re.search(OPEN_END, lower)
-        if (months or open_end) and (running := running_cost(question)):
+        if (months or open_end) and running:
             once, cost, yearly, _ = running
             count = 48 if open_end else months
             return once + cost * count / (12 if yearly else 1), f"{euro(once)} einmalig + laufende Kosten für {count} Monate, je {euro(cost)} pro {'Jahr' if yearly else 'Monat'} ({general} Abs. 1{f' und {service} Abs. 2 Z 2' if open_end else ''})"
@@ -252,6 +291,8 @@ def contract_value(question: str, services: bool | None, sectors: bool = False) 
         return None  # a unit price without a quantity
     if len(values) == 1 and quantity_before_price(lower):
         return None  # "200 Laptops zu 1 500 Euro": the price of one or of all
+    if by_role(asked, "je_stueck"):
+        return None
     if len(values) == 2 and (net := re.search(r"\d\s*(?:euro|eur|€)\s+(?:netto|exkl\w*|ohne (?:ust|umsatzsteuer|mwst))", lower)):
         before = amounts_in(lower[:net.end()])
         return (before[-1], f"ohne Umsatzsteuer ({general} Abs. 1)") if before else None
@@ -502,7 +543,7 @@ def required_sections(question: str, sectors: bool | None = None, review: bool =
         names += ["§ 186", "§ 189", "§ 213"] if sectors else ["§ 13", "§ 16", "§ 46"]
     if conflict_of_interest(question) or re.search(r"\bbefangen|\binteressens?konflikt", question, re.I):
         names.append("§ 199" if sectors else "§ 26")
-    if re.search(r"\b(?:teil)?lose?[sn]?\b(?! (?:werden|geht))", question, re.I) and re.search(TOPIC, question, re.I):
+    if (single_lot(question) or re.search(r"\b(?:teil)?lose?[sn]?\b(?! (?:werden|geht))", question, re.I)) and re.search(TOPIC, question, re.I):
         by_kind = {"works": "§ 187", "supplies": "§ 188", "services": "§ 189"} if sectors else {"works": "§ 14", "supplies": "§ 15", "services": "§ 16"}
         names += [by_kind[k] for k in kinds or by_kind]
     if re.search(r"sektorentätigkeit|\b(?:gilt|gelten|ist|sind|als)\b.*sektorenauftraggeber", question, re.I) and not re.search(r"\bwert|schwell|auftragswert|\d\s*(?:euro|€)", question, re.I):
@@ -599,6 +640,9 @@ def earlier_note(question: str, sectors: bool | None = None) -> str:
 def bought_again(question: str) -> tuple[float, float, str] | None:
     """(value of the earlier purchase, value of the new one, question about the new one): "haben heuer Möbel um 90 000 Euro gekauft und wollen noch einmal welche um 90 000 Euro"."""
     text = normalised(question)
+    if found := by_role(question, "frueher", "preis"):
+        today = datetime.date.today()
+        return (*found, without(question, found[0])) if details.known(question)["similar"] and period(question) == (today, today) else None
     done = re.search(EARLIER, text, re.S | re.I)
     if not done or re.search(r"\boption|verlänger|erweiter|\blose?s?\b|tausch|in zahlung|insgesamt|zusammen|\b(?:je|pro|jeweils)\b|jährlich|monatlich", text, re.I):
         return None
@@ -641,6 +685,10 @@ def again_note(question: str, sectors: bool | None = None) -> str:
 def running_cost(question: str) -> tuple[float, float, bool, str] | None:
     """(price paid once, cost, is the cost per year?, question without the cost): "Software um 130 000 Euro, danach 20 000 Euro Wartung pro Jahr"."""
     text = normalised(question)
+    for role in ("pro_jahr", "pro_monat"):
+        if (found := by_role(question, "preis", role)) and re.search(r"(?:pro|je|im|jedes|per|/)\s*jahr|jährlich|\bp\. ?a\b" if role == "pro_jahr" else r"(?:pro|je|im|jeden|per|/)\s*monat|monatlich", text, re.I):
+            rest = re.sub(r"\b(?:pro|je|im|jedes|jeden)\s+(?:jahr|monat)\b|\bjährlich\w*|\bmonatlich\w*", "", without(question, found[1]), flags=re.I)
+            return found[0], found[1], role == "pro_jahr", rest
     if len(amounts_in(text)) != 2 or not re.search(r"\b\w*(?:wartung|support|pflege|service|betreuung|updates?|hosting|instandhaltung|lizenz)\w*", text, re.I):
         return None
     if re.search(r"\bseither|\bseitdem|\bbisher|\b(?:hat|habe|haben|hatten?)\b[^.?!]*\b(?:gekauft|vergeben|beauftragt|beschafft|bestellt|angeschafft|besorgt)\b", text, re.I):
@@ -691,6 +739,8 @@ OF = r"(?:des|der|dem|unser\w*|eine[sr]|einem|vom|von|zuständige\w*)"
 
 def conflict_of_interest(question: str) -> bool:
     """Would the contract go to a company of someone who decides on it, or of a relative? "die Firma des Bürgermeisters"."""
+    if details.known(question).get("close"):
+        return True
     company = r"\b(?:[\w-]*(?:firma|unternehmen|betrieb)s?|gmbh)"
     person = rf"(?:{OF}\s+){{1,2}}(?:(?:{RELATIVE})\s+(?:{OF}\s+){{1,2}})?{OFFICIAL}"
     return bool(re.search(rf"{company}\s+{person}|\b(?:{RELATIVE})\s+(?:{OF}\s+){{1,2}}{OFFICIAL}|\bgehört\s+{person}|{OFFICIAL}\s+(?:\w+\s+)?(?:beteiligt|verwandt)\b|\bverwandt\w*\s+(?:mit\s+)?{person}"
@@ -711,6 +761,8 @@ def single_lot(question: str) -> tuple[float, float] | None:
     """(value of everything, value of the one lot asked about): "Das Projekt kostet 1 Million Euro, das Los Möbel 70 000 Euro"."""
     text = normalised(question).lower()
     values = amounts_in(text)
+    if (found := by_role(question, "gesamtvorhaben", "teil")) and found[0] > found[1] and not lots_in(question) and not re.search(r"\boption|verlänger", text):
+        return found[0], found[1]
     if len(values) != 2 or min(values) == max(values) or lots_in(question) or not re.search(r"\blos\b", text) or re.search(r"\boption|verlänger|\bje\b", text):
         return None
     if not re.search(r"\bprojekt|vorhaben|\bgesamt|insgesamt|\bdavon\b|alle lose|\bneubau|\bumbau", text):

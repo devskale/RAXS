@@ -10,7 +10,7 @@ import re
 from concurrent.futures import ThreadPoolExecutor
 
 from amounts import current, section
-from ask import law_document
+from ask import law_document, read_amounts
 from gateway import chat
 from rules import conflict_of_interest, day_of, decide, euro, one_kind
 from words import either
@@ -117,15 +117,17 @@ def quick_answer(question: str, sectors: bool | None = None) -> dict | None:
         return None
     ask_activity = sectors is None and not re.search("sektor", question, re.I)
     try:
-        with ThreadPoolExecutor(3) as pool:
+        with ThreadPoolExecutor(4) as pool:
+            read = pool.submit(read_amounts, question)
             topic = pool.submit(classify, question, TOPIC_TASK, [ONLY.format(TOPICS[field][1]), MORE])
             plain = pool.submit(classify, question, PLAIN_TASK, PLAIN)
             activity = pool.submit(classify, question, ACTIVITY_TASK, ACTIVITIES) if ask_activity else None
             (more, sure), (special, sure_plain) = topic.result(), plain.result()
+            read.result()
             kind, sure_kind = activity.result() if activity else (None, 1.0)
     except (OSError, ValueError, KeyError, IndexError, TypeError):
         return None
-    if more or special or min(sure, sure_plain) < SURE:
+    if more or special or min(sure, sure_plain) < SURE or conflict_of_interest(question):  # the amounts and persons are known better now
         return None
     if sure_kind < SURE and len({r.get(field) for s in (False, True) for r in decide(question, s)}) != 1:
         return None  # unsure about the activity, and it would change the result

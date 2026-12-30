@@ -18,6 +18,7 @@ from pathlib import Path
 from amounts import current, documents as law_files, facts, former, former_text, resolve_references, thresholds_12
 import cases
 import claims
+import details
 import functools
 import land
 import lean
@@ -30,7 +31,7 @@ from glossary import matches
 from plan import plan
 from qmd_client import search
 from period import period
-from rules import again_note, area_note, as_text, contradiction, day_of, deadline_check, decide, direct_award_note, conflict_note, earlier_note, limits_text, one_kind, other_procedures_note, problem, required_sections, running_note, single_lot_note, verdict_beside_question
+from rules import TOPIC, again_note, amounts_in, area_note, as_text, contradiction, day_of, deadline_check, decide, direct_award_note, conflict_note, earlier_note, limits_text, one_kind, other_procedures_note, problem, required_sections, running_note, single_lot_note, verdict_beside_question
 
 PROMPT = """Beantworte die Frage nur anhand der Dokumente. Nenne die Quelle als [Nummer] mit § und Absatz.
 Die Nummer in eckigen Klammern zählt nur die Dokumente. Den Paragrafen nimm aus der Überschrift des Dokuments.
@@ -140,16 +141,24 @@ def contestable_decisions() -> dict:
     return {**entry, "body": f"Auszug, nur Z 15:\n{item[0]}"} if item else entry  # renumbered: better too long than missing
 
 
+def read_amounts(question: str) -> None:
+    """Lets the small model say what the amounts stand for; rules.py uses it from then on."""
+    if re.search(TOPIC, question, re.I):
+        details.learn(question, amounts_in(question))
+
+
 def retrieve_case(question: str, n: int = 5, sectors: bool | None = None, extra: int = 4) -> tuple[list[dict], str, dict]:
     """`retrieve` plus the provisions behind the legal questions a concrete case raises (plan.py), law only.
 
     Returns (documents, assumed scope: "", "public" or "sectors", plan). The plain search always comes first and stays complete.
     `lean` of the plan is what the program lean4austrianlaw decided (lean.py), None if it did not; `lean_failed` says it could not be reached.
     """
-    with ThreadPoolExecutor(3) as pool:
+    with ThreadPoolExecutor(4) as pool:
         unusual, proven = pool.submit(special.find, question), pool.submit(lean.find, question)
+        read = pool.submit(read_amounts, question)
         steps = plan(question)
         steps["special"], kind = unusual.result()
+        read.result()
         try:
             steps["lean"] = proven.result()
         except OSError as e:

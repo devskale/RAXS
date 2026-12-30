@@ -8,7 +8,7 @@ from test_rules import FrozenTestCase
 def sure(*, more=0, special=0, activity=5, p=1.0):
     """Stands in for the model: what it chooses for each of the three tasks."""
     choice = {quick.TOPIC_TASK: more, quick.PLAIN_TASK: special, quick.ACTIVITY_TASK: activity}
-    return mock.patch.object(quick, "classify", side_effect=lambda question, task, options: (choice[task], p))
+    return mock.patch.multiple(quick, read_amounts=lambda question: None, classify=mock.Mock(side_effect=lambda question, task, options: (choice[task], p)))
 
 
 class QuickTest(FrozenTestCase):
