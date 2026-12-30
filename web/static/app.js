@@ -171,7 +171,8 @@ async function ask(question, detailed = false) {
   $("reader").hidden = true;
   $("result").hidden = false;
   $("asked").textContent = question;
-  for (const id of ["answer", "sources", "steps"]) $(id).replaceChildren();
+  for (const id of ["answer", "steps"]) $(id).replaceChildren();
+  showSources();
   for (const id of ["check", "feedback", "steps", "decision"]) $(id).hidden = true;
   $("progress").textContent = "Passende Bestimmungen werden gesucht …";
   const handle = (e) => {
@@ -191,7 +192,8 @@ async function ask(question, detailed = false) {
       $("steps").append(el("li", {}, `${what} (${e.added.length ? "neu: " + e.added.map((a) => a.match(/^(§ \d+\w?|Anl\. \d+)|.*/)[0]).join(", ") : "nichts Neues"})`));
     } else if (e.type === "text") {
       text += e.text;
-      $("progress").textContent = "";
+      const busy = "Die Antwort wird geschrieben und geprüft …";  // the check runs on after the last word
+      if ($("progress").textContent !== busy) $("progress").textContent = busy;
       $("answer").replaceChildren(markdown(glue(text)));
     } else if (e.type === "rewrite") {
       text = "";
@@ -229,7 +231,7 @@ async function ask(question, detailed = false) {
     if (control.signal.aborted) return;
     $("progress").textContent = "";
     $("check").className = "warn";
-    $("check").textContent = `${error instanceof TypeError ? "Der Server ist nicht erreichbar." : error.message} Bitte noch einmal versuchen.`;
+    $("check").textContent = `${error instanceof TypeError ? "Der Server ist nicht erreichbar." : error.message}${/versuchen\.$/.test(error.message) ? "" : " Bitte noch einmal versuchen."}`;
     $("check").hidden = false;
   }
 }

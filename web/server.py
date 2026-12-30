@@ -222,6 +222,20 @@ def api_outline(law: Literal["bund", "land"] = "bund") -> dict:
     return core.state_outline() if law == "land" else core.outline()
 
 
+class Answer(StreamingResponse):
+    """Frees the slot as soon as the reader leaves. Otherwise the generator stays at its last `yield`, and three reloads block the website."""
+
+    def __init__(self, events):
+        super().__init__(events, media_type="application/x-ndjson")
+        self.events = events
+
+    async def __call__(self, scope, receive, send) -> None:
+        try:
+            await super().__call__(scope, receive, send)
+        finally:
+            self.events.close()
+
+
 @app.post("/api/ask")
 def api_ask(body: AskRequest):
     if not body.stream:
@@ -238,7 +252,7 @@ def api_ask(body: AskRequest):
         except Exception:  # noqa: BLE001 - the browser must learn that the answer broke off
             log.exception("answer failed")
             yield json.dumps({"type": "error", "message": "Suche oder Sprachmodell sind gerade nicht erreichbar."}) + "\n"
-    return StreamingResponse(events(), media_type="application/x-ndjson")
+    return Answer(events())
 
 
 @app.post("/api/feedback", status_code=204)

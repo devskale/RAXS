@@ -43,6 +43,10 @@ h2 { font-size: 1rem; }
 #asked { font-size: 1.3rem; line-height: 1.35; text-wrap: balance; overflow-wrap: anywhere; }
 #progress, #steps { color: var(--soft); }
 #progress:empty { display: none; }
+#progress::before { content: ""; display: inline-block; width: 1em; height: 1em; margin-right: .6em; vertical-align: -.15em; border: 2px solid var(--line); border-top-color: var(--accent); border-radius: 50%; animation: turn .8s linear infinite; }
+@keyframes turn { to { transform: rotate(1turn); } }
+@keyframes fade { 50% { opacity: .3; } }
+@media (prefers-reduced-motion: reduce) { #progress::before { animation: fade 2s ease-in-out infinite; } }
 #decision { background: var(--sheet); border: 1px solid var(--line); border-radius: 6px; padding: .9rem 1.1rem; margin-bottom: 1rem; }
 #decision p { margin: 0 0 .5rem; }
 #decision ul { margin: 0 0 .75rem; padding-left: 1.2rem; }
