@@ -371,5 +371,15 @@ class SecondCorrectionTest(FrozenTestCase):
         self.assertIn("Der Auftrag ist: Liefer- oder Dienstleistungsauftrag", text or "")
 
 
+class EveryMonthTest(FrozenTestCase):
+    def test_open_end_in_other_words(self):
+        value = lambda q: {r["value"] for r in decide(q)}  # noqa: E731
+        for end in ("ein Ende ist nicht vereinbart", "ein Enddatum wurde nicht festgelegt", "es gibt keine Laufzeit", "unbefristet"):
+            self.assertEqual(value(f"Für die Reinigung zahlt die Stadt jeden Monat 2 800 Euro, {end}. Direktvergabe?"), {134_400}, end)
+        self.assertEqual(value("Für die Reinigung zahlt die Stadt jeden Monat 2 800 Euro. Direktvergabe?"), set())  # not 2 800 Euro in all
+        self.assertEqual(value("Für die Reinigung zahlt die Stadt jedes Jahr 30 000 Euro, Vertrag auf drei Jahre. Direktvergabe?"), {90_000})
+        self.assertEqual(value("Unsere Gemeinde kauft jedes Jahr Streusalz um 80 000 Euro. Darf sie direkt vergeben?"), {80_000})
+
+
 if __name__ == "__main__":
     unittest.main()

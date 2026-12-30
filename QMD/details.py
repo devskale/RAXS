@@ -41,7 +41,7 @@ rollen: Ordne jeder Nummer genau eine Rolle zu:
 {roles}
 auftraggeber: Wie viele Auftraggeber (Gemeinden, Städte, Schulen …) kaufen zusammen in einem gemeinsamen Auftrag? Zähle den Fragesteller mit, wenn er zusammen mit anderen kauft („wir und zwei Nachbarorte“ = 3). 1, wenn nur einer kauft oder wenn mehrere getrennt voneinander kaufen. 0, wenn die Zahl fehlt.
 gleichartig: Nur wenn es einen früheren Kauf gibt: "ja", wenn jetzt wieder das Gleiche oder etwas Ähnliches oder Zubehör dazu gekauft wird, "nein", wenn es etwas ganz anderes ist (früher Bauarbeiten, jetzt Computer). Sonst "nein".
-nahestehend: Gehört die Firma, die den Auftrag bekommen soll, einem Menschen, der beim Auftraggeber mitentscheidet (zum Beispiel Bürgermeister, Gemeinderat, Amtsleiter), oder einem Angehörigen davon, wird sie von so jemandem geführt oder ist er daran beteiligt? Dann das Wort aus der Frage für diesen Menschen, sonst "". Eine Gemeinde, ein Land oder eine Firma ist kein Mensch.
+nahestehend: Gehört die Firma, die den Auftrag bekommen soll, einem Menschen, der beim Auftraggeber mitentscheidet (zum Beispiel Bürgermeister, Gemeinderat, Amtsleiter), oder einem Angehörigen davon, wird sie von so jemandem geführt oder ist er daran beteiligt? Dann das Wort aus der Frage für diesen Menschen, sonst "". Eine Gemeinde, ein Land oder eine Firma ist kein Mensch. Ein gleicher Name allein genügt nicht, und sagt die Frage, dass sie nicht verwandt sind, gilt das.
 
 Antworte als JSON: {{"rollen": {{{example}}}, "auftraggeber": 1, "gleichartig": "nein", "nahestehend": ""}}"""
 

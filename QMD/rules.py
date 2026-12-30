@@ -164,7 +164,8 @@ def traded_in(lower: str, values: list[float]) -> tuple[float, str] | None:
     return (0, "") if len(values) == 2 else None
 
 
-OPEN_END = r"unbefristet|unbestimmte\w* (?:zeit|dauer)|ohne (?:feste\w* |bestimmte\w* )?(?:vertragsdauer|laufzeit|befristung|enddatum|ablaufdatum|ende\b)|bis auf weiteres"
+OPEN_END = (r"unbefristet|unbestimmte\w* (?:zeit|dauer)|ohne (?:feste\w* |bestimmte\w* )?(?:vertragsdauer|laufzeit|befristung|enddatum|ablaufdatum|ende\b)|bis auf weiteres"
+            r"|\bkein(?:e[ns]?)? (?:ende\b|enddatum|laufzeit|befristung|vertragsdauer)|\b(?:ende|enddatum|laufzeit|vertragsdauer|dauer) (?:(?:ist|wurde|wird|steht|haben wir|noch) ){0,2}nicht (?:vereinbart|festgelegt|vorgesehen|bestimmt|fest\b)")
 
 
 def months_in(lower: str) -> int | None:
@@ -260,7 +261,8 @@ def contract_value(question: str, services: bool | None, sectors: bool = False) 
         return (joint[0], f"{joint[1]} ({general} Abs. 1)") if joint[0] else None
     months = months_in(lower)
     running = running_cost(asked)
-    if (period := re.search(r"monatlich|(?:im|pro|je)\s+monat|/\s*monat|jährlich|(?:im|pro|je)\s+jahr|/\s*jahr", lower)) or running:
+    each_year = r"|jedes\s+jahr" if months or re.search(OPEN_END, lower) else ""  # "kauft jedes Jahr Streusalz": one purchase a year, no contract over several
+    if (period := re.search(rf"monatlich|(?:im|pro|je|jeden)\s+monat|/\s*monat|jährlich|(?:im|pro|je)\s+jahr|/\s*jahr{each_year}", lower)) or running:
         yearly = bool(period) and ("jahr" in period[0] or "jähr" in period[0])
         monthly = values[0] / (12 if yearly else 1)
         open_end = re.search(OPEN_END, lower)
@@ -737,8 +739,16 @@ RELATIVE = r"(?:ehe)?(?:frau|mann)|gatt(?:e|in)|bruders?|schwester|sohn(?:e?s)?|
 OF = r"(?:des|der|dem|unser\w*|eine[sr]|einem|vom|von|zuständige\w*)"
 
 
+def denied_relation(question: str) -> bool:
+    """ "heißt zufällig wie unser Bürgermeister, verwandt sind sie nicht", and nothing else connects them."""
+    return bool(re.search(r"\bnicht\s+(?:[\wäöüß]+\s+){0,5}(?:verwandt|verschwägert)|\b(?:verwandt|verschwägert)\s+(?:sind|ist)\s+(?:[\wäöüß]+\s+){0,3}nicht\b", question, re.I)
+                and not re.search(r"\bbeteilig|\banteil|\bgehör|\bführt|\bleitet|\bverheiratet|\bbefreundet|\bmitglied|\bsitzt\b", question, re.I))
+
+
 def conflict_of_interest(question: str) -> bool:
     """Would the contract go to a company of someone who decides on it, or of a relative? "die Firma des Bürgermeisters"."""
+    if denied_relation(question):
+        return False
     if details.known(question).get("close"):
         return True
     company = r"\b(?:[\w-]*(?:firma|unternehmen|betrieb)s?|gmbh)"

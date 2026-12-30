@@ -75,6 +75,10 @@ class DetailsTest(FrozenTestCase):
         self.assertFalse(rules.conflict_of_interest(question))
         self.assertTrue(rules.conflict_of_interest(self.read(question, answer("preis", close="Amtsleiter"))))
         self.assertIn("§ 26", rules.required_sections(question))
+        question = "Der Chef der Möbelfirma, die uns als Gemeinde um 48 000 Euro beliefern soll, heißt zufällig wie unser Bürgermeister, verwandt sind sie nicht. Direkt vergeben?"
+        self.assertFalse(rules.conflict_of_interest(self.read(question, answer("preis", close="Bürgermeister"))))
+        self.assertFalse(rules.conflict_of_interest("Darf die Gemeinde die Firma Huber beauftragen? Der Chef ist nicht mit dem Bürgermeister verwandt."))
+        self.assertTrue(rules.conflict_of_interest("Darf die Gemeinde die Firma des Bürgermeisters beauftragen? Der Chef ist mit ihm nicht verwandt, sie gehört ihm."))
         question = "Eine Pflegeheim-GmbH gehört dem Land. Kann sie Betten um 200 000 Euro direkt kaufen?"
         for said in ("Land", "dem Land", "Bürgermeister"):  # an authority, or not in the question
             details.KNOWN.clear()

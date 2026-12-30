@@ -57,7 +57,7 @@ class QuickTest(FrozenTestCase):
         self.assertIn("zulässig", self.text("Darf die Gemeinde im Mai 2026 Laptops samt Zubehör um 90 000 Euro direkt vergeben?"))
 
     def test_no_model_no_quick_answer(self):
-        with mock.patch.object(quick, "classify", side_effect=OSError):
+        with mock.patch.object(quick, "read_amounts"), mock.patch.object(quick, "classify", side_effect=OSError):
             self.assertIsNone(quick.quick_answer("Darf eine Gemeinde im Mai 2026 Laptops um 90 000 Euro direkt vergeben?"))
 
     def test_both_orders_are_averaged(self):
