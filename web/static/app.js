@@ -116,7 +116,7 @@ addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("reader").hidd
 function showSources() {
   $("sources").previousElementSibling.hidden = !sources.length;
   $("sources").replaceChildren(...sources.map((s) => el("li", {}, s.section
-    ? el("button", { type: "button", onclick: (e) => open(s.section, null, e.currentTarget) },
+    ? el("button", { type: "button", className: (s.label || s.section).length > 8 ? "long" : "", onclick: (e) => open(s.section, null, e.currentTarget) },
       el("span", { className: "n" }, String(s.number)), el("span", {}, s.label || s.section),
       el("span", { className: "title" }, s.title, s.reviewed === false ? el("em", {}, " (nicht juristisch geprüft)") : s.older_wording?.length ? el("em", {}, " (ältere Fassung)") : s.in_force_until ? el("em", {}, ` (Fassung bis ${date(s.in_force_until)})`) : ""))
     : el("span", {}, `${s.number} Muster: ${s.title}`))));

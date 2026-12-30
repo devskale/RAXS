@@ -9,6 +9,7 @@ import functools
 import json
 import re
 import sys
+import textwrap
 from collections.abc import Iterator
 from pathlib import Path
 
@@ -213,7 +214,7 @@ def describe(hits: list[dict], day: datetime.date | None = None) -> list[dict]:
             result.append({"number": i, "section": f"{h['law']} {h['section']}", "title": h["title"], "applies_to": h["state"], "as_of": h["as_of"], "ris_url": h["ris_url"]})
             continue
         if h.get("case"):
-            result.append({"number": i, "section": h["case"], "label": h["file"], "title": " ".join(h["body"].split())[:90] + " …", "applies_to": "all", "as_of": h["date"],
+            result.append({"number": i, "section": h["case"], "label": h["file"], "title": textwrap.shorten(h["body"], 92, placeholder=" …"), "applies_to": "all", "as_of": h["date"],
                            "ris_url": h["ris_url"], "older_wording": h["changed"]})
             continue
         if h.get("reading"):

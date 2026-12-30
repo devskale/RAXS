@@ -64,6 +64,7 @@ h2 { font-size: 1rem; }
 #sources { list-style: none; margin: 0; padding: 0; }
 #sources li { border-top: 1px solid var(--line); }
 #sources button { width: 100%; border: 0; border-radius: 0; padding-inline: 0; display: grid; grid-template-columns: 1.75rem 4.5rem 1fr; text-align: left; }
+#sources .long span:not(.n) { grid-column: 2 / -1; overflow-wrap: anywhere; }
 #sources button:hover span:last-child { text-decoration: underline; }
 #sources li > span { display: block; padding-block: .6rem; }
 #sources .n { color: var(--soft); }
