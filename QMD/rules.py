@@ -127,9 +127,12 @@ def quantity_before_price(lower: str) -> bool:
     return False
 
 
+EARLIER = r"\b(?:hat|habe|haben|hatten?)\b[^.?!]*?\d euro\b[^.?!]*?\b(?:gekauft|vergeben|beauftragt|beschafft|bestellt|angeschafft)\b(?P<rest>.*)"
+
+
 def adds_to_earlier(question: str) -> str:
     """The part about the earlier purchase, "" if there is none. "hat Laptops um 135 000 Euro gekauft und will jetzt noch Zubehör": the only amount belongs to the earlier purchase, the new one has none."""
-    done = re.search(r"\b(?:hat|habe|haben|hatten?)\b[^.?!]*?\d euro\b[^.?!]*?\b(?:gekauft|vergeben|beauftragt|beschafft|bestellt|angeschafft)\b(?P<rest>.*)", normalised(question).lower(), re.S)
+    done = re.search(EARLIER, normalised(question).lower(), re.S)
     if not done or amounts_in(done["rest"]):
         return ""
     new = (re.search(r"\b(?:brauch|benötig)\w*\b.*\b(?:jetzt|nun|noch|dazu|weitere\w*|zusätzlich\w*)\b|\b(?:jetzt|nun|noch|dazu)\b.*\b(?:brauch|benötig)\w*"
@@ -485,6 +488,9 @@ def required_sections(question: str, sectors: bool | None = None, review: bool =
         names.append("§ 213" if sectors else "§ 46")
     if adds_to_earlier(question) and re.search(TOPIC, question, re.I):
         names += ["§ 186", "§ 213"] if sectors else ["§ 13", "§ 46"]
+    if again_note(question, sectors):
+        by_kind = {"supplies": "§ 188", "services": "§ 189"} if sectors else {"supplies": "§ 15", "services": "§ 16"}
+        names += ["§ 186" if sectors else "§ 13", *(by_kind[k] for k in kinds or by_kind if k in by_kind), "§ 213" if sectors else "§ 46"]
     if running_note(question, sectors):
         names += ["§ 186", "§ 189", "§ 213"] if sectors else ["§ 13", "§ 16", "§ 46"]
     if conflict_of_interest(question) or re.search(r"\bbefangen|\binteressens?konflikt", question, re.I):
@@ -561,6 +567,48 @@ def earlier_note(question: str, sectors: bool | None = None) -> str:
         return ""
     return ("Der Betrag in der Frage gehört zum früheren Kauf. Der Wert des neuen Kaufs ist nicht genannt: Nimm keinen an und sage, dass er fehlt. "
             f"Das Ergebnis ist weder ein klares Ja noch ein klares Nein, es hängt vom Gesamtwert ab ({'§ 186' if sectors else '§ 13'} Abs. 1, keine Umgehung durch Aufteilung: Abs. 5).\n" + "\n".join(lines))
+
+
+def bought_again(question: str) -> tuple[float, float, str] | None:
+    """(value of the earlier purchase, value of the new one, question about the new one): "haben heuer Möbel um 90 000 Euro gekauft und wollen noch einmal welche um 90 000 Euro"."""
+    text = normalised(question)
+    done = re.search(EARLIER, text, re.S | re.I)
+    if not done or re.search(r"\boption|verlänger|erweiter|\blose?s?\b|tausch|in zahlung|insgesamt|zusammen|\b(?:je|pro|jeweils)\b|jährlich|monatlich", text, re.I):
+        return None
+    before, rest = text[:done.start("rest")], done["rest"]
+    old, new = amounts_in(before), amounts_in(rest)
+    if len(old) != 1 or len(new) != 1 or not old[0] or not new[0] or not re.search(r"\b(?:noch|noch ?mals?|wieder|erneut|jetzt|nun|weitere\w*|dazu|dieselb\w*|zusätzlich\w*|nach(?:kauf|bestell)\w*)\b", rest, re.I):
+        return None
+    before = re.sub(r"\d+(?:,\d+)? euro\b|\b(?:heuer|dieses jahr|in diesem jahr)\b", "", before, flags=re.I)
+    if period(before + rest) != period(rest):
+        return None  # the date belongs to the earlier purchase, the new one follows the law of today
+    return old[0], new[0], before + rest
+
+
+def again_note(question: str, sectors: bool | None = None) -> str:
+    """The limit for a second purchase: once if both count together, once if the new one stands alone."""
+    found = bought_again(question)
+    if not found or not re.search(TOPIC, question, re.I):
+        return ""
+    old, new, alone = found
+    sectors = bool(re.search("sektor", question, re.I)) if sectors is None else sectors
+    general, goods, service = ("§ 186", "§ 188", "§ 189") if sectors else ("§ 13", "§ 15", "§ 16")
+    kinds = [k for k, pattern in KINDS.items() if re.search(pattern, question, re.I)]
+    again = f"{service} Abs. 3" if kinds == ["services"] else f"{goods} Abs. 2" if kinds == ["supplies"] else f"{goods} Abs. 2 bzw. {service} Abs. 3"
+    lines, differs = [], False
+    for one, both in zip(decide(alone, sectors), decide(alone.replace(written(new), written(old + new), 1), sectors)):
+        works = one["contract"] == LABELS["works"]
+        differs |= one["direct_award"] != both["direct_award"]
+        lines.append(f"- {one['contract']}{', ' + one['condition'] if one['condition'] else ''}, Grenze {'bis' if 'Anhang XVI' in one['contract'] else 'unter'} {euro(one['direct_limit'])} ({one['direct_source']}): "
+                     f"Gehören beide Käufe zum selben Vorhaben ({general} Abs. 1){'' if works else f' oder kehren solche Aufträge regelmäßig wieder ({again}: alle entsprechenden Aufträge von zwölf Monaten oder eines Haushaltsjahres)'}, "
+                     f"zählen sie zusammen: {euro(old)} + {euro(new)} = {euro(old + new)}, Direktvergabe {'zulässig' if both['direct_award'] else 'nicht zulässig'}. "
+                     f"Ist der neue Kauf ein eigenes Vorhaben{'' if works else ' und nicht regelmäßig wiederkehrend'}, zählt nur sein Wert: {euro(new)}, Direktvergabe {'zulässig' if one['direct_award'] else 'nicht zulässig'}.")
+    if not lines:
+        return ""
+    return (f"Die Frage nennt einen früheren Kauf um {euro(old)} und einen neuen um {euro(new)}. "
+            + ("Ob sie zusammengehören, sagt die Frage nicht: Nimm weder das eine noch das andere an, auch nicht wegen derselben Ware im selben Jahr. Nenne im Ergebnis beide Fälle: „Nein, wenn …; ja, wenn …“. " if differs else "")
+            + f"Der frühere Kauf ist abgeschlossen: "
+            f"Behandle die Käufe nicht als Lose einer gemeinsamen Vergabe. Eine Aufteilung, um unter der Grenze zu bleiben, wäre eine verbotene Umgehung ({general} Abs. 5).\n" + "\n".join(lines))
 
 
 def running_cost(question: str) -> tuple[float, float, bool, str] | None:

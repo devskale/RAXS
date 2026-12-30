@@ -66,6 +66,23 @@ class RulesTest(FrozenTestCase):
         for question in ("Software um 20 000 Euro pro Jahr und Wartung um 5 000 Euro pro Jahr.", "Möbel um 90 000 Euro.", "Wartung um 20 000 Euro pro Jahr."):
             self.assertEqual(note(question), "", question)
 
+    def test_second_purchase(self):
+        question = "Wir haben als Gemeinde heuer schon Büromöbel um 90 000 Euro gekauft und wollen {} noch einmal dieselben um {} Euro. Direkt vergeben?"
+        note = rules.again_note(question.format("im Mai 2026", "90 000"))
+        self.assertIn("90 000 Euro + 90 000 Euro = 180 000 Euro, Direktvergabe nicht zulässig", note)
+        self.assertIn("zählt nur sein Wert: 90 000 Euro, Direktvergabe zulässig", note)
+        self.assertIn("§ 15 Abs. 2", note)
+        self.assertIn("„Nein, wenn …; ja, wenn …“", note)
+        self.assertIn("= 120 000 Euro, Direktvergabe zulässig", rules.again_note(question.format("im Mai 2026", "30 000")))
+        self.assertNotIn("Nein, wenn", rules.again_note(question.format("im Mai 2026", "30 000")))
+        self.assertLessEqual({"§ 13", "§ 15", "§ 46"}, set(required_sections(question.format("im Mai 2026", "90 000"))))
+        works = rules.again_note("Die Stadt hat den Umbau der Schule um 150 000 Euro vergeben und will im Mai 2026 noch weitere Bauarbeiten um 80 000 Euro direkt vergeben. Geht das?")
+        self.assertIn("= 230 000 Euro, Direktvergabe nicht zulässig", works)
+        self.assertNotIn("regelmäßig", works)
+        for other in ("Die Stadt hat Möbel um 90 000 Euro gekauft. War die Direktvergabe zulässig?", "Die Stadt hat im Februar 2025 Möbel um 90 000 Euro gekauft und will jetzt weitere um 90 000 Euro. Direktvergabe?",
+                      "Die Stadt hat einen Vertrag um 90 000 Euro vergeben und will ihn jetzt um 20 000 Euro erweitern. Direktvergabe?"):
+            self.assertEqual(rules.again_note(other), "", other)
+
     def test_other_procedures(self):
         note = rules.other_procedures_note
         for question in ("Darf die Stadt im Mai 2026 Möbel um 180 000 Euro direkt vergeben?", "Wir haben im Mai 2026 Möbel um 90 000 Euro gekauft und wollen jetzt noch weitere um 60 000 Euro. Direktvergabe?"):

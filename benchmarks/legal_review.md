@@ -2,7 +2,7 @@
 
 Stand: 29. Dezember 2026, Gesetzesstand: 10. Dezember 2026.
 
-Zweiundzwanzig Fragen brauchen ein juristisches Urteil, am dringendsten die Fragen 1 bis 4, 9 bis 11, 21 und 22: An ihnen hängen Regeln im Code oder viele andere Antworten. RAXS beantwortet Vergabefragen aus dem Gesetzestext und aus Rechtssätzen. Seine Antworten werden an Musterlösungen gemessen, die noch kein Jurist geprüft hat.
+Dreiundzwanzig Fragen brauchen ein juristisches Urteil, am dringendsten die Fragen 1 bis 4, 9 bis 11 und 21 bis 23: An ihnen hängen Regeln im Code oder viele andere Antworten. RAXS beantwortet Vergabefragen aus dem Gesetzestext und aus Rechtssätzen. Seine Antworten werden an Musterlösungen gemessen, die noch kein Jurist geprüft hat.
 
 | Nr. | Testfrage | Thema | Zu klären | Ergebnis |
 | --- | --- | --- | --- | --- |
@@ -28,6 +28,7 @@ Zweiundzwanzig Fragen brauchen ein juristisches Urteil, am dringendsten die Frag
 | 20 | keine | Zu alter Nachweis im Angebot | Welche Ansicht trägt? | offen |
 | 21 | quick 97 | Altes Gerät in Zahlung gegeben | Zählt sein Wert zum geschätzten Auftragswert? | offen |
 | 22 | quick 44 | Mehrere Gemeinden kaufen gemeinsam ein | Zählt der Gesamtwert oder der Anteil jeder Gemeinde? | offen |
+| 23 | quick 29 | Dieselbe Ware im selben Jahr noch einmal kaufen | Wann zählen beide Käufe zusammen? | offen |
 
 ## Strittige Musterlösungen
 
@@ -228,3 +229,12 @@ Diese Musterlösungen sind nur am Gesetzestext geprüft. Drei davon (9 bis 11) w
 - **RAXS:** Rechnet seit 29. Dezember 2026 per Regel genauso (`bought_together` in `QMD/rules.py`) und gibt das Ergebnis dem Sprachmodell als verbindlich vor.
 - **Zu klären:** § 13 Abs. 1 stellt auf den Gesamtwert ab, der „vom öffentlichen Auftraggeber voraussichtlich zu zahlen ist“, Abs. 4 nur auf Organisationseinheiten desselben Auftraggebers. Zählt beim gemeinsamen Einkauf mehrerer Auftraggeber die Summe, und gilt das auch, wenn jede Gemeinde ihren eigenen Vertrag schließt?
 - **Quellen:** [§ 13](https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40206714/NOR40206714.html), [§ 46](https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40276048/NOR40276048.html)
+
+### 23. Zweiter Kauf im selben Jahr
+
+**Frage:** Wir haben als Gemeinde heuer schon Büromöbel um 90 000 Euro gekauft und wollen jetzt noch einmal dieselben um 90 000 Euro. Direkt vergeben?
+
+- **Musterlösung:** Gehören die Käufe zusammen oder sind sie regelmäßig wiederkehrend, sind die Werte zusammenzurechnen. Das sind 180 000 Euro, über der Grenze von 140 000 Euro.
+- **RAXS:** Nennt seit 30. Dezember 2026 per Regel beide Fälle (`again_note` in `QMD/rules.py`) und behandelt die Käufe nicht als Lose einer gemeinsamen Vergabe.
+- **Zu klären:** Ab wann sind Käufe „regelmäßig wiederkehrend“ (§ 15 Abs. 2), genügt schon der zweite im selben Jahr? Und stimmt es, dass § 15 Abs. 5 (Wert des einzelnen Loses) für einen bereits abgeschlossenen früheren Kauf nicht gilt?
+- **Quellen:** [§ 13](https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40206714/NOR40206714.html), [§ 15](https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40276039/NOR40276039.html), [§ 46](https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40276048/NOR40276048.html)
