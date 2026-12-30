@@ -112,6 +112,26 @@ class RulesTest(FrozenTestCase):
                       "Die Stadt hat einen Vertrag um 90 000 Euro vergeben und will ihn jetzt um 20 000 Euro erweitern. Direktvergabe?"):
             self.assertEqual(rules.again_note(other), "", other)
 
+    def test_contract_became_dearer_after_the_award(self):
+        question = "Unsere Bauleistung war um 180 000 Euro direkt vergeben, jetzt kostet sie wegen Mehrarbeiten {} Euro. War die Direktvergabe trotzdem zulässig?"
+        note = rules.extra_note(question.format("260 000"))
+        for part in ("nicht der spätere Preis", "§ 13 Abs. 3", "Mehrpreis 80 000 Euro, das sind 44 %", "15 %, hier 27 000 Euro (§ 365 Abs. 3 Z 1): überschritten"):
+            self.assertIn(part, note)
+        self.assertIn("15 %, hier 27 000 Euro (§ 365 Abs. 3 Z 1): eingehalten", rules.extra_note(question.format("207 000")))
+        self.assertIn("überschritten", rules.extra_note(question.format("207 001")))
+        self.assertLessEqual({"§ 13", "§ 46", "§ 365"}, set(required_sections(question.format("260 000"))))
+        for added in ("Wir haben einen Bauauftrag um 180 000 Euro direkt vergeben. Dürfen wir jetzt Mehrarbeiten um 80 000 Euro einfach dazu beauftragen?",
+                      "Direktvergabe um 180 000 Euro an den Baumeister, dann kamen Nachträge um 80 000 Euro dazu. Erlaubt?"):
+            self.assertIn("kostet mit den Änderungen 260 000 Euro", rules.extra_note(added), added)
+            self.assertEqual((decide(added), rules.again_note(added)), ([], ""), added)
+        self.assertIn("10 %, hier 9 000 Euro", rules.extra_note("Die Stadt hat einen Reinigungsvertrag um 90 000 Euro vergeben und will ihn jetzt um 20 000 Euro erweitern. Direktvergabe?"))
+        self.assertIn("Schon der vergebene Preis", rules.extra_note("Der Bauauftrag wurde um 220 000 Euro direkt vergeben, am Ende waren es 260 000 Euro. War das zulässig?"))
+        for other in ("Der Bauauftrag wurde nach einem offenen Verfahren um 3 Millionen Euro vergeben, wegen Mehrarbeiten kostet er jetzt 4 Millionen Euro. Zulässig?",
+                      "Ein Bauauftrag wurde auf 190 000 Euro geschätzt, das Angebot kommt mit 215 000 Euro herein. Darf die Gemeinde trotzdem direkt vergeben?",
+                      "Wir haben Möbel um 90 000 Euro gekauft und wollen jetzt noch weitere um 60 000 Euro. Direktvergabe?",
+                      "Wir haben die Planung um 60 000 Euro direkt vergeben und wollen jetzt die Bauarbeiten um 150 000 Euro direkt vergeben. Geht das?"):
+            self.assertEqual(rules.extra_note(other), "", other)
+
     def test_other_procedures(self):
         note = rules.other_procedures_note
         for question in ("Darf die Stadt im Mai 2026 Möbel um 180 000 Euro direkt vergeben?", "Wir haben im Mai 2026 Möbel um 90 000 Euro gekauft und wollen jetzt noch weitere um 60 000 Euro. Direktvergabe?"):

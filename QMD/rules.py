@@ -247,6 +247,8 @@ def contract_value(question: str, services: bool | None, sectors: bool = False) 
         return None
     if re.search(r"\b(?:unter|weniger als|mehr als)\s+\d[\d,]* Euro", question, re.I):
         return None  # only a bound ("über 150 000 Euro" also means "worth", so it counts)
+    if cost_more(asked):
+        return None  # the estimate before the award counts, not the later price: extra_note
     if adds_to_earlier(question):
         return None  # both may count together (§ 13), and the value of the new purchase is unknown
     general, goods, service = ("§ 186", "§ 188", "§ 189") if sectors else ("§ 13", "§ 15", "§ 16")
@@ -534,6 +536,8 @@ def required_sections(question: str, sectors: bool | None = None, review: bool =
         names.append("§ 213" if sectors else "§ 46")
     if adds_to_earlier(question) and re.search(TOPIC, question, re.I):
         names += ["§ 186", "§ 213"] if sectors else ["§ 13", "§ 46"]
+    if extra_note(question, sectors):
+        names += ["§ 186", "§ 213", "§ 365"] if sectors else ["§ 13", "§ 46", "§ 365"]
     if again_note(question, sectors):
         by_kind = {"supplies": "§ 188", "services": "§ 189"} if sectors else {"supplies": "§ 15", "services": "§ 16"}
         names += ["§ 186" if sectors else "§ 13", *(by_kind[k] for k in kinds or by_kind if k in by_kind), "§ 213" if sectors else "§ 46"]
@@ -642,6 +646,8 @@ def earlier_note(question: str, sectors: bool | None = None) -> str:
 def bought_again(question: str) -> tuple[float, float, str] | None:
     """(value of the earlier purchase, value of the new one, question about the new one): "haben heuer Möbel um 90 000 Euro gekauft und wollen noch einmal welche um 90 000 Euro"."""
     text = normalised(question)
+    if cost_more(question):
+        return None
     if found := by_role(question, "frueher", "preis"):
         today = datetime.date.today()
         return (*found, without(question, found[0])) if details.known(question)["similar"] and period(question) == (today, today) else None
@@ -682,6 +688,64 @@ def again_note(question: str, sectors: bool | None = None) -> str:
             + ("Ob sie zusammengehören, sagt die Frage nicht: Nimm weder das eine noch das andere an, auch nicht wegen derselben Ware im selben Jahr. Nenne im Ergebnis beide Fälle: „Nein, wenn …; ja, wenn …“. " if differs else "")
             + f"Der frühere Kauf ist abgeschlossen: "
             f"Behandle die Käufe nicht als Lose einer gemeinsamen Vergabe. Eine Aufteilung, um unter der Grenze zu bleiben, wäre eine verbotene Umgehung ({general} Abs. 5).\n" + "\n".join(lines))
+
+
+AWARDED = r"\bdirekt\w*\b[^.?!]{0,40}\b(?:vergeben|beauftragt)\b|\bdirektvergabe\b[^.?!]{0,25}\d euro|(?:vertrag|auftrag)\w*\b[^.?!]{0,60}\d euro\b[^.?!]{0,20}\b(?:vergeben|abgeschlossen|geschlossen|beauftragt)\b"
+EXTRA = r"\bmehr(?:arbeit|leistung|aufwand)\w*|\b(?:zusatz|nachtrags?)(?:arbeit|leistung|auftr[aä]g|kosten)\w*|\bnachtr[aä]g(?:e[ns]?|s)?\b|\bzusätzliche\w* (?:arbeit|leistung)\w*"
+FINAL = (r"\bmehrkosten|\b(?:schluss|end)(?:ab)?rechnung|\bam (?:ende|schluss)\b|\bwurden (?:daraus|es)\b|\bteurer\b|\bgestiegen\b"
+         r"|\b(?:kostet|kosten|macht|beträgt|betragen)\b[^.?!]{0,30}\b(?:jetzt|nun|inzwischen|mittlerweile|doch)\b|\b(?:jetzt|nun|inzwischen|mittlerweile)\b[^.?!]{0,15}\b(?:kostet|kosten|macht|beträgt|betragen)\b")
+
+
+def cost_more(question: str) -> tuple[float, float, str] | None:
+    """(price at the award, price now, question without the later amount): "um 180 000 Euro direkt vergeben, jetzt kostet sie wegen Mehrarbeiten 260 000 Euro". An estimate or an offer before the award is another case."""
+    text = normalised(question)
+    lower, values = text.lower(), amounts_in(text)
+    if len(values) != 2 or not all(values) or re.search(r"\boption|verlänger|\blose?s?\b|tausch|in zahlung|\b(?:je|pro|jeweils)\b|jährlich|monatlich|\bangebot\w*|\bgeschätzt|\bschätzung", lower):
+        return None
+    second = lower.rfind(written(values[1]).lower())
+    before, rest = lower[:second], lower[lower.find(" euro") + 5:]
+    if second < 0 or not re.search(AWARDED, lower[:second]):
+        return None
+    alone = text[:second] + text[second + len(written(values[1])):]
+    widened = re.search(r"\bum\s*$", before) and re.search(rf"{EXTRA}|\berweiter\w*|\baufstock\w*", rest) and not re.search(r"\bauf\s*$", before)
+    if widened:
+        return values[0], values[0] + values[1], alone
+    return (values[0], values[1], alone) if values[1] > values[0] and re.search(f"{EXTRA}|{FINAL}", rest) else None
+
+
+def small_change(day: datetime.date) -> dict | None:
+    """The shares below which a change of price is never essential (§ 365 Abs. 3 Z 1 lit. b), read from the law."""
+    found = re.search(r"(\d+) ?% der ursprünglichen Auftragssumme bei Liefer- und Dienstleistungsaufträgen bzw\. (\d+) ?% der ursprünglichen Auftragssumme bei Bauaufträgen", re.sub(r"\s+", " ", current(section("§ 365", day), day)))
+    return {"goods": int(found[1]), "works": int(found[2])} if found else None
+
+
+def extra_note(question: str, sectors: bool | None = None) -> str:
+    """A directly awarded contract that became dearer: the estimate before the award decides on the award, § 365 on the change."""
+    found = cost_more(question)
+    if not found or problem() or not re.search(r"\bdirekt", question, re.I) or not (shares := small_change(datetime.date.today())):
+        return ""
+    old, new, alone = found
+    sectors = bool(re.search("sektor", question, re.I)) if sectors is None else sectors
+    general, award = ("§ 186", "§ 213") if sectors else ("§ 13", "§ 46")
+    lines = []
+    for r in decide_value(f"{alone} Direktvergabe?", sectors):
+        share = shares["works" if r["contract"] == LABELS["works"] else "goods"]
+        most = min(old * share / 100, r["threshold"])
+        up_to = "höchstens" if "Anhang XVI" in r["contract"] else "unter"
+        lines.append(f"- {r['contract']}{', ' + r['condition'] if r['condition'] else ''}: Vergeben um {euro(old)}, Grenze {up_to} {euro(r['direct_limit'])} ({r['direct_source']}). "
+                     + ("Die Direktvergabe war zulässig, wenn der Auftragswert vorher sachkundig so geschätzt war" if r["direct_award"] else
+                        "Schon der vergebene Preis liegt nicht darunter: Die Direktvergabe war nur zulässig, wenn der Auftragswert vorher sachkundig niedriger geschätzt war")
+                     + f". Mehrpreis {euro(new - old)}, das sind {(new - old) / old * 100:.0f} %; ohne neues Verfahren jedenfalls zulässig sind {share} %, hier {euro(most)} (§ 365 Abs. 3 Z 1): "
+                     + ("eingehalten" if new - old <= most else "überschritten")
+                     + f". Der Schwellenwert von {euro(r['threshold'])} ist {'nicht ' if new - old <= r['threshold'] else ''}überschritten, denn auch mit ihm wird nur der Mehrpreis von {euro(new - old)} verglichen, nicht die neue Summe von {euro(new)}.")
+    if not lines:
+        return ""
+    return (f"Der Auftrag wurde um {euro(old)} vergeben und kostet mit den Änderungen {euro(new)}. Das sind zwei Fragen, beantworte beide getrennt:\n"
+            f"1. Die Direktvergabe selbst: Es zählt der vor der Vergabe sachkundig geschätzte Auftragswert ({general} Abs. 3), nicht der spätere Preis. Die {euro(new)} machen sie nicht nachträglich unzulässig. "
+            f"Vergleiche sie nicht mit der Grenze der Direktvergabe. War der Mehrbedarf schon vorher absehbar, gehörte er in die Schätzung ({general} Abs. 1).\n"
+            "2. Die Änderung des Vertrags: Eine wesentliche Änderung braucht ein neues Vergabeverfahren (§ 365 Abs. 1). Über der genannten Grenze ist sie nur zulässig, wenn ein anderer Fall des § 365 Abs. 3 zutrifft, "
+            "etwa eine klare Änderungsklausel, notwendige Zusatzleistungen oder unvorhersehbare Umstände. Behaupte nicht, dass einer zutrifft, wenn die Frage dazu nichts sagt. "
+            f"Sage in einem Satz, dass {award} Abs. 1 den § 365 für die Direktvergabe nicht ausdrücklich nennt und seine Anwendung juristisch nicht geklärt ist.\n" + "\n".join(lines))
 
 
 def running_cost(question: str) -> tuple[float, float, bool, str] | None:

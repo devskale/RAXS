@@ -33,7 +33,7 @@ from glossary import matches
 from plan import plan
 from qmd_client import search
 from period import period
-from rules import TOPIC, again_note, amounts_in, area_note, as_text, contradiction, day_of, deadline_check, decide, direct_award_note, conflict_note, earlier_note, limits_text, one_kind, other_procedures_note, problem, required_sections, running_note, single_lot_note, verdict_beside_question
+from rules import TOPIC, again_note, amounts_in, area_note, as_text, contradiction, day_of, deadline_check, decide, direct_award_note, conflict_note, earlier_note, extra_note, limits_text, one_kind, other_procedures_note, problem, required_sections, running_note, single_lot_note, verdict_beside_question
 
 PROMPT = """Beantworte die Frage nur anhand der Dokumente. Nenne die Quelle als [Nummer] mit § und Absatz.
 Die Nummer in eckigen Klammern zählt nur die Dokumente. Den Paragrafen nimm aus der Überschrift des Dokuments.
@@ -306,7 +306,7 @@ def build_prompt(question: str, hits: list[dict], assumed: str | bool, *, amount
         context += ("\n\nErgebnis der Betragsprüfung, per Regel aus dem Gesetz berechnet und verbindlich" + (", falls das Gesetz auf diesen Auftrag anwendbar ist. " if note else ". ")
                     + "Übernimm es, soweit die Frage es betrifft, und widersprich ihm nicht. Berechne den Auftragswert nicht selbst anders:\n" + as_text(decided))
     by_rule = (question, True if assumed == "sectors" else sectors)
-    if amounts and (without_value := earlier_note(*by_rule) or again_note(*by_rule) or single_lot_note(*by_rule) or running_note(*by_rule)):
+    if amounts and (without_value := extra_note(*by_rule) or earlier_note(*by_rule) or again_note(*by_rule) or single_lot_note(*by_rule) or running_note(*by_rule)):
         context += f"\n\nErgebnis der Betragsprüfung, per Regel aus dem Gesetz berechnet und verbindlich:\n{without_value}"
     if amounts and (area := area_note(*by_rule)):
         context += f"\n\nSchwellenbereich, per Regel aus dem Gesetz berechnet und verbindlich:\n{area}"
