@@ -20,6 +20,7 @@ import cases  # noqa: E402
 import claims  # noqa: E402
 from gateway import Unusable, chat, events  # noqa: E402
 import land  # noqa: E402
+import notes  # noqa: E402
 import readings  # noqa: E402
 from amounts import current, resolve_references, thresholds_12  # noqa: E402
 from citations import find_citations, key  # noqa: E402
@@ -136,11 +137,21 @@ def reading_page(ident: str) -> dict:
             "ris_url": None, "url": d["url"], "reviewed": False, "applies_to": "all", "paragraphs": [{"absatz": None, "text": t} for t in texts]}
 
 
+def note_page(ident: str) -> dict:
+    """One passage of the explanatory notes in the shape of a section."""
+    d = notes.by_id()[ident]
+    return {"section": notes.label(d), "title": "", "breadcrumb": f"Erläuterungen > {d['bill']} > {d['heading']}", "in_force_since": None, "as_of": notes.manifest()["as_of"],
+            "ris_url": d["ris_url"], "applies_to": "all", "paragraphs": [{"absatz": None, "text": t} for t in re.split(r"\n\n+", notes.text_of(d))],
+            "explains": {"date": d["date"], "changed": notes.changed_since(d)}}
+
+
 def section_citations(name: str) -> list[dict]:
     """Citations in the text of a section that can be opened. In state law a bare § means the same law."""
     text = "\n".join(p["text"] for p in get_section(name)["paragraphs"])
     if name in cases.by_id():  # decisions name many laws; only the sections the RIS lists for this one are safe to open
         return [c for c in find_citations(text, every_wording=True) if c["section"] in cases.by_id()[name]["sections"] and c["section"] in law()["sections"]]
+    if name in notes.by_id():  # they name many laws and the former numbering; only the sections they explain are safe to open
+        return [c for c in find_citations(text, every_wording=True) if c["section"] in notes.by_id()[name]["sections"] and c["section"] in law()["sections"]]
     if name in readings.by_id():  # they name other laws too
         return [c for c in find_citations(text, every_wording=True) if c["section"] in readings.by_id()[name]["sections"]]
     if name not in land.sections():
@@ -163,6 +174,8 @@ def get_section(name: str, day: datetime.date | None = None) -> dict:
         return case_page(name)
     if name in readings.by_id():
         return reading_page(name)
+    if name in notes.by_id():
+        return note_page(name)
     entry = law()["sections"][key(name)]
     paragraphs = []
     for part in re.split(r"\n\n+", text_in_force(entry["section"], day)):
@@ -178,8 +191,8 @@ def get_references(name: str) -> dict:
     """Sections this one refers to, and sections that refer to it."""
     if name in cases.by_id():
         return {"section": name, "refers_to": [{"section": s, "title": law()["sections"][s]["title"]} for s in cases.by_id()[name]["sections"] if s in law()["sections"]], "referred_to_by": []}
-    if name in readings.by_id():
-        return {"section": name, "refers_to": [{"section": s, "title": law()["sections"][s]["title"]} for s in readings.by_id()[name]["sections"]], "referred_to_by": []}
+    if entry := readings.by_id().get(name) or notes.by_id().get(name):
+        return {"section": name, "refers_to": [{"section": s, "title": law()["sections"][s]["title"]} for s in entry["sections"] if s in law()["sections"]], "referred_to_by": []}
     if name in land.sections():
         out = [s for s in dict.fromkeys(c["section"] for c in section_citations(name)) if s != name]
         return {"section": name, "refers_to": [{"section": s, "title": land.sections()[s]["title"]} for s in out], "referred_to_by": []}
@@ -220,6 +233,10 @@ def describe(hits: list[dict], day: datetime.date | None = None) -> list[dict]:
         if h.get("reading"):
             result.append({"number": i, "section": h["reading"], "label": f"Auslegung {h['reading']}", "title": h["title"], "applies_to": "all",
                            "as_of": readings.manifest()["as_of"], "ris_url": None, "url": h["url"], "reviewed": False})
+            continue
+        if h.get("note"):
+            result.append({"number": i, "section": h["note"], "label": h["file"], "title": textwrap.shorten(h["body"], 92, placeholder=" …"), "applies_to": "all",
+                           "as_of": h["date"], "ris_url": h["ris_url"], "law": False, "changed": h["changed"]})
             continue
         name = section_of(h)
         entry = law()["sections"].get(name, {})
@@ -316,13 +333,13 @@ def check(text: str, hits: list[dict], context: str = "", day: datetime.date | N
     given_cases = {re.sub(r"\s", "", h["number"]): h for h in reversed(hits) if h.get("case")}
     for number in dict.fromkeys(m[0].rstrip(".") for m in cases.NUMBER.finditer(text)):
         hit = given_cases.get(re.sub(r"\s", "", number))
-        named_there = re.sub(r"\s", "", number) in re.sub(r"\s", "", " ".join(h.get("body", "") for h in hits if h.get("case") or h.get("reading")))
+        named_there = re.sub(r"\s", "", number) in re.sub(r"\s", "", " ".join(h.get("body", "") for h in hits if h.get("case") or h.get("reading") or h.get("note")))
         citations.append({"text": number, "section": hit["case"] if hit else number, "absatz": None, "ziffer": None, "case": True,
                           "status": "ok" if hit else "mentioned" if named_there else "missing"})
     for c in citations:  # "[6] § 1" although source 6 is § 7 and does not mention § 1
         for m in re.finditer(rf"\[(\d+)\][,:]?\s*{re.escape(c['text'])}(?!\w)", text):
             source = hits[int(m[1]) - 1] if 0 < int(m[1]) <= len(hits) else {}
-            own = source.get("section") if source.get("state") else None if source.get("case") or source.get("reading") else section_of(source) if source else None
+            own = source.get("section") if source.get("state") else None if source.get("case") or source.get("reading") or source.get("note") else section_of(source) if source else None
             cited = c["section"][c["section"].index("§"):] if "§" in c["section"] else None
             if own and cited and own != cited and c["status"] == "ok" and not re.search(rf"{re.escape(cited.removeprefix('§ '))}\b", source.get("body", "")):
                 c |= {"status": "wrong_source", "hint": own}

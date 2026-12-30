@@ -1,0 +1,133 @@
+{
+ "description": "Auslegungsfragen, deren Antwort in den Erläuterungen zu den Regierungsvorlagen 2018 und 2026 steht (QMD/notes.py), aus zufällig gezogenen Stellen geschrieben am 30.12.2026, vor der ersten Messung. Nicht juristisch geprüft.",
+ "questions": [
+  {
+   "id": 1,
+   "category": "erlaeuterungen",
+   "question": "Während unser Nachprüfungsantrag noch läuft, wird der Zuschlag erteilt. Wird daraus automatisch ein Feststellungsverfahren?",
+   "answer": "Nein. Es braucht einen eigenen förmlichen Feststellungsantrag; bis dahin ruht das Nachprüfungsverfahren, ohne fristgerechten Antrag wird es formlos eingestellt.",
+   "section": "§ 353",
+   "values": []
+  },
+  {
+   "id": 2,
+   "category": "erlaeuterungen",
+   "question": "Eine Firma arbeitet nur für den Subunternehmer unseres Auftragnehmers und hat keinen Vertrag mit dem Auftragnehmer selbst. Ist sie trotzdem Subunternehmer im Sinn des BVergG?",
+   "answer": "Ja, die Definition erfasst die gesamte Subunternehmerkette, ein direkter Vertrag mit dem Auftragnehmer ist nicht nötig.",
+   "section": "§ 2",
+   "values": []
+  },
+  {
+   "id": 3,
+   "category": "erlaeuterungen",
+   "question": "Kann das Gericht den Vertrag aufrechterhalten, weil ein neues Vergabeverfahren und der Wechsel der Firma viel Geld kosten würden?",
+   "answer": "Nein. Solche Kosten hängen unmittelbar mit dem Vertrag zusammen und können nie ein zwingender Grund sein, von der Unwirksamkeit abzusehen.",
+   "section": "§ 356",
+   "values": []
+  },
+  {
+   "id": 4,
+   "category": "erlaeuterungen",
+   "question": "Ab wann muss der Auftraggeber einen Vertrag beenden, wenn der Auftragnehmer strafgerichtlich verurteilt wurde und nie hätte beauftragt werden dürfen?",
+   "answer": "Unverzüglich, sobald er von der Verurteilung weiß oder wissen konnte.",
+   "section": "§ 366",
+   "values": []
+  },
+  {
+   "id": 5,
+   "category": "erlaeuterungen",
+   "question": "Kann die Frist zur Anfechtung bei einer Direktvergabe mit vorheriger Bekanntmachung verlängert werden, wie bei anderen Ausschreibungen?",
+   "answer": "Nein, die Verlängerung nach § 343 Abs. 3 gilt für die Direktvergabe mit vorheriger Bekanntmachung nicht; es bleibt bei zehn Tagen.",
+   "section": "§ 47",
+   "values": []
+  },
+  {
+   "id": 6,
+   "category": "erlaeuterungen",
+   "question": "Dürfen wir einen Auftrag im Unterschwellenbereich freiwillig auch EU-weit bekannt machen?",
+   "answer": "Ja, verpflichtend ist es nicht, aber zulässig; es kann den Kreis der Teilnehmer vergrößern.",
+   "section": "§ 63",
+   "values": []
+  },
+  {
+   "id": 7,
+   "category": "erlaeuterungen",
+   "question": "Was muss ein elektronischer Katalog, den ein Bieter einreicht, mindestens enthalten?",
+   "answer": "Zumindest Preisinformationen und Leistungsbeschreibungen; Fotos oder Grafiken können dazukommen.",
+   "section": "§ 102",
+   "values": []
+  },
+  {
+   "id": 8,
+   "category": "erlaeuterungen",
+   "question": "Eine deutsche Firma führt bei uns nur diesen einen Auftrag aus. Braucht sie dafür in der Regel einen Anerkennungsbescheid?",
+   "answer": "In der Regel nein. Die Leistung für einen einzelnen öffentlichen Auftrag ist meist nur vorübergehend und gelegentlich; ein Bescheid ist nur für eine Niederlassung nötig.",
+   "section": "§ 21",
+   "values": []
+  },
+  {
+   "id": 9,
+   "category": "erlaeuterungen",
+   "question": "Wie können wir bei elektronischen Angeboten festhalten, wann sie eingelangt sind?",
+   "answer": "Durch ein entsprechendes Protokoll oder einen Zeitstempel.",
+   "section": "§ 132",
+   "values": []
+  },
+  {
+   "id": 10,
+   "category": "erlaeuterungen",
+   "question": "Gehört eine Wettbewerbsordnung oder Auktionsordnung zur „Ausschreibung“ im Sinn des Gesetzes?",
+   "answer": "Ja, der Begriff ist weit und umfasst alle für das Verfahren nötigen Unterlagen, auch Auktions- und Wettbewerbsordnungen.",
+   "section": "§ 2",
+   "values": []
+  },
+  {
+   "id": 11,
+   "category": "erlaeuterungen",
+   "question": "Muss der elektronische Katalog beim Teilnahmeantrag für ein dynamisches Beschaffungssystem schon Preise enthalten?",
+   "answer": "Nein, beim Teilnahmeantrag genügt ein leerer Katalog ohne Inhalte; befüllt wird er erst in der Angebotsphase.",
+   "section": "§ 161",
+   "values": []
+  },
+  {
+   "id": 12,
+   "category": "erlaeuterungen",
+   "question": "Gilt die Frist von 30 Tagen für Teilnahmeanträge auch noch, wenn das dynamische Beschaffungssystem schon läuft?",
+   "answer": "Nein, sie gilt nur für die erstmalige Einrichtung des Systems.",
+   "section": "§ 161",
+   "values": []
+  },
+  {
+   "id": 13,
+   "category": "erlaeuterungen",
+   "question": "Was heißt es, dass ein Unternehmen zur Selbstreinigung aktiv mit den Ermittlungsbehörden zusammenarbeiten muss?",
+   "answer": "Es muss von sich aus mitwirken, etwa als Hinweisgeber oder Kronzeuge oder durch unaufgeforderte Vorlage aller Unterlagen, die zur Klärung dienen.",
+   "section": "§ 83",
+   "values": []
+  },
+  {
+   "id": 14,
+   "category": "erlaeuterungen",
+   "question": "Welche Gebührenkategorie gilt, wenn ich einen Abruf aus einer Rahmenvereinbarung über Bauleistungen anfechte?",
+   "answer": "Kategorie 4 (bei Liefer- und Dienstleistungen Kategorie 1), weil es keinen geschätzten Auftragswert gibt.",
+   "section": "§ 340",
+   "values": []
+  },
+  {
+   "id": 15,
+   "category": "erlaeuterungen",
+   "question": "Unsere Ausschreibung nennt mehrere Zuschlagskriterien, in Wahrheit entscheidet aber nur der Preis. Ist das zulässig?",
+   "answer": "Nein. Solche Scheinkriterien sind anfechtbar; die Kriterien müssen für die Ermittlung des besten Angebots tatsächlich Bedeutung haben können.",
+   "section": "§ 91",
+   "values": []
+  },
+  {
+   "id": 16,
+   "category": "erlaeuterungen",
+   "question": "Genügt bei einer Direktvergabe um 70 000 Euro eine aktuelle Preisliste als Preisauskunft?",
+   "answer": "Ja, als Preisauskünfte gelten auch aktuelle Preislisten gleicher oder vergleichbarer Leistungen; der Auftraggeber muss sich um mindestens drei Angebote oder Preisauskünfte bemühen und das dokumentieren.",
+   "section": "§ 46",
+   "values": []
+  }
+ ]
+}

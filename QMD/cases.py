@@ -121,7 +121,7 @@ def heading_note(hit: dict) -> str:
 def prompt_note(hits: list[dict], question: str) -> str:
     """How the answer must treat the decisions among the documents."""
     asked = sorted({m[0] for m in NUMBER.finditer(question)})
-    missing = [n for n in asked if not any(re.sub(r"\s", "", n) in re.sub(r"\s", "", h["file"] if h.get("case") else h["body"]) for h in hits if h.get("case") or h.get("reading"))]
+    missing = [n for n in asked if not any(re.sub(r"\s", "", n) in re.sub(r"\s", "", h["file"] if h.get("case") else h["body"]) for h in hits if h.get("case") or h.get("reading") or h.get("note"))]
     note = f"\nDie Entscheidung {', '.join(missing)} liegt nicht vor. Sage das und schreibe ihr keinen Inhalt zu.\n" if missing else ""
     if any(h.get("case") for h in hits):
         note += """

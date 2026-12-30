@@ -33,6 +33,7 @@ import hashlib
 import json
 import os
 import re
+import ssl
 import sys
 import time
 import urllib.error
@@ -199,6 +200,15 @@ def extract_german_compound_hints(text: str) -> list[str]:
 # RIS OGD API v2.6 Client
 # ---------------------------------------------------------------------------
 
+def _certificates() -> ssl.SSLContext | None:
+    """The Python that uv installs finds none on a Mac; its environment brings certifi along."""
+    try:
+        import certifi
+    except ImportError:
+        return None
+    return None if os.environ.get("SSL_CERT_FILE") else ssl.create_default_context(cafile=certifi.where())
+
+
 def _http_get(url: str, delay_s: float, last_call: list[float]) -> bytes:
     """Rate-limited serial HTTP GET adhering to BKA RIS fair-use rules."""
     elapsed = time.monotonic() - last_call[0]
@@ -207,7 +217,7 @@ def _http_get(url: str, delay_s: float, last_call: list[float]) -> bytes:
 
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
+        with urllib.request.urlopen(req, timeout=30, context=_certificates()) as resp:
             data = resp.read()
     finally:
         last_call[0] = time.monotonic()

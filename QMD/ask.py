@@ -23,6 +23,7 @@ import details
 import functools
 import land
 import lean
+import notes
 import readings
 import special
 import timespans
@@ -202,8 +203,9 @@ def retrieve_case(question: str, n: int = 5, sectors: bool | None = None, extra:
     sections = [" ".join(d["file"].split(" ")[:2]) for d in docs if d["file"].startswith(("§ ", "Anl. ")) and not d.get("state")]
     with ThreadPoolExecutor(2) as pool:
         interpretations = pool.submit(readings.documents, question, sections)
+        explained = pool.submit(notes.documents, question, sections)
         docs += cases.documents(question, steps["queries"], sections)
-        docs += interpretations.result()
+        docs += interpretations.result() + explained.result()
     return docs, "sectors" if by_activity else "public" if assumed else "", steps
 
 
@@ -287,7 +289,7 @@ def build_prompt(question: str, hits: list[dict], assumed: str | bool, *, amount
             hits = [h | {"changed": [s for s in h["changed"] if not former(s, day)]} if h.get("case") else h for h in hits]
         decided = decide(question, True if assumed == "sectors" else sectors)
         texts = wordings(question, hits)
-    context = "\n\n".join(f"[{i}] {h['file']}{scope_of(h['file'])}{cases.heading_note(h)}\n{t}" for i, (h, t) in enumerate(zip(hits, texts), 1))
+    context = "\n\n".join(f"[{i}] {h['file']}{scope_of(h['file'])}{cases.heading_note(h)}{notes.heading_note(h)}\n{t}" for i, (h, t) in enumerate(zip(hits, texts), 1))
     if amounts and needed:
         context += (f"\n\nGeltende Schwellenwerte im Jahr {day.year}, auch dort maßgeblich, wo andere Paragrafen darauf verweisen:\n"
                     + facts(day))
@@ -320,7 +322,7 @@ def build_prompt(question: str, hits: list[dict], assumed: str | bool, *, amount
     states = list(dict.fromkeys(h["state"] for h in hits if h.get("state")))
     federal = "Der Auftraggeber dieser Frage gehört zum Bund oder steht in seinem Eigentum (per Regel am Namen erkannt): Zuständig ist das Bundesverwaltungsgericht nach dem 4. Teil. "
     note = land.prompt_note(states) if states else federal if land.is_federal(question) else "Fragt jemand danach, sage, dass dieses hier fehlt, und nenne Fristen und Gebühren des 4. Teils nur als Regel für den Bund. "
-    return PROMPT.format(scope=SCOPE_NOTES.get("public" if assumed is True else assumed or "", ""), land=note + cases.prompt_note(hits, question) + readings.prompt_note(hits), context=context, terms=terms, question=question) + lean.instruction(proven)
+    return PROMPT.format(scope=SCOPE_NOTES.get("public" if assumed is True else assumed or "", ""), land=note + cases.prompt_note(hits, question) + readings.prompt_note(hits) + notes.prompt_note(hits), context=context, terms=terms, question=question) + lean.instruction(proven)
 
 
 def uses_classic_rules(text: str) -> bool:

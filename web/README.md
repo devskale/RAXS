@@ -34,6 +34,7 @@ Claude Code verbinden: `claude mcp add --transport http raxs http://127.0.0.1:80
   Bei Ziffern wird auch geprüft, ob der danebenstehende Betrag dort steht. Ob die Stelle richtig ausgelegt ist, prüft das nicht.
 - **Landesrecht:** Geht es um die Nachprüfung bei Land, Stadt oder Gemeinde, kommen Fristen, Gebühren und Gericht aus dem Landesgesetz (`QMD/land.py`).
 - **Gerichtsentscheidungen:** Passende Rechtssätze stehen bei den Quellen und öffnen sich im Leser, mit RIS-Link und Hinweis auf geänderte Paragrafen (`QMD/cases.py`).
+- **Erläuterungen:** Zu den gefundenen Paragrafen kommen bis zu drei passende Stellen aus den Erläuterungen zu den Regierungsvorlagen 2018 und 2026 (`QMD/notes.py`). Quelle und Antwort sagen, dass sie kein Gesetzestext sind.
 - **Auslegungen:** Lesarten offener Stellen aus lean4austrianlaw (`QMD/readings.py`). Kein Jurist hat sie geprüft; Quelle und Antwort sagen das, der Hinweis kommt per Regel dazu.
 - **Gesetz ansehen (`/#gesetz`):** BVergG und Landesgesetze als zoombare Blasen (Mausrad, Ziehen) oder als Baum mit Filter (`static/map.js`, ohne Bibliothek).
 - **Aktualität:** Einmal täglich wird der Korpus mit dem RIS verglichen (`corpus_builder/check_current.py`, `land_ingest.py --check`), Abweichungen meldet die Seite.

@@ -7,19 +7,22 @@ Erzeugt aus der offiziellen österreichischen **RIS OGD API v2.6** (`data.bka.gv
 **Standard:** fertiger Datensatz aus [lean4austrianlaw](https://devskale.github.io/lean4austrianlaw/reports/gesetze/index.json) (Sekunden statt Minuten):
 
 ```bash
-python3 corpus_builder/lean_import.py          # BVergG 2018 -> corpus/bvergg_2018
-python3 corpus_builder/lean_import.py --split --out corpus/bvergg_2018_abs   # ein Dokument je Absatz, für die Suche
-python3 corpus_builder/lean_import.py --list   # weitere Gesetze
-python3 corpus_builder/check_current.py       # Korpus gegen die heute geltende RIS-Fassung prüfen
+uv run python corpus_builder/lean_import.py          # BVergG 2018 -> corpus/bvergg_2018
+uv run python corpus_builder/lean_import.py --split --out corpus/bvergg_2018_abs   # ein Dokument je Absatz, für die Suche
+uv run python corpus_builder/lean_import.py --list   # weitere Gesetze
+uv run python corpus_builder/check_current.py       # Korpus gegen die heute geltende RIS-Fassung prüfen
 ```
 
 `lean_import.py` schreibt auch `versions.json` mit allen früheren Fassungen. Danach prüft es, ob die Regeln in `QMD/` noch alle Schwellenwerte und Grenzen im Gesetzestext finden, und bricht sonst mit einer Meldung ab. Ohne `versions.json` beantwortet `QMD/` keine Fragen, der direkte RIS-Abruf unten erzeugt sie nicht.
-Meldet Python auf dem Mac einen Zertifikatsfehler: `SSL_CERT_FILE=$(python3 -m certifi)` voranstellen.
+Mit `uv run` sind die Zertifikate dabei. Meldet ein anderes Python auf dem Mac einen Zertifikatsfehler: `SSL_CERT_FILE=$(python3 -m certifi)` voranstellen.
 
-**Landesrecht:** `python3 corpus_builder/land_ingest.py` holt die neun Landesgesetze zum Vergaberechtsschutz und ihre Gebührenverordnungen
+**Landesrecht:** `uv run python corpus_builder/land_ingest.py` holt die neun Landesgesetze zum Vergaberechtsschutz und ihre Gebührenverordnungen
 (Liste in `config/bundeslaender.json`) nach `corpus/land`. `--check` vergleicht mit dem heutigen Stand im RIS.
 
-**Gerichtsentscheidungen:** `python3 corpus_builder/case_ingest.py` holt die Rechtssätze zum BVergG 2018 nach `corpus/cases` (495 am 23.12.2026). Wortgleiche
+**Erläuterungen:** `uv run python corpus_builder/notes_ingest.py` holt die Erläuterungen zu den Regierungsvorlagen 2018 und 2026 nach `corpus/notes`, zerlegt in Abschnitte mit den Paragrafen, die sie erklären.
+Danach `QMD/setup_notes.sh`. Sie sind kein Gesetzestext, und das Parlament kann die Vorlage danach geändert haben.
+
+**Gerichtsentscheidungen:** `uv run python corpus_builder/case_ingest.py` holt die Rechtssätze zum BVergG 2018 nach `corpus/cases` (495 am 23.12.2026). Wortgleiche
 Wiederholungen werden zusammengefasst. Vom Bundesverwaltungsgericht gibt es nur Volltexte (rund 1.330), sie sind nicht enthalten. Erneut starten aktualisiert.
 Dazu kommen einzelne Entscheidungen des EuGH, die das RIS nicht führt: `config/eugh_decisions.json` nennt Entscheidung und Randnummern, `eu_cases.py` holt den Wortlaut
 vom Amt für Veröffentlichungen der EU. Danach `QMD/setup_cases.sh` starten.
@@ -29,13 +32,13 @@ Der Datensatz enthält keine Ziffern-/Litera-Nummern. Wer sie braucht, nutzt den
 
 ```bash
 # 1. Kleiner Rauchtest (erste 15 Paragrafen des BVergG 2018)
-python3 corpus_builder/ris_ingest.py --law "BVergG 2018" --out corpus/bvergg_2018 --limit 15
+uv run python corpus_builder/ris_ingest.py --law "BVergG 2018" --out corpus/bvergg_2018 --limit 15
 
 # 2. Komplettes konsolidiertes BVergG 2018 (BKA Fair-Use: 2.1s Pause, am besten abends/Wochenende)
-python3 corpus_builder/ris_ingest.py --law "BVergG 2018" --out corpus/bvergg_2018
+uv run python corpus_builder/ris_ingest.py --law "BVergG 2018" --out corpus/bvergg_2018
 
 # 3. Schwellenwerteverordnung (Stichtag optional)
-python3 corpus_builder/ris_ingest.py --law "Schwellenwerteverordnung" --out corpus/schwellenwerte_vo --as-of 2026-12-18
+uv run python corpus_builder/ris_ingest.py --law "Schwellenwerteverordnung" --out corpus/schwellenwerte_vo --as-of 2026-12-18
 ```
 
 ## Ausgabe pro Gesetz

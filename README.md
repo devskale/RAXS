@@ -41,16 +41,17 @@ Needs Python 3.12+ and [uv](https://docs.astral.sh/uv/) (`RAX/` also Postgres). 
 
 ```bash
 # Default: published lean4austrianlaw dataset (RIS, CC BY 4.0), takes seconds
-python3 corpus_builder/lean_import.py
-python3 corpus_builder/lean_import.py --split --out corpus/bvergg_2018_abs   # one file per Absatz, used for search
+uv run python corpus_builder/lean_import.py
+uv run python corpus_builder/lean_import.py --split --out corpus/bvergg_2018_abs   # one file per Absatz, used for search
 
 # State laws on procurement review (cities, municipalities, states), ~12 min the first time
-python3 corpus_builder/land_ingest.py && QMD/setup_land.sh     # --check compares with the RIS
-python3 corpus_builder/case_ingest.py && QMD/setup_cases.sh    # about 20 minutes, court holdings
-python3 corpus_builder/readings_import.py && QMD/setup_readings.sh   # seconds, interpretations by lean4austrianlaw (Apache-2.0), not reviewed by a lawyer
+uv run python corpus_builder/land_ingest.py && QMD/setup_land.sh     # --check compares with the RIS
+uv run python corpus_builder/case_ingest.py && QMD/setup_cases.sh    # about 20 minutes, court holdings
+uv run python corpus_builder/readings_import.py && QMD/setup_readings.sh   # seconds, interpretations by lean4austrianlaw (Apache-2.0), not reviewed by a lawyer
+uv run python corpus_builder/notes_ingest.py && QMD/setup_notes.sh   # minutes, the government's explanatory notes of 2018 and 2026 from the RIS, not law
 
 # Alternative: fetch directly from RIS (BKA fair-use: 2.1s/req, ~15 min)
-python3 corpus_builder/ris_ingest.py --law "BVergG 2018" --out corpus/bvergg_2018
+uv run python corpus_builder/ris_ingest.py --law "BVergG 2018" --out corpus/bvergg_2018
 ```
 
 This creates `corpus/bvergg_2018/*.md` (1 structured Markdown file with YAML frontmatter per `§`), `references_graph.json`, `versions.json` (former wordings, `lean_import.py` only) and `manifest.json` — ready to be indexed identically by **QMD v2.9+** and **RAX**.
@@ -74,6 +75,7 @@ RAXS takes from it:
 |---|---|---|
 | BVergG 2018 with former wordings (JSON) | Default law corpus, wording in force on a given day | `corpus_builder/lean_import.py` |
 | Interpretations of open wording ([review-bogen.md](https://github.com/devskale/lean4austrianlaw/blob/main/docs/review-bogen.md)) | Extra sources, always marked as not reviewed by a lawyer | `corpus_builder/readings_import.py` |
+| Explanatory notes to the government bills of 2018 and 2026 ([RIS](https://www.ris.bka.gv.at/RegV/)) | Extra sources on the sections found, always marked as not being law | `corpus_builder/notes_ingest.py` |
 | Statements and cases | Test questions for search and answers | `benchmarks/lean_statements.json`, `benchmarks/answers_lean.json` |
 
 RAXS can also call the program itself: with `QMD_LEAN` set, it decides whether a certificate is usable by its date, and its sentence stands above the answer unchanged (`QMD/lean.py`, see [QMD/README.md](QMD/README.md#lean-datum-von-nachweisen)). Without the variable RAXS answers without Lean. The amount rules (`QMD/rules.py`) are separate Python code. Agreement between the two projects shows that they read the law the same way, not that the reading is legally correct.

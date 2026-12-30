@@ -142,6 +142,26 @@ class LawTest(unittest.TestCase):
         self.assertIn("§ 151", [r["section"] for r in core.get_references("46")["referred_to_by"]])
 
 
+@unittest.skipUnless(core.notes.by_id(), "corpus/notes missing")
+class NoteTest(unittest.TestCase):
+    def test_every_note_can_be_opened(self):
+        for name, d in core.notes.by_id().items():
+            page = core.get_section(name)
+            self.assertTrue(page["paragraphs"])
+            self.assertLessEqual({c["section"] for c in core.section_citations(name)}, set(d["sections"]))
+            self.assertLessEqual({r["section"] for r in core.get_references(name)["refers_to"]}, set(d["sections"]))  # some are repealed by now
+
+    def test_note_over_the_api(self):
+        import server
+        self.assertEqual(server.api_section("EB2018-46-1")["section"], "Erläuterungen 2018 zu § 46")
+
+    def test_note_is_no_statute(self):
+        name = "EB2018-46-1"
+        hit = {"file": "Erläuterungen 2018 zu § 46", "note": name, "title": "", "date": "2018-03-21", "ris_url": "x", "changed": ["§ 46"], "body": core.notes.text_of(core.notes.by_id()[name])}
+        self.assertFalse(core.describe([hit])[0]["law"])
+        self.assertEqual(core.check("[1] § 46 Abs. 1", [hit])["citations"][0]["status"], "missing")  # the section itself was not supplied
+
+
 @unittest.skipUnless(core.readings.by_id(), "corpus/readings missing")
 class ReadingTest(unittest.TestCase):
     def test_every_reading_opens_and_says_it_is_not_reviewed(self):

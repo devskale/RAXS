@@ -214,7 +214,7 @@ def api_section(section: str, on: datetime.date | None = None) -> dict:
         raise HTTPException(422, str(e)) from None
     except KeyError:
         raise HTTPException(404, "Diesen Paragrafen gibt es hier nicht.") from None
-    return {**result, "citations": core.section_citations(section if section in core.cases.by_id() else result["section"]), "references": core.get_references(section)}
+    return {**result, "citations": core.section_citations(section if section in core.cases.by_id() or section in core.notes.by_id() else result["section"]), "references": core.get_references(section)}
 
 
 @app.get("/api/outline")
@@ -281,7 +281,7 @@ def llms_txt() -> str:
 - MCP (streamable HTTP, read-only): /mcp/ with search_law, get_section, get_references, ask_law
 - OpenAPI: /openapi.json
 - POST /api/search {{"question": "...", "audience": "auto|public|sectors", "on": "YYYY-MM-DD"}}: matching sections with text, date and RIS link, matching Absätze and references
-- GET /api/section/144 or /api/section/Anhang XVI, state law /api/section/WVRG 2020 § 19, a court decision or interpretation (`L30`, not reviewed by a lawyer) by the `section` of a search result: one section, split into Absätze, with references; `?on=2025-06-30` returns the wording of that day (BVergG only, from 2018-08-21); `wording_note` marks a text that was not in force then
+- GET /api/section/144 or /api/section/Anhang XVI, state law /api/section/WVRG 2020 § 19, a court decision, an interpretation (`L30`, not reviewed by a lawyer) or an explanatory note (`EB2018-46-1`, not law) by the `section` of a search result: one section, split into Absätze, with references; `?on=2025-06-30` returns the wording of that day (BVergG only, from 2018-08-21); `wording_note` marks a text that was not in force then
 - POST /api/ask {{"question": "..."}}: generated answer; `citations[].status` is ok, mentioned, wrong_item, wrong_source or missing; `decision` is computed by rule
 
 Prefer search and section, and cite section, Absatz and ris_url. Generated answers are not legal advice.

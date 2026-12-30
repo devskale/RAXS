@@ -80,7 +80,7 @@ async function open(section, absatz = null, from = null) {
     const rows = s.paragraphs.map((p) => {
       const body = el("p");
       // number items "1. ... 2. ..." on their own lines
-      const pieces = glue(p.text).split(/(?<=[\s:;,])(?=\d{1,2}\. (?!\d|Teil|Abschnitt|Unterabschnitt|Hauptstück|Jänner|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)\S)/);
+      const pieces = s.explains ? [glue(p.text)] : glue(p.text).split(/(?<=[\s:;,])(?=\d{1,2}\. (?!\d|Teil|Abschnitt|Unterabschnitt|Hauptstück|Jänner|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)\S)/);
       body.append(pieces[0], ...pieces.slice(1).map((t) => el("span", { className: "item" }, t)));
       const row = el("div", { className: "absatz" }, el("span", { className: "no" }, p.absatz ? `(${p.absatz})` : ""), body);
       if (absatz && p.absatz === absatz) row.classList.add("marked");
@@ -89,8 +89,9 @@ async function open(section, absatz = null, from = null) {
     text.replaceChildren(
       el("p", { className: "path" }, s.breadcrumb.split(" > ").slice(/^(§|Anl)/.test(s.section) ? 1 : 0, -1).join(" › ")),
       el("h2", {}, `${s.section} ${s.title}`),
-      el("p", { className: "meta" }, s.reviewed === false ? `Auslegung aus lean4austrianlaw, nicht juristisch geprüft, Stand ${date(s.as_of)}. ` : s.decided ? `Entschieden am ${date(s.decided)}. ` : s.in_force_until ? `Frühere Fassung, in Kraft von ${date(s.in_force_since)} bis ${date(s.in_force_until)}. ` : `In Kraft seit ${date(s.in_force_since)}, Stand ${date(s.as_of)}. `,
+      el("p", { className: "meta" }, s.reviewed === false ? `Auslegung aus lean4austrianlaw, nicht juristisch geprüft, Stand ${date(s.as_of)}. ` : s.explains ? `Begründung der Regierung zum Gesetzesentwurf vom ${date(s.explains.date)}. Das ist kein Gesetzestext. ` : s.decided ? `Entschieden am ${date(s.decided)}. ` : s.in_force_until ? `Frühere Fassung, in Kraft von ${date(s.in_force_since)} bis ${date(s.in_force_until)}. ` : `In Kraft seit ${date(s.in_force_since)}, Stand ${date(s.as_of)}. `,
         el("a", { href: s.ris_url || s.url, target: "_blank", rel: "noopener noreferrer" }, !s.ris_url ? "Quelle öffnen" : s.ris_url.includes("eur-lex") ? "In EUR-Lex öffnen" : "Im RIS öffnen")),
+      ...(s.explains?.changed.length ? [el("p", { className: "older" }, `Seither geändert: ${s.explains.changed.join(", ")}. Die Erläuterung kann eine frühere Fassung betreffen.`)] : []),
       ...(s.older_wording?.length ? [el("p", { className: "older" }, `Diese Entscheidung kann eine frühere Fassung betreffen: ${s.older_wording.map((o) => `${o.section} gilt in der heutigen Fassung seit ${date(o.in_force_since)}`).join(", ")}.`)] : []),
       ...rows,
       ...(s.also?.length ? [el("p", { className: "meta" }, `Wortgleich auch in ${s.also.join(", ")}.`)] : []),
@@ -118,7 +119,7 @@ function showSources() {
   $("sources").replaceChildren(...sources.map((s) => el("li", {}, s.section
     ? el("button", { type: "button", className: (s.label || s.section).length > 8 ? "long" : "", onclick: (e) => open(s.section, null, e.currentTarget) },
       el("span", { className: "n" }, String(s.number)), el("span", {}, s.label || s.section),
-      el("span", { className: "title" }, s.title, s.reviewed === false ? el("em", {}, " (nicht juristisch geprüft)") : s.older_wording?.length ? el("em", {}, " (ältere Fassung)") : s.in_force_until ? el("em", {}, ` (Fassung bis ${date(s.in_force_until)})`) : ""))
+      el("span", { className: "title" }, s.title, s.reviewed === false ? el("em", {}, " (nicht juristisch geprüft)") : s.law === false ? el("em", {}, s.changed.length ? " (kein Gesetzestext, seither geändert)" : " (kein Gesetzestext)") : s.older_wording?.length ? el("em", {}, " (ältere Fassung)") : s.in_force_until ? el("em", {}, ` (Fassung bis ${date(s.in_force_until)})`) : ""))
     : el("span", {}, `${s.number} Muster: ${s.title}`))));
 }
 function showCheck(result, text) {
