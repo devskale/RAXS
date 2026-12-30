@@ -15,7 +15,7 @@ from words import CONFIG
 AREAS = {a["key"]: a for a in json.loads((CONFIG / "missing_law.json").read_text(encoding="utf-8"))["areas"]}
 # With one of these the question is about procurement, whatever the model says
 PROCUREMENT = r"vergab|vergeb|vergib|ausschreib|auszuschreib|ausgeschrieben|bieter|auftraggeber|auftragswert|schwelle|nachprüf|bekanntmachung|zuschlag|direkt (?:kauf|beauftrag)|\bangebot|§\s*\d+"
-HELD = """Ein Auskunftsdienst hat nur diese Texte: das österreichische Bundesvergabegesetz 2018, die Gesetze der Bundesländer über die Nachprüfung von Vergaben und Gerichtsentscheidungen dazu.
+HELD = """Ein Auskunftsdienst hat nur diese Texte: das österreichische Bundesvergabegesetz 2018, die Bundesvergabegesetze für Konzessionen und für Verteidigung und Sicherheit, die Gesetze der Bundesländer über die Nachprüfung von Vergaben und Gerichtsentscheidungen dazu.
 Sie regeln, wie die öffentliche Hand und ihre Unternehmen einkaufen, mieten, bauen lassen und beauftragen: was ausgenommen ist, Beträge, Fristen, Verfahren, Nachweise der Firmen, Angebote, Vertragsinhalt, Befangenheit, Rechnungen, Beschwerden, Strafen dazu."""
 SORT = HELD + """
 
@@ -80,7 +80,7 @@ def check(question: str, search: Callable[[], list[dict]]) -> tuple[str, list[st
 def answer(names: list[str]) -> str:
     """The fixed text for a question the texts say nothing about."""
     where = f" Gebraucht wird vermutlich: {'; '.join(names)}." if names else ""
-    return ("**Dazu habe ich keinen Text.** Vorhanden sind nur das Bundesvergabegesetz 2018, die Nachprüfungsgesetze der Bundesländer und Gerichtsentscheidungen dazu, "
+    return ("**Dazu habe ich keinen Text.** Vorhanden sind nur das Bundesvergabegesetz 2018, die Vergabegesetze für Konzessionen und für Verteidigung und Sicherheit, die Nachprüfungsgesetze der Bundesländer und Gerichtsentscheidungen dazu, "
             f"also das Recht des öffentlichen Einkaufs.{where}")
 
 

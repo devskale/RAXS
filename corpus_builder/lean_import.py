@@ -3,7 +3,7 @@
 
   python3 corpus_builder/lean_import.py                      # BVergG 2018 -> corpus/bvergg_2018
   python3 corpus_builder/lean_import.py --list
-  python3 corpus_builder/lean_import.py --kennung bverggkonz2018 --out corpus/bverggkonz_2018
+  python3 corpus_builder/lean_import.py --acts               # BVergGKonz 2018 and BVergGVS 2012, whole sections and single Absätze
 
 Same output format as ris_ingest.py. Source: RIS, Bundeskanzleramt, CC BY 4.0 (not legally binding).
 """
@@ -143,11 +143,20 @@ def main() -> int:
     ap.add_argument("--kennung", default="bvergg2018")
     ap.add_argument("--out", type=Path, default=Path("corpus/bvergg_2018"))
     ap.add_argument("--split", action="store_true", help="one file per Absatz (long ones split further) instead of per §")
+    ap.add_argument("--acts", action="store_true", help="the two other federal laws of config/acts.json, each whole and split")
     ap.add_argument("--list", action="store_true")
     args = ap.parse_args()
     if args.list:
         for g in load("index")["gesetze"]:
             print(f"{g['kennung']:18s} {g['stand']}  {g['einheitenAmStichtag']:>4}  {g['titel'][:80]}")
+        return 0
+    if args.acts:
+        root = Path(__file__).resolve().parents[1]
+        for act in json.loads((root / "config/acts.json").read_text(encoding="utf-8"))["acts"].values():
+            law = load(act["folder"].replace("_", ""))
+            for suffix in ("", "_abs"):
+                m = write_corpus(law, root / "corpus" / (act["folder"] + suffix), bool(suffix))
+                print(f"{m['document_count']} documents ({m['law']}, Stand {m['as_of']}) -> corpus/{act['folder']}{suffix}")
         return 0
     if args.kennung != "bvergg2018" and args.out == Path("corpus/bvergg_2018"):
         ap.error("--out is required for other laws")

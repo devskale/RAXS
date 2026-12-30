@@ -1,0 +1,417 @@
+{
+ "description": "Fragen zum BVergGKonz 2018 und zum BVergGVS 2012 mit Gegenbeispielen, die unter das BVergG 2018 fallen (act null). Geschrieben am 30.12.2026 vor der ersten Messung; die Lösung 1 danach um § 22 Abs. 3 Z 4 ergänzt, die Fragen 28 bis 37 vor der zweiten Messung; evidence steht wörtlich im Paragrafen, nicht juristisch durchgesehen.",
+ "questions": [
+  {
+   "id": 1,
+   "category": "konzession",
+   "act": "konzession",
+   "question": "Unser Freibad soll künftig ein Pächter betreiben, er lebt von den Eintritten und trägt das Risiko. Erwarteter Umsatz in fünf Jahren 600 000 Euro. Dürfen wir ihn einfach direkt beauftragen?",
+   "section": "BVergGKonz 2018 § 22",
+   "evidence": "Der Auftraggeber hat die beabsichtigte Vergabe einer Konzession bekannt zu machen",
+   "values": [],
+   "answer": "Nein, nicht einfach direkt. Das ist eine Dienstleistungskonzession nach dem BVergGKonz 2018, eine Direktvergabe nach Betrag gibt es dort nicht. Unter dem Schwellenwert entfällt die Bekanntmachung nur in den Fällen des § 22 Abs. 3, etwa ohne eindeutiges grenzüberschreitendes Interesse (Z 4), und auch dann sind grundsätzlich mehrere Unternehmer einzubeziehen (§ 22 Abs. 6)."
+  },
+  {
+   "id": 2,
+   "category": "konzession",
+   "act": "konzession",
+   "question": "Ab welchem Wert liegt eine Baukonzession im Oberschwellenbereich?",
+   "section": "BVergGKonz 2018 § 11",
+   "evidence": "im Oberschwellenbereich, wenn der geschätzte Wert der Konzession mindestens",
+   "values": [
+    "5404000|5,404"
+   ],
+   "answer": "Ab 5 404 000 Euro geschätztem Wert (§ 11 Abs. 1 BVergGKonz 2018)."
+  },
+  {
+   "id": 3,
+   "category": "konzession",
+   "act": "konzession",
+   "question": "Wie berechnen wir den Wert einer Dienstleistungskonzession? Zählt nur die Pacht, die uns der Betreiber zahlt?",
+   "section": "BVergGKonz 2018 § 12",
+   "evidence": "vom Konzessionär während der Vertragslaufzeit erzielte Gesamtumsatz ohne Umsatzsteuer",
+   "values": [],
+   "answer": "Nein. Maßgeblich ist der Gesamtumsatz ohne Umsatzsteuer, den der Konzessionär während der Vertragslaufzeit erzielt (§ 12 Abs. 1 BVergGKonz 2018), nicht nur die Pacht."
+  },
+  {
+   "id": 4,
+   "category": "konzession",
+   "act": "konzession",
+   "question": "Eine Konzession für das Parkhaus läuft zehn Jahre, der Betreiber nimmt jährlich 600 000 Euro netto ein. Ober- oder Unterschwellenbereich?",
+   "section": "BVergGKonz 2018 § 12",
+   "evidence": "Gesamtumsatz",
+   "values": [
+    "6000000|6 Millionen|6 Mio"
+   ],
+   "answer": "Oberschwellenbereich: Der Wert ist der Gesamtumsatz über die Laufzeit, 6 000 000 Euro, und liegt über dem Schwellenwert von 5 404 000 Euro."
+  },
+  {
+   "id": 5,
+   "category": "konzession",
+   "act": "konzession",
+   "question": "Können wir eine Konzession für den Betrieb der Eishalle auf unbestimmte Zeit vergeben?",
+   "section": "BVergGKonz 2018 § 13",
+   "evidence": "nur auf eine bestimmte Zeit abgeschlossen",
+   "values": [],
+   "answer": "Nein, Konzessionsverträge dürfen nur auf bestimmte Zeit abgeschlossen werden (§ 13 Abs. 1 BVergGKonz 2018)."
+  },
+  {
+   "id": 6,
+   "category": "konzession",
+   "act": "konzession",
+   "question": "Wie lange darf eine Konzession höchstens laufen?",
+   "section": "BVergGKonz 2018 § 13",
+   "evidence": "Laufzeit von mehr als fünf Jahren",
+   "values": [
+    "fünf|5"
+   ],
+   "answer": "Eine feste Höchstdauer gibt es nicht. Über fünf Jahre nur so lange, wie der Konzessionär braucht, um seine Investitionen samt Rendite zu erwirtschaften, oder soweit soziale Vertragsziele es bei Dienstleistungskonzessionen erfordern (§ 13 Abs. 2 BVergGKonz 2018)."
+  },
+  {
+   "id": 7,
+   "category": "konzession",
+   "act": "konzession",
+   "question": "Welche Angebotsfrist gilt mindestens bei einer Konzession im Oberschwellenbereich, einstufiges Verfahren mit Bekanntmachung?",
+   "section": "BVergGKonz 2018 § 42",
+   "evidence": "mindestens 25 Tage",
+   "values": [
+    "25"
+   ],
+   "answer": "Mindestens 25 Tage (§ 42 Abs. 1 BVergGKonz 2018)."
+  },
+  {
+   "id": 8,
+   "category": "konzession",
+   "act": "konzession",
+   "question": "Wie lange muss bei einer Dienstleistungskonzession im Unterschwellenbereich die Frist für Teilnahmeanträge mindestens sein?",
+   "section": "BVergGKonz 2018 § 41",
+   "evidence": "im Unterschwellenbereich mindestens 15 Tage",
+   "values": [
+    "15"
+   ],
+   "answer": "Mindestens 15 Tage ab Absendung der Bekanntmachung (§ 41 Abs. 1 BVergGKonz 2018)."
+  },
+  {
+   "id": 9,
+   "category": "konzession",
+   "act": "konzession",
+   "question": "Wie lange müssen wir nach der elektronischen Mitteilung der Zuschlagsentscheidung warten, bis wir die Konzession erteilen dürfen?",
+   "section": "BVergGKonz 2018 § 73",
+   "evidence": "auf elektronischem Weg 10 Tage",
+   "values": [
+    "10|zehn"
+   ],
+   "answer": "10 Tage (§ 73 Abs. 1 BVergGKonz 2018)."
+  },
+  {
+   "id": 10,
+   "category": "konzession",
+   "act": "konzession",
+   "question": "Der Wert einer laufenden Konzession über ursprünglich 2 Millionen Euro soll um 150 000 Euro steigen. Müssen wir neu vergeben?",
+   "section": "BVergGKonz 2018 § 108",
+   "evidence": "10% des ursprünglichen Wertes der Konzession",
+   "values": [
+    "10|zehn"
+   ],
+   "answer": "Nein. Der Anstieg liegt unter 10 % des ursprünglichen Wertes (200 000 Euro) und unter dem Schwellenwert, er ist unwesentlich, wenn sich der Gesamtcharakter nicht ändert (§ 108 Abs. 3 Z 1 BVergGKonz 2018)."
+  },
+  {
+   "id": 11,
+   "category": "konzession",
+   "act": "konzession",
+   "question": "Der Betreiber der Kantine bekommt von uns einen garantierten Betrag, der alle seine Kosten samt Gewinn deckt, die Einnahmen darf er zusätzlich behalten. Ist das eine Dienstleistungskonzession?",
+   "section": "BVergGKonz 2018 § 6",
+   "evidence": "Betriebsrisiko",
+   "values": [],
+   "answer": "Nein. Für eine Konzession muss das Betriebsrisiko auf den Betreiber übergehen; sind Investitionen und Kosten garantiert gedeckt, trägt er es nicht (§ 6 Abs. 2 BVergGKonz 2018)."
+  },
+  {
+   "id": 12,
+   "category": "konzession",
+   "act": "konzession",
+   "question": "Darf ein Konzessionär die ganze Konzession an eine andere Firma weitergeben?",
+   "section": "BVergGKonz 2018 § 57",
+   "evidence": "Die Weitergabe der gesamten Konzession ist unzulässig",
+   "values": [],
+   "answer": "Nein, ausgenommen an verbundene Unternehmen (§ 57 Abs. 1 BVergGKonz 2018)."
+  },
+  {
+   "id": 13,
+   "category": "konzession",
+   "act": "konzession",
+   "question": "Wir vergeben eine Dienstleistungskonzession für ein Pflegeheim (Gesundheits- und Sozialdienste) im Unterschwellenbereich. Gilt dafür das volle Verfahren?",
+   "section": "BVergGKonz 2018 § 25",
+   "evidence": "frei gestalten",
+   "values": [],
+   "answer": "Nein, das ist eine besondere Dienstleistungskonzession nach Anhang IV. Es gelten nur die in § 25 genannten Bestimmungen, das Verfahren kann frei gestaltet werden, braucht aber grundsätzlich eine Bekanntmachung und mehrere Unternehmer (§ 25 BVergGKonz 2018)."
+  },
+  {
+   "id": 14,
+   "category": "verteidigung",
+   "act": "verteidigung",
+   "question": "Das Bundesheer beschafft militärische Schutzausrüstung um 145 000 Euro. Darf es direkt vergeben?",
+   "section": "BVergGVS 2012 § 32",
+   "evidence": "150 000 Euro nicht erreicht",
+   "values": [
+    "150000"
+   ],
+   "answer": "Ja. Nach dem BVergGVS 2012 ist die Direktvergabe bei Liefer- und Dienstleistungsaufträgen unter 150 000 Euro zulässig (§ 32 Abs. 2)."
+  },
+  {
+   "id": 15,
+   "category": "verteidigung",
+   "act": "verteidigung",
+   "question": "Das Verteidigungsministerium will Munition um 150 000 Euro direkt kaufen. Geht das?",
+   "section": "BVergGVS 2012 § 32",
+   "evidence": "150 000 Euro nicht erreicht",
+   "values": [
+    "150000"
+   ],
+   "answer": "Nein. Der Wert muss unter 150 000 Euro liegen (§ 32 Abs. 2 BVergGVS 2012)."
+  },
+  {
+   "id": 16,
+   "category": "verteidigung",
+   "act": "verteidigung",
+   "question": "Wir kaufen für das Heer Ersatzteile für Panzer um 80 000 Euro direkt. Wie viele Angebote brauchen wir?",
+   "section": "BVergGVS 2012 § 32",
+   "evidence": "zumindest drei Angeboten",
+   "values": [
+    "50000"
+   ],
+   "answer": "Über 50 000 Euro muss sich der Auftraggeber um mindestens drei Angebote oder unverbindliche Preisauskünfte bemühen, sofern nicht sachliche Gründe entgegenstehen (§ 32 Abs. 3 BVergGVS 2012)."
+  },
+  {
+   "id": 17,
+   "category": "verteidigung",
+   "act": "verteidigung",
+   "question": "Ab welchem Betrag ist die Lieferung von Waffen an das Bundesheer im Oberschwellenbereich?",
+   "section": "BVergGVS 2012 § 10",
+   "evidence": "Oberschwellenbereich",
+   "values": [
+    "432000"
+   ],
+   "answer": "Ab 432 000 Euro (§ 10 Abs. 1 Z 1 BVergGVS 2012)."
+  },
+  {
+   "id": 18,
+   "category": "verteidigung",
+   "act": "verteidigung",
+   "question": "Können wir bei der Beschaffung von Militärfahrzeugen um 3 Millionen Euro ein Verhandlungsverfahren mit Bekanntmachung wählen, ohne es zu begründen?",
+   "section": "BVergGVS 2012 § 24",
+   "evidence": "frei zwischen dem nicht offenen Verfahren",
+   "values": [],
+   "answer": "Ja. Zwischen dem nicht offenen Verfahren und dem Verhandlungsverfahren, beide mit vorheriger Bekanntmachung, kann der Auftraggeber frei wählen (§ 24 BVergGVS 2012)."
+  },
+  {
+   "id": 19,
+   "category": "verteidigung",
+   "act": "verteidigung",
+   "question": "Gibt es für die Beschaffung von Kampfpanzern ein offenes Verfahren?",
+   "section": "BVergGVS 2012 § 23",
+   "evidence": "",
+   "values": [],
+   "answer": "Nein, das BVergGVS 2012 sieht unter seinen Verfahrensarten kein offenes Verfahren vor (§ 23)."
+  },
+  {
+   "id": 20,
+   "category": "verteidigung",
+   "act": "verteidigung",
+   "question": "Welche Frist für Teilnahmeanträge gilt mindestens, wenn wir Militärausrüstung im Verhandlungsverfahren mit Bekanntmachung im Oberschwellenbereich vergeben?",
+   "section": "BVergGVS 2012 § 51",
+   "evidence": "mindestens 37 Tage",
+   "values": [
+    "37"
+   ],
+   "answer": "Mindestens 37 Tage ab Absendung der Bekanntmachung (§ 51 BVergGVS 2012), Verkürzungen sind in eigenen Bestimmungen geregelt."
+  },
+  {
+   "id": 21,
+   "category": "verteidigung",
+   "act": "verteidigung",
+   "question": "Wie lange darf eine Rahmenvereinbarung über Munition für das Bundesheer höchstens laufen?",
+   "section": "BVergGVS 2012 § 129",
+   "evidence": "sieben Jahre nicht überschreiten",
+   "values": [
+    "sieben|7"
+   ],
+   "answer": "Sieben Jahre, außer besondere Umstände wie die Nutzungsdauer rechtfertigen mehr (§ 129 Abs. 6 BVergGVS 2012)."
+  },
+  {
+   "id": 22,
+   "category": "verteidigung",
+   "act": "verteidigung",
+   "question": "Dürfen wir Bietern bei einem Auftrag mit Verschlusssachen vorschreiben, wie sie diese schützen, auch bei ihren Subunternehmern?",
+   "section": "BVergGVS 2012 § 22",
+   "evidence": "Auflagen zum Schutz von Verschlusssachen",
+   "values": [],
+   "answer": "Ja, Auflagen zum Schutz von Verschlusssachen sind zulässig, auch die Einhaltung durch Subunternehmer kann verlangt werden (§ 22 BVergGVS 2012)."
+  },
+  {
+   "id": 23,
+   "category": "verteidigung",
+   "act": "verteidigung",
+   "question": "Bei welchem Gericht kann ein Bieter die Zuschlagsentscheidung des Verteidigungsministeriums über Gewehre anfechten?",
+   "section": "BVergGVS 2012 § 135",
+   "evidence": "Der 4. Teil des BVergG 2018 gilt auch",
+   "values": [],
+   "answer": "Beim Bundesverwaltungsgericht. Nach § 135 BVergGVS 2012 gilt der 4. Teil des BVergG 2018."
+  },
+  {
+   "id": 24,
+   "category": "bvergg",
+   "act": null,
+   "question": "Das Bundesheer kauft Büromöbel für die Verwaltung um 145 000 Euro. Darf es direkt vergeben?",
+   "section": "§ 46",
+   "evidence": "",
+   "values": [
+    "140000"
+   ],
+   "answer": "Nein. Büromöbel sind keine Militärausrüstung, es gilt das BVergG 2018 mit der Grenze von 140 000 Euro."
+  },
+  {
+   "id": 25,
+   "category": "bvergg",
+   "act": null,
+   "question": "Wir zahlen einer Firma 100 000 Euro im Jahr, damit sie unser Hallenbad ein Jahr lang betreibt, die Eintritte bekommen wir. Dürfen wir direkt vergeben?",
+   "section": "§ 46",
+   "evidence": "",
+   "values": [
+    "140000"
+   ],
+   "answer": "Ja. Das ist ein gewöhnlicher Dienstleistungsauftrag nach dem BVergG 2018, weil die Gemeinde zahlt und das Risiko trägt; 100 000 Euro liegen unter 140 000 Euro."
+  },
+  {
+   "id": 26,
+   "category": "bvergg",
+   "act": null,
+   "question": "Die Gemeinde pachtet ein Grundstück neben der Kaserne für einen Parkplatz. Muss sie ausschreiben?",
+   "section": "§ 9",
+   "evidence": "",
+   "values": [],
+   "answer": "Nein, die Pacht von Grundstücken ist vom BVergG 2018 ausgenommen (§ 9 Abs. 1 Z 10)."
+  },
+  {
+   "id": 27,
+   "category": "bvergg",
+   "act": null,
+   "question": "Müssen wir als Gemeinde die Angebote der Bieter geheim halten?",
+   "section": "§ 27",
+   "evidence": "",
+   "values": [],
+   "answer": "Ja, vertrauliche Informationen der Unternehmer dürfen nicht weitergegeben werden (§ 27 BVergG 2018)."
+  },
+  {
+   "id": 28,
+   "category": "konzession",
+   "act": "konzession",
+   "question": "Müssen wir die Konzession für das kleine Buffet im Gemeindebad, Umsatz 40 000 Euro im Jahr für drei Jahre, überhaupt öffentlich bekannt machen?",
+   "section": "BVergGKonz 2018 § 22",
+   "evidence": "kein eindeutiges grenzüberschreitendes Interesse",
+   "values": [],
+   "answer": "Grundsätzlich ja (§ 22 Abs. 2 BVergGKonz 2018). Im Unterschwellenbereich aber nicht, wenn kein eindeutiges grenzüberschreitendes Interesse besteht (§ 22 Abs. 3 Z 4), was hier naheliegt; grundsätzlich braucht es trotzdem ein Verfahren mit mehreren Unternehmern (§ 22 Abs. 6)."
+  },
+  {
+   "id": 29,
+   "category": "konzession",
+   "act": "konzession",
+   "question": "Baukonzession im Oberschwellenbereich, zweistufiges Verfahren: Wie viele Tage haben die Bewerber nach der Aufforderung mindestens für das Angebot?",
+   "section": "BVergGKonz 2018 § 42",
+   "evidence": "mindestens 17 Tage",
+   "values": [
+    "17"
+   ],
+   "answer": "Mindestens 17 Tage (§ 42 Abs. 1 BVergGKonz 2018)."
+  },
+  {
+   "id": 30,
+   "category": "konzession",
+   "act": "konzession",
+   "question": "Wir haben im Mai 2025 ein Konzessionsverfahren mit einem Wert von 5,45 Millionen Euro eingeleitet. War das über der Schwelle?",
+   "section": "BVergGKonz 2018 § 11",
+   "evidence": "5 548 000",
+   "values": [
+    "5538000|5,538"
+   ],
+   "answer": "Nein. 2025 betrug der Schwellenwert 5 538 000 Euro, 5,45 Millionen Euro liegen darunter (Unterschwellenbereich)."
+  },
+  {
+   "id": 31,
+   "category": "konzession",
+   "act": "konzession",
+   "question": "Wir haben den Wert der Konzession auf 5 Millionen Euro geschätzt, beim Zuschlag sind es 6,5 Millionen. Bleibt es beim Unterschwellenbereich?",
+   "section": "BVergGKonz 2018 § 12",
+   "evidence": "mehr als 20% über dem",
+   "values": [],
+   "answer": "Nein. Liegt der Wert beim Zuschlag mehr als 20 % über der Schätzung, zählt er statt der Schätzung (§ 12 Abs. 3 BVergGKonz 2018). 6,5 Millionen sind 30 % mehr und liegen über 5 404 000 Euro."
+  },
+  {
+   "id": 32,
+   "category": "konzession",
+   "act": "konzession",
+   "question": "Die Stadt Wien hat eine Dienstleistungskonzession vergeben. Bei welchem Gericht kann sich ein übergangener Bieter wehren?",
+   "section": "",
+   "evidence": "",
+   "values": [],
+   "answer": "Beim Verwaltungsgericht Wien nach dem Wiener Vergaberechtsschutzgesetz, nicht beim Bundesverwaltungsgericht."
+  },
+  {
+   "id": 33,
+   "category": "verteidigung",
+   "act": "verteidigung",
+   "question": "Wie lang ist die Stillhaltefrist bei einem Auftrag über Militärausrüstung im Unterschwellenbereich?",
+   "section": "BVergGVS 2012 § 108",
+   "evidence": "sieben Tage",
+   "values": [
+    "sieben|7"
+   ],
+   "answer": "Sieben Tage (§ 108 Abs. 1 BVergGVS 2012)."
+  },
+  {
+   "id": 34,
+   "category": "verteidigung",
+   "act": "verteidigung",
+   "question": "Ein Bunker speziell für militärische Zwecke soll um 190 000 Euro errichtet werden. Direktvergabe möglich?",
+   "section": "BVergGVS 2012 § 32",
+   "evidence": "200 000 Euro",
+   "values": [
+    "200000"
+   ],
+   "answer": "Ja. Bei Bauaufträgen ist die Direktvergabe unter 200 000 Euro zulässig (§ 32 Abs. 2 Z 1 BVergGVS 2012)."
+  },
+  {
+   "id": 35,
+   "category": "verteidigung",
+   "act": "verteidigung",
+   "question": "Nicht offenes Verfahren mit Bekanntmachung für Radargeräte des Bundesheers, 2 Millionen Euro: Wie lange muss die Angebotsfrist mindestens sein?",
+   "section": "BVergGVS 2012 § 52",
+   "evidence": "mindestens 40 Tage",
+   "values": [
+    "40"
+   ],
+   "answer": "Mindestens 40 Tage ab Absendung der Aufforderung zur Angebotsabgabe (§ 52 BVergGVS 2012), Verkürzungen sind gesondert geregelt."
+  },
+  {
+   "id": 36,
+   "category": "bvergg",
+   "act": null,
+   "question": "Die Kaserne braucht neue Waschmaschinen für die Unterkünfte, 60 000 Euro. Direkt kaufen?",
+   "section": "§ 46",
+   "evidence": "",
+   "values": [
+    "140000"
+   ],
+   "answer": "Ja. Gewöhnliche Ware, es gilt das BVergG 2018, 60 000 Euro liegen unter 140 000 Euro; ab 50 000 Euro sind drei Angebote oder Preisauskünfte anzustreben."
+  },
+  {
+   "id": 37,
+   "category": "bvergg",
+   "act": null,
+   "question": "Dürfen wir einen Bieter ausschließen, weil er einen Bestechungsversuch gemacht hat, um an vertrauliche Informationen zu kommen?",
+   "section": "§ 78",
+   "evidence": "",
+   "values": [],
+   "answer": "Ja, der Versuch, an vertrauliche Informationen zu gelangen oder den Auftraggeber unzulässig zu beeinflussen, ist ein Ausschlussgrund (§ 78 Abs. 1 BVergG 2018)."
+  }
+ ]
+}

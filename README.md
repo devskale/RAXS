@@ -10,7 +10,7 @@ Public RAG workbench for **fast search across Austrian legal texts** (RIS OGD AP
 RAXS/
 ├── VISION.md                   # Full architecture vision: Ö-Recht + Abteilungsbibliotheken + QMD/RAX/lean4austrianlaw
 ├── corpus_builder/             # Step 0: Engine-neutral RIS OGD v2.6 -> 1 Markdown/§ + §-reference graph
-│   ├── lean_import.py          # Default: BVergG 2018 with former wordings from lean4austrianlaw, then checks that all limits are readable
+│   ├── lean_import.py          # Default: BVergG 2018 with former wordings from lean4austrianlaw, then checks that all limits are readable; --acts: concessions and defence
 │   ├── ris_ingest.py           # Alternative: straight from the RIS (no versions.json, so not enough for QMD/)
 │   ├── check_current.py        # Is the local law still the one in force?
 │   ├── land_ingest.py          # Procurement review laws and fees of the nine states
@@ -29,6 +29,7 @@ RAXS/
 │   ├── models.yml              # Which language model does what
 │   ├── search_glossary.json    # Everyday procurement terms -> statute wording (used by search and prompt)
 │   ├── question_words.json     # Words by which the rules recognise contract type, authority and topic
+│   ├── acts.json               # The two other federal laws: how a question is recognised, which sections always come along
 │   ├── threshold_regulations.json # Regulations that replaced amounts of the law for a time
 │   └── bundeslaender.json      # Place names and review laws per state
 ├── QMD/                        # Pinned upstream QMD (no fork) + thin Python layer
@@ -43,6 +44,7 @@ Needs Python 3.12+ and [uv](https://docs.astral.sh/uv/) (`RAX/` also Postgres). 
 # Default: published lean4austrianlaw dataset (RIS, CC BY 4.0), takes seconds
 uv run python corpus_builder/lean_import.py
 uv run python corpus_builder/lean_import.py --split --out corpus/bvergg_2018_abs   # one file per Absatz, used for search
+uv run python corpus_builder/lean_import.py --acts && QMD/setup_acts.sh            # BVergGKonz 2018 (concessions) and BVergGVS 2012 (defence), own index
 
 # State laws on procurement review (cities, municipalities, states), ~12 min the first time
 uv run python corpus_builder/land_ingest.py && QMD/setup_land.sh     # --check compares with the RIS
@@ -74,6 +76,7 @@ RAXS takes from it:
 | What | Used for | Imported by |
 |---|---|---|
 | BVergG 2018 with former wordings (JSON) | Default law corpus, wording in force on a given day | `corpus_builder/lean_import.py` |
+| BVergGKonz 2018 and BVergGVS 2012 with former wordings (JSON) | Questions on concessions and on defence, answered without any amount or rule of the BVergG 2018 (`QMD/acts.py`) | `corpus_builder/lean_import.py --acts` |
 | Interpretations of open wording ([review-bogen.md](https://github.com/devskale/lean4austrianlaw/blob/main/docs/review-bogen.md)) | Extra sources, always marked as not reviewed by a lawyer | `corpus_builder/readings_import.py` |
 | Explanatory notes to the government bills of 2018 and 2026 ([RIS](https://www.ris.bka.gv.at/RegV/)) | Extra sources on the sections found, always marked as not being law | `corpus_builder/notes_ingest.py` |
 | Statements and cases | Test questions for search and answers | `benchmarks/lean_statements.json`, `benchmarks/answers_lean.json` |

@@ -3,7 +3,7 @@
 let lawTree = null, focusNode = null, view = null, moving = 0;
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 const number = (s) => s.replace(/^.*(§|Anl\.|Art\.) /, "");
-const labelOf = (n) => n.label ?? n.section;
+const labelOf = (n) => n.label ?? n.short ?? n.section;   // short: without the name of the law
 const span = (n) => n.section ? labelOf(n)
     : n.children[0].children && n.children[0].children[0].label ? n.children.length === 1 ? "1 Vorschrift" : `${n.children.length} Vorschriften`
   : n.first === n.last ? n.first : !n.parent ? "alle Bestimmungen"

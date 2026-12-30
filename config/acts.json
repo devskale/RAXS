@@ -1,0 +1,40 @@
+{
+ "description": "Die zwei anderen Vergabegesetze des Bundes. name: Regex, mit der die Frage das Gesetz selbst nennt. terms: Regex der Rechtsbegriffe, die es nur in diesem Gesetz gibt, sie entscheiden ohne Sprachmodell. words: Regex, bei der geprüft wird, ob die Frage dazu gehört. special: Schlüssel in special_cases.json. when: steht so in der Auswahl für das Sprachmodell. always/amounts/review: Paragrafen, die immer, bei Fragen nach Beträgen bzw. zur Nachprüfung beim Bund vorgelegt werden. Nicht juristisch geprüft.",
+ "acts": {
+  "konzession": {
+   "short": "BVergGKonz 2018",
+   "full": "Bundesvergabegesetz Konzessionen 2018",
+   "folder": "bverggkonz_2018",
+   "number": "20010294",
+   "name": "BVergGKonz|(?:Bundesvergabegesetz|Vergabegesetz)\\w* (?:für )?Konzessionen",
+   "words": "konzession",
+   "terms": "(?:dienstleistungs|bau)konzession|konzessionsvertr|konzessionär|konzessionsvergabe",
+   "special": "konzession",
+   "when": "Bundesvergabegesetz Konzessionen 2018: Ein Unternehmen erbringt für den Auftraggeber eine Leistung oder baut und darf dafür die Einnahmen der Nutzer behalten, trägt also das Betriebsrisiko (Konzession), oder die Frage spricht ausdrücklich von einer Konzession für eine solche Leistung",
+   "scope": "Es regelt Bau- und Dienstleistungskonzessionen: Das Unternehmen darf das Bauwerk oder die Dienstleistung verwerten und trägt das Betriebsrisiko.",
+   "condition": "ob das Unternehmen das Betriebsrisiko trägt (§§ 5 und 6 BVergGKonz 2018). Zahlt der Auftraggeber die Leistung, ist es ein gewöhnlicher Auftrag nach dem BVergG 2018.",
+   "review_federal": "Rechtsschutz: Für Auftraggeber im Vollziehungsbereich des Bundes entscheidet das Bundesverwaltungsgericht nach dem 2. Teil des BVergGKonz 2018. Bei Ländern, Städten, Gemeinden und ihren Unternehmen entscheidet das Landesverwaltungsgericht nach einem Landesgesetz. Fehlt dieses hier, sage das.",
+   "review_state": "Die Landesgesetze gelten auch für die Nachprüfung von Konzessionen, soweit sie das sagen; der 2. Teil des BVergGKonz 2018 über das Bundesverwaltungsgericht gilt dafür nicht.",
+   "always": ["§ 6", "§ 22"],
+   "amounts": ["§ 11", "§ 12"],
+   "review": ["§ 78", "§ 87"]
+  },
+  "verteidigung": {
+   "short": "BVergGVS 2012",
+   "full": "Bundesvergabegesetz Verteidigung und Sicherheit 2012",
+   "folder": "bverggvs_2012",
+   "number": "20007693",
+   "name": "BVergGVS|(?:Bundesvergabegesetz|Vergabegesetz)\\w* (?:für )?Verteidigung",
+   "words": "verteidigung|militär|bundesheer|streitkr|waffe|gewehr|munition|panzer|verschlusssache|geheim|kaserne|truppe",
+   "special": "sicherheit",
+   "when": "Bundesvergabegesetz Verteidigung und Sicherheit 2012: Militärausrüstung, Waffen, Munition, Leistungen dazu oder eigens für militärische Zwecke, oder Ausrüstung und Leistungen für Sicherheitszwecke mit Verschlusssachen",
+   "scope": "Es regelt Bau-, Liefer- und Dienstleistungsaufträge für Militärausrüstung, sensible Ausrüstung (mit Verschlusssachen) und Leistungen dazu oder speziell für militärische Zwecke.",
+   "condition": "ob der Gegenstand Militärausrüstung oder sensible Ausrüstung ist oder unmittelbar damit zusammenhängt (§ 1 Z 1 BVergGVS 2012). Gewöhnliche Käufe des Bundesheeres fallen unter das BVergG 2018.",
+   "review_federal": "Rechtsschutz: Nach § 135 BVergGVS 2012 gilt der 4. Teil des BVergG 2018 (§§ 327 ff) auch für diese Verfahren im Vollziehungsbereich des Bundes, zuständig ist das Bundesverwaltungsgericht. Nur dafür sind Bestimmungen des BVergG 2018 anzuwenden, mit dem Zusatz „BVergG 2018“.",
+   "review_state": "Die Landesgesetze gelten auch für die Nachprüfung solcher Aufträge, soweit sie das sagen.",
+   "always": ["§ 1"],
+   "amounts": ["§ 10", "§ 30", "§ 32", "§ 33"],
+   "review": ["§ 135"]
+  }
+ }
+}

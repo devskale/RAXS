@@ -16,6 +16,9 @@ uv run python corpus_builder/check_current.py       # Korpus gegen die heute gel
 `lean_import.py` schreibt auch `versions.json` mit allen früheren Fassungen. Danach prüft es, ob die Regeln in `QMD/` noch alle Schwellenwerte und Grenzen im Gesetzestext finden, und bricht sonst mit einer Meldung ab. Ohne `versions.json` beantwortet `QMD/` keine Fragen, der direkte RIS-Abruf unten erzeugt sie nicht.
 Mit `uv run` sind die Zertifikate dabei. Meldet ein anderes Python auf dem Mac einen Zertifikatsfehler: `SSL_CERT_FILE=$(python3 -m certifi)` voranstellen.
 
+**Konzessionen und Verteidigung:** `uv run python corpus_builder/lean_import.py --acts` holt das BVergGKonz 2018 und das BVergGVS 2012 mit allen früheren Fassungen, danach `QMD/setup_acts.sh`.
+Sie haben einen eigenen Index. `QMD/acts.py` erkennt, ob eine Frage dazugehört, und legt dann nur Bestimmungen dieses Gesetzes vor, mit dessen eigenen Beträgen. Ohne diesen Import verweist RAXS bei solchen Fragen nur auf das andere Gesetz.
+
 **Landesrecht:** `uv run python corpus_builder/land_ingest.py` holt die neun Landesgesetze zum Vergaberechtsschutz und ihre Gebührenverordnungen
 (Liste in `config/bundeslaender.json`) nach `corpus/land`. `--check` vergleicht mit dem heutigen Stand im RIS.
 

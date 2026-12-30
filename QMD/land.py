@@ -12,9 +12,10 @@ from pathlib import Path
 
 from qmd_client import search
 from timespans import DECLARATION
-from words import STATES, either
+from words import CONFIG, STATES, either
 
 LAND = Path(__file__).resolve().parents[1] / "corpus" / "land"
+ACTS = json.loads((CONFIG / "acts.json").read_text(encoding="utf-8"))["acts"]
 REVIEW, LOCAL, FEDERAL = either("review_topic"), either("local_authorities", whole=True), either("federal_authorities", whole=True)
 
 
@@ -61,14 +62,22 @@ def text_of(name: str) -> str:
     return (LAND / sections()[name]["file"]).read_text(encoding="utf-8").split("\n", 1)[1].strip()
 
 
+def names(hits: list[dict]) -> list[str | None]:
+    """Full name of every provision that is not of the BVergG 2018, None for the other documents: state law and the two laws of acts.py."""
+    return [f"{h['law']} {h['section']}" if h.get("law") else None for h in hits]
+
+
 def find_state_citations(text: str, supplied: list[str], order: list[str | None] = ()) -> tuple[list[dict], str]:
-    """Citations of state law, and the text with them blanked out so that they are not taken for the BVergG.
+    """Citations of state law and of the two laws of acts.py if they are supplied, and the text with them blanked out so that they are not taken for the BVergG.
 
     `supplied`: full names of the state sections given to the model. `order`: the same by source number, None for other sources.
     A § belongs to state law if its short name follows ("§ 19 Abs. 1 WVRG 2020") or precedes it, if the source number does ("[2] § 19"),
     or if only one supplied state section has this number and the text names no other law.
     """
-    shorts = sorted({d["short"] for d in manifest()["documents"]}, key=len, reverse=True) if sections() else []
+    import acts  # after ask.py and claims.py, which import this module
+
+    act = next((a["short"] for a in ACTS.values() if any(s.startswith(f"{a['short']} ") for s in supplied)), None)  # then a bare § means this law
+    shorts = sorted({d["short"] for d in manifest()["documents"]} | {act} - {None}, key=len, reverse=True) if sections() else [act] if act else []
     if not shorts:
         return [], text
     law = "|".join(re.escape(s).replace(r"\ ", r"\s+") + (r"(?:\s+20\d\d)?" if not re.search(r"20\d\d$", s) else "") for s in shorts)
@@ -90,6 +99,8 @@ def find_state_citations(text: str, supplied: list[str], order: list[str | None]
                 name = by_number
             elif not m["n"] and len(same) == 1:
                 name = same[0]
+            elif act and f"{act} {section}" in acts.sections() and (not m["n"] or by_number and by_number.startswith(f"{act} ")):
+                name = f"{act} {section}"
         if not name:
             continue
         start = m.start() if m["before"] else text.index("§", m.start())

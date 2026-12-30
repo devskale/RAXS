@@ -1,11 +1,15 @@
 # Vergaberecht fragen
 
-Webseite, JSON-API und MCP für Fragen zum BVergG 2018. Alle drei nutzen denselben Kern (`core.py`) und damit genau die Suche
+Webseite, JSON-API und MCP für Fragen zum BVergG 2018, zum BVergGKonz 2018 (Konzessionen) und zum BVergGVS 2012 (Verteidigung und Sicherheit). Alle drei nutzen denselben Kern (`core.py`) und damit genau die Suche
 aus `QMD/ask.py`, die in `benchmarks/` gemessen wird.
 
 ```sh
 ./start.sh          # http://127.0.0.1:8090, nur auf diesem Rechner erreichbar
 ```
+
+| Frage stellen (`/`) | Gesetz ansehen (`/#gesetz`) |
+|---|---|
+| ![Eingabefeld mit Beispielfragen](screenshots/frage.png) | ![Aufbau des BVergG 2018 als Blasen](screenshots/gesetz.png) |
 
 Voraussetzungen: QMD-Index, laufender `embed_proxy.py` und Zugang zum Gateway (`QMD_OPENAI_BASE_URL`, `QMD_OPENAI_KEY`), siehe `QMD/README.md`.
 
@@ -23,6 +27,8 @@ Claude Code verbinden: `claude mcp add --transport http raxs http://127.0.0.1:80
 - **Fallzerlegung:** Vor der Suche zerlegt das Sprachmodell den Fall in Rechtsfragen (`QMD/plan.py`). Fällt das aus, zeigt die Seite es an.
 - **Vorprüfung:** Behandeln die Texte die Frage nicht, kommt sofort „Dazu habe ich keinen Text“ mit dem fehlenden Rechtsgebiet aus einer festen Liste (`QMD/coverage.py`, `config/missing_law.json`).
   API und MCP melden `covered` und `missing`; „Trotzdem suchen“ (`detailed`) umgeht sie.
+- **Anderes Gesetz:** Geht es um eine Konzession oder um Verteidigung, antwortet RAXS nur nach dem BVergGKonz 2018 bzw. BVergGVS 2012 (`QMD/acts.py`). Betragsprüfung (`decision`) und Agentenmodus gibt es dort nicht;
+  die Beträge kommen auch hier per Regel aus dem Gesetz. Gerichtsentscheidungen und Erläuterungen zu diesen beiden Gesetzen fehlen.
 - **Beträge:** Schwellenwerte kommen per Regel aus den RIS-Anmerkungen (`QMD/amounts.py`), nicht vom Sprachmodell.
 - **Betragsprüfung:** Nennt die Frage einen Auftragswert, entscheidet eine Regel (`QMD/rules.py`) über Ober- oder Unterschwellenbereich und
   Direktvergabe. Das Sprachmodell erklärt das Ergebnis nur. Was die Frage offen lässt, wird für jeden Fall angegeben.

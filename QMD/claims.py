@@ -44,7 +44,7 @@ def statements(text: str) -> list[str]:
 
 def evidence(claim: str, hits: list[dict]) -> list[int]:
     """Positions of the documents with the sections the statement names; without a section, of the numbered documents."""
-    states = [f"{h['law']} {h['section']}" if h.get("state") else None for h in hits]
+    states = land.names(hits)
     sections = [s or (m[0] if (m := re.match(r"§ \d+[a-z]?\b", h["file"])) else "") for s, h in zip(states, hits)]
     cited, rest = land.find_state_citations(claim, [s for s in states if s], states)
     bare = {re.sub(r"§\s*", "§ ", m[0]) for c in cited if (m := re.match(r"§\s*\d+[a-z]?", c["text"])) and not re.search(r"[A-Z]\w*G\b", c["text"])}

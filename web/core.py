@@ -16,6 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "QMD"))
 
+import acts  # noqa: E402
 import cases  # noqa: E402
 import claims  # noqa: E402
 from gateway import Unusable, chat, events  # noqa: E402
@@ -29,7 +30,7 @@ from rules import as_text, amounts_in, day_of, decide, problem  # noqa: E402
 from period import IN_FORCE, period  # noqa: E402
 import coverage  # noqa: E402
 from quick import quick_answer  # noqa: E402
-from ask import CLASSIC, CORPUS, LAW, SECTORS, TRIES, build_prompt, correction, doubts, remarks, retrieve, retrieve_case  # noqa: E402
+from ask import CLASSIC, CORPUS, LAW, SECTORS, TRIES, act_of, build_prompt, correction, doubts, remarks, retrieve, retrieve_case  # noqa: E402
 
 RIS = "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/{0}/{0}.html"
 MAX_STEPS, MAX_DOCS, EXTRA = 5, 12, 4
@@ -66,10 +67,10 @@ def state_outline() -> dict:
 
 
 @functools.cache
-def outline() -> dict:
-    """The law as a tree of parts, chapters and sections; `size` is the length of the text."""
-    root = {"name": "BVergG 2018", "children": []}
-    for name, entry in law()["sections"].items():
+def outline(act: str | None = None) -> dict:
+    """The law as a tree of parts, chapters and sections; `size` is the length of the text. `act`: one of the two laws of acts.py."""
+    root = {"name": acts.ACTS[act]["short"] if act else "BVergG 2018", "children": []}
+    for name, entry in ({n: d for n, d in acts.sections().items() if d["act"] == act} if act else law()["sections"]).items():
         node = root
         for part in entry["breadcrumb"].split(" > ")[1:-1] or ["Anhänge"]:
             last = node["children"][-1] if node["children"] else {}
@@ -77,7 +78,7 @@ def outline() -> dict:
                 last = {"name": part, "children": []}
                 node["children"].append(last)
             node = last
-        node["children"].append({"name": entry["title"], "section": name, "size": len(entry["raw"])})
+        node["children"].append({"name": entry["title"], "section": name, "size": len(entry["raw"])} | ({"short": entry["section"]} if act else {}))
     return root
 
 
@@ -104,6 +105,24 @@ def not_that_day(since: str | None, day: datetime.date | None) -> dict:
 
 def audience_of(breadcrumb: str) -> str:
     return "sectors" if SECTORS in breadcrumb else "public" if CLASSIC in breadcrumb else "all"
+
+
+def paragraphs_of(text: str) -> list[dict]:
+    found = [(re.match(r"\((\d+[a-z]?)\) ", part), part) for part in re.split(r"\n\n+", text)]
+    return [{"absatz": m[1] if m else None, "text": part[m.end():] if m else part} for m, part in found]
+
+
+def act_section(name: str, day: datetime.date | None = None) -> dict:
+    """One section of the BVergGKonz 2018 or the BVergGVS 2012, as it stood on `day`."""
+    d, old = acts.sections()[name], acts.former(name, day)
+    return {"section": name, "title": d["title"], "breadcrumb": d["breadcrumb"], "as_of": d["as_of"], "applies_to": acts.ACTS[d["act"]]["short"],
+            "in_force_since": old["from"] if old else d["effective_from"], "ris_url": RIS.format(old["doknr"]) if old else d["ris_url"],
+            **({"in_force_until": old["to"]} if old else {}), "paragraphs": paragraphs_of(acts.text_of(name, day)), **({} if old else not_that_day(d["effective_from"], day))}
+
+
+def other_law(name: str, day: datetime.date | None = None) -> dict | None:
+    """Section of state law or of one of the two other federal laws by its full name, None if there is none."""
+    return act_section(name, day) if name in acts.sections() else state_section(name) if name in land.sections() else None
 
 
 def state_section(name: str) -> dict:
@@ -146,7 +165,7 @@ def note_page(ident: str) -> dict:
 
 
 def section_citations(name: str) -> list[dict]:
-    """Citations in the text of a section that can be opened. In state law a bare § means the same law."""
+    """Citations in the text of a section that can be opened. In state law and in the two other federal laws a bare § means the same law."""
     text = "\n".join(p["text"] for p in get_section(name)["paragraphs"])
     if name in cases.by_id():  # decisions name many laws; only the sections the RIS lists for this one are safe to open
         return [c for c in find_citations(text, every_wording=True) if c["section"] in cases.by_id()[name]["sections"] and c["section"] in law()["sections"]]
@@ -154,11 +173,11 @@ def section_citations(name: str) -> list[dict]:
         return [c for c in find_citations(text, every_wording=True) if c["section"] in notes.by_id()[name]["sections"] and c["section"] in law()["sections"]]
     if name in readings.by_id():  # they name other laws too
         return [c for c in find_citations(text, every_wording=True) if c["section"] in readings.by_id()[name]["sections"]]
-    if name not in land.sections():
+    if not other_law(name):
         return [c for c in find_citations(text, every_wording=True) if c["section"] in law()["sections"]]
     text = re.sub(r"§§?[^§;()\n]{0,80}?(?:BVergG|Bundesvergabegesetz)\w*", " ", text)
-    own = name.rsplit(" § ", 1)[0]
-    return [c | {"section": full} for c in find_citations(text, every_wording=True) if (full := f"{own} {c['section']}") in land.sections()]
+    own = re.split(r" (?:§|Anl\.) ", name)[0]
+    return [c | {"section": full} for c in find_citations(text, every_wording=True) if (full := f"{own} {c['section']}") in land.sections() or full in acts.sections()]
 
 
 def get_section(name: str, day: datetime.date | None = None) -> dict:
@@ -170,6 +189,8 @@ def get_section(name: str, day: datetime.date | None = None) -> dict:
     if name in land.sections():
         found = state_section(name)
         return found | not_that_day(found["in_force_since"], day)
+    if name in acts.sections():
+        return act_section(name, day)
     if name in cases.by_id():
         return case_page(name)
     if name in readings.by_id():
@@ -177,10 +198,7 @@ def get_section(name: str, day: datetime.date | None = None) -> dict:
     if name in notes.by_id():
         return note_page(name)
     entry = law()["sections"][key(name)]
-    paragraphs = []
-    for part in re.split(r"\n\n+", text_in_force(entry["section"], day)):
-        m = re.match(r"\((\d+[a-z]?)\) ", part)
-        paragraphs.append({"absatz": m[1] if m else None, "text": part[m.end():] if m else part})
+    paragraphs = paragraphs_of(text_in_force(entry["section"], day))
     if old := former(entry["section"], day):
         entry = entry | {"in_force_since": old["from"], "in_force_until": old["to"], "ris_url": RIS.format(old["doknr"])}
     return {**{k: v for k, v in entry.items() if k != "raw"}, "applies_to": audience_of(entry["breadcrumb"]), "paragraphs": paragraphs,
@@ -193,9 +211,9 @@ def get_references(name: str) -> dict:
         return {"section": name, "refers_to": [{"section": s, "title": law()["sections"][s]["title"]} for s in cases.by_id()[name]["sections"] if s in law()["sections"]], "referred_to_by": []}
     if entry := readings.by_id().get(name) or notes.by_id().get(name):
         return {"section": name, "refers_to": [{"section": s, "title": law()["sections"][s]["title"]} for s in entry["sections"] if s in law()["sections"]], "referred_to_by": []}
-    if name in land.sections():
-        out = [s for s in dict.fromkeys(c["section"] for c in section_citations(name)) if s != name]
-        return {"section": name, "refers_to": [{"section": s, "title": land.sections()[s]["title"]} for s in out], "referred_to_by": []}
+    if other_law(name):
+        out, titles = [s for s in dict.fromkeys(c["section"] for c in section_citations(name)) if s != name], land.sections() | acts.sections()
+        return {"section": name, "refers_to": [{"section": s, "title": titles[s]["title"]} for s in out], "referred_to_by": []}
     name = key(name)
     sections = law()["sections"]
     if name not in sections:
@@ -223,8 +241,10 @@ def describe(hits: list[dict], day: datetime.date | None = None) -> list[dict]:
     """Sources as fields: section, title, date and RIS link (sample documents only have a name)."""
     result = []
     for i, h in enumerate(hits, 1):
-        if h.get("state"):
-            result.append({"number": i, "section": f"{h['law']} {h['section']}", "title": h["title"], "applies_to": h["state"], "as_of": h["as_of"], "ris_url": h["ris_url"]})
+        if h.get("law"):
+            result.append({"number": i, "section": f"{h['law']} {h['section']}", "title": h["title"], "applies_to": h.get("state") or h["law"], "as_of": h["as_of"], "ris_url": h["ris_url"]})
+            if h.get("act") and (old := acts.former(result[-1]["section"], day)):
+                result[-1] |= {"in_force_until": old["to"], "ris_url": RIS.format(old["doknr"])}
             continue
         if h.get("case"):
             result.append({"number": i, "section": h["case"], "label": h["file"], "title": textwrap.shorten(h["body"], 92, placeholder=" …"), "applies_to": "all", "as_of": h["date"],
@@ -266,12 +286,16 @@ def search_law(question: str, audience: str = "auto", limit: int = 5, day: datet
     hits, assumed = retrieve(question, "vec", limit, AUDIENCES[audience], library=False)
     state_hits = land.documents(question, land.wanted(question))
     case_hits = cases.documents(question, sections=[s for h in hits if (s := section_of(h))])
-    results = describe(hits + state_hits + case_hits, day)
+    act_hits = [h for act in acts.mentioned(question) for h in acts.documents(question, act, n=3)]
+    results = describe(hits + act_hits + state_hits + case_hits, day)
     matched = {section_of(h): h["absaetze"] for h in hits}
     for r in results:
         if r["section"] in cases.by_id():
             r["text"] = cases.text_of(cases.by_id()[r["section"]])
         elif r["section"]:
+            if r["section"] in acts.sections():
+                r["text"] = acts.text_of(r["section"], day)
+                continue
             if r["section"] in land.sections():
                 r["text"] = land.text_of(r["section"])
                 r |= not_that_day(land.sections()[r["section"]]["effective_from"], day)
@@ -309,15 +333,15 @@ def check(text: str, hits: list[dict], context: str = "", day: datetime.date | N
     wrong_item = the Ziffer does not exist, or the amount next to it stands in another one (`hint`).
     ok = the section was supplied and has this Absatz; mentioned = only named in the supplied texts (`context`: the prompt without the question); missing = neither.
     """
-    states = [f"{h['law']} {h['section']}" if h.get("state") else None for h in hits]
+    states = land.names(hits)
     state_citations, text_left = land.find_state_citations(text, [s for s in states if s], states) if any(states) or any(h.get("case") for h in hits) else ([], text)
-    supplied = {s for h in hits if not h.get("state") and (s := section_of(h))}
+    supplied = {s for h in hits if not h.get("law") and (s := section_of(h))}
     named = {c["section"] for t in [context, *(law()["sections"][s]["raw"] for s in supplied)] for c in find_citations(t)}
     citations = []
     for c in state_citations:
         given = c["section"] in states
-        absaetze = {p["absatz"] for p in state_section(c["section"])["paragraphs"]} if given else set()
-        named_there = any(c["section"].endswith(f" {o['section']}") for s in states if s and s.split(" § ")[0] == c["section"].split(" § ")[0] for o in find_citations(land.text_of(s)))
+        absaetze = {p["absatz"] for p in other_law(c["section"], day)["paragraphs"]} if given else set()
+        named_there = any(c["section"].endswith(f" {o['section']}") for s in states if s and s.split(" § ")[0] == c["section"].split(" § ")[0] for o in find_citations("\n".join(p["text"] for p in other_law(s, day)["paragraphs"])))
         citations.append({**c, "status": "ok" if given and (not c["absatz"] or c["absatz"] in absaetze) else "mentioned" if not given and named_there else "missing"})
     for c in find_citations(text_left, every_wording=True):
         exists = c["section"] in law()["sections"]
@@ -339,7 +363,7 @@ def check(text: str, hits: list[dict], context: str = "", day: datetime.date | N
     for c in citations:  # "[6] § 1" although source 6 is § 7 and does not mention § 1
         for m in re.finditer(rf"\[(\d+)\][,:]?\s*{re.escape(c['text'])}(?!\w)", text):
             source = hits[int(m[1]) - 1] if 0 < int(m[1]) <= len(hits) else {}
-            own = source.get("section") if source.get("state") else None if source.get("case") or source.get("reading") or source.get("note") else section_of(source) if source else None
+            own = source.get("section") if source.get("law") else None if source.get("case") or source.get("reading") or source.get("note") else section_of(source) if source else None
             cited = c["section"][c["section"].index("§"):] if "§" in c["section"] else None
             if own and cited and own != cited and c["status"] == "ok" and not re.search(rf"{re.escape(cited.removeprefix('§ '))}\b", source.get("body", "")):
                 c |= {"status": "wrong_source", "hint": own}
@@ -421,16 +445,17 @@ def ask_events(question: str, audience: str = "auto", agent: bool = False, detai
         yield {"type": "text", "text": steps["fixed"]}
         yield {"type": "check", "covered": False, "missing": steps["missing"], "complete": True, "contradicts_rule": False, "doubtful": [], "citations": [], "quotes": []}
         return
-    decision = decide(question, True if assumed == "sectors" else sectors)
+    act = act_of(hits)  # one of the two other federal laws: the rules, the agent and the part on Sektoren know the BVergG 2018 only
+    decision = [] if act else decide(question, True if assumed == "sectors" else sectors)
     yield {"type": "plan", "queries": steps["queries"], "failed": steps.get("failed", False), "lean_failed": steps.get("lean_failed", False)}
     yield {"type": "decision", "decision": decision, "decision_text": as_text(decision)}
     yield {"type": "sources", "sources": describe(hits, day), "assumed_scope": assumed}
-    if agent:
+    if agent and not act:
         yield from collect(question, hits, sectors)
         yield {"type": "sources", "sources": describe(hits, day), "assumed_scope": assumed}
     proven = steps.get("lean")
     prompt = build_prompt(question, hits, assumed, sectors=sectors, proven=proven)
-    if sectors is not None:
+    if sectors is not None and not act:
         who = "Sektorenauftraggeber (3. Teil BVergG 2018)" if sectors else "klassische öffentliche Auftraggeber (2. Teil BVergG 2018)"
         prompt = f"Die Frage betrifft {who}.\n{prompt}"
     messages = [{"role": "user", "content": prompt}]

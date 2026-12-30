@@ -1,8 +1,6 @@
 {
- "description": "Was nicht im Textstamm ist. name: steht so in der Antwort. when: woran das Sprachmodell erkennt, dass eine Frage danach verlangt. beside: Regex; nur bei diesen Gebieten steht der Hinweis auch neben einer Antwort, und nur wenn die Frage passt. Vorhanden sind das BVergG 2018, die Nachprüfungsgesetze der Länder und Rechtssätze dazu.",
+ "description": "Was nicht im Textstamm ist. name: steht so in der Antwort. when: woran das Sprachmodell erkennt, dass eine Frage danach verlangt. beside: Regex; nur bei diesen Gebieten steht der Hinweis auch neben einer Antwort, und nur wenn die Frage passt. Vorhanden sind das BVergG 2018, das BVergGKonz 2018, das BVergGVS 2012, die Nachprüfungsgesetze der Länder und Rechtssätze dazu.",
  "areas": [
-  {"key": "konzession", "name": "Konzessionen (BVergGKonz 2018)", "when": "Regeln für eine Konzession, bei der die Firma von den Nutzern bezahlt wird und das Risiko trägt", "beside": "konzession|pacht|betreib|risiko|eintritt"},
-  {"key": "verteidigung", "name": "Verteidigung und Sicherheit (BVergGVS 2012)", "when": "Regeln für Militärausrüstung oder Aufträge mit Verschlusssachen", "beside": "verteidigung|bundesheer|militär|waffe|geheim|bverggvs"},
   {"key": "zivilrecht", "name": "Allgemeines Zivilrecht (ABGB)", "when": "Gewährleistung, Schadenersatz, Haftung, Verjährung oder Wirksamkeit eines Vertrags nach allgemeinem Recht"},
   {"key": "wohnen", "name": "Wohnungsmiete (Mietrechtsgesetz und ABGB)", "when": "Rechte von Mietern und Vermietern einer Wohnung"},
   {"key": "familie", "name": "Familien- und Erbrecht (ABGB und Ehegesetz)", "when": "Erbe, Scheidung, Unterhalt"},

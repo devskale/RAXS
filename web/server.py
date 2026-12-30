@@ -66,7 +66,9 @@ def check_currency() -> None:
     today = datetime.date.today().isoformat()
     if currency()["checked"] == today:
         return
-    commands = [["check_current.py", "--corpus", str(core.CORPUS / core.LAW)]] + ([["land_ingest.py", "--check"]] if core.land.sections() else [])
+    commands = [["check_current.py", "--corpus", str(core.CORPUS / core.LAW)]]
+    commands += [["check_current.py", "--corpus", str(core.CORPUS / a["folder"]), "--gesetzesnummer", a["number"]] for a in core.acts.ACTS.values() if core.acts.sections()]
+    commands += ([["land_ingest.py", "--check"]] if core.land.sections() else [])
     verdicts = []
     for name, *options in commands:  # one after the other, the RIS allows no parallel requests
         r = subprocess.run([sys.executable, str(core.ROOT / "corpus_builder" / name), *options],
@@ -81,7 +83,7 @@ def check_currency() -> None:
 
 
 mcp = MCPServer("raxs", title="Vergaberecht Österreich", instructions=(
-    "Austrian public procurement law (Bundesvergabegesetz 2018) and the review laws of the nine states, in German. Search in German. Amounts are the thresholds in force today. "
+    "Austrian public procurement law (Bundesvergabegesetz 2018, BVergGKonz 2018 on concessions, BVergGVS 2012 on defence and security) and the review laws of the nine states, in German. Search in German. Amounts are the thresholds in force today. "
     "Cite section and Absatz and link ris_url. Automatically generated answers are not legal advice."))
 READ_ONLY = ToolAnnotations(read_only_hint=True, destructive_hint=False, idempotent_hint=True, open_world_hint=False)
 
@@ -103,7 +105,7 @@ def search_law(question: str, audience: Audience = "auto", limit: int = 5, on: d
 def get_section(section: str, on: datetime.date | None = None) -> dict:
     """`on` (YYYY-MM-DD) returns the wording of that day: procedures keep the law of the day they were started.
 
-    Read one section or annex, e.g. "§ 144" or "Anhang XVI", for state law with its short name, e.g. "WVRG 2020 § 19", split into Absätze.
+    Read one section or annex, e.g. "§ 144" or "Anhang XVI", for other laws with the short name, e.g. "BVergGKonz 2018 § 22", "BVergGVS 2012 § 32" or "WVRG 2020 § 19", split into Absätze.
     State law is held in today's wording only; `wording_note` marks a text that was not in force on that day."""
     try:
         return core.get_section(section, on)
@@ -218,8 +220,8 @@ def api_section(section: str, on: datetime.date | None = None) -> dict:
 
 
 @app.get("/api/outline")
-def api_outline(law: Literal["bund", "land"] = "bund") -> dict:
-    return core.state_outline() if law == "land" else core.outline()
+def api_outline(law: Literal["bund", "land", "konzession", "verteidigung"] = "bund") -> dict:
+    return core.state_outline() if law == "land" else core.outline(None if law == "bund" else law)
 
 
 class Answer(StreamingResponse):
@@ -281,7 +283,7 @@ def llms_txt() -> str:
 - MCP (streamable HTTP, read-only): /mcp/ with search_law, get_section, get_references, ask_law
 - OpenAPI: /openapi.json
 - POST /api/search {{"question": "...", "audience": "auto|public|sectors", "on": "YYYY-MM-DD"}}: matching sections with text, date and RIS link, matching Absätze and references
-- GET /api/section/144 or /api/section/Anhang XVI, state law /api/section/WVRG 2020 § 19, a court decision, an interpretation (`L30`, not reviewed by a lawyer) or an explanatory note (`EB2018-46-1`, not law) by the `section` of a search result: one section, split into Absätze, with references; `?on=2025-06-30` returns the wording of that day (BVergG only, from 2018-08-21); `wording_note` marks a text that was not in force then
+- GET /api/section/144 or /api/section/Anhang XVI, the laws on concessions and on defence /api/section/BVergGKonz 2018 § 22 and /api/section/BVergGVS 2012 § 32, state law /api/section/WVRG 2020 § 19, a court decision, an interpretation (`L30`, not reviewed by a lawyer) or an explanatory note (`EB2018-46-1`, not law) by the `section` of a search result: one section, split into Absätze, with references; `?on=2025-06-30` returns the wording of that day (federal laws only, from 2018-08-21); `wording_note` marks a text that was not in force then
 - POST /api/ask {{"question": "..."}}: generated answer; `citations[].status` is ok, mentioned, wrong_item, wrong_source or missing; `decision` is computed by rule
 
 Prefer search and section, and cite section, Absatz and ris_url. Generated answers are not legal advice.

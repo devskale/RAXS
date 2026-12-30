@@ -31,7 +31,7 @@ class CoverageTest(unittest.TestCase):
             self.assertEqual(coverage.check("Wie viel Urlaub steht mir zu?", list), ("ja", []))
 
     def test_note_beside_an_answer(self):
-        self.assertEqual(self.check("Wie wird eine Konzession vergeben?", "teilweise", ["konzession"]), ("teilweise", [coverage.AREAS["konzession"]["name"]]))
+        self.assertEqual(self.check("Darf die Gemeinde das Haus verkaufen?", "teilweise", ["verkauf"]), ("teilweise", [coverage.AREAS["verkauf"]["name"]]))
         self.assertEqual(self.check("Wie lange ist die Stillhaltefrist?", "teilweise", ["normen", "zivilrecht"]), ("ja", []))
 
     def test_only_names_from_the_list(self):

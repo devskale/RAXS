@@ -175,6 +175,33 @@ class ReadingTest(unittest.TestCase):
             self.assertIs(core.describe([hit])[0]["reviewed"], False)
 
 
+@unittest.skipUnless(core.acts.sections(), "corpus/bverggkonz_2018 or corpus/bverggvs_2012 missing")
+class OtherFederalLawTest(unittest.TestCase):
+    def test_every_section_opens(self):
+        for name in core.acts.sections():
+            page = core.get_section(name)
+            self.assertTrue(page["paragraphs"] and page["ris_url"])
+        self.assertEqual([len(core.outline(act)["children"]) > 2 for act in core.acts.ACTS], [True, True])
+
+    def test_former_wording(self):
+        page = core.get_section("BVergGVS 2012 § 32", datetime.date(2025, 6, 1))
+        self.assertIn("75 000 Euro", " ".join(p["text"] for p in page["paragraphs"]))
+        self.assertEqual(page["in_force_until"], "2026-02-27")
+
+    def test_a_bare_section_means_the_same_law(self):
+        cited = {c["section"] for c in core.section_citations("BVergGKonz 2018 § 25")}
+        self.assertIn("BVergGKonz 2018 § 22", cited)
+        self.assertFalse([s for s in cited if s.startswith("§")])
+        self.assertIn("BVergGKonz 2018 § 22", [r["section"] for r in core.get_references("BVergGKonz 2018 § 25")["refers_to"]])
+
+    def test_citations_of_both_laws_are_kept_apart(self):
+        hits = [core.acts.hit("BVergGKonz 2018 § 22", datetime.date.today()), {"file": "§ 9 Ausgenommene Vergabeverfahren", "body": core.law()["sections"]["§ 9"]["raw"]}]
+        got = core.check("Bekannt zu machen (§ 22 Abs. 2 BVergGKonz 2018, [1] § 22 Abs. 99). Ausgenommen: § 9 Abs. 1 Z 2 BVergG 2018. Vgl. § 50 Abs. 1 BVergGKonz 2018.", hits)["citations"]
+        self.assertEqual({(c["section"], c["absatz"], c["status"]) for c in got},
+                         {("BVergGKonz 2018 § 22", "2", "ok"), ("BVergGKonz 2018 § 22", "99", "missing"), ("§ 9", "1", "ok"), ("BVergGKonz 2018 § 50", "1", "missing")})
+        self.assertEqual(core.describe(hits)[0]["section"], "BVergGKonz 2018 § 22")
+
+
 @unittest.skipUnless(core.land.sections(), "corpus/land missing")
 class StateLawTest(unittest.TestCase):
     def test_same_number_in_both_laws_is_kept_apart(self):

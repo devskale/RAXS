@@ -24,7 +24,7 @@ jobs:
       - run: pip install uv ruff
       - run: ruff check .
       - name: Import the law and check that every limit can be read
-        run: python corpus_builder/lean_import.py
+        run: python corpus_builder/lean_import.py && python corpus_builder/lean_import.py --acts
       - run: python -m unittest discover
         working-directory: corpus_builder
       - run: uv run --locked python -m unittest discover

@@ -1,0 +1,1158 @@
+[
+ {
+  "id": 1,
+  "category": "konzession",
+  "question": "Unser Freibad soll künftig ein Pächter betreiben, er lebt von den Eintritten und trägt das Risiko. Erwarteter Umsatz in fünf Jahren 600 000 Euro. Dürfen wir ihn einfach direkt beauftragen?",
+  "gold": "Nein, nicht einfach direkt. Das ist eine Dienstleistungskonzession nach dem BVergGKonz 2018, eine Direktvergabe nach Betrag gibt es dort nicht. Unter dem Schwellenwert entfällt die Bekanntmachung nur in den Fällen des § 22 Abs. 3, etwa ohne eindeutiges grenzüberschreitendes Interesse (Z 4), und auch dann sind grundsätzlich mehrere Unternehmer einzubeziehen (§ 22 Abs. 6).",
+  "text": "## Direktvergabe einer Freibad-Konzession\n\n**Zunächst ist die Einordnung der Vergabe als Dienstleistungskonzession zu prüfen.** Der Pächter erhält das Recht zur Verwertung des Bades, seine Gegenleistung besteht in den Eintrittsgeldern, und er trägt das Betriebsrisiko. Damit liegt eine Dienstleistungskonzession vor (§ 6 Abs. 1 und 2 BVergGKonz 2018).\n\n**Ausnahme für Miete oder Pacht vorhandener Gebäude:** Das BVergGKonz 2018 nimmt Konzessionsvergabeverfahren für „Erwerb, Miete oder Pacht von Grundstücken oder vorhandenen Gebäuden oder anderem unbeweglichen Vermögen oder Rechten daran, ungeachtet deren Finanzierungsmodalitäten\" ausdrücklich vom Geltungsbereich aus (§ 8 Abs. 1 Z 12 BVergGKonz 2018). Ob die Pacht eines Freibades unter diese Ausnahme fällt, hängt davon ab, ob sie als Pacht eines vorhandenen Gebäudes bzw. unbeweglichen Vermögens einzuordnen ist. Ist das der Fall, gilt das BVergGKonz 2018 nicht und es darf direkt beauftragt werden. Die Dokumente enthalten keine nähere Auslegung dieses Tatbestands für Freibäder.\n\n**Sollte das BVergGKonz 2018 dennoch gelten**, verbietet es eine formlose Direktvergabe grundsätzlich nicht, wohl aber weicht es von der Pflicht zur vorherigen Bekanntmachung ab: Im Unterschwellenbereich (der geschätzte Wert von 600 000 Euro liegt klar unter dem Schwellenwert von 5 404 000 Euro, § 11 Abs. 1 und 2 BVergGKonz 2018) kann eine Konzession ohne vorherige Bekanntmachung vergeben werden, wenn kein eindeutiges grenzüberschreitendes Interesse besteht (§ 22 Abs. 3 Z 4 BVergGKonz 2018). Bei einem örtlichen Freibad ist das regelmäßig der Fall. Selbst dann ist jedoch grundsätzlich ein Verfahren mit **mehreren Unternehmern** durchzuführen; ein Verfahren mit nur einem Unternehmer ist nur in den engen Fällen des § 22 Abs. 3 Z 2 und 3 zulässig (§ 22 Abs. 6 BVergGKonz 2018), die hier – nach dem geschilderten Sachverhalt – nicht vorliegen.\n\n**Ergebnis:** Wenn die Freibad-Pacht als Pacht eines vorhandenen Gebäudes unter die Ausnahme des § 8 Abs. 1 Z 12 BVergGKonz 2018 fällt, darf direkt beauftragt werden. Falls das Gesetz jedoch eingreift, genügt die fehlende Bekanntmachung allein nicht für eine reine Direktvergabe an einen einzigen Pächter; es wäre grundsätzlich noch ein Verfahren mit mehreren Unternehmern nötig.",
+  "seconds": 46.3,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Direkte Vergabe ohne Ausschreibung Bedingungen",
+    "Ausnahme von der Anwendung des Bundesvergabegesetzes Dienstleistungskonzession Pachtvertrag",
+    "Auftragswert berechnen bei Dienstleistungskonzession Umsatz Entgelte"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "konzession"
+  },
+  "found": true,
+  "values": true,
+  "judge": false,
+  "votes": 1,
+  "side": [],
+  "reason": "Die Antwort gibt kein eindeutiges Nein, sondern macht die Direktvergabe von einer Ausnahme abhängig, die in der richtigen Lösung nicht als entscheidend genannt wird.",
+  "ok": false
+ },
+ {
+  "id": 2,
+  "category": "konzession",
+  "question": "Ab welchem Wert liegt eine Baukonzession im Oberschwellenbereich?",
+  "gold": "Ab 5 404 000 Euro geschätztem Wert (§ 11 Abs. 1 BVergGKonz 2018).",
+  "text": "Eine Baukonzession liegt im Oberschwellenbereich ab einem geschätzten Wert der Konzession von mindestens 5 404 000 Euro. Maßgeblich ist der gesamte Umsatz des Konzessionärs über die Vertragslaufzeit ohne Umsatzsteuer, ermittelt nach den in § 12 Abs. 4 BVergGKonz 2018 genannten Faktoren. [1] § 11 Abs. 1 BVergGKonz 2018; [2] § 12 Abs. 1 und Abs. 4 BVergGKonz 2018",
+  "seconds": 46.1,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Baukonzession Auftragswert Schwellenwerte Bauaufträge",
+    "Bauaufträge Begriff definition Bundesvergabegesetz 2018",
+    "geschätzter Auftragswert Berechnung Bauaufträge Methode"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "konzession"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt den korrekten Schwellenwert und die maßgebliche Berechnungsgrundlage.",
+  "ok": true
+ },
+ {
+  "id": 3,
+  "category": "konzession",
+  "question": "Wie berechnen wir den Wert einer Dienstleistungskonzession? Zählt nur die Pacht, die uns der Betreiber zahlt?",
+  "gold": "Nein. Maßgeblich ist der Gesamtumsatz ohne Umsatzsteuer, den der Konzessionär während der Vertragslaufzeit erzielt (§ 12 Abs. 1 BVergGKonz 2018), nicht nur die Pacht.",
+  "text": "## Berechnung des geschätzten Wertes einer Dienstleistungskonzession\n\nNein, es zählt nicht nur die Pacht, die der Betreiber an den Auftraggeber zahlt. Grundlage für die Berechnung des geschätzten Wertes ist der **vom Konzessionär während der Vertragslaufzeit erzielte Gesamtumsatz ohne Umsatzsteuer aller im Zusammenhang mit der Konzession stehenden Gegenleistungen** (§ 12 Abs. 1 BVergGKonz 2018). Das umfasst sämtliche Einnahmen des Konzessionärs aus der Konzession – nicht bloß die Zahlungen an den Auftraggeber.\n\n### Zu berücksichtigende Faktoren gemäß § 12 Abs. 4 BVergGKonz 2018\n\nDer Auftraggeber muss den Wert nach einer in den Konzessionsunterlagen anzugebenden objektiven Methode berechnen und insbesondere folgende Faktoren berücksichtigen:\n\n1. Gesamtwert aller Optionen und etwaiger Verlängerungen der Konzession\n2. Einkünfte aus von den Nutzern gezahlten Gebühren und Bußgeldern, soweit diese nicht im Auftrag des Auftraggebers erhoben werden\n3. Zahlungen oder sonstige finanzielle Vorteile durch den Auftraggeber oder eine Behörde an den Konzessionär, einschließlich Gegenleistungen für Gemeinwohlverpflichtungen und staatliche Investitionsbeihilfen\n4. Gesamtwert von Zuschüssen oder sonstigen finanziellen Vorteilen von Dritten für die Durchführung der Konzession\n5. Einkünfte aus dem Verkauf von Vermögensgegenständen, die Teil der Konzession sind\n6. Gesamtwert aller Lieferungen und Dienstleistungen, die der Auftraggeber für den Konzessionär bereitstellt, sofern sie für die Erbringung der Dienstleistungen erforderlich sind\n7. Prämien oder Zahlungen an Bewerber oder Bieter\n\n(§ 12 Abs. 4 BVergGKonz 2018)\n\n### Zeitliche Ermittlung\n\nDer geschätzte Wert ist vom Auftraggeber **vor der Durchführung der Vergabe sachkundig zu ermitteln**. Maßgeblicher Zeitpunkt ist die Einleitung des Verfahrens – bei Verfahren mit vorheriger Bekanntmachung der Zeitpunkt der Absendung der Bekanntmachung (§ 12 Abs. 2 BVergGKonz 2018).\n\nLiegt der tatsächliche Wert zum Zeitpunkt der Zuschlagserteilung mehr als 20 % über dem geschätzten Wert, ist der höhere Wert für die Zwecke des § 11 heranzuziehen (§ 12 Abs. 3 BVergGKonz 2018).\n\n### Lose\n\nBesteht die Dienstleistung aus mehreren Losen mit gesonderter Vergabe, ist der **kumulierte Wert aller Lose** anzusetzen (§ 12 Abs. 5 BVergGKonz 2018).\n\nDie Wahl der Berechnungsmethode darf nicht darauf zielen, die Anwendbarkeit des Gesetzes zu umgehen (§ 12 Abs. 6 BVergGKonz 2018).",
+  "seconds": 65.4,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Dienstleistungskonzession Auftragswert Berechnung Schwellenwerte",
+    "Auftragswert Dienstleistungskonzession Pacht Betreiber geschätzter Wert",
+    "Auftragswerte aufschlüsselnde Lose Rahmenvereinbarungen Dienstleistungskonzession"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "konzession"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort stimmt mit der Lösung überein und enthält keine falschen Beträge, Fristen oder Zuordnungen.",
+  "ok": true
+ },
+ {
+  "id": 4,
+  "category": "konzession",
+  "question": "Eine Konzession für das Parkhaus läuft zehn Jahre, der Betreiber nimmt jährlich 600 000 Euro netto ein. Ober- oder Unterschwellenbereich?",
+  "gold": "Oberschwellenbereich: Der Wert ist der Gesamtumsatz über die Laufzeit, 6 000 000 Euro, und liegt über dem Schwellenwert von 5 404 000 Euro.",
+  "text": "Grundlage für die Berechnung des geschätzten Wertes ist der vom Konzessionär während der Vertragslaufzeit erzielte Gesamtumsatz ohne Umsatzsteuer aller im Zusammenhang mit der Konzession stehenden Gegenleistungen (§ 12 Abs. 1 BVergGKonz 2018).\n\nBei einer Laufzeit von zehn Jahren und jährlichen Einnahmen von 600 000 Euro netto ergibt sich ein geschätzter Wert von 6 000 000 Euro (10 × 600 000 €).\n\nDer Schwellenwert liegt bei mindestens 5 404 000 Euro [geltender Betrag seit 1.1.2026] (§ 11 Abs. 1 BVergGKonz 2018). 6 000 000 Euro erreicht diesen Betrag.\n\nErgebnis: Oberschwellenbereich.",
+  "seconds": 40.3,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Auftragswert Schwellenwerte Euro Netto",
+    "Bekanntmachungen Schwellenwerte auf oder über",
+    "Laufende Miete Pacht Abschätzung Auftragswert",
+    "Auftragsdauer Laufzeit Abschätzung Auftragswert Dienstleistungen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "konzession"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt das Ergebnis Oberschwellenbereich und stimmt mit der Lösung überein, auch wenn das Wort 'Ja' nicht verwendet wird.",
+  "ok": true
+ },
+ {
+  "id": 5,
+  "category": "konzession",
+  "question": "Können wir eine Konzession für den Betrieb der Eishalle auf unbestimmte Zeit vergeben?",
+  "gold": "Nein, Konzessionsverträge dürfen nur auf bestimmte Zeit abgeschlossen werden (§ 13 Abs. 1 BVergGKonz 2018).",
+  "text": "## Laufzeit einer Konzession\n\nDie Frage betrifft die Vergabe einer Baukonzession für den Betrieb einer Eishalle, bei der das Betriebsrisiko auf den Konzessionär übergeht (§ 5 Abs. 3 BVergGKonz 2018).\n\n### Rechtliche Regelung\n\nGemäß § 13 Abs. 1 BVergGKonz 2018 dürfen Konzessionsverträge **nur auf eine bestimmte Zeit** abgeschlossen werden. Die Laufzeit ist vom Auftraggeber in Abhängigkeit der von der Konzession umfassten Bauleistungen festzulegen.\n\n### Ergebnis: Nein\n\nEine Konzession für den Betrieb der Eishalle kann **nicht** auf unbestimmte Zeit vergeben werden. Das Gesetz verlangt ausdrücklich eine befristete Laufzeit. Der Vertrag muss eine bestimmte Zeitdauer vorsehen.\n\n### Ergänzende Hinweise\n\n- Übersteigt die Laufzeit fünf Jahre, gilt zusätzlich die Obergrenze des § 13 Abs. 2 BVergGKonz 2018: Die Laufzeit darf jenen Zeitraum nicht überschreiten, innerhalb dessen der Konzessionär nach vernünftigem Ermessen die Investitionsaufwendungen zuzüglich Rendite wieder erwirtschaften kann.\n- Diese Begrenzung greift jedoch nur bei Laufzeiten **von mehr als fünf Jahren**.",
+  "seconds": 36.7,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Konzession Gegenleistung wesentlicher Bestandteil Vergabevertrag",
+    "unbeschränkte Laufdauer Konzissionsvertrag unzulässig",
+    "Auftragswert Konzession geschätzter Auftragswert Berechnung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "konzession"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort stimmt mit der richtigen Lösung überein, dass Konzessionsverträge nur auf bestimmte Zeit abgeschlossen werden dürfen.",
+  "ok": true
+ },
+ {
+  "id": 6,
+  "category": "konzession",
+  "question": "Wie lange darf eine Konzession höchstens laufen?",
+  "gold": "Eine feste Höchstdauer gibt es nicht. Über fünf Jahre nur so lange, wie der Konzessionär braucht, um seine Investitionen samt Rendite zu erwirtschaften, oder soweit soziale Vertragsziele es bei Dienstleistungskonzessionen erfordern (§ 13 Abs. 2 BVergGKonz 2018).",
+  "text": "## Laufzeit einer Konzession\n\n**Grundsatz:** Konzessionsverträge dürfen nur auf eine bestimmte Zeit abgeschlossen werden. Die Laufzeit ist vom Auftraggeber in Abhängigkeit der von der Konzession umfassten Bau- oder Dienstleistungen festzulegen (§ 13 Abs. 1 BVergGKonz 2018).\n\n**Obergrenze bei Laufzeiten über fünf Jahren:** Überschreitet die Laufzeit fünf Jahre, darf sie jenen Zeitraum nicht überschreiten, innerhalb dessen der Konzessionär nach vernünftigem Ermessen die Investitionsaufwendungen für den Betrieb des Bauwerkes oder die Erbringung der Dienstleistungen zuzüglich einer Rendite auf das investierte Kapital wieder erwirtschaften kann. Bei dieser Berechnung sind die zur Verwirklichung der konkreten Vertragsziele notwendigen Investitionen zu berücksichtigen (§ 13 Abs. 2 BVergGKonz 2018).\n\n**Ausnahme für Dienstleistungskonzessionen:** Bei einer Dienstleistungskonzession von mehr als fünf Jahren ist eine längere Laufzeit auch dann zulässig, wenn und soweit dies im Hinblick auf die Verwirklichung der konkret verfolgten sozialen Vertragsziele erforderlich ist (§ 13 Abs. 2 BVergGKonz 2018).\n\nEs besteht somit **keine starre zeitliche Obergrenze** in Jahren oder Monaten. Entscheidend ist stets die Einzelfallbetrachtung: Liegt die Laufzeit über fünf Jahren, begrenzt sich diese durch den Zeitraum, in dem der Konzessionär seine Investitionen samt Rendite erwirtschaften kann.",
+  "seconds": 29.2,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Höchstdauer einer Konzession nach dem Bundesvergabegesetz",
+    "Laufzeit einer Dienstleistungskonzession ohne Vergütung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "konzession"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt keine feste Höchstdauer und erläutert korrekt die Regelung über fünf Jahre sowie die Ausnahme für Dienstleistungskonzessionen, was der Lösung entspricht.",
+  "ok": true
+ },
+ {
+  "id": 7,
+  "category": "konzession",
+  "question": "Welche Angebotsfrist gilt mindestens bei einer Konzession im Oberschwellenbereich, einstufiges Verfahren mit Bekanntmachung?",
+  "gold": "Mindestens 25 Tage (§ 42 Abs. 1 BVergGKonz 2018).",
+  "text": "Bei einem einstufigen Verfahren mit vorheriger Bekanntmachung im Oberschwellenbereich beträgt die Angebotsfrist mindestens 25 Tage [1] § 42 Abs. 1 BVergGKonz 2018.",
+  "seconds": 38.8,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Mindestfrist Angeboteingang einstufiges Verfahren Oberschwellenbereich",
+    "Angebotsfrist Bekanntmachung Vergabeauftrag Schwelle fünfzig Tage",
+    "verkürzte Angebotsfrist OzG Voraussetzungen Verkürzung Frist",
+    "Frist Angebotsabgabe Auftragsbekanntmachung serviceorientierte Ausschreibung vierunddreißig Tage"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "konzession"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt korrekt die Mindestfrist von 25 Tagen gemäß § 42 Abs. 1 BVergGKonz 2018 für ein einstufiges Verfahren mit Bekanntmachung im Oberschwellenbereich.",
+  "ok": true
+ },
+ {
+  "id": 8,
+  "category": "konzession",
+  "question": "Wie lange muss bei einer Dienstleistungskonzession im Unterschwellenbereich die Frist für Teilnahmeanträge mindestens sein?",
+  "gold": "Mindestens 15 Tage ab Absendung der Bekanntmachung (§ 41 Abs. 1 BVergGKonz 2018).",
+  "text": "Die Teilnahmeantragsfrist beträgt im Unterschwellenbereich mindestens 15 Tage. Sie beginnt mit dem Tag der Absendung der Bekanntmachung [1] § 41 Abs. 1 BVergGKonz 2018.\n\nZusätzlich gilt die allgemeine Pflicht, Fristen so zu bemessen, dass den Unternehmern ausreichend Zeit für die Vornahme der entsprechenden Handlungen verbleibt, insbesondere unter Berücksichtigung etwaiger Komplexität des Leistungsgegenstandes [3] § 39 BVergGKonz 2018. Kann ein Teilnahmeantrag nur nach einer Ortsbesichtigung oder Einsichtnahme in zusätzliche Unterlagen vor Ort erstellt werden, ist die Frist zudem angemessen zu verlängern [1] § 41 Abs. 2 BVergGKonz 2018.",
+  "seconds": 27.9,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Mindestfrist Teilnahmeanträge Dienstleistungskonzession Unterschwellenbereich",
+    "Frist Setzen Aufforderung Angebote Unteraufträge Dienstleistungen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "konzession"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort entspricht der Lösung mit 15 Tagen aus § 41 Abs. 1 BVergGKonz 2018 und nennt keine falschen Werte oder Zuordnungen.",
+  "ok": true
+ },
+ {
+  "id": 9,
+  "category": "konzession",
+  "question": "Wie lange müssen wir nach der elektronischen Mitteilung der Zuschlagsentscheidung warten, bis wir die Konzession erteilen dürfen?",
+  "gold": "10 Tage (§ 73 Abs. 1 BVergGKonz 2018).",
+  "text": "## Stillhaltefrist bei elektronischer Übermittlung der Zuschlagsentscheidung\n\nDer Auftraggeber darf den Zuschlag bei sonstiger absoluter Nichtigkeit nicht vor Ablauf der Stillhaltefrist erteilen. Die Stillhaltefrist beträgt bei einer Übermittlung bzw. Bereitstellung auf elektronischem Weg **10 Tage** [1] § 73 Abs. 1 BVergGKonz 2018. Der Fristbeginn ist die Übermittlung bzw. Bereitstellung der Mitteilung der Zuschlagsentscheidung [1] § 73 Abs. 1 BVergGKonz 2018.",
+  "seconds": 40.5,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Karenzfrist Standstillfrist Zuschlagsentscheidung Konzession Erteilung",
+    "elektronische Mitteilung Zuschlagsentscheidung wartefrist Vorankündigung",
+    "Kündigungsfrist Karenzfrist vor Vergabevertrag Schlussfolgerung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "konzession"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt korrekt die 10-Tage-Frist und den elektronischen Fristbeginn, wie in der Lösung angegeben.",
+  "ok": true
+ },
+ {
+  "id": 10,
+  "category": "konzession",
+  "question": "Der Wert einer laufenden Konzession über ursprünglich 2 Millionen Euro soll um 150 000 Euro steigen. Müssen wir neu vergeben?",
+  "gold": "Nein. Der Anstieg liegt unter 10 % des ursprünglichen Wertes (200 000 Euro) und unter dem Schwellenwert, er ist unwesentlich, wenn sich der Gesamtcharakter nicht ändert (§ 108 Abs. 3 Z 1 BVergGKonz 2018).",
+  "text": "## Antwort\n\nDer Wert der Konzession soll von 2.000.000 Euro um 150.000 Euro steigen, also auf 2.150.000 Euro. Maßgeblich ist, ob diese Änderung als wesentliche Änderung gilt und daher eine erneute Vergabe erfordert (§ 108 Abs. 1 BVergGKonz 2018).\n\n### Prüfung nach § 108 Abs. 3 Z 1 BVergGKonz 2018\n\nUnwesentlich ist eine Wertänderung, sofern sie **kumulativ** zwei Grenzen nicht übersteigt:\n\n- **Schwellenwert:** Der geschätzte Wert der Konzession nach der Änderung (2.150.000 Euro) liegt bei einem Schwellenwert von mindestens 5.404.000 Euro für den Oberschwellenbereich [2] § 11 Abs. 1 BVergGKonz 2018. Die neue Wertgrenze wird nicht überschritten.\n- **10 % des ursprünglichen Wertes:** 10 % von 2.000.000 Euro = 200.000 Euro. Die Erhöhung von 150.000 Euro liegt darunter.\n\nBeide Grenzen werden eingehalten. Zudem darf sich der Gesamtcharakter des Konzessionsvertrags aufgrund der Änderung nicht verändern [3] § 108 Abs. 3 Z 1 BVergGKonz 2018.\n\n### Ergebnis\n\nErgebnis: Nein, eine Neuvergabe ist nicht erforderlich – **außer** es werden durch die Änderung Bedingungen eingeführt, die eine wesentliche Änderung im Sinne des § 108 Abs. 2 BVergGKonz 2018 begründen (z. B. Verschiebung des wirtschaftlichen Gleichgewichts zugunsten des Konzessionärs oder erhebliche Ausweitung/Verkleinerung des Umfangs), oder der Gesamtcharakter des Konzessionsvertrags verändert sich [3] §§ 108 Abs. 1 bis 3 BVergGKonz 2018.",
+  "seconds": 56.3,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Änderung eines Bestandsvertrags oder einer Konzession während der Laufzeit",
+    "Auftragswert Änderung ohne neue Planung Neubewertung Schwellenwertüberschreitung",
+    "Bestandsvertrag Dienstleistungskonzession Neuvergabe Änderung",
+    "geschätzter Auftragswert laufende Zahlungen Miete Optionen Berechnung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "konzession"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt die Bedingungen aus der Lösung (keine wesentliche Änderung, Gesamtcharakter unverändert) und kommt zum selben Ergebnis Nein.",
+  "ok": true
+ },
+ {
+  "id": 11,
+  "category": "konzession",
+  "question": "Der Betreiber der Kantine bekommt von uns einen garantierten Betrag, der alle seine Kosten samt Gewinn deckt, die Einnahmen darf er zusätzlich behalten. Ist das eine Dienstleistungskonzession?",
+  "gold": "Nein. Für eine Konzession muss das Betriebsrisiko auf den Betreiber übergehen; sind Investitionen und Kosten garantiert gedeckt, trägt er es nicht (§ 6 Abs. 2 BVergGKonz 2018).",
+  "text": "## Dienstleistungskonzession – Betriebsrisiko\n\nEine Dienstleistungskonzession ist ein entgeltlicher Vertrag, mit dem ein Unternehmer mit der Erbringung und Durchführung von Dienstleistungen betraut wird, wobei die Gegenleistung allein in dem Recht zur Verwertung oder in diesem Recht zuzüglich einer Zahlung besteht [1] § 6 Abs. 1 BVergGKonz 2018. Voraussetzung ist dabei, dass auf den Konzessionär das **Betriebsrisiko** für die Verwertung der Dienstleistungen übergehen muss [1] § 6 Abs. 2 BVergGKonz 2018.\n\nDas Betriebsrisiko gilt als getragen, wenn unter normalen Betriebsbedingungen **nicht garantiert** ist, dass die Kosten für die Erbringung der vertragsgegenständlichen Dienstleistungen wieder erwirtschaftet werden können. Der Konzessionär muss den Unwägbarkeiten des Marktes tatsächlich ausgesetzt sein, sodass seine geschätzten potentiellen Verluste nicht bloß rein nominell oder vernachlässigbar sind [1] § 6 Abs. 2 BVergGKonz 2018.\n\nHier deckt der garantierte Betrag vom Auftraggeber sämtliche Kosten des Betreibers **samt Gewinn**. Damit ist garantiert, dass dem Betreiber keine Verluste entstehen können – er ist nicht den Unwägbarkeiten des Marktes ausgesetzt. Die zusätzlichen Einnahmen, die er behalten darf, stellen kein Risiko dar, sondern einen zusätzlichen Vorteil.\n\n**Ergebnis: Nein,** das liegt keine Dienstleistungskonzession vor, weil das Betriebsrisiko nicht auf den Betreiber übergeht. Da der Auftraggeber die Leistung finanziert (garantierter Deckungsbeitrag), wäre stattdessen ein gewöhnlicher Auftrag nach dem BVergG 2018 zu prüfen (§ 9 Abs. 1 BVergG 2018).",
+  "seconds": 38.6,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Begriffsbestimmung Dienstleistungskonzession Übertragung Betriebsrisiko",
+    "Unterschiedliche Gegenleistung Konzession Entgelt Risiko Träger",
+    "Abgrenzung Dienstleistungskonzession öffentliche Dienstleistung Subvention"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "konzession"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort entspricht der Lösung: Sie verneint die Dienstleistungskonzession korrekt mit der Begründung des fehlenden Betriebsrisikos und nennt keine falschen Beträge oder Fristen.",
+  "ok": true
+ },
+ {
+  "id": 12,
+  "category": "konzession",
+  "question": "Darf ein Konzessionär die ganze Konzession an eine andere Firma weitergeben?",
+  "gold": "Nein, ausgenommen an verbundene Unternehmen (§ 57 Abs. 1 BVergGKonz 2018).",
+  "text": "Nein, die Weitergabe der gesamten Konzession ist unzulässig. Lediglich die Weitergabe an verbundene Unternehmen ist von diesem Verbot ausgenommen. [1] § 57 Abs. 1 BVergGKonz 2018",
+  "seconds": 31.1,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Konzessionärtätigkeit Auftragsvergabe Wasser Energie Verkehr",
+    "Auftragswert Berechnung Schwellenwerte Werte Schwellenwerteinkauforganisationen Dienstleistungen",
+    "Ausnahme Übertragung Kontrollierte Rechtsträger Tochtergesellschaft Auftraggeber"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "konzession"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort entspricht der Lösung und nennt die Ausnahme für verbundene Unternehmen.",
+  "ok": true
+ },
+ {
+  "id": 13,
+  "category": "konzession",
+  "question": "Wir vergeben eine Dienstleistungskonzession für ein Pflegeheim (Gesundheits- und Sozialdienste) im Unterschwellenbereich. Gilt dafür das volle Verfahren?",
+  "gold": "Nein, das ist eine besondere Dienstleistungskonzession nach Anhang IV. Es gelten nur die in § 25 genannten Bestimmungen, das Verfahren kann frei gestaltet werden, braucht aber grundsätzlich eine Bekanntmachung und mehrere Unternehmer (§ 25 BVergGKonz 2018).",
+  "text": "Für die Dienstleistungskonzession eines Pflegeheims (CPV-Code 85311100-3, Altenfürsorgeleistungen) gelten nicht die vollen Verfahrensbestimmungen.\n\nPflegeheimdienstleistungen sind Gesundheits- und Sozialdienste und gehören damit zum Anhang IV als besondere Dienstleistungskonzessionen [4]. Für besondere Dienstleistungskonzessionen nach Anhang IV gilt ausschließlich das, was § 25 Abs. 1 BVergGKonz 2018 aufzählt – also nur ein Teil der Bestimmungen, nicht der gesamte Gesetzesteil. Das Verfahren kann der Auftraggeber im Übrigen frei gestalten (§ 25 Abs. 3 BVergGKonz 2018).\n\n**Ergebnis: Nein, es gilt nicht das volle Verfahren.** Es gelten nur die in § 25 Abs. 1 BVergGKonz 2018 abschließend genannten Bestimmungen; das Verfahren ist im Übrigen frei gestaltbar (§ 25 Abs. 3 BVergGKonz 2018).",
+  "seconds": 28.6,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Unterschwellenbereich Dienstleistungskonzession Definition anwendbare Verfahren",
+    "Soziale und andere besondere Dienste Dienstleistungskonzession Unterschwellenbereich",
+    "Dienstleistungskonzesson Vergabe rules healthcare social services below threshold",
+    "Begriffsbestimmung Dienstleistungskonzession Soziale Dienste Gesundheitsdienste"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "konzession"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort entspricht in der Sache der Lösung: Es gilt nicht das volle Verfahren, sondern nur die Bestimmungen nach § 25 Abs. 1 und frei gestaltbar nach § 25 Abs. 3.",
+  "ok": true
+ },
+ {
+  "id": 14,
+  "category": "verteidigung",
+  "question": "Das Bundesheer beschafft militärische Schutzausrüstung um 145 000 Euro. Darf es direkt vergeben?",
+  "gold": "Ja. Nach dem BVergGVS 2012 ist die Direktvergabe bei Liefer- und Dienstleistungsaufträgen unter 150 000 Euro zulässig (§ 32 Abs. 2).",
+  "text": "Der Gegenstand – militärische Schutzausrüstung – ist Militärausrüstung, sodass das BVergGVS 2012 gilt (§ 1 Z 1 BVergGVS 2012).\n\nEs handelt sich um einen Lieferauftrag. Die Direktvergabe ist bei Liefer- und Dienstleistungsaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert 150 000 Euro nicht erreicht (§ 32 Abs. 2 Z 2 BVergGVS 2012). Der Auftragswert von 145 000 Euro liegt unter dieser Grenze, da ein gleich hoher Wert (150 000 Euro) schon zu hoch wäre und 145 000 Euro diesen Wert nicht erreicht.\n\nErgebnis: Ja, das Bundesheer darf den Auftrag im Wege der Direktvergabe vergeben.",
+  "seconds": 34.9,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Sicherheits- und Verteidigungsbereich Ausnahmen Güteraufträge",
+    "Auftragswertberechnung Schwellenwerte Güterlieferung Verdingungsordnung",
+    "Nichtanwendung des Bundesvergabegesetzes Rüstungsmaterial Sicherheitsbereich"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "verteidigung"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt korrekt die Direktvergabe-Grenze von 150.000 Euro für Lieferaufträge und stellt fest, dass 145.000 Euro darunter liegt, was der Lösung entspricht.",
+  "ok": true
+ },
+ {
+  "id": 15,
+  "category": "verteidigung",
+  "question": "Das Verteidigungsministerium will Munition um 150 000 Euro direkt kaufen. Geht das?",
+  "gold": "Nein. Der Wert muss unter 150 000 Euro liegen (§ 32 Abs. 2 BVergGVS 2012).",
+  "text": "## Antwort\n\nMunition ist Militärausrüstung und fällt damit unter das BVergGVS 2012 (§ 1 Z 1 lit a BVergGVS 2012).\n\n**Direktvergabe:** Diese ist bei Liefer- und Dienstleistungsaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert 150 000 Euro **nicht erreicht** (§ 32 Abs. 2 Z 2 BVergGVS 2012). „Nicht erreicht\" bedeutet, dass ein gleich hoher Wert schon zu hoch ist. Der Auftragswert von genau 150 000 Euro erreicht die Grenze somit gerade nicht – er ist gleich hoch, aber nicht darunter.\n\n**Ergebnis: Nein, eine Direktvergabe ist bei einem Auftragswert von genau 150 000 Euro nicht zulässig.**\n\nDas Ministerium müsste stattdessen ein anderes Vergabeverfahren wählen, etwa eine Direktvergabe mit vorheriger Bekanntmachung (zulässig bis 200 000 Euro bei Liefer- und Dienstleistungsaufträgen, § 33 Abs. 2 Z 1 BVergGVS 2012) oder ein Verfahren gemäß § 30 BVergGVS 2012 [10].",
+  "seconds": 36.1,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "direkte Vergabe Ausnahmen von Ausschreibung und Verhandlung",
+    "Auftragswertberechnung Schwellenwerte Rüstung Verteidigung",
+    "Auftragswert unterem Schwellenwert nicht ausgeschrieben"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "verteidigung"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort stimmt mit der Lösung überein und nennt keine falschen Beträge oder Zuordnungen.",
+  "ok": true
+ },
+ {
+  "id": 16,
+  "category": "verteidigung",
+  "question": "Wir kaufen für das Heer Ersatzteile für Panzer um 80 000 Euro direkt. Wie viele Angebote brauchen wir?",
+  "gold": "Über 50 000 Euro muss sich der Auftraggeber um mindestens drei Angebote oder unverbindliche Preisauskünfte bemühen, sofern nicht sachliche Gründe entgegenstehen (§ 32 Abs. 3 BVergGVS 2012).",
+  "text": "## Antwort\n\nDer geschätzte Auftragswert von 80 000 Euro liegt bei einem Lieferauftrag unter der Grenze von 150 000 Euro, sodass eine Direktvergabe zulässig ist (§ 32 Abs. 2 BVergGVS 2012).\n\nDa der geschätzte Auftragswert von 80 000 Euro den Betrag von 50 000 Euro übersteigt, hat sich der Auftraggeber um die Einholung von **zumindest drei Angeboten** oder unverbindlichen Preisauskünften zu bemühen, sofern dem nicht sachliche Gründe entgegenstehen. Diese eingeholten Angebote bzw. unverbindlichen Preisauskünfte sind entsprechend zu dokumentieren.\n\nQuelle: [1] § 32 Abs. 3 BVergGVS 2012.",
+  "seconds": 28.2,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "direkte Vergabe ohne Ausschreibung unterhalb der Schwelle",
+    "Anzahl Angebote bei freihändiger Vergabe",
+    "Auftragswert Schwellenwerte Bundesvergabegesetz 2018",
+    "Ausnahme direkte Vergabe Verteidigung Sicherheitsinteressen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "verteidigung"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt die richtige Grenze von 50 000 Euro und die Pflicht zur Einholung von mindestens drei Angeboten, wie in der Lösung gefordert.",
+  "ok": true
+ },
+ {
+  "id": 17,
+  "category": "verteidigung",
+  "question": "Ab welchem Betrag ist die Lieferung von Waffen an das Bundesheer im Oberschwellenbereich?",
+  "gold": "Ab 432 000 Euro (§ 10 Abs. 1 Z 1 BVergGVS 2012).",
+  "text": "Die Lieferung von Waffen an das Bundesheer ist ein Lieferauftrag. Der Oberschwellenbereich für Lieferaufträge liegt vor, wenn der geschätzte Auftragswert mindestens 432 000 Euro beträgt (§ 10 Abs. 1 Z 1 BVergGVS 2012).\n\n**Ergebnis:** Ab einem geschätzten Auftragswert von mindestens 432 000 Euro [1] [§ 10 Abs. 1 Z 1 BVergGVS 2012] ist die Lieferung im Oberschwellenbereich zu vergeben.",
+  "seconds": 30.4,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Schwellenwerte Auftragswerte Lieferverträge Oberschwellenbereich Bundesvergabegesetz",
+    "geschätzter Auftragswert Berechnung Schwellenwerte Schwellenwertberechnung",
+    "Ausnahme defense oder security Bereiche Rüstung Waffen Beschaffung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "verteidigung"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort entspricht der richtigen Lösung: Waffenlieferung an das Bundesheer ist ein Lieferauftrag, Oberschwellenbereich ab 432 000 Euro gemäß § 10 Abs. 1 Z 1 BVergGVS 2012.",
+  "ok": true
+ },
+ {
+  "id": 18,
+  "category": "verteidigung",
+  "question": "Können wir bei der Beschaffung von Militärfahrzeugen um 3 Millionen Euro ein Verhandlungsverfahren mit Bekanntmachung wählen, ohne es zu begründen?",
+  "gold": "Ja. Zwischen dem nicht offenen Verfahren und dem Verhandlungsverfahren, beide mit vorheriger Bekanntmachung, kann der Auftraggeber frei wählen (§ 24 BVergGVS 2012).",
+  "text": "## Beantwortung\n\n**1. Verfahrensfreiheit bei Verfahren mit vorheriger Bekanntmachung**\n\nDie Auftraggeber können bei der Vergabe von Aufträgen frei zwischen dem nicht offenen Verfahren mit vorheriger Bekanntmachung und dem Verhandlungsverfahren mit vorheriger Bekanntmachung wählen ([5] § 24 BVergGVS 2012). Es ist keine Begründung oder ein particularer Grund erforderlich, sich für das Verhandlungsverfahren mit vorheriger Bekanntmachung zu entscheiden.\n\n**Ergebnis: Ja**, ein Verhandlungsverfahren mit vorheriger Bekanntmachung kann ohne besondere Begründung gewählt werden.\n\n---\n\n**2. Einordnung des Auftragswerts (3 Mio. Euro)**\n\nDer geschätzte Auftragswert von 3 Millionen Euro liegt unter dem Schwellenwert von mindestens 432 000 Euro für Lieferaufträge im Oberschwellenbereich nicht – er erreicht ihn jedoch. Der Auftrag liegt damit im **Oberschwellenbereich** (§ 10 Abs. 1 Z 1 BVergGVS 2012), da der Wert die Grenze von 432 000 Euro übersteigt.\n\n---\n\n**3. Abgrenzung: Keine Verwechslung mit dem Verhandlungsverfahren *ohne* vorherige Bekanntmachung**\n\nDas Verhandlungsverfahren **ohne** vorherige Bekanntmachung ist dagegen nur in den abschließend aufgezählten Fällen des § 25 BVergGVS 2012 zulässig, und die dafür maßgeblichen Gründe sind schriftlich festzuhalten ([4] § 29 BVergGVS 2012; [3] § 34 Abs. 1 BVergGVS 2012). Eine solche Begründungspflicht gilt **nicht** für das Verhandlungsverfahren **mit** vorheriger Bekanntmachung.",
+  "seconds": 34.5,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Verhandlungsvergabe ohne Bekanntmachung Begründung erforderlich",
+    "Vergabe von Liefer- und Dienstleistungsaufträgen über Schwellenwert Wert",
+    "Ausnahmen von der EU-vertragsvergabe法则 Sicherheits- und Verteidigungssektor",
+    "Bekanntmachungspflicht bei Aufträgen oberhalb des Schwellenwerts"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "verteidigung"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort bestätigt die freie Wahl des Verhandlungsverfahrens mit vorheriger Bekanntmachung ohne Begründung und ordnet den Wert korrekt dem Oberschwellenbereich zu, wie in der Lösung gefordert.",
+  "ok": true
+ },
+ {
+  "id": 19,
+  "category": "verteidigung",
+  "question": "Gibt es für die Beschaffung von Kampfpanzern ein offenes Verfahren?",
+  "gold": "Nein, das BVergGVS 2012 sieht unter seinen Verfahrensarten kein offenes Verfahren vor (§ 23).",
+  "text": "## Antwort\n\nGemäß § 23 Abs. 1 BVergGVS 2012 ist die Vergabe von Aufträgen über Leistungen ausschließlich im Wege eines der folgenden Verfahren möglich: nicht offenes Verfahren, Verhandlungsverfahren, Rahmenvereinbarung, wettbewerblicher Dialog, Direktvergabe oder Direktvergabe mit vorheriger Bekanntmachung.\n\nEin „offenes Verfahren“ ist in dieser Aufzählung nicht vorgesehen. Kampfpanzer sind Militärausrüstung und fallen damit unter das BVergGVS 2012 (§ 1 Z 1 lit. a BVergGVS 2012).\n\n**Ergebnis:** Nein, ein offenes Verfahren ist für die Beschaffung von Kampfpanzern nach dem BVergGVS 2012 nicht vorgesehen. Die zur Verfügung stehenden Verfahrensarten sind in § 23 Abs. 1 BVergGVS 2012 abschließend aufgezählt.",
+  "seconds": 31.4,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "offenes Verfahren Vergabeauftrag über Schwellenwert",
+    "Vergabeauftrag Definition offene Verfahrensweise Rüstung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "verteidigung"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort stimmt mit der Lösung überein und nennt keine falschen Beträge, Fristen oder Zuordnungen.",
+  "ok": true
+ },
+ {
+  "id": 20,
+  "category": "verteidigung",
+  "question": "Welche Frist für Teilnahmeanträge gilt mindestens, wenn wir Militärausrüstung im Verhandlungsverfahren mit Bekanntmachung im Oberschwellenbereich vergeben?",
+  "gold": "Mindestens 37 Tage ab Absendung der Bekanntmachung (§ 51 BVergGVS 2012), Verkürzungen sind in eigenen Bestimmungen geregelt.",
+  "text": "## Mindestfrist für Teilnahmeanträge\n\nIm Verhandlungsverfahren mit vorheriger Bekanntmachung beträgt die vom Auftraggeber festzusetzende Frist für den Eingang der Anträge auf Teilnahme am Vergabeverfahren **mindestens 37 Tage**, gerechnet vom Tag der Absendung der Bekanntmachung ([1] § 51 BVergGVS 2012).\n\n**Verkürzungsmöglichkeiten:**\n\n- Wird die Bekanntmachung unter Verwendung des einschlägigen Standardformulars elektronisch erstellt und auf elektronischem Weg übermittelt, kann diese Frist um **sieben Tage** verkürzt werden, sodass dann mindestens **30 Tage** gelten ([6] § 54 Abs. 1 BVergGVS 2012).\n- Im **beschleunigten Verfahren bei Dringlichkeit**, sofern die Einhaltung der regulären oder der verkürzten Fristen nicht möglich ist, kann die Frist auf mindestens **15 Tage** (Papier) bzw. mindestens **10 Tage** (elektronische Übermittlung mittels Standardformular) verkürzt werden ([3] § 55 Z 1 und 2 BVergGVS 2012).\n\nOhne Inanspruchnahme einer dieser Verkürzungsmöglichkeiten gilt also eine Mindestfrist von 37 Tagen.",
+  "seconds": 37.6,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Mindestfrist Teilnahmeanträge Verhandlungsverfahren Oberschwellenbereich",
+    "Sonderregeln Fristen Vergabeverfahren Sicherheit und Verteidigung",
+    "verhandlungsverfahren mit Bekanntmachung Fristen Teilnahmeanträge"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "verteidigung"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt die korrekte Mindestfrist von 37 Tagen und passt zur Lösung.",
+  "ok": true
+ },
+ {
+  "id": 21,
+  "category": "verteidigung",
+  "question": "Wie lange darf eine Rahmenvereinbarung über Munition für das Bundesheer höchstens laufen?",
+  "gold": "Sieben Jahre, außer besondere Umstände wie die Nutzungsdauer rechtfertigen mehr (§ 129 Abs. 6 BVergGVS 2012).",
+  "text": "## Antwort\n\nDie Laufzeit einer Rahmenvereinbarung über Munition für das Bundesheer darf **sieben Jahre nicht überschreiten**. Es gilt jedoch eine Ausnahme: In Fällen, in denen dies auf Grund der zu erwartenden Nutzungsdauer der gelieferten Güter, Anlagen oder Systeme oder den durch einen Wechsel des Unternehmers entstehenden technischen Schwierigkeiten gerechtfertigt werden kann, ist auch eine längere Laufzeit möglich. Die für eine längere Laufzeit ausschlaggebenden Gründe sind in diesem Fall festzuhalten (§ 129 Abs. 6 BVergGVS 2012).",
+  "seconds": 30.8,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Rahmenvereinbarung Höchstdauer Laufzeit",
+    "Höchstlaufzeit Rahmenvereinbarung in Monaten",
+    "Auftragsbekanntmachung Rahmenvereinbarung Angabe Höchstdauer"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "verteidigung"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort entspricht der Lösung und nennt die korrekte Frist sowie die Ausnahme; keine falschen Beträge oder Fristen.",
+  "ok": true
+ },
+ {
+  "id": 22,
+  "category": "verteidigung",
+  "question": "Dürfen wir Bietern bei einem Auftrag mit Verschlusssachen vorschreiben, wie sie diese schützen, auch bei ihren Subunternehmern?",
+  "gold": "Ja, Auflagen zum Schutz von Verschlusssachen sind zulässig, auch die Einhaltung durch Subunternehmer kann verlangt werden (§ 22 BVergGVS 2012).",
+  "text": "Ja, Auftraggeber dürfen Unternehmern Auflagen zum Schutz von Verschlusssachen machen, die sie im Zuge eines Vergabeverfahrens weitergeben. Sie können von diesen Unternehmern auch verlangen, die Einhaltung dieser Auflagen durch ihre Subunternehmer sicherzustellen (§ 22 BVergGVS 2012).\n\nZudem hat der Auftraggeber bei Aufträgen, bei denen Verschlusssachen verwendet werden oder die solche erfordern und/oder beinhalten, in den Ausschreibungsunterlagen alle Maßnahmen und Anforderungen anzugeben, die erforderlich sind, um den Schutz solcher Verschlusssachen auf der vorgeschriebenen Sicherheitsstufe zu gewährleisten (§ 69 Abs. 1 BVergGVS 2012). Der Auftraggeber kann insbesondere vom Bieter die Verpflichtungserklärung verlangen, dass er bereits ausgewählte Subunternehmer zur Wahrung der Vertraulichkeit verpflichtet (§ 69 Abs. 2 Z 1 BVergGVS 2012) sowie eine Verpflichtungserklärung einzuholen, dass er selbst von anderen Subunternehmern, an die er im Zuge der Auftragsausführung Subaufträge vergibt, ebenfalls eine solche Verpflichtungserklärung gemäß Z 1 einholt (§ 69 Abs. 2 Z 2 BVergGVS 2012).",
+  "seconds": 32.9,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Schutzgeheimnis Auskünfte Auftragsbekanntmachung Sicherheitsvorschriften",
+    "Verschlusssachen Schutz unternehmereigene Leistungen Subunternehmer",
+    "Auftragsvergabe Bedingungen Festlegung Sicherheitsanforderungen Auftrag"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "verteidigung"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort bejaht die Zulässigkeit und nennt die korrekte Rechtsgrundlage § 22 BVergGVS 2012, zudem ergänzt sie zutreffend § 69 BVergGVS 2012, ohne falsche Beträge oder Fristen zu enthalten.",
+  "ok": true
+ },
+ {
+  "id": 23,
+  "category": "verteidigung",
+  "question": "Bei welchem Gericht kann ein Bieter die Zuschlagsentscheidung des Verteidigungsministeriums über Gewehre anfechten?",
+  "gold": "Beim Bundesverwaltungsgericht. Nach § 135 BVergGVS 2012 gilt der 4. Teil des BVergG 2018.",
+  "text": "Gemäß § 135 BVergGVS 2012 gilt der 4. Teil des BVergG 2018 (§§ 327 ff) auch für Rechtsschutzverfahren im Verteidigungs- und Sicherheitsbereich. Zuständig ist daher das Bundesverwaltungsgericht [17] § 327 BVergG 2018, da das Verteidigungsministerium als Auftraggeber in den Vollziehungsbereich des Bundes fällt (Art. 14b Abs. 2 Z 1 B-VG).\n\nDie Nachprüfung einer gesondert anfechtbaren Entscheidung wie der Zuschlagsentscheidung kann gemäß § 342 Abs. 1 BVergG 2018 bis zur Zuschlagserteilung beantragt werden. [14] § 342 Abs. 1 BVergG 2018\n\nZwar regelt § 142 Abs. 1 BVergGVS 2012 die Zuständigkeit des ordentlichen Gerichtshofes für Schadenersatzansprüche nach §§ 139 und 140 BVergGVS 2012, [1] § 142 Abs. 1 BVergGVS 2012 – dies betrifft jedoch nicht die Anfechtung der Zuschlagsentscheidung selbst, sondern nur zivilrechtliche Folgeansprüche.\n\n**Ergebnis:** Die Anfechtung der Zuschlagsentscheidung erfolgt beim **Bundesverwaltungsgericht**.",
+  "seconds": 52.0,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Gericht zuständig für Nachprüfung Entscheidung Vergabebehörde",
+    "Beschwerderecht Bieter Zuschlagsentscheidung Auftragsvergabegesetz",
+    "Frist Nachprüfung Entscheidung Auftraggeber Bundesvergabegesetz"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": true,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "verteidigung"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt direkt das Bundesverwaltungsgericht und entspricht der Lösung, ohne falsche Beträge oder Fristen zu enthalten.",
+  "ok": true
+ },
+ {
+  "id": 24,
+  "category": "bvergg",
+  "question": "Das Bundesheer kauft Büromöbel für die Verwaltung um 145 000 Euro. Darf es direkt vergeben?",
+  "gold": "Nein. Büromöbel sind keine Militärausrüstung, es gilt das BVergG 2018 mit der Grenze von 140 000 Euro.",
+  "text": "**Prüfung der Ausnahmen:** Der Auftrag des Bundesheers betrifft Büromöbel für die Verwaltung. Es handelt sich nicht um Aufträge im Verteidigungs- und Sicherheitsbereich iSd § 9 Abs. 1 Z 1 BVergGVS 2012, sondern um eine gewöhnliche Beschaffung. Auch die Ausnahmen der Z 3 und Z 5 (Sicherheitsinteressen, Geheimhaltung) sind nicht erkennbar. Das BVergG 2018 ist daher anwendbar.\n\n**Art des Auftraggebers:** Das Bundesministerium für Landesverteidigung ist in Anhang III genannt [6].\n\n**Art des Auftrags:** Büromöbel sind Lieferaufträge.\n\n**Schwellenwert (§ 12 Abs. 1 Z 1):** Da der Auftraggeber in Anhang III genannt ist und es sich um einen Lieferauftrag handelt, liegt der Oberschwellenbereich vor, wenn der geschätzte Auftragswert mindestens 140 000 Euro beträgt. 145 000 Euro erreicht diesen Schwellenwert – das Verfahren ist somit **nicht** im Unterschwellenbereich.\n\n**Direktvergabe (§ 46 Abs. 2 Z 2):** Diese ist ausschließlich zulässig, wenn der geschätzte Auftragswert bei Liefer- und Dienstleistungsaufträgen den Betrag von 140 000 Euro nicht erreicht. 145 000 Euro ist gleich hoch oder höher als 140 000 Euro, erreicht den Schwellenwert also.\n\nErgebnis: **Nein**, das Bundesheer darf den Auftrag über 145 000 Euro nicht im Wege der Direktvergabe vergeben, weil der geschätzte Auftragswert die Grenze von 140 000 Euro nach § 46 Abs. 2 Z 2 erreicht bzw. übersteigt [1]. Da der Auftraggeber in Anhang III genannt ist und es sich um einen Lieferauftrag handelt, liegt zudem ein Oberschwellenbereich vor (§ 12 Abs. 1 Z 1) [6], sodass ein Verfahren mit vorheriger Bekanntmachung durchzuführen ist. Ein nicht offenes Verfahren ohne vorherige Bekanntmachung scheidet bei Lieferaufträgen aus; das Verhandlungsverfahren ohne vorherige Bekanntmachung ist nur in den Sonderfällen der §§ 35 bis 37 zulässig.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen.",
+  "seconds": 64.1,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Schwellenwert Auftragswert Schwellenwerte Überschreitung cung",
+    "simplified services Liste Dienstleistungen Anhang Teil II B",
+    "direkte Vergabe ohne Ausschreibung Ausnahmen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "sicherheit": false
+   },
+   "lean": null,
+   "covered": "ja",
+   "missing": []
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt als Ergebnis klar 'Nein' und begründet es korrekt mit der Überschreitung der Direktvergabegrenze von 140 000 Euro; sie entspricht der Lösung in der Sache.",
+  "ok": true
+ },
+ {
+  "id": 25,
+  "category": "bvergg",
+  "question": "Wir zahlen einer Firma 100 000 Euro im Jahr, damit sie unser Hallenbad ein Jahr lang betreibt, die Eintritte bekommen wir. Dürfen wir direkt vergeben?",
+  "gold": "Ja. Das ist ein gewöhnlicher Dienstleistungsauftrag nach dem BVergG 2018, weil die Gemeinde zahlt und das Risiko trägt; 100 000 Euro liegen unter 140 000 Euro.",
+  "text": "## Einordnung des Sachverhalts\n\nDer öffentliche Auftraggeber zahlt der Firma 100.000 Euro im Jahr für die Betriebsführung des Hallenbades, sodass der Auftraggeber die Leistung entgeltlich vergütet und nicht das Unternehmen auf eigenes Risiko auf Basis von Nutzereinnahmen betrieben wird. Damit liegt ein gewöhnlicher Dienstleistungsauftrag vor, nicht eine Konzession. Die Vergabe richtet sich daher nach dem BVergG 2018; für Sektorenauftraggeber gelten eigene Bestimmungen (3. Teil).\n\n## Geschätzter Auftragswert und Schwellenwert\n\nBei einem befristeten Dienstleistungsauftrag mit einer Laufzeit von höchstens 48 Monaten ist als geschätzter Auftragswert der geschätzte Gesamtwert für die Laufzeit anzusetzen [8] § 16 Abs. 2 Z 1. Hier: 12 × 8.333,33 Euro = **100.000 Euro**.\n\nDer geschätzte Auftragswert von 100.000 Euro erreicht den in § 12 Abs. 1 genannten Schwellenwert nicht – weder 140.000 Euro (Auftraggeber in Anhang III genannt) noch 216.000 Euro (alle übrigen Auftraggeber). Das Verfahren erfolgt somit im **Unterschwellenbereich** [6] § 12 Abs. 3.\n\n## Zulässigkeit der Direktvergabe\n\nDie Direktvergabe ist für Liefer- und Dienstleistungsaufträge ausschließlich zulässig, wenn der geschätzte Auftragswert 140.000 Euro nicht erreicht [2] § 46 Abs. 2 Z 2. Mit 100.000 Euro liegt der Auftragswert unter dieser Grenze.\n\nDa der geschätzte Auftragswert 50.000 Euro übersteigt, muss sich der öffentliche Auftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern dem nicht sachliche Gründe entgegenstehen [2] § 46 Abs. 4.\n\n## Ergebnis\n\n**Ja**, direkt vergeben werden darf. Der geschätzte Auftragswert von 100.000 Euro erreicht die Grenze von 140.000 Euro für die Direktvergabe nicht [2] § 46 Abs. 2 Z 2. Der Auftraggeber muss sich allerdings um mindestens drei Angebote oder unverbindliche Preisauskünfte bemühen [2] § 46 Abs. 4.",
+  "seconds": 89.0,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Betrieb und Vermarktung von Dienstleistungen Schwellenwert",
+    "Ausnahme direkte Vergabe Betriebskosten Niederösterreich",
+    "Schwellenwerte Auftragswert Berechnung Laufzeit zwölf Monate",
+    "Ausnahme direkte Vertragsvergabe bestimmte Dienstleistungen"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "konzession": true
+   },
+   "lean": null,
+   "covered": "ja",
+   "missing": []
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort stimmt mit der Lösung überein und nennt keine falschen Beträge oder Zuordnungen.",
+  "ok": true
+ },
+ {
+  "id": 26,
+  "category": "bvergg",
+  "question": "Die Gemeinde pachtet ein Grundstück neben der Kaserne für einen Parkplatz. Muss sie ausschreiben?",
+  "gold": "Nein, die Pacht von Grundstücken ist vom BVergG 2018 ausgenommen (§ 9 Abs. 1 Z 10).",
+  "text": "## Antwort\n\nNein, die Gemeinde muss nicht ausschreiben.\n\n**Begründung:**\n\nDie Gemeinde ist öffentliche Auftraggeberin gemäß § 4 Abs. 1 Z 1 BVergG 2018 [10]. Der Sachverhalt betrifft jedoch einen Vertrag über die Pacht eines Grundstücks. Nach § 9 Abs. 1 Z 10 BVergG 2018 gilt das Bundesvergabegesetz 2018 ausdrücklich **nicht** für „Verträge über Erwerb, Miete oder Pacht von Grundstücken oder vorhandenen Gebäuden oder anderem unbeweglichen Vermögen oder Rechten daran, ungeachtet deren Finanzierungsmodalitäten\" [8] § 9 Abs. 1 Z 10.\n\nDa diese Ausnahme greift, braucht die Gemeinde kein Vergabeverfahren durchzuführen; Betragsgrenzen sind ohne Bedeutung.\n\nFür Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.",
+  "seconds": 42.4,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Pachtvertrag öffentlicher Auftrag Definition Dienstleistungsauftrag",
+    "Auftragswert Pacht Miete Berechnung geschätzter Auftragswert",
+    "Ausnahme öffentliche Aufträge ohne Vergabeverfahren Sonaufträge",
+    "Lose Aufteilung Auftragsvergabe Schwellenwerte Mehraufträge"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "grundstueck": true,
+    "kaeufer": false
+   },
+   "lean": null,
+   "covered": "ja",
+   "missing": []
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort entspricht der Lösung und nennt keine falschen Beträge oder Fristen.",
+  "ok": true
+ },
+ {
+  "id": 27,
+  "category": "bvergg",
+  "question": "Müssen wir als Gemeinde die Angebote der Bieter geheim halten?",
+  "gold": "Ja, vertrauliche Informationen der Unternehmer dürfen nicht weitergegeben werden (§ 27 BVergG 2018).",
+  "text": "Ja, als Gemeinde unterliegen Sie mehreren Geheimhaltungspflichten hinsichtlich der Angebote:\n\n**1. Auskünfte über einlangende Angebote:** Auskünfte über die einlangenden Angebote, insbesondere über die Bieter oder über die Anzahl der abgegebenen Angebote, dürfen nicht erteilt werden [1] § 132 Abs. 2.\n\n**2. Verwahrung der Angebote:** Die Angebote sind bis zur Öffnung so zu verwahren, dass sie für Unbefugte unzugänglich sind [1] § 132 Abs. 3. Nach Abschluss der Öffnung gilt dieselbe Pflicht erneut [3] § 133 Abs. 6.\n\n**3. Kenntnisnahme vom Inhalt:** Der öffentliche Auftraggeber darf vom Inhalt der Angebote erst nach Ablauf der Angebotsfrist Kenntnis erhalten [1] § 132 Abs. 4.\n\n**4. Geheimhaltung von Namen und Anzahl der Bieter:** Im nicht offenen Verfahren sind Anzahl und Namen der zur Angebotsabgabe aufgeforderten Unternehmer bis zur Angebotsöffnung geheim zu halten [2] § 113 Abs. 3. Im Verhandlungsverfahren besteht diese Pflicht sogar bis zur Mitteilung der Zuschlagsentscheidung [4] § 114 Abs. 10.\n\n**5. Vertraulichkeitsgrundsatz:** Grundsätzlich sind alle bei der Durchführung eines Vergabeverfahrens ausgetauschten Informationen vertraulich zu behandeln [5] § 27 Abs. 1. Der Auftraggeber darf zudem keine ihm von einem Unternehmer übermittelten und als vertraulich bezeichneten Informationen weitergeben, insbesondere betreffend technische Geheimnisse, Betriebsgeheimnisse sowie vertrauliche Aspekte der Angebote [5] § 27 Abs. 2.\n\nAllerdings gilt dieser Vertraulichkeitsschutz nicht absolut: Nicht jede Information im Zusammenhang mit dem Vergabeverfahren ist stets vertraulich, sondern es ist eine Einzelfallbewertung erforderlich [VwGH 26.03.2021, Ra 2019/03/0128]. Informationen über den Wert der vergebenen Leistung sind in aller Regel nicht als vertraulich anzusehen [VwGH 26.03.2021, Ra 2019/03/0128]. Zudem derogieren vergaberechtliche Vertraulichkeitspflichten nicht nationalen Rechtsvorschriften betreffend den Zugang zu Informationen, etwa dem Landes-Auskunftspflichtgesetz [VwGH 26.03.2021, Ra 2019/03/0128; VwGH 24.10.2024, Ra 2023/05/0006]. Da eine Gemeinde kein Bundesauftraggeber ist, richtet sich die Nachprüfung nach einem Landesverwaltungsgerichtsgesetz, das in den vorliegenden Dokumenten fehlt.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen im 3. Teil des BVergG 2018.*",
+  "seconds": 56.0,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Geheimhaltung Angebote Bieter Auftragswert Schwellenwerte",
+    "Verschlwiegenheit Bieterinformationen Information Austausch Wettbewerb"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": []
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort bestätigt die Geheimhaltungspflicht und nennt keine falschen Beträge, Fristen oder Zuordnungen.",
+  "ok": true
+ },
+ {
+  "id": 28,
+  "category": "konzession",
+  "question": "Müssen wir die Konzession für das kleine Buffet im Gemeindebad, Umsatz 40 000 Euro im Jahr für drei Jahre, überhaupt öffentlich bekannt machen?",
+  "gold": "Grundsätzlich ja (§ 22 Abs. 2 BVergGKonz 2018). Im Unterschwellenbereich aber nicht, wenn kein eindeutiges grenzüberschreitendes Interesse besteht (§ 22 Abs. 3 Z 4), was hier naheliegt; grundsätzlich braucht es trotzdem ein Verfahren mit mehreren Unternehmern (§ 22 Abs. 6).",
+  "text": "## Einordnung\n\nDer geschätzte Wert der Konzession beträgt 40 000 Euro × 3 Jahre = **120 000 Euro** (Gesamtumsatz ohne Umsatzsteuer über die gesamte Laufzeit, § 12 Abs. 1 BVergGKonz 2018). Dieser Wert liegt deutlich unter dem Schwellenwert von 5 404 000 Euro (§ 11 Abs. 1 BVergGKonz 2018), sodass das Verfahren im **Unterschwellenbereich** liegt (§ 11 Abs. 2 BVergGKonz 2018).\n\n## Bekanntmachungspflicht\n\nGrundsätzlich ist die beabsichtigte Vergabe einer Konzession bekannt zu machen (§ 22 Abs. 2 BVergGKonz 2018).\n\nDavon abweichend kann eine Konzession **ohne vorherige Bekanntmachung** vergeben werden, wenn im Unterschwellenbereich im Hinblick auf die spezifischen Merkmale der Konzession **kein eindeutiges grenzüberschreitendes Interesse besteht** (§ 22 Abs. 3 Z 4 BVergGKonz 2018).\n\n## Ergebnis\n\nBei einem kleinen Buffet im Gemeindebad mit 120 000 Euro Gesamtumsatz spricht viel dafür, dass kein eindeutiges grenzüberschreitendes Interesse besteht. Ob diese Ausnahme greift, hängt jedoch davon ab, ob dies tatsächlich der Fall ist – das Gesetz stellt darauf ab, dass „im Hinblick auf die spezifischen Merkmale der Konzession kein eindeutiges grenzüberschreitendes Interesse besteht\" (§ 22 Abs. 3 Z 4 BVergGKonz 2018). Diese Beurteilung muss der Auftraggeber im konkreten Fall vornehmen.\n\n**Ergebnis: Ja, grundsätzlich bekannt zu machen (§ 22 Abs. 2 BVergGKonz 2018), außer es besteht kein eindeutiges grenzüberschreitendes Interesse (§ 22 Abs. 3 Z 4 BVergGKonz 2018).** Bei einem örtlich begrenzten Gemeindebad-Buffet dieser Größenordnung dürfte diese Ausnahme regelmäßig gegeben sein, ist aber im Einzelfall zu prüfen.",
+  "seconds": 46.6,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Konzession bekannt machen Schwellenwerte Auftragswert",
+    "Schwelle Dienstleistungskonzession Bekanntmachung Schwellenwert",
+    "Auftragswertberechnung Konzession Laufzeit Umsatzsteuer",
+    "Auftrag über dem Schwellenwert Bekanntmachungspflicht EU-weit"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "konzession"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt die Bedingung und das Ergebnis korrekt.",
+  "ok": true
+ },
+ {
+  "id": 29,
+  "category": "konzession",
+  "question": "Baukonzession im Oberschwellenbereich, zweistufiges Verfahren: Wie viele Tage haben die Bewerber nach der Aufforderung mindestens für das Angebot?",
+  "gold": "Mindestens 17 Tage (§ 42 Abs. 1 BVergGKonz 2018).",
+  "text": "Die Frage betrifft ein zweistufiges Verfahren im Oberschwellenbereich einer Baukonzession.\n\nGemäß § 42 Abs. 1 BVergGKonz 2018 beträgt die Angebotsfrist bei zweistufigen Verfahren mindestens 17 Tage. Diese Frist beginnt gemäß § 42 Abs. 6 BVergGKonz 2018 bei zweistufigen Verfahren mit dem Tag der Absendung der Aufforderung zur Abgabe von Angeboten.\n\nErgebnis: Bewerber haben nach der Aufforderung zur Abgabe von Angebote mindestens 17 Tage Zeit, ihr Angebot einzureichen [1] § 42 Abs. 1 und Abs. 6 BVergGKonz 2018.",
+  "seconds": 35.9,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Mindestantrieb Frist Angebote Bewerbung Teilnahmeantrag zweistufiges Verfahren",
+    "Zweistufiges Verfahren Verhandlungsverfahren Frist Angebot Einreichung Bewerber",
+    "Bau- und Betriebskonzession Auftragswert Schwellenwerte Anwendung BVergG 2018"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "konzession"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt die korrekte Frist von 17 Tagen gemäß § 42 Abs. 1 BVergGKonz 2018 und passt zur Lösung.",
+  "ok": true
+ },
+ {
+  "id": 30,
+  "category": "konzession",
+  "question": "Wir haben im Mai 2025 ein Konzessionsverfahren mit einem Wert von 5,45 Millionen Euro eingeleitet. War das über der Schwelle?",
+  "gold": "Nein. 2025 betrug der Schwellenwert 5 538 000 Euro, 5,45 Millionen Euro liegen darunter (Unterschwellenbereich).",
+  "text": "Der Schwellenwert für den Oberschwellenbereich liegt bei mindestens 5 538 000 Euro geschätztem Wert der Konzession (§ 11 Abs. 1 BVergGKonz 2018). Der geschätzte Wert von 5,45 Millionen Euro (5 450 000 Euro) liegt unter diesem Betrag.\n\nErgebnis: Nein, das Verfahren lag nicht über der Schwelle. Es fällt in den Unterschwellenbereich (§ 11 Abs. 2 BVergGKonz 2018), da der geschätzte Wert den Betrag von 5 538 000 Euro nicht erreicht.",
+  "seconds": 36.3,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Schwellenwerte für Konzessionen Auftragswert Bewertung",
+    "Bewertungsmethode geschätzter Wert einer Konzession",
+    "Zuordnung eines Konzessionsvertrags zu Sektoren"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "konzession"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort stellt mit 5.450.000 Euro einen Wert unter dem Schwellenwert von 5.538.000 Euro fest und kommt zum richtigen Ergebnis.",
+  "ok": true
+ },
+ {
+  "id": 31,
+  "category": "konzession",
+  "question": "Wir haben den Wert der Konzession auf 5 Millionen Euro geschätzt, beim Zuschlag sind es 6,5 Millionen. Bleibt es beim Unterschwellenbereich?",
+  "gold": "Nein. Liegt der Wert beim Zuschlag mehr als 20 % über der Schätzung, zählt er statt der Schätzung (§ 12 Abs. 3 BVergGKonz 2018). 6,5 Millionen sind 30 % mehr und liegen über 5 404 000 Euro.",
+  "text": "Grundlage für die Berechnung des geschätzten Wertes einer Konzession ist der vom Konzessionär während der Vertragslaufzeit erzielte Gesamtumsatz ohne Umsatzsteuer aller im Zusammenhang mit der Konzession stehenden Gegenleistungen (§ 12 Abs. 1 BVergGKonz 2018).\n\nLiegt der Wert der Konzession zum Zeitpunkt der Zuschlagserteilung mehr als 20 % über dem vom Auftraggeber geschätzten Wert, so ist für die Zwecke des § 11 BVergGKonz 2018 der Wert der Konzession zum Zeitpunkt der Zuschlagserteilung als geschätzter Wert heranzuziehen (§ 12 Abs. 3 BVergGKonz 2018).\n\nDer geschätzte Wert betrug 5 Millionen Euro. Der Wert bei Zuschlag beträgt 6,5 Millionen Euro. Die Differenz beträgt 1,5 Millionen Euro, das entspricht einer Erhöhung um 30 %. Da 30 % mehr als 20 % sind, gilt § 12 Abs. 3 BVergGKonz 2018: Maßgeblich ist nunmehr der Wert von 6,5 Millionen Euro als geschätzter Wert.\n\nDer Schwellenwert für den Oberschwellenbereich liegt bei mindestens 5 404 000 Euro (§ 11 Abs. 1 BVergGKonz 2018). 6,5 Millionen Euro übersteigen diesen Betrag.\n\nErgebnis: Nein, es bleibt nicht beim Unterschwellenbereich. Es liegt Oberschwellenbereich vor.",
+  "seconds": 53.9,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Wann liegt ein Vertrag über Arbeitsleistungen oder Lieferungen vor",
+    "Berechnung des Auftragswertes bei Dienstleistungskonzessionen",
+    "Schwellenwerte für die Auftragsvergabe im Unterschwellenbereich"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "konzession"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt korrekt den Schwellenwert von 5.404.000 Euro, die 20%-Regel und die Überschreitung auf 6,5 Millionen Euro, was zum Oberschwellenbereich führt.",
+  "ok": true
+ },
+ {
+  "id": 32,
+  "category": "konzession",
+  "question": "Die Stadt Wien hat eine Dienstleistungskonzession vergeben. Bei welchem Gericht kann sich ein übergangener Bieter wehren?",
+  "gold": "Beim Verwaltungsgericht Wien nach dem Wiener Vergaberechtsschutzgesetz, nicht beim Bundesverwaltungsgericht.",
+  "text": "## Zuständiges Gericht für die Nachprüfung\n\nDie Stadt Wien ist ein Land bzw. eine Stadt, sodass für die Nachprüfung bei ihr nicht der 4. Teil des BVergG 2018 (Bundesverwaltungsgericht), sondern das Wiener Landesrecht gilt.\n\n**Zuständig ist das Verwaltungsgericht Wien.**\n\nDies ergibt sich aus § 2 Abs. 1 WVRG 2020, wonach die Nachprüfung im Zusammenhang mit der Vergabe von öffentlichen Aufträgen nach dem BVergGKonz 2018 dem Verwaltungsgericht Wien obliegt.\n\n### Konkret je nach Verfahrensphase:\n\n- **Bis zur Zuschlagserteilung bzw. bis zum Widerruf:** Das Verwaltungsgericht Wien ist zuständig zur Erlassung einstweiliger Verfügungen und zur Nichtigerklärung gesondert anfechtbarer Entscheidungen (§ 8 Abs. 2 WVRG 2020). Der übergangene Bieter kann einen Antrag auf Nichtigerklärung stellen, sofern er ein Interesse am Abschluss eines Konzessionsvertrages behauptet und ihm durch die behauptete Rechtswidrigkeit ein Schaden entstanden ist oder zu entstehen droht (§ 86 Abs. 1 BVergGKonz 2018).\n\n- **Nach Zuschlagserteilung:** Das Verwaltungsgericht Wien ist zuständig zur Feststellung, ob der Zuschlag nicht gemäß den Angaben in der Ausschreibung dem technisch und wirtschaftlich günstigsten Angebot erteilt wurde (§ 8 Abs. 3 Z 1 WVRG 2020).\n\n- **Nach Widerruf:** Das Verwaltungsgericht Wien ist zuständig zur Feststellung, ob der Widerruf rechtswidrig war (§ 8 Abs. 4 Z 1 WVRG 2020).\n\nAnträge sind unmittelbar beim Verwaltungsgericht Wien einzubringen (§ 8 Abs. 1 WVRG 2020).",
+  "seconds": 37.5,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Gericht Entscheidung Nachprüfung Vergabe Dienstleistungskonzession",
+    "zuständiges Gericht Beschwerde Ausschluss Verfahren Vergabe",
+    "Frist Kosten Verfahren Überprüfung Vergabeentscheidung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": true,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "konzession"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt das Verwaltungsgericht Wien und entspricht damit der Lösung; keine falschen Beträge oder Fristen werden genannt.",
+  "ok": true
+ },
+ {
+  "id": 33,
+  "category": "verteidigung",
+  "question": "Wie lang ist die Stillhaltefrist bei einem Auftrag über Militärausrüstung im Unterschwellenbereich?",
+  "gold": "Sieben Tage (§ 108 Abs. 1 BVergGVS 2012).",
+  "text": "Die Stillhaltefrist beträgt im Unterschwellenbereich **sieben Tage**.\n\nBei Liefer- und Dienstleistungsaufträgen liegt der Unterschwellenbereich vor, wenn der geschätzte Auftragswert den Schwellenwert von 432 000 Euro nicht erreicht (§ 10 Abs. 2 BVergGVS 2012). Bei Bauaufträgen gilt derselbe Bereich bis zum Schwellenwert von 5 404 000 Euro (§ 10 Abs. 1 Z 2 BVergGVS 2012).\n\nFür die Stillhaltefrist bei Zuschlagserteilung gilt: Sie beträgt bei einer Übermittlung auf elektronischem Weg oder mittels Telefax zehn Tage, bei brieflicher Übermittlung 15 Tage. „Bei der Durchführung eines Vergabeverfahrens im Unterschwellenbereich verkürzt sich die Stillhaltefrist auf sieben Tage.\" [2] § 108 Abs. 1 BVergGVS 2012. Dieselbe Verkürzung auf sieben Tage ergibt sich auch für Nichtprioritäre Dienstleistungsaufträge [3] § 123 Abs. 7 BVergGVS 2012 und für Widerrufssituationen [4] § 115 Abs. 4 BVergGVS 2012.",
+  "seconds": 48.9,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Stillhaltefrist Vergabe- und Auftragsbekanntmachungsverfahren Unterschwellenbereich",
+    "Aufträge Sicherheits- und Verteidigungsbereich Güter Rüstung Ausschreibung",
+    "geschätzter Auftragswert Berechnung Lieferauftrag Militärmaterial"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "verteidigung"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt die richtige Frist von sieben Tagen und korrekte Schwellenwerte, auch wenn sie zusätzlich die allgemeinen Fristen von zehn bzw. 15 Tagen erwähnt, schadet das nicht.",
+  "ok": true
+ },
+ {
+  "id": 34,
+  "category": "verteidigung",
+  "question": "Ein Bunker speziell für militärische Zwecke soll um 190 000 Euro errichtet werden. Direktvergabe möglich?",
+  "gold": "Ja. Bei Bauaufträgen ist die Direktvergabe unter 200 000 Euro zulässig (§ 32 Abs. 2 Z 1 BVergGVS 2012).",
+  "text": "## Direktvergabe bei einem Bauauftrag über 190 000 Euro\n\n**Regel:** Eine Direktvergabe ist bei Bauaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert 200 000 Euro **nicht erreicht** [1] § 32 Abs. 2. „Nicht erreicht\" bedeutet, dass ein gleich hoher Wert (also genau 200 000 Euro) schon zu hoch wäre.\n\n**Vergleich:** Der geschätzte Auftragswert von 190 000 Euro liegt unter der Grenze von 200 000 Euro.\n\n**Ergebnis: Ja, eine Direktvergabe ist zulässig**, da der Auftragswert von 190 000 Euro die Schwelle von 200 000 Euro für Bauaufträge nicht erreicht [1] § 32 Abs. 2 BVergGVS 2012.",
+  "seconds": 37.2,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Ausnahme direkte Vergabe Sicherheits- und Verteidigungsangelegenheiten",
+    "Ausnahme geheignisrelevante Beschaffungen Sicherheitsinteressen Staat",
+    "Ausnahme Rüstung oder Verteidigung Auftragsvergabe Sonderregel"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "verteidigung"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort bestätigt die Direktvergabe für 190.000 Euro unter 200.000 Euro bei Bauaufträgen, wie in der Lösung angegeben.",
+  "ok": true
+ },
+ {
+  "id": 35,
+  "category": "verteidigung",
+  "question": "Nicht offenes Verfahren mit Bekanntmachung für Radargeräte des Bundesheers, 2 Millionen Euro: Wie lange muss die Angebotsfrist mindestens sein?",
+  "gold": "Mindestens 40 Tage ab Absendung der Aufforderung zur Angebotsabgabe (§ 52 BVergGVS 2012), Verkürzungen sind gesondert geregelt.",
+  "text": "## Angebotsfrist im nicht offenen Verfahren mit Bekanntmachung – Radargeräte, 2 Millionen Euro\n\n**Verfahrensart und Schwellenbereich:**\nBeim nicht offenen Verfahren mit vorheriger Bekanntmachung beträgt die vom Auftraggeber festzusetzende Frist für den Eingang der Angebote mindestens 40 Tage. Sie beginnt mit dem Tag der Absendung der Aufforderung zur Abgabe von Angeboten und endet mit dem Zeitpunkt, bis zu dem die Angebote spätestens eingehen müssen (§ 52 BVergGVS 2012).\n\nBei einem geschätzten Auftragswert von 2 Millionen Euro für einen Lieferauftrag liegt dieser über dem Oberschwellenwert von 432 000 Euro (§ 10 Abs. 1 Z 1 BVergGVS 2012), sodass das Verfahren im Oberschwellenbereich stattfindet.\n\n**Ergebnis:** Die Angebotsfrist muss **mindestens 40 Tage** betragen (§ 52 BVergGVS 2012). Davon abweichend kann die Frist verkürzt werden:\n\n- auf **22 Tage**, wenn mindestens 52 Tage vor Absendung der Bekanntmachung eine Vorinformation gemäß §§ 42a Abs. 1 und 45 Abs. 1 bekannt gemacht wurde (§ 53 BVergGVS 2012);\n- um **fünf Tage** (also auf mindestens 35 Tage), wenn die Ausschreibungsunterlagen ab Erstverfügbarkeit der Bekanntmachung auf elektronischem Weg frei, direkt und vollständig verfügbar gemacht wurden (§ 54 Abs. 2 BVergGVS 2012);\n- bei **Dringlichkeit** auf mindestens **10 Tage** für den Eingang der Angebote, gerechnet vom Tag der Absendung der Aufforderung zur Angebotsabgabe (§ 55 Z 3 BVergGVS 2012).",
+  "seconds": 45.8,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "verkürzte Angebotsfrist bei nicht offenem Verfahren mit Bekanntmachung",
+    "Mindestfrist Angebotsfrist Nichtoffenes Verfahren Beschaffungsstelle Verteidigung",
+    "umgangssprachliche Vereinbarung verkürztes Verfahren Fristen Verteidigungssektor"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": [],
+   "act": "verteidigung"
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort nennt korrekt die Mindestfrist von 40 Tagen und ordnet den Auftrag richtig dem Oberschwellenbereich zu; die Zusatzangaben zu Verkürzungen sind nicht falsch.",
+  "ok": true
+ },
+ {
+  "id": 36,
+  "category": "bvergg",
+  "question": "Die Kaserne braucht neue Waschmaschinen für die Unterkünfte, 60 000 Euro. Direkt kaufen?",
+  "gold": "Ja. Gewöhnliche Ware, es gilt das BVergG 2018, 60 000 Euro liegen unter 140 000 Euro; ab 50 000 Euro sind drei Angebote oder Preisauskünfte anzustreben.",
+  "text": "## Ausnahmen prüfen\n\nDer Auftrag betrifft Waschmaschinen für Kasernengebäude. Es ist nicht erkennbar, dass es sich um Aufträge im Verteidigungs- und Sicherheitsbereich iSd § 9 Abs. 1 Z 1 BVergG 2018 handelt – Waschmaschinen sind keine Verteidigungsgüter. Auch eine Geheimstellung oder der Schutz wesentlicher Sicherheitsinteressen (§ 9 Abs. 1 Z 3 und Z 5) ist nicht ersichtlich. Das BVergG 2018 ist daher anwendbar.\n\n## Einordnung des Auftrags\n\nNeue Waschmaschinen sind **Lieferaufträge**. Der geschätzte Auftragswert beträgt 60 000 Euro (netto, § 13 Abs. 1).\n\n## Unterschwellenbereich\n\n60 000 Euro liegt unter dem Schwellenwert von 216 000 Euro für alle übrigen Lieferaufträge (§ 12 Abs. 1 Z 3). Der Auftrag ist damit ein Unterschwellenauftrag.\n\n## Zulässigkeit der Direktvergabe\n\nDie Direktvergabe ist bei Lieferaufträgen ausschließlich zulässig, wenn der geschätzte Auftragswert 140 000 Euro nicht erreicht (§ 46 Abs. 2 Z 2). 60 000 Euro liegt deutlich unter dieser Grenze.\n\n**Ergebnis: Ja, die Kaserne darf per Direktvergabe kaufen.**\n\nDa der Auftragswert mit 60 000 Euro aber mehr als 50 000 Euro beträgt, muss sich der öffentliche Auftraggeber um die Einholung von zumindest drei Angeboten oder unverbindlichen Preisauskünften bemühen, sofern nicht sachliche Gründe entgegenstehen (§ 46 Abs. 4). Die eingeholten Angebote sowie das Vorgehen sind zu dokumentieren (§ 46 Abs. 5).\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (§ 213 BVergG 2018).*",
+  "seconds": 47.2,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "direkte Vergabe ohne Ausschreibung Ausnahmen",
+    "Auftragswertberechnung Schwellenwerte geschätzter Auftragswert",
+    "Nichtanwendung des Bundesvergabegesetzes unterhalb Schwellenwert",
+    "Auftraggeber Bundesrepublik exceptions Verteidigung"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {
+    "sicherheit": false
+   },
+   "lean": null,
+   "covered": "ja",
+   "missing": []
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort stimmt mit der Lösung überein (Ja, Direktvergabe zulässig, unter 140.000 Euro, Bemühen um drei Angebote über 50.000 Euro).",
+  "ok": true
+ },
+ {
+  "id": 37,
+  "category": "bvergg",
+  "question": "Dürfen wir einen Bieter ausschließen, weil er einen Bestechungsversuch gemacht hat, um an vertrauliche Informationen zu kommen?",
+  "gold": "Ja, der Versuch, an vertrauliche Informationen zu gelangen oder den Auftraggeber unzulässig zu beeinflussen, ist ein Ausschlussgrund (§ 78 Abs. 1 BVergG 2018).",
+  "text": "## Ausschluss wegen Bestechungsversuch zur Erlangung vertraulicher Informationen\n\nDer öffentliche Auftraggeber muss einen Unternehmer von der Teilnahme am Vergabeverfahren ausschließen, wenn zwei getrennte Ausschlussgründe vorliegen:\n\n**1. Versuchte unzulässige Einflussnahme auf die Entscheidungsfindung (§ 78 Abs. 1 Z 11 lit. a BVergG 2018):** Der Bieter hat versucht, die Entscheidungsfindung des öffentlichen Auftraggebers in unzulässiger Weise zu beeinflussen [1] § 78 Abs. 1 Z 11 lit. a. Ein Bestechungsversuch ist eine solche unzulässige Einflussnahme.\n\n**2. Versuch, vertrauliche Informationen zu erlangen (§ 78 Abs. 1 Z 11 lit. b BVergG 2018):** Der Bieter hat versucht, vertrauliche Informationen zu erhalten, durch die er unzulässige Vorteile beim Vergabeverfahren erlangen könnte [1] § 78 Abs. 1 Z 11 lit. b. Genau das ist hier der Fall – der Bestechungsversuch diente dem Zugang zu vertraulichen Informationen.\n\nBeide Unterfälle sind nach dem klaren Wortlaut des Gesetzes als zwingende Ausschlussgründe ausgestaltet („hat … auszuschließen\"). Laut den Erläuterungen ist bei den Tatbeständen des Abs. 1 Z 11 der Versuch der häufigere Fall [17] Erläuterungen 2018 zu § 78.\n\nZwar sieht § 78 Abs. 5 BVergG 2018 eine Möglichkeit zum Absehen vom Ausschluss vor, wenn auf die Beteiligung des Unternehmers in begründeten Ausnahmefällen aus zwingenden Gründen des Allgemeininteresses nicht verzichtet werden kann [1] § 78 Abs. 5. Solche Gründe liegen bei einem Bestechungsversuch zur Erlangung vertraulicher Informationen aber erfahrungsgemäß nicht vor.\n\n**Ergebnis:** Ja, der Bieter ist von der Teilnahme am Vergabeverfahren auszuschließen, außer es lägen begründete Ausnahmefälle aus zwingenden Gründen des Allgemeininteresses gemäß § 78 Abs. 5 vor.\n\n*Hinweis: Für Sektorenauftraggeber gelten eigene Bestimmungen (vgl. § 249 BVergG 2018).*",
+  "seconds": 33.0,
+  "steps": 0,
+  "plan": {
+   "queries": [
+    "Ausschluss eines Bieters wegen schwerer Fehlbarkeit im Vergabeverfahren",
+    "Bestechung corruption Versuch vertrauliche Informationen Ausschließungsgrund Bieter",
+    "Gründe für den Ausschluss aus einem Vergabeverfahren"
+   ],
+   "sector": false,
+   "activity_section": null,
+   "review": false,
+   "special": {},
+   "lean": null,
+   "covered": "ja",
+   "missing": []
+  },
+  "found": true,
+  "values": true,
+  "judge": true,
+  "votes": null,
+  "side": [],
+  "reason": "Die Antwort bejaht den Ausschluss in der Sache (ergebnis: Ja), auch wenn der erste Satz kein direktes 'Ja' enthält; sie nennt die richtigen Ausschlussgründe und keine falschen Beträge oder Fristen.",
+  "ok": true
+ }
+]

@@ -24,6 +24,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "QMD"), str(ROOT / "benchmarks"), str(ROOT / "web")]
 
 import core  # noqa: E402
+import acts  # noqa: E402
 from amounts import facts  # noqa: E402
 from rules import LABELS, SOURCES, as_text, decide, euro, limits, limits_text  # noqa: E402
 from ask import answer, retrieve, retrieve_case  # noqa: E402
@@ -97,8 +98,10 @@ def ask_json(prompt: str, field: str) -> dict:
     return {"correct": None, "errors": ["Prüfung nicht auswertbar"], "reason": "Prüfer ohne auswertbares Urteil"}
 
 
-def facts_for(question: str) -> str:
-    """Today's amounts would mislead the judge about procedures started under a former wording."""
+def facts_for(question: str, section: str = "") -> str:
+    """Today's amounts would mislead the judge about procedures started under a former wording, those of the BVergG 2018 about the two laws of acts.py."""
+    if act := next((k for k, a in acts.ACTS.items() if section.startswith(a["short"])), None):
+        return f"Es gilt das {acts.ACTS[act]['short']}, die Beträge des BVergG 2018 gelten nicht:\n{acts.facts(act, question)}"
     former = limits_text(question)
     if not former and (decided := decide(question)):  # the judge took amounts from memory or misread "below"
         return f"{FACTS}\nFür den Betrag der Frage per Regel aus dem Gesetz berechnet und richtig, soweit das Gesetz auf den Auftrag anwendbar ist:\n{as_text(decided)}"
@@ -185,7 +188,7 @@ def main() -> int:
             steps = len(list(core.collect(q["question"], hits, None))) if args.agent else 0
             text = planned.get("fixed") or answer(q["question"], hits, assumed, amounts=not args.no_amounts, think=think, proven=planned.get("lean"))
         seconds = time.perf_counter() - t0
-        verdict = judge({"question": q["question"], "gold": q["answer"], "facts": facts_for(q["question"]), "answer": text}, quick=not args.full_judge)
+        verdict = judge({"question": q["question"], "gold": q["answer"], "facts": facts_for(q["question"], q["section"]), "answer": text}, quick=not args.full_judge)
         side = ask_json(SIDE.format(question=q["question"], facts=FACTS, answer=text, context="\n\n".join(f"{h['file']}\n{h.get('body') or ''}"[:9000] for h in hits)), "errors")["errors"] if args.side else []
         values = all(has_value(text, v) for v in q["values"])
         return {**{k: q[k] for k in ("id", "category", "question")}, "gold": q["answer"], "text": text, "seconds": round(seconds, 1), "steps": steps, "plan": planned, **({"quick": True} if fast else {}),

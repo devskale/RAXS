@@ -16,6 +16,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from amounts import current, documents as law_files, facts, former, former_text, resolve_references, thresholds_12
+import acts
 import cases
 import claims
 import coverage
@@ -39,8 +40,7 @@ PROMPT = """Beantworte die Frage nur anhand der Dokumente. Nenne die Quelle als 
 Die Nummer in eckigen Klammern zählt nur die Dokumente. Den Paragrafen nimm aus der Überschrift des Dokuments.
 Setze Anführungszeichen nur bei wörtlich übernommenem Text. Steht die Antwort nicht darin, sage das ausdrücklich. Regelt das erkennbar ein anderes Gesetz, eine Norm oder die Rechtsprechung, nenne sie,
 aber keine Inhalte daraus.
-Aufbau des BVergG 2018: 2. Teil öffentliche Auftraggeber, 3. Teil Sektorenauftraggeber, 4. Teil Rechtsschutz. Nicht darin geregelt sind
-Konzessionen (eigenes Gesetz: BVergGKonz 2018) und Aufträge im Verteidigungs- und Sicherheitsbereich (eigenes Gesetz: BVergGVS 2012).
+{structure}
 Fehlt in den Dokumenten eine Bestimmung, folgt daraus nicht, dass etwas erlaubt, verboten oder sofort möglich ist. Sage dann, dass sie fehlt.
 Vieles entscheidet sich schon am Sachverhalt: Was die Ausschreibung laut Frage verlangt, gilt für Auftraggeber und Bieter, solange nicht gefragt ist, ob sie es
 verlangen darf. Folgt die Antwort aus dem Vergleich dieser Vorgabe mit den Angaben der Frage, etwa einem Datum, einer Summe oder einem vorgelegten Nachweis,
@@ -48,9 +48,7 @@ lass das Ergebnis am Ende nicht offen und begründe es mit der Vorgabe. Schreibe
 die in den Dokumenten fehlt, sage das.
 Beantworte jeden Teil der Frage für genau den geschilderten Fall. Trifft eine Ausnahme auf ihn zu, gilt im Ergebnis die Ausnahme.
 Lass Zusätze weg, nach denen nicht gefragt ist, besonders Regeln für andere Auftragsarten.
-Rechtsschutz: Der 4. Teil gilt nur für Auftraggeber im Vollziehungsbereich des Bundes (§ 327). Geht es um eine Nachprüfung bei einem Land, einer Stadt
-oder Gemeinde oder deren Unternehmen, entscheidet das Landesverwaltungsgericht nach einem Landesgesetz. {land}Die Stillhaltefrist steht im 2. und 3. Teil und gilt für alle.
-Das BVergG 2018 gilt seit August 2018 und regelt nur, wie Auftraggeber Leistungen einkaufen, nicht den Verkauf eigener Sachen.
+{review}
 „Nicht erreicht“ heißt: Ein gleich hoher Wert ist schon zu hoch. „Übersteigt“ heißt: Ein gleich hoher Wert zählt noch nicht.
 „Höchstens“, „bis zu“, „nicht mehr als“ und „nicht älter als“ heißen: Ein genau gleicher Wert ist noch erlaubt. „Mindestens“ heißt: Ein genau gleicher Wert genügt.
 „Bis spätestens 7 Tage vor Ablauf“ heißt: 8 Tage vorher ist rechtzeitig, 6 Tage vorher ist zu spät.
@@ -68,6 +66,11 @@ Gibt es eine Regel mit Ausnahme und sagt die Frage nichts, was die Ausnahme erf�
 {terms}
 Frage: {question}
 Antwort:"""
+STRUCTURE = """Aufbau des BVergG 2018: 2. Teil öffentliche Auftraggeber, 3. Teil Sektorenauftraggeber, 4. Teil Rechtsschutz. Nicht darin geregelt sind
+Konzessionen (eigenes Gesetz: BVergGKonz 2018) und Aufträge im Verteidigungs- und Sicherheitsbereich (eigenes Gesetz: BVergGVS 2012)."""
+REVIEW = """Rechtsschutz: Der 4. Teil gilt nur für Auftraggeber im Vollziehungsbereich des Bundes (§ 327). Geht es um eine Nachprüfung bei einem Land, einer Stadt
+oder Gemeinde oder deren Unternehmen, entscheidet das Landesverwaltungsgericht nach einem Landesgesetz. {land}Die Stillhaltefrist steht im 2. und 3. Teil und gilt für alle.
+Das BVergG 2018 gilt seit August 2018 und regelt nur, wie Auftraggeber Leistungen einkaufen, nicht den Verkauf eigener Sachen."""
 
 
 CORPUS = Path(__file__).resolve().parents[1] / "corpus"
@@ -155,6 +158,7 @@ def retrieve_case(question: str, n: int = 5, sectors: bool | None = None, extra:
     Returns (documents, assumed scope: "", "public" or "sectors", plan). The plain search always comes first and stays complete.
     `covered` of the plan is "nein" if the texts say nothing about the question: then there are no documents and `fixed` is the answer. `always` searches even then.
     `missing` names law that is needed but not held (coverage.py).
+    `act` of the plan names the BVergGKonz 2018 or the BVergGVS 2012 if the question belongs to one of them (acts.py); then only its provisions are supplied.
     `lean` of the plan is what the program lean4austrianlaw decided (lean.py), None if it did not; `lean_failed` says it could not be reached.
     """
     with ThreadPoolExecutor(5) as pool:
@@ -170,6 +174,8 @@ def retrieve_case(question: str, n: int = 5, sectors: bool | None = None, extra:
             lean.log.warning("Lean: %s", e)
             steps |= {"lean": None, "lean_failed": True}
         steps["covered"], steps["missing"] = held.result()
+    if act := acts.which(question, steps["special"]):
+        return act_documents(question, act, steps), "", steps | {"act": act, "lean": None, "special": {}, "covered": "ja"}
     if steps["covered"] == "nein" and not always:
         return [], "", steps | {"lean": None, "queries": [], "fixed": coverage.answer(steps["missing"])}
     by_activity = sectors is None and steps["sector"] and not re.search("sektor", question, re.I)
@@ -207,6 +213,26 @@ def retrieve_case(question: str, n: int = 5, sectors: bool | None = None, extra:
         docs += cases.documents(question, steps["queries"], sections)
         docs += interpretations.result() + explained.result()
     return docs, "sectors" if by_activity else "public" if assumed else "", steps
+
+
+def act_documents(question: str, act: str, steps: dict) -> list[dict]:
+    """Provisions of one of the two other federal laws, § 9 BVergG 2018 that leads there, and the law on its review."""
+    docs = acts.documents(question, act, steps["queries"])
+    docs += [{k: v for k, v in d.items() if k != "special"} for d in special.documents_for({acts.ACTS[act]["special"]: True}, None, False, day_of(question))]
+    if states := land.wanted(question, steps["review"]):
+        docs += land.documents(question, states)
+    elif steps["review"]:
+        own = [f"{acts.ACTS[act]['short']} {s}" for s in acts.ACTS[act]["review"]]
+        docs += [acts.hit(n, day_of(question)) for n in own if n not in land.names(docs)]
+        if act == "verteidigung":  # § 135 BVergGVS 2012: the 4th part of the BVergG 2018 applies
+            found = [d for d in retrieve(question, "vec", 40, False, False)[0] if FEDERAL_REVIEW in d["body"][:600]][:4]
+            docs += found + [law_document(s) for s in ("§ 327", "§ 343") if not any(d["file"].startswith(f"{s} ") for d in found)]
+    return docs
+
+
+def act_of(hits: list[dict]) -> str | None:
+    """Key of the other federal law (acts.py) this answer rests on, None for the BVergG 2018."""
+    return next((h["act"] for h in hits if h.get("act")), None)
 
 
 def scope_of(label: str) -> str:
@@ -260,25 +286,40 @@ def wordings(question: str, hits: list[dict]) -> list[str]:
     if problem():
         return texts
     day = day_of(question)
-    return [resolve_references(current(in_wording_of(h, t, day), day), thresholds_12(day)) for h, t in zip(hits, texts)]
+    return [t if h.get("act") else resolve_references(current(in_wording_of(h, t, day), day), thresholds_12(day)) for h, t in zip(hits, texts)]
 
 
 def doubts(question: str, hits: list[dict], assumed: str | bool, text: str, sectors: bool | None = None) -> list[str]:
     """Statements of the answer that contradict the provision they cite (claims.py)."""
-    return claims.doubtful(question, text, hits, wordings(question, hits), as_text(decide(question, True if assumed == "sectors" else sectors)))
+    decided = acts.context_note(act, question) if (act := act_of(hits)) else as_text(decide(question, True if assumed == "sectors" else sectors))
+    return claims.doubtful(question, text, hits, wordings(question, hits), decided)
 
 
 def remarks(question: str, hits: list[dict], assumed: str | bool, text: str, sectors: bool | None = None) -> str:
     """What is added to a finished answer by rule, not left to the model."""
+    if act_of(hits):
+        return ""
     exempt = any(s.get("fits") and special.CASES[s["key"]]["effect"] == "exempt" for h in hits for s in h.get("special") or [])
     direct = "" if exempt else direct_award_note(text, decide(question, True if assumed == "sectors" else sectors))
     return direct + readings.note(text, hits)
+
+
+def build_act_prompt(question: str, hits: list[dict], act: str) -> str:
+    """As build_prompt for the BVergGKonz 2018 or the BVergGVS 2012, without any amount or rule of the BVergG 2018."""
+    texts = wordings(question, hits)
+    context = "\n\n".join(f"[{i}] {'' if h.get('law') else 'BVergG 2018 '}{h['file']}\n{t}" for i, (h, t) in enumerate(zip(hits, texts), 1)) + acts.context_note(act, question)
+    states = list(dict.fromkeys(h["state"] for h in hits if h.get("state")))
+    terms = "".join(f"\nBegriff: {t} = im Gesetz: {s}" for t, s in matches(question)) + "\n"
+    return PROMPT.format(structure=acts.structure(act), review=acts.review(act, bool(states)) + "\n" + land.prompt_note(states) + cases.prompt_note(hits, question),
+                         scope="", context=context, terms=terms, question=question)
 
 
 def build_prompt(question: str, hits: list[dict], assumed: str | bool, *, amounts: bool = True, sectors: bool | None = None, proven: dict | None = None) -> str:
     """Question and retrieved documents. `amounts` adds the thresholds in force and, for a contract value, the result by rule.
 
     `proven` is the result of lean.py: its text stands above the answer, the model only explains it."""
+    if act := act_of(hits):
+        return build_act_prompt(question, hits, act)
     texts = [(h.get("body") or h.get("snippet") or "")[:30000] for h in hits]
     broken = amounts and problem()
     amounts = amounts and not broken
@@ -322,7 +363,9 @@ def build_prompt(question: str, hits: list[dict], assumed: str | bool, *, amount
     states = list(dict.fromkeys(h["state"] for h in hits if h.get("state")))
     federal = "Der Auftraggeber dieser Frage gehört zum Bund oder steht in seinem Eigentum (per Regel am Namen erkannt): Zuständig ist das Bundesverwaltungsgericht nach dem 4. Teil. "
     note = land.prompt_note(states) if states else federal if land.is_federal(question) else "Fragt jemand danach, sage, dass dieses hier fehlt, und nenne Fristen und Gebühren des 4. Teils nur als Regel für den Bund. "
-    return PROMPT.format(scope=SCOPE_NOTES.get("public" if assumed is True else assumed or "", ""), land=note + cases.prompt_note(hits, question) + readings.prompt_note(hits) + notes.prompt_note(hits), context=context, terms=terms, question=question) + lean.instruction(proven)
+    review = REVIEW.format(land=note + cases.prompt_note(hits, question) + readings.prompt_note(hits) + notes.prompt_note(hits))
+    return PROMPT.format(structure=STRUCTURE, review=review, scope=SCOPE_NOTES.get("public" if assumed is True else assumed or "", ""),
+                         context=context, terms=terms, question=question) + lean.instruction(proven)
 
 
 def uses_classic_rules(text: str) -> bool:
@@ -341,7 +384,7 @@ def wrong_numbers(text: str, hits: list[dict]) -> list[str]:
     found = []
     for m in re.finditer(r"\[(\d+)\][,:]?\s*\(?§ (\d+[a-z]?)\b(?! Abs\. \w+(?: Z \w+)? BVergG| BVergG)", text.replace("*", "")):
         hit = hits[int(m[1]) - 1] if 0 < int(m[1]) <= len(hits) else {}
-        if hit.get("state") and hit["section"] != f"§ {m[2]}" and not re.search(rf"§§? (?:\d+\w?, )*{m[2]}\b", hit["body"]):
+        if hit.get("law") and hit["section"] != f"§ {m[2]}" and not re.search(rf"§§? (?:\d+\w?, )*{m[2]}\b", hit["body"]):
             found.append(f"Quelle [{m[1]}] ist {hit['law']} {hit['section']}, nicht § {m[2]}")
     return list(dict.fromkeys(found))
 
@@ -352,7 +395,7 @@ TRIES = 3  # the first answer and at most two corrections
 # English words the model slips into German sentences; none is also German ("also", "still") or usual in names ("of", "and")
 ENGLISH = re.compile(r"(?<![\w-])(?:the|this|these|those|which|however|therefore|thus|hence|moreover|furthermore|further|otherwise|instead|unless|although|though|whether|because|since|while"
                      r"|if|is|are|been|has|have|does|would|should|could|must|cannot|not|only|very|already|earlier|later|previous|below|above|between|within|without|with|from"
-                     r"|according|regardless|respectively|actually|usually|generally|typically|clearly|purchase|contract|both|either|neither|each|its|their)(?![\w-])", re.I)
+                     r"|according|regardless|respectively|actually|usually|generally|typically|clearly|purchase|contract|closest|nearest|appropriate|[a-z]{3,}ly|likel[iy]hood|both|either|neither|each|its|their)(?![\w-])", re.I)
 
 
 def english(text: str, question: str, hits: list[dict]) -> list[str]:
@@ -364,22 +407,35 @@ def english(text: str, question: str, hits: list[dict]) -> list[str]:
     return [w for w in found if not re.search(rf"\b{w}\b", known, re.I)]
 
 
+def not_supplied(text: str, hits: list[dict], act: str) -> list[str]:
+    """Provisions of this law the answer cites with an Absatz although they were neither supplied nor named in what was: often the number of the source."""
+    given = land.names(hits)
+    known = " ".join([*(h["body"] for h in hits), acts.structure(act)])
+    return sorted({f"{c['section']} Abs. {c['absatz']}" for c in land.find_state_citations(text, [n for n in given if n], given)[0]
+                   if c["absatz"] and c["section"] in acts.sections() and c["section"] not in given and not re.search(rf"\b{re.escape(c['section'].split(' ', 2)[2].removeprefix('§ '))} Abs\. {c['absatz']}\b", known)})
+
+
 def correction(question: str, hits: list[dict], assumed: str | bool, text: str, sectors: bool | None = None, proven: dict | None = None) -> str | None:
     """Follow-up message if a finished answer contradicts a result computed by rule, None if it fits."""
-    decided = decide(question, True if assumed == "sectors" else sectors)
-    ignored = contradiction(text, decided, deadline_check(question, hits))
+    act = act_of(hits)
+    decided = [] if act else decide(question, True if assumed == "sectors" else sectors)
+    ignored = None if act else contradiction(text, decided, deadline_check(question, hits))
     if ignored and decided and (kind := one_kind(decided)):
         ignored += f"\nDer Auftrag ist: {kind}. Ordne ihn nicht anders ein und wende keine Grenze für andere Auftragsarten an."
-    if not ignored and not proven:  # Lean has decided this, the explanation states no result of its own
+    if not ignored and not proven and not act:  # Lean has decided this, the explanation states no result of its own
         ignored = timespans.contradiction(text, question, timespans.check(question, hits))
     if not ignored and assumed == "sectors" and uses_classic_rules(text):
         ignored = "Der Auftrag gehört zu einer Sektorentätigkeit. Das Ergebnis richtet sich nach dem 3. Teil (§§ 166 bis 326), nicht nach dem 2. Teil (§§ 4 bis 165)."
-    names = [f"{h['law']} {h['section']}" if h.get("state") else None for h in hits]
+    names = land.names(hits)
     if not ignored and any(names):
         cited = land.find_state_citations(text, [n for n in names if n], names)[0]
-        if invented := sorted({c["section"] for c in cited if c["section"] not in land.sections()}):  # often the source number taken for the section
+        if invented := sorted({c["section"] for c in cited if c["section"] not in land.sections() and c["section"] not in acts.sections()}):  # often the source number taken for the section
             ignored = (f"Diese Fundstellen gibt es nicht: {', '.join(invented)}. Vorgelegt wurden: "
                        + ", ".join(f"[{i}] = {n}" for i, n in enumerate(names, 1) if n) + ".")
+    if not ignored and act:
+        ignored = acts.two_verdicts(text)
+    if not ignored and act and (foreign_sections := not_supplied(text, hits, act)):
+        ignored = (f"Diese Fundstellen wurden nicht vorgelegt: {', '.join(foreign_sections)}. Vorgelegt wurden: " + ", ".join(f"[{i}] = {n}" for i, n in enumerate(names, 1) if n) + ".")
     if not ignored and (wrong := wrong_numbers(text, hits)):
         ignored = "Die Quellennummer ist nicht die Paragrafennummer: " + "; ".join(wrong) + "."
     if not ignored and (unknown := cases.invented(text, hits, question)):
