@@ -2,6 +2,7 @@ import unittest
 from unittest import mock
 
 import details
+import gateway
 import rules
 from frozen import FrozenTestCase
 from rules import decide
@@ -18,7 +19,7 @@ class DetailsTest(FrozenTestCase):
         details.KNOWN.clear()
 
     def read(self, question: str, *said: dict) -> str:
-        with mock.patch.object(details, "chat_json", side_effect=list(said) * (3 - len(said))):
+        with mock.patch.object(gateway, "chat_json", side_effect=list(said) * (3 - len(said))):
             details.learn(question, rules.amounts_in(question))
         return question
 
@@ -29,7 +30,7 @@ class DetailsTest(FrozenTestCase):
         question = "Darf die Gemeinde Laptops um 90 000 Euro direkt vergeben?"
         for said in ([answer("preis", "teil")], [answer("unbekannt")], [answer("preis", buyers="2")], [answer("preis"), answer("teil")], [{}]):
             self.assertEqual(details.known(self.read(question, *said)), {}, said)
-        with mock.patch.object(details, "chat_json", side_effect=ConnectionError):
+        with mock.patch.object(gateway, "chat_json", side_effect=ConnectionError):
             details.learn(question, [90_000.0])
         self.assertEqual(self.value(question), {90_000})  # the words decide as before
         self.assertEqual(details.known(self.read(question, answer("preis")))["roles"], [("preis", 90_000.0)])

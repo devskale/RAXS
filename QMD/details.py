@@ -9,8 +9,6 @@ import logging
 import re
 from concurrent.futures import ThreadPoolExecutor
 
-from gateway import chat_json
-
 log = logging.getLogger(__name__)
 KNOWN: dict[str, dict] = {}  # question: reading, in memory only
 MOST = 500
@@ -71,6 +69,8 @@ def is_person(word: str, question: str) -> bool:
 
 def ask(question: str, amounts: list[float]) -> dict | None:
     """{"roles": [(role, amount), ...] in the order of the question, "buyers": int or None, "similar": bool, "close": bool}, None if the answer does not fit the question."""
+    from gateway import chat_json  # here, because rules.py also has to run where no model access is installed (lean_import.py)
+
     numbers = [str(i) for i in range(1, len(amounts) + 1)]
     try:
         found = chat_json(PROMPT.format(
