@@ -32,6 +32,8 @@ class PeriodTest(FrozenTestCase):
             ("im vergangenen Dezember", (D(2025, 12, 1), D(2025, 12, 31))), ("letzten Februar 2024", (D(2024, 2, 1), D(2024, 2, 29))),
             ("vor zwei Jahren eingeleitet", (D(2024, 6, 23), D(2025, 6, 24))), ("vor 3 Monaten ausgeschrieben", (D(2026, 9, 8), D(2026, 10, 8))),
             ("vor zehn Jahren vergeben", None), ("Vor drei Wochen habe ich erfahren, dass die Stadt direkt vergeben will", (TODAY, TODAY)),
+            ("Die Stadt hat 2024 Software gekauft. Jetzt will sie Bildschirme kaufen.", (TODAY, TODAY)), ("Letztes Jahr hat die Gemeinde die Schule saniert, heuer will sie Laptops kaufen", (TODAY, TODAY)),
+            ("Die Stadt hat 2024 Software gekauft. War das zulässig?", (D(2024, 1, 1), D(2024, 12, 31))), ("Das Verfahren wurde 2024 eingeleitet, jetzt will die Stadt den Zuschlag erteilen", (D(2024, 1, 1), D(2024, 12, 31))),
             ("5 Tage vor Ende der Angebotsfrist", (TODAY, TODAY)), ("Referenzen aus den letzten drei Jahren", (TODAY, TODAY))):
             self.assertEqual(period(text), expected, text)
 

@@ -47,7 +47,9 @@ class RulesTest(FrozenTestCase):
         self.assertEqual(value("Drei Gemeinden kaufen gemeinsam Möbel um je 60 000 Euro."), {180_000})
         self.assertEqual(value("Unsere Gemeinde kauft gemeinsam mit zwei anderen Gemeinden Laptops um jeweils 40 000 Euro."), {120_000})
         self.assertEqual(value("Zwei Gemeinden kaufen gemeinsam 100 Laptops um je 1 500 Euro."), {150_000})  # the price of one laptop
-        for open_question in ("Mehrere Gemeinden kaufen gemeinsam Möbel um je 60 000 Euro.", "Zwei Gemeinden kaufen gemeinsam 3 Jahre lang Reinigung um je 20 000 Euro pro Jahr.",
+        self.assertEqual(value("Vier Gemeinden bestellen miteinander Streusplitt, auf jede entfallen 30 000 Euro."), {120_000})
+        self.assertEqual(value("Drei Gemeinden kaufen unabhängig voneinander jeweils einen Rasenmäher um 50 000 Euro."), {50_000})
+        for open_question in ("Vier Gemeinden bestellen Streusplitt bei einem Händler, auf jede entfallen 30 000 Euro.", "Mehrere Gemeinden kaufen gemeinsam Möbel um je 60 000 Euro.", "Zwei Gemeinden kaufen gemeinsam 3 Jahre lang Reinigung um je 20 000 Euro pro Jahr.",
                               "Zwei Gemeinden kaufen Möbel um je 90 000 Euro, jede für sich."):
             self.assertEqual(value(open_question), set(), open_question)
 
@@ -63,6 +65,8 @@ class RulesTest(FrozenTestCase):
                                 ("Kehrmaschine um 128 000 Euro und einen fünfjährigen Servicevertrag dazu um 4 000 Euro pro Jahr.", 148_000)):
             self.assertEqual({r["value"] for r in decide(question + " Direktvergabe im Mai 2026?")}, {total}, question)
             self.assertEqual(note(question), "")  # the duration is known, so there is one value
+        earlier = "Die Stadt hat 2024 eine Software gekauft und zahlt seither 20 000 Euro Wartung pro Jahr. Jetzt will sie Bildschirme um 130 000 Euro kaufen. Direktvergabe?"
+        self.assertEqual((rules.running_note(earlier), decide(earlier)), ("", []))  # the maintenance belongs to the earlier purchase
         for question in ("Software um 20 000 Euro pro Jahr und Wartung um 5 000 Euro pro Jahr.", "Möbel um 90 000 Euro.", "Wartung um 20 000 Euro pro Jahr."):
             self.assertEqual(note(question), "", question)
 
@@ -99,10 +103,12 @@ class RulesTest(FrozenTestCase):
         self.assertIn("= 120 000 Euro, Direktvergabe zulässig", rules.again_note(question.format("im Mai 2026", "30 000")))
         self.assertNotIn("Nein, wenn", rules.again_note(question.format("im Mai 2026", "30 000")))
         self.assertLessEqual({"§ 13", "§ 15", "§ 46"}, set(required_sections(question.format("im Mai 2026", "90 000"))))
+        later = rules.again_note("Die Stadt hat im Februar 2025 Möbel um 90 000 Euro gekauft und will jetzt weitere um 90 000 Euro. Direktvergabe?")
+        self.assertIn("Grenze unter 140 000 Euro", later)  # the law of today, not that of the earlier purchase
         works = rules.again_note("Die Stadt hat den Umbau der Schule um 150 000 Euro vergeben und will im Mai 2026 noch weitere Bauarbeiten um 80 000 Euro direkt vergeben. Geht das?")
         self.assertIn("= 230 000 Euro, Direktvergabe nicht zulässig", works)
         self.assertNotIn("regelmäßig", works)
-        for other in ("Die Stadt hat Möbel um 90 000 Euro gekauft. War die Direktvergabe zulässig?", "Die Stadt hat im Februar 2025 Möbel um 90 000 Euro gekauft und will jetzt weitere um 90 000 Euro. Direktvergabe?",
+        for other in ("Die Stadt hat Möbel um 90 000 Euro gekauft. War die Direktvergabe zulässig?",
                       "Die Stadt hat einen Vertrag um 90 000 Euro vergeben und will ihn jetzt um 20 000 Euro erweitern. Direktvergabe?"):
             self.assertEqual(rules.again_note(other), "", other)
 

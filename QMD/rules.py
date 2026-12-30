@@ -185,14 +185,17 @@ def bought_together(lower: str, values: list[float]) -> tuple[float, str] | None
 
     "zwei Nachbargemeinden gemeinsam mit ihr Möbel um je 60 000 Euro" -> three buyers. That the total counts is an interpretation of § 13 Abs. 1."""
     each = re.search(r"\b(?:je|jeweils|jede[rs]?)\b[^.?!]*?\d euro", lower)
-    if not each or not re.search(r"\bgemeinsam|\bzusammen\b", lower) or not re.search(rf"\b{BUYERS}\b", lower):
+    if not each or not re.search(rf"\b{BUYERS}\b", lower):
+        return None
+    together = re.search(r"\bgemeinsam|\bzusammen\b|\bmiteinander\b", lower)
+    if not together and (not re.search(rf"\b(?:auf|für) (?:jede|jeden)\b|\bjede\w* (?:{BUYERS} )?(?:zahlt|trägt|übernimmt)", lower) or re.search(r"unabhängig|getrennt|für sich|eigene\w*", lower)):
         return None
     quantity = re.search(r"\b(\d+|[a-zäöüß]+)\s+([\w-]+)\s+(?:(?:zu|um|für|von)\s+)?(?:je|jeweils|à)\s+\d", lower)
     if quantity and (quantity[1].isdigit() or quantity[1] in SMALL) and not re.fullmatch(BUYERS, quantity[2]):
         return None  # "gemeinsam 100 Laptops um je 1 500 Euro": the price of one laptop
     found = list(re.finditer(rf"\b(?:(\d+|[a-zäöüß]+)\s+)?((?:andere|weitere|benachbarte)[nr]?\s+)?({BUYERS})\b", lower))
     counted = [(int(m[1]) if m[1].isdigit() else SMALL[m[1]], m) for m in found if m[1] and (m[1].isdigit() or m[1] in SMALL and not m[1].startswith("ein"))]
-    if len(values) != 1 or len(counted) != 1 or re.search(r"jährlich|monatlich|(?:pro|je|im)\s+(?:jahr|monat)\b(?!\s+\d)", lower):
+    if not together or len(values) != 1 or len(counted) != 1 or re.search(r"jährlich|monatlich|(?:pro|je|im)\s+(?:jahr|monat)\b(?!\s+\d)", lower):
         return 0, ""
     count, m = counted[0]
     count += bool(m[2] or m[3].startswith("nachbar") or re.search(r"\bmit\s*$", lower[:m.start()]))  # and the one that asks
@@ -640,6 +643,8 @@ def running_cost(question: str) -> tuple[float, float, bool, str] | None:
     text = normalised(question)
     if len(amounts_in(text)) != 2 or not re.search(r"\b\w*(?:wartung|support|pflege|service|betreuung|updates?|hosting|instandhaltung|lizenz)\w*", text, re.I):
         return None
+    if re.search(r"\bseither|\bseitdem|\bbisher|\b(?:hat|habe|haben|hatten?)\b[^.?!]*\b(?:gekauft|vergeben|beauftragt|beschafft|bestellt|angeschafft|besorgt)\b", text, re.I):
+        return None  # the yearly cost may belong to an earlier purchase
     word = r"(?:\s+(?!(?:und|plus|sowie|mit|bei|zuzüglich|samt)\b)[a-zäöüß-]+){0,4}?\s+"
     amount, span = r"(?<![\d,])(\d+(?:,\d+)?) euro\b", r"(?:(?:pro|je|im)\s+(?:jahr|monat)\b(?!\s+\d)|jährlich\w*|monatlich\w*)"
     found = [m for pattern in (rf"{amount}{word}{span}", rf"\b{span}{word}{amount}") for m in re.finditer(pattern, text, re.I)]

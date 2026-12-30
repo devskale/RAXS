@@ -28,8 +28,11 @@ MENTION = re.compile(rf"""(?<![/\d.])(?:
 NOT_A_DATE = r"\b(?:bverg\w*|\w*gesetz\w*(?: konzessionen)?|\w*verordnung|(?-i:\w+G)|ÖNORM[^,.?;]*?)\s*(?:19|20)\d\d\b"
 DECISION = r"VwGH|VfGH|OGH|\w*gerichtshof|\burteil|erkenntnis|rechtsprechung|\bentschied|\bentscheidung(?:en)? (?:des|der) \w*gericht"
 AWARDED = r"eingeleitet|gestartet|begonnen|ausgeschrieben|bekannt ?gemacht|vergeben|vergab|beauftragt|beschafft|gekauft"
+BOUGHT = r"\b(?:hat|habe|haben|hatten?)\b[^.?!]*\b(?:gekauft|vergeben|beauftragt|beschafft|bestellt|angeschafft|besorgt|saniert|gebaut|errichtet)\b"
 LEARNED = r"erfahren|mitgekriegt|mitbekommen|gehört|erhalten|bekommen|mitgeteilt|weiß|wissen|wusste|informiert|verständigt"
 STARTED = r"eingeleitet|einleit|gestartet|begonnen|bekannt ?gemacht|bekanntmachung|ausgeschrieben|ausschreibung"
+
+NOW = (r"\b(?:jetzt|nun|heuer|dieses jahr|aktuell)\b[^.?!]*\b{0}\b|\b{0}\b[^.?!]*\b(?:jetzt|nun|heuer|dieses jahr|aktuell)\b").format(r"(?:will|wollen|möchten?|brauch\w*|benötig\w*|plan(?:t|en))")
 
 
 def month_span(year: int, first: int, last: int) -> tuple[datetime.date, datetime.date]:
@@ -90,7 +93,7 @@ def period(question: str) -> tuple[datetime.date, datetime.date] | None:
     text = re.sub(r"\b(Q[1-4])(?=\s*(?:und|bis|oder|-|–)\s*Q[1-4]\s*/?\s*(20[012]\d))", r"\1 \2", text)  # "Q1 und Q2 2026"
     if re.search(DECISION, question, re.I):
         return today, today
-    found = []
+    found, last_date = [], 0
     for m in MENTION.finditer(text):
         if not (days := span(m)):
             continue
@@ -104,9 +107,12 @@ def period(question: str) -> tuple[datetime.date, datetime.date] | None:
         clause = re.split(r"[,;.?!]\s|\bund\b", text[:m.start()])[-1] + re.split(r"[,;?!]|\.\s|\bund\b", text[m.end():])[0]
         if m["ago"] and (not re.search(rf"\b(?:{AWARDED})", clause, re.I) or re.search(LEARNED, clause, re.I)):
             continue  # "vor drei Wochen erfahren" says nothing about the procedure
+        last_date = m.end()
         found.append((days, bool(re.search(STARTED, clause, re.I))))
     if not found:
         return today, today
+    if not re.search(STARTED, text, re.I) and re.search(NOW, text[last_date:], re.I) and re.search(BOUGHT, text[:last_date + 200], re.I):
+        return today, today  # "hat 2024 eine Software gekauft. Jetzt will sie Bildschirme": the date belongs to the earlier purchase
     chosen = [d for d, started in found if started] or [d for d, _ in found]
     if re.search(r"\b(?:und|zu|gegenüber|mit|als) (?:heute|jetzt)\b", text, re.I):
         chosen.append((today, today))
