@@ -18,6 +18,7 @@ from pathlib import Path
 from amounts import current, documents as law_files, facts, former, former_text, resolve_references, thresholds_12
 import cases
 import claims
+import coverage
 import details
 import functools
 import land
@@ -147,13 +148,16 @@ def read_amounts(question: str) -> None:
         details.learn(question, amounts_in(question))
 
 
-def retrieve_case(question: str, n: int = 5, sectors: bool | None = None, extra: int = 4) -> tuple[list[dict], str, dict]:
+def retrieve_case(question: str, n: int = 5, sectors: bool | None = None, extra: int = 4, always: bool = False) -> tuple[list[dict], str, dict]:
     """`retrieve` plus the provisions behind the legal questions a concrete case raises (plan.py), law only.
 
     Returns (documents, assumed scope: "", "public" or "sectors", plan). The plain search always comes first and stays complete.
+    `covered` of the plan is "nein" if the texts say nothing about the question: then there are no documents and `fixed` is the answer. `always` searches even then.
+    `missing` names law that is needed but not held (coverage.py).
     `lean` of the plan is what the program lean4austrianlaw decided (lean.py), None if it did not; `lean_failed` says it could not be reached.
     """
-    with ThreadPoolExecutor(4) as pool:
+    with ThreadPoolExecutor(5) as pool:
+        held = pool.submit(coverage.check, question, lambda: retrieve(question, "vec", n, sectors, False)[0])
         unusual, proven = pool.submit(special.find, question), pool.submit(lean.find, question)
         read = pool.submit(read_amounts, question)
         steps = plan(question)
@@ -164,6 +168,9 @@ def retrieve_case(question: str, n: int = 5, sectors: bool | None = None, extra:
         except OSError as e:
             lean.log.warning("Lean: %s", e)
             steps |= {"lean": None, "lean_failed": True}
+        steps["covered"], steps["missing"] = held.result()
+    if steps["covered"] == "nein" and not always:
+        return [], "", steps | {"lean": None, "queries": [], "fixed": coverage.answer(steps["missing"])}
     by_activity = sectors is None and steps["sector"] and not re.search("sektor", question, re.I)
     wanted = True if by_activity else sectors
     if wanted:
@@ -427,13 +434,16 @@ def main() -> int:
             print("Kein Sprachmodell erreichbar: Gesucht wurde nur mit der Frage selbst, es können Bestimmungen fehlen.", file=sys.stderr)
         if steps.get("lean_failed"):
             print("Lean ist nicht erreichbar (QMD_LEAN): Das Datum des Nachweises wurde nicht damit berechnet.", file=sys.stderr)
+    if steps.get("fixed"):
+        print(steps["fixed"])
+        return 0
     if not hits:
         print("Keine relevanten Dokumente gefunden.")
         return 1
     print("Quellen:", *(f"  [{i}] {h['file']}" for i, h in enumerate(hits, 1)), sep="\n")
 
     try:
-        print("\n" + answer(args.question, hits, assumed, proven=steps.get("lean")))
+        print("\n" + answer(args.question, hits, assumed, proven=steps.get("lean")) + coverage.note(steps.get("missing", [])))
     except (OSError, ValueError) as e:
         print(f"Keine Antwort vom Sprachmodell: {e}. Zugang siehe QMD/README.md.", file=sys.stderr)
         return 1

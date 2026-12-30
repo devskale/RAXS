@@ -60,6 +60,13 @@ class QuickAnswerTest(unittest.TestCase):
 
 
 class LawTest(unittest.TestCase):
+    def test_question_the_texts_do_not_cover(self):
+        steps = {"queries": [], "covered": "nein", "missing": ["Steuer- und Abgabenrecht"], "fixed": "Dazu habe ich keinen Text."}
+        with mock.patch.object(core, "retrieve_case", return_value=([], "", steps)) as search, mock.patch.object(core, "events", side_effect=AssertionError):
+            result = core.ask_law("Wie hoch ist die Hundeabgabe?")
+            self.assertFalse(search.call_args.kwargs["always"])
+        self.assertEqual((result["answer"], result["covered"], result["missing"]), (steps["fixed"], False, steps["missing"]))
+
     def test_unusable_answer_is_written_again(self):
         def model(messages, _runs=[0]):  # noqa: B006
             _runs[0] += 1

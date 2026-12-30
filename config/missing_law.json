@@ -1,0 +1,26 @@
+{
+ "description": "Was nicht im Textstamm ist. name: steht so in der Antwort. when: woran das Sprachmodell erkennt, dass eine Frage danach verlangt. beside: Regex; nur bei diesen Gebieten steht der Hinweis auch neben einer Antwort, und nur wenn die Frage passt. Vorhanden sind das BVergG 2018, die Nachprüfungsgesetze der Länder und Rechtssätze dazu.",
+ "areas": [
+  {"key": "konzession", "name": "Konzessionen (BVergGKonz 2018)", "when": "Regeln für eine Konzession, bei der die Firma von den Nutzern bezahlt wird und das Risiko trägt", "beside": "konzession|pacht|betreib|risiko|eintritt"},
+  {"key": "verteidigung", "name": "Verteidigung und Sicherheit (BVergGVS 2012)", "when": "Regeln für Militärausrüstung oder Aufträge mit Verschlusssachen", "beside": "verteidigung|bundesheer|militär|waffe|geheim|bverggvs"},
+  {"key": "zivilrecht", "name": "Allgemeines Zivilrecht (ABGB)", "when": "Gewährleistung, Schadenersatz, Haftung, Verjährung oder Wirksamkeit eines Vertrags nach allgemeinem Recht"},
+  {"key": "wohnen", "name": "Wohnungsmiete (Mietrechtsgesetz und ABGB)", "when": "Rechte von Mietern und Vermietern einer Wohnung"},
+  {"key": "familie", "name": "Familien- und Erbrecht (ABGB und Ehegesetz)", "when": "Erbe, Scheidung, Unterhalt"},
+  {"key": "konsument", "name": "Konsumentenschutz (Konsumentenschutzgesetz und Verbrauchergewährleistungsgesetz)", "when": "private Käufe"},
+  {"key": "arbeit", "name": "Arbeits- und Dienstrecht, Kollektivverträge", "when": "Kündigung, Urlaub, Lohn, Krankenstand oder Anstellung von Personal"},
+  {"key": "steuer", "name": "Steuer- und Abgabenrecht", "when": "Steuersätze, Steuerpflicht, Gemeindeabgaben"},
+  {"key": "bau", "name": "Baurecht (Bauordnungen der Länder)", "when": "Baubewilligung, Bauverfahren, Widmung"},
+  {"key": "gemeinde", "name": "Organisation der Gemeinden (Gemeindeordnungen und Stadtrechte)", "when": "wer in der Gemeinde zuständig ist, Beschlüsse und Abstimmungen im Gemeinderat"},
+  {"key": "verkauf", "name": "Verkauf von Gemeinde- oder Landeseigentum (Gemeindeordnungen und EU-Beihilfenrecht)", "when": "die öffentliche Hand verkauft oder vermietet selbst etwas", "beside": "verk[aä]uf|vermiet"},
+  {"key": "datenschutz", "name": "Datenschutz (DSGVO und Datenschutzgesetz)", "when": "personenbezogene Daten, Videoüberwachung"},
+  {"key": "gewerbe", "name": "Gewerberecht (Gewerbeordnung 1994)", "when": "welche Gewerbeberechtigung man für eine Tätigkeit braucht, Betriebsanlagen"},
+  {"key": "verein", "name": "Vereinsrecht (Vereinsgesetz 2002)", "when": "Gründung und Führung eines Vereins"},
+  {"key": "verkehr", "name": "Verkehrsrecht (StVO 1960 und Kraftfahrgesetz 1967)", "when": "Straßenverkehr, Führerschein, Verkehrsstrafen, Gehsteigräumung"},
+  {"key": "strafrecht", "name": "Strafrecht (Strafgesetzbuch)", "when": "gerichtliche Strafen, Bestechung als Straftat"},
+  {"key": "foerderung", "name": "Förderungen (Förderrichtlinien von Bund, Ländern und EU)", "when": "ob es eine Förderung gibt und unter welchen Bedingungen"},
+  {"key": "normen", "name": "ÖNORMEN, zum Beispiel B 2110", "when": "Inhalt einer ÖNORM", "beside": "önorm"},
+  {"key": "ausland", "name": "Recht anderer Staaten", "when": "Regeln in Deutschland oder einem anderen Staat", "beside": "deutsch|schweiz|italien|ausland|ausländisch|uvgo|vob"},
+  {"key": "anderes_recht", "name": "ein anderes Rechtsgebiet", "when": "anderes Recht, das oben nicht steht"},
+  {"key": "kein_recht", "name": "", "when": "gar keine Rechtsfrage"}
+ ]
+}

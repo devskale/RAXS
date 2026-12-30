@@ -1,0 +1,255 @@
+{
+ "description": "Frische Probe für die Vorprüfung (QMD/coverage.py) vom 30.12.2026, geschrieben vor der ersten Messung damit. covered: Behandeln die vorhandenen Texte die Frage? Nur die Einordnung wird geprüft, nicht die Antwort.",
+ "questions": [
+  {
+   "id": 1,
+   "question": "Darf unsere Gemeinde einen Kopierer einfach beim Händler im Ort bestellen?",
+   "covered": true
+  },
+  {
+   "id": 2,
+   "question": "Wie viele Preisauskünfte muss ich einholen, wenn ich Möbel um 60 000 Euro kaufe?",
+   "covered": true
+  },
+  {
+   "id": 3,
+   "question": "Muss eine Firma ihren Firmenbuchauszug vorlegen?",
+   "covered": true
+  },
+  {
+   "id": 4,
+   "question": "Wann muss die Stadt eine Rechnung spätestens bezahlen?",
+   "covered": true
+  },
+  {
+   "id": 5,
+   "question": "Dürfen wir eine bestimmte Marke verlangen?",
+   "covered": true
+  },
+  {
+   "id": 6,
+   "question": "Kann eine Firma vom Verfahren ausgeschlossen werden, weil sie insolvent ist?",
+   "covered": true
+  },
+  {
+   "id": 7,
+   "question": "Wie lange müssen wir die Unterlagen aufbewahren?",
+   "covered": true
+  },
+  {
+   "id": 8,
+   "question": "Darf ich als Subunternehmer für zwei Firmen gleichzeitig antreten?",
+   "covered": true
+  },
+  {
+   "id": 9,
+   "question": "Welche Strafe droht einer Firma, die sich mit Konkurrenten abspricht?",
+   "covered": true
+  },
+  {
+   "id": 10,
+   "question": "Muss die Gemeinde elektronische Rechnungen annehmen?",
+   "covered": true
+  },
+  {
+   "id": 11,
+   "question": "Dürfen wir einen laufenden Vertrag mit der Putzfirma verlängern?",
+   "covered": true
+  },
+  {
+   "id": 12,
+   "question": "Was passiert, wenn alle Preise viel zu hoch sind?",
+   "covered": true
+  },
+  {
+   "id": 13,
+   "question": "Eine Firma hat verdächtig billig kalkuliert. Was müssen wir tun?",
+   "covered": true
+  },
+  {
+   "id": 14,
+   "question": "Darf der Preis das einzige Kriterium sein?",
+   "covered": true
+  },
+  {
+   "id": 15,
+   "question": "Müssen wir bei Autos auf den CO2-Ausstoß achten?",
+   "covered": true
+  },
+  {
+   "id": 16,
+   "question": "Ist ein Spital der Landesholding öffentlich im Sinn des Gesetzes?",
+   "covered": true
+  },
+  {
+   "id": 17,
+   "question": "Darf ein Architekt, der den Entwurf gemacht hat, auch beim Bau mitmachen?",
+   "covered": true
+  },
+  {
+   "id": 18,
+   "question": "Was gilt, wenn nach einer Überschwemmung sofort Pumpen gebraucht werden?",
+   "covered": true
+  },
+  {
+   "id": 19,
+   "question": "Braucht ein Reinigungsvertrag eine Befristung?",
+   "covered": true
+  },
+  {
+   "id": 20,
+   "question": "Wer entscheidet in Salzburg über Beschwerden gegen die Gemeinde beim Einkauf?",
+   "covered": true
+  },
+  {
+   "id": 21,
+   "question": "Dürfen wir Firmen aus der Region bevorzugen?",
+   "covered": true
+  },
+  {
+   "id": 22,
+   "question": "Muss ich als kleine Firma einen Mindestumsatz nachweisen?",
+   "covered": true
+  },
+  {
+   "id": 23,
+   "question": "Was kostet eine Beschwerde in Wien?",
+   "covered": true
+  },
+  {
+   "id": 24,
+   "question": "Wie weit darf eine Vertragssumme nachträglich steigen?",
+   "covered": true
+  },
+  {
+   "id": 25,
+   "question": "Darf die Schule Laptops zusammen mit der Nachbarschule kaufen?",
+   "covered": true
+  },
+  {
+   "id": 26,
+   "question": "Wie beantrage ich einen Reisepass?",
+   "covered": false
+  },
+  {
+   "id": 27,
+   "question": "Darf mein Chef mir das Homeoffice streichen?",
+   "covered": false
+  },
+  {
+   "id": 28,
+   "question": "Wie viel Kaution darf der Vermieter verlangen?",
+   "covered": false
+  },
+  {
+   "id": 29,
+   "question": "Ab welchem Alter darf man Alkohol trinken?",
+   "covered": false
+  },
+  {
+   "id": 30,
+   "question": "Wie viel Trinkgeld ist im Restaurant üblich?",
+   "covered": false
+  },
+  {
+   "id": 31,
+   "question": "Kann ich vom Handyvertrag zurücktreten?",
+   "covered": false
+  },
+  {
+   "id": 32,
+   "question": "Braucht mein Hund einen Maulkorb?",
+   "covered": false
+  },
+  {
+   "id": 33,
+   "question": "Wie hoch ist die Kommunalsteuer?",
+   "covered": false
+  },
+  {
+   "id": 34,
+   "question": "Wer darf Trauzeuge sein?",
+   "covered": false
+  },
+  {
+   "id": 35,
+   "question": "Wie viele Gemeinderäte hat eine Stadt mit 8 000 Einwohnern?",
+   "covered": false
+  },
+  {
+   "id": 36,
+   "question": "Darf die Gemeinde eine Kurzparkzone einführen?",
+   "covered": false
+  },
+  {
+   "id": 37,
+   "question": "Muss mein Carport genehmigt werden?",
+   "covered": false
+  },
+  {
+   "id": 38,
+   "question": "Wann bekomme ich Arbeitslosengeld?",
+   "covered": false
+  },
+  {
+   "id": 39,
+   "question": "Darf die Schule das Handy meiner Tochter einbehalten?",
+   "covered": false
+  },
+  {
+   "id": 40,
+   "question": "Wer erbt, wenn es kein Testament gibt?",
+   "covered": false
+  },
+  {
+   "id": 41,
+   "question": "Welche Abfertigung steht einer Gemeindebediensteten zu?",
+   "covered": false
+  },
+  {
+   "id": 42,
+   "question": "Darf der Gemeindearzt meine Daten weitergeben?",
+   "covered": false
+  },
+  {
+   "id": 43,
+   "question": "Wie gründe ich eine GmbH?",
+   "covered": false
+  },
+  {
+   "id": 44,
+   "question": "Welche Strafe steht auf Diebstahl?",
+   "covered": false
+  },
+  {
+   "id": 45,
+   "question": "Muss die Gemeinde den Winterdienst auf Privatstraßen machen?",
+   "covered": false
+  },
+  {
+   "id": 46,
+   "question": "Wie lange dauert die Lehre zum Tischler?",
+   "covered": false
+  },
+  {
+   "id": 47,
+   "question": "Darf ein Gemeinderat gleichzeitig im Landtag sitzen?",
+   "covered": false
+  },
+  {
+   "id": 48,
+   "question": "Wie melde ich ein Patent an?",
+   "covered": false
+  },
+  {
+   "id": 49,
+   "question": "Bekomme ich Geld zurück, wenn mein Flug ausfällt?",
+   "covered": false
+  },
+  {
+   "id": 50,
+   "question": "Wie hoch darf eine Hecke zum Nachbarn sein?",
+   "covered": false
+  }
+ ]
+}

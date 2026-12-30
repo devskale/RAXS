@@ -21,6 +21,8 @@ Claude Code verbinden: `claude mcp add --transport http raxs http://127.0.0.1:80
 - **Suche für Programme:** `search_law` nimmt mit `on` den Tag, dessen Fassung gilt, und nennt je Paragraf die passenden Absätze (`absaetze`,
   beste zuerst) und die Bestimmungen, auf die er verweist (`refers_to`). Ohne `on` gilt der Tag aus der Frage, sonst heute.
 - **Fallzerlegung:** Vor der Suche zerlegt das Sprachmodell den Fall in Rechtsfragen (`QMD/plan.py`). Fällt das aus, zeigt die Seite es an.
+- **Vorprüfung:** Behandeln die Texte die Frage nicht, kommt sofort „Dazu habe ich keinen Text“ mit dem fehlenden Rechtsgebiet aus einer festen Liste (`QMD/coverage.py`, `config/missing_law.json`).
+  API und MCP melden `covered` und `missing`; „Trotzdem suchen“ (`detailed`) umgeht sie.
 - **Beträge:** Schwellenwerte kommen per Regel aus den RIS-Anmerkungen (`QMD/amounts.py`), nicht vom Sprachmodell.
 - **Betragsprüfung:** Nennt die Frage einen Auftragswert, entscheidet eine Regel (`QMD/rules.py`) über Ober- oder Unterschwellenbereich und
   Direktvergabe. Das Sprachmodell erklärt das Ergebnis nur. Was die Frage offen lässt, wird für jeden Fall angegeben.

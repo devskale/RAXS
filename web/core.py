@@ -25,6 +25,7 @@ from citations import find_citations, key  # noqa: E402
 from amounts import former, former_text  # noqa: E402
 from rules import as_text, amounts_in, day_of, decide, problem  # noqa: E402
 from period import IN_FORCE, period  # noqa: E402
+import coverage  # noqa: E402
 from quick import quick_answer  # noqa: E402
 from ask import CLASSIC, CORPUS, LAW, SECTORS, TRIES, build_prompt, correction, doubts, remarks, retrieve, retrieve_case  # noqa: E402
 
@@ -396,7 +397,12 @@ def ask_events(question: str, audience: str = "auto", agent: bool = False, detai
         yield {"type": "text", "text": fast["text"]}
         yield {"type": "check", "quick": True, "complete": True, "contradicts_rule": False, "doubtful": [], **check(fast["text"], fast["hits"], as_text(fast["decision"]), day)}
         return
-    hits, assumed, steps = retrieve_case(question, sectors=sectors, extra=EXTRA)
+    hits, assumed, steps = retrieve_case(question, sectors=sectors, extra=EXTRA, always=agent or detailed)
+    if steps.get("fixed"):
+        yield {"type": "sources", "sources": [], "assumed_scope": ""}
+        yield {"type": "text", "text": steps["fixed"]}
+        yield {"type": "check", "covered": False, "missing": steps["missing"], "complete": True, "contradicts_rule": False, "doubtful": [], "citations": [], "quotes": []}
+        return
     decision = decide(question, True if assumed == "sectors" else sectors)
     yield {"type": "plan", "queries": steps["queries"], "failed": steps.get("failed", False), "lean_failed": steps.get("lean_failed", False)}
     yield {"type": "decision", "decision": decision, "decision_text": as_text(decision)}
@@ -440,15 +446,17 @@ def ask_events(question: str, audience: str = "auto", agent: bool = False, detai
         messages += [{"role": "assistant", "content": text}, {"role": "user", "content": follow_up}]
     if remark := remarks(question, hits, assumed, text, sectors):
         yield {"type": "text", "text": remark}
+    if missing := coverage.note(steps.get("missing", [])):
+        yield {"type": "text", "text": missing}
     checked = check(text, hits, prompt.rpartition("\nFrage:")[0], day)
     if proven:  # its citations come from the program, not from the model
         known = {c["text"] for c in checked["citations"]}
         checked["citations"] = [c | {"status": "ok"} for c in find_citations("\n".join(proven["citations"]), every_wording=True) if c["text"] not in known] + checked["citations"]
-    yield {"type": "check", "complete": finish == "stop", "contradicts_rule": contradicts, "doubtful": found, **checked}
+    yield {"type": "check", "covered": True, "missing": steps.get("missing", []), "complete": finish == "stop", "contradicts_rule": contradicts, "doubtful": found, **checked}
 
 
 def ask_law(question: str, audience: str = "auto", agent: bool = False, detailed: bool = False) -> dict:
-    result: dict = {"question": question, "answer": "", "steps": [], "quick": False}
+    result: dict = {"question": question, "answer": "", "steps": [], "quick": False, "covered": True, "missing": []}
     for e in ask_events(question, audience, agent, detailed):
         kind = e.pop("type")
         if kind == "text":

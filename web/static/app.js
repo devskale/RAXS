@@ -114,6 +114,7 @@ addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("reader").hidd
 
 // --- Question ---
 function showSources() {
+  $("sources").previousElementSibling.hidden = !sources.length;
   $("sources").replaceChildren(...sources.map((s) => el("li", {}, s.section
     ? el("button", { type: "button", onclick: (e) => open(s.section, null, e.currentTarget) },
       el("span", { className: "n" }, String(s.number)), el("span", {}, s.label || s.section),
@@ -140,6 +141,10 @@ function showCheck(result, text) {
   if (!result.citations.length && !/\[\d+\]/.test(text)) notes.push("Die Antwort nennt keine Fundstelle.");
   $("check").className = notes.length ? "warn" : "";
   $("check").textContent = notes.join(" ") || "Die genannten Paragrafen und Absätze liegen der Antwort zugrunde. Ob sie richtig ausgelegt sind, zeigt nur der Gesetzestext.";
+  if (result.covered === false) {
+    $("check").className = "";
+    $("check").textContent = "Es wurde keine Antwort geschrieben, weil die vorhandenen Texte diese Frage nicht behandeln. Das hat ein Sprachmodell eingeschätzt. ";
+  }
   $("check").hidden = false;
   const first = result.citations.find((c) => c.status === "ok" && !c.case) || result.citations.find((c) => c.status === "ok");
   if (first && matchMedia("(min-width: 56.01rem)").matches) open(first.section, first.absatz);
@@ -198,6 +203,7 @@ async function ask(question, detailed = false) {
       showCheck(e, text);
       if (e.quick) $("check").append(" Diese Antwort ist ein fester Text nach Berechnung, das Sprachmodell hat nur die Frage eingeordnet. ",
         el("button", { type: "button", onclick: () => ask(question, true) }, "Ausführlich beantworten"));
+      if (e.covered === false) $("check").append(el("button", { type: "button", onclick: () => ask(question, true) }, "Trotzdem suchen"));
       feedback(question);
     } else if (e.type === "error") {
       throw new Error(e.message);
