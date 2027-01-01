@@ -36,7 +36,7 @@ RAXS/
 └── RAX/                        # Python Hybrid RAG baseline + docs/review & SOTA reports
 ```
 
-Needs Python 3.12+ and [uv](https://docs.astral.sh/uv/) (`RAX/` also Postgres). Whatever talks to a model runs with `uv run`. Tests: `python3 -m unittest discover` in `corpus_builder/`, `uv run python -m unittest discover` in `QMD/` and `web/`; GitHub Actions runs them on every push.
+Needs Python 3.12+ and [uv](https://docs.astral.sh/uv/) (`RAX/` also Postgres). Whatever talks to a model runs with `uv run`. Tests need the law, which is not in the repository: first `uv run python corpus_builder/lean_import.py` and the same with `--acts` (seconds), then `python3 -m unittest discover` in `corpus_builder/`, `uv run python -m unittest discover` in `QMD/` and `web/`; GitHub Actions runs them on every push.
 
 ## Step 0 — Build the Shared Corpus (for both QMD and RAX)
 

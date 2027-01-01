@@ -53,8 +53,29 @@ def currency() -> dict:
         return {"checked": None, "current": None}
 
 
+def git(*args: str) -> str | None:
+    try:
+        r = subprocess.run(["git", "-C", str(core.ROOT), *args], capture_output=True, text=True, check=True, timeout=60,
+                           env={**os.environ, "GIT_TERMINAL_PROMPT": "0"})
+    except (OSError, subprocess.SubprocessError):
+        return None
+    return r.stdout.strip()
+
+
+# The commit this process runs, read once: a later pull changes the checkout, not the running code.
+code: dict = {"head": git("rev-parse", "HEAD"), "behind": None}
+
+
+def check_code() -> None:
+    """How many commits of the published main branch this process does not run yet; None if that cannot be told."""
+    fetched = code["head"] and git("fetch", "--quiet", "origin", "main") is not None
+    count = git("rev-list", "--count", f"{code['head']}..origin/main") if fetched else None
+    code["behind"] = int(count) if count else None
+
+
 def check_currency_daily(stop: threading.Event) -> None:
     while not stop.is_set():
+        check_code()
         try:
             check_currency()
         except Exception:
@@ -271,7 +292,7 @@ def api_feedback(body: Feedback) -> None:
 @app.get("/api/health")
 def api_health() -> dict:
     return {"law": core.law()["name"], "as_of": core.law()["as_of"], "attribution": core.law()["attribution"], "ris_check": currency(),
-            "model": reachable()}
+            "model": reachable(), "git": code}
 
 
 @app.get("/llms.txt", response_class=PlainTextResponse)

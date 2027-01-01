@@ -66,4 +66,4 @@ RAXS_WEB_HOSTNAMES=<Name, unter dem sie zugreifen>
 RAXS_WEB_PASSWORD=<Passwort>
 ```
 
-Tests: `uv run python -m unittest test_core`
+Tests: `uv run python -m unittest discover`, after the import of the law (`uv run python corpus_builder/lean_import.py`, see the main README).
